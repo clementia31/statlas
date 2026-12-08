@@ -312,7 +312,7 @@ export default async function MetricsPage({ searchParams }: { searchParams: { p?
           <h2 className="font-serif text-[22px] font-semibold">Publications · {PROJECTS[project].label}</h2>
           <p className="mt-1 text-[13px] text-textMuted">Counted from the calendar.</p>
           <dl className="mt-4 grid grid-cols-3 gap-3 text-center">
-            {[['Published', count('published')], ['Ready', count('scheduled')], ['Ideas', count('draft')]].map(([l, n]) => (
+            {[['Published', count('published')], ['Ready', count('scheduled') + count('approved') + count('to_approve')], ['Ideas', count('draft')]].map(([l, n]) => (
               <div key={l as string} className="rounded-lg bg-panel2 py-3">
                 <dd className="font-serif text-[28px] font-semibold leading-none">{n}</dd>
                 <dt className="mt-1 text-[12.5px] text-textSecondary">{l}</dt>

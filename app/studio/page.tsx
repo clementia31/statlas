@@ -7,7 +7,8 @@ export const metadata = { title: 'Calendar · Studio', robots: { index: false, f
 
 function StatusMark({ s }: { s: Post['status'] }) {
   if (s === 'published') return <span aria-label="Published" className="text-[13px] font-bold text-green">✓</span>;
-  if (s === 'scheduled') return <span aria-label="Ready" className="h-2.5 w-2.5 rounded-full bg-accent" />;
+  if (s === 'scheduled' || s === 'approved') return <span aria-label={STATUS[s]} className="h-2.5 w-2.5 rounded-full bg-accent" />;
+  if (s === 'to_approve') return <span aria-label="To approve" className="h-2.5 w-2.5 rounded-full border-[1.5px] border-accent bg-[#EDF2FE]" />;
   return <span aria-label="Idea" className="h-2.5 w-2.5 rounded-full border-[1.5px] border-textMuted" />;
 }
 
@@ -107,7 +108,7 @@ export default async function CalendarPage({ searchParams }: { searchParams: { m
           ))}
         </div>
         <div className="flex gap-4">
-          {(['published', 'scheduled', 'draft'] as const).map((s) => (
+          {(['published', 'approved', 'to_approve', 'draft'] as const).map((s) => (
             <span key={s} className="inline-flex items-center gap-1.5"><StatusMark s={s} />{STATUS[s]}</span>
           ))}
         </div>

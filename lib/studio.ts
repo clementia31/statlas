@@ -11,7 +11,7 @@ export type Post = {
   media_name: string | null;
   poster_url: string | null;
   platforms: string[];
-  status: 'draft' | 'scheduled' | 'published';
+  status: 'draft' | 'to_approve' | 'approved' | 'scheduled' | 'published';
   scheduled_at: string | null;
   published_at: string | null;
   caption: string | null;
@@ -19,7 +19,13 @@ export type Post = {
   links: Record<string, string>;
   project: Project;
   format: string | null;
+  account: string | null;
+  approved_at: string | null;
+  published_by: 'studio' | 'robot' | null;
+  duplicate_note: string | null;
 };
+// Comptes de publication (table studio_social_accounts, migration 045) : ajoutés depuis Studio › Settings.
+export type Account = { slug: string; label: string; network: 'x' | 'instagram'; handle: string; project: Project; color: string; active: boolean };
 export type Reading = { id: number; project: Project; metric: string; reading_date: string; value: number; note: string | null };
 
 export const TZ = 'Europe/Paris';
@@ -49,7 +55,10 @@ export const downloadHref = (url: string, name?: string | null) =>
       ? `${url}${url.includes('?') ? '&' : '?'}dl=1`
       : url;
 
-export const STATUS: Record<Post['status'], string> = { draft: 'Idea', scheduled: 'Ready', published: 'Published' };
+export const STATUS: Record<Post['status'], string> = { draft: 'Idea', to_approve: 'To approve', approved: 'Approved', scheduled: 'Ready', published: 'Published' };
+export const ACCOUNT_NETWORKS: Record<Account['network'], string> = { x: 'X', instagram: 'Instagram' };
+export const profileUrl = (a: Pick<Account, 'network' | 'handle'>) =>
+  a.network === 'x' ? `https://x.com/${a.handle}` : `https://www.instagram.com/${a.handle}/`;
 
 export const dayKey = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { timeZone: TZ });
 export const timeOf = (iso: string) => new Date(iso).toLocaleTimeString('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit' });
@@ -61,7 +70,7 @@ const MISSING = 'Service key missing: add SUPABASE_SERVICE_ROLE_KEY in Vercel.';
 // Les visuels envoyés depuis le Studio sont rangés dans le stockage privé (adresse « studio://chemin »).
 // Au moment d'afficher, on les remplace par un lien temporaire (1 h) ; les fichiers du site gardent leur adresse.
 const STORED = 'studio://';
-async function resolveMedia(posts: Post[]): Promise<Post[]> {
+export async function resolveMedia(posts: Post[]): Promise<Post[]> {
   const db = adminClient();
   const named = posts.map((p) => ({ ...p, media_name: p.media_url ? decodeURIComponent(p.media_url.split('/').pop() ?? '').replace(/^[0-9a-f-]{36}-/, '') || null : null }));
   const paths = named.filter((p) => p.media_url?.startsWith(STORED)).map((p) => p.media_url!.slice(STORED.length));
@@ -76,6 +85,13 @@ export async function getPosts(): Promise<{ posts: Post[]; error: string | null 
   if (!db) return { posts: [], error: MISSING };
   const { data, error } = await db.from('social_posts').select('*').order('scheduled_at', { ascending: true, nullsFirst: false });
   return { posts: await resolveMedia((data as Post[]) ?? []), error: error?.message ?? null };
+}
+
+export async function getAccounts(): Promise<{ accounts: Account[]; error: string | null }> {
+  const db = adminClient();
+  if (!db) return { accounts: [], error: MISSING };
+  const { data, error } = await db.from('studio_social_accounts').select('*').order('created_at', { ascending: true });
+  return { accounts: (data as Account[]) ?? [], error: error ? 'The accounts table is not in the database yet (migration 045).' : null };
 }
 
 export async function getPost(id: string): Promise<Post | null> {

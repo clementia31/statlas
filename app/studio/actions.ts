@@ -1,6 +1,7 @@
 'use server';
 
 import { revalidatePath } from 'next/cache';
+import { redirect } from 'next/navigation';
 import { adminClient } from '@/lib/supabase-admin';
 import { BUCKET, FORMATS, NETWORKS, isIdeaKind, isProject, isUuid } from '@/lib/studio';
 
@@ -37,12 +38,15 @@ export async function savePost(form: FormData) {
     if (/^https?:\/\//.test(v)) links[p] = v;
   }
   const current = String(form.get('current_status') || 'draft');
-  const status = current === 'published' ? 'published' : c.scheduled_at ? 'scheduled' : 'draft';
+  // Une publication en cours de validation garde son état ; sinon, datée = prête, sans date = idée.
+  const status = ['published', 'to_approve', 'approved'].includes(current) ? current : c.scheduled_at ? 'scheduled' : 'draft';
+  const account = String(form.get('account') ?? '');
   await db
     .from('social_posts')
     .update({
       ...c,
       status,
+      ...(form.has('account') ? { account: /^[a-z0-9-]{2,40}$/.test(account) ? account : null } : {}),
       links,
       title: String(form.get('title') || '').trim() || undefined,
       caption: String(form.get('caption') ?? '') || null,
@@ -63,7 +67,7 @@ export async function setPublished(form: FormData) {
     .from('social_posts')
     .update(
       publish
-        ? { status: 'published', published_at: new Date().toISOString(), updated_at: new Date().toISOString() }
+        ? { status: 'published', published_at: new Date().toISOString(), published_by: 'studio', updated_at: new Date().toISOString() }
         : { status: scheduled ? 'scheduled' : 'draft', published_at: null, updated_at: new Date().toISOString() },
     )
     .eq('id', id);
@@ -84,19 +88,23 @@ export async function createPost(input: {
   if (media && !/^(\/|https:\/\/)/.test(media)) return { error: 'The path must start with / (a file of the site) or https://. Leave it empty to add the visual later.' };
   const scheduled_at = input.date ? parisToIso(input.date, input.time || '12:00') : null;
   const platforms = input.platforms.filter((p) => p in NETWORKS);
+  const project = isProject(input.project) ? input.project : 'statlas';
+  const social = (platforms.length ? platforms : ['instagram', 'x']).some((p) => p === 'x' || p === 'instagram');
   const slug = `${title.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) || 'post'}-${Date.now().toString(36)}`;
   const { data, error } = await db
     .from('social_posts')
     .insert({
       slug,
       title: title.slice(0, 200),
-      project: isProject(input.project) ? input.project : 'statlas',
+      project,
       format: input.format in FORMATS ? input.format : null,
       scheduled_at,
       platforms: platforms.length ? platforms : ['instagram', 'x'],
       media_url: media || null,
       kind: /\.(mp4|mov|webm)$/i.test(media) ? 'video' : 'image',
-      status: scheduled_at ? 'scheduled' : 'draft',
+      // Une publication datée pour X ou Instagram entre dans le circuit de validation ; le reste garde l'ancien fonctionnement.
+      status: scheduled_at ? (social && project !== 'gazette' ? 'to_approve' : 'scheduled') : 'draft',
+      account: social && (project === 'statlas' || project === 'myinvesta') ? project : null,
     })
     .select('id')
     .maybeSingle();
@@ -239,5 +247,74 @@ export async function ideaToDraft(form: FormData) {
   const body = [idea.body, ...(notes ?? []).map((n) => n.body)].filter(Boolean).join('\n\n');
   const { error } = await db.from('article_drafts').insert({ slug, title: idea.title, lang: 'en', status: 'idea', project: 'gazette', body: body || null, notes: 'Created from a Studio idea' });
   if (!error) await db.from('studio_ideas').update({ draft_slug: slug, updated_at: new Date().toISOString() }).eq('id', id);
+  revalidatePath('/studio', 'layout');
+}
+
+// ---- Circuit de validation des publications (page Publications) :
+// Claude prépare (« to_approve ») -> Clem valide (« approved ») -> le robot publie (« published », voir app/api/robot).
+const now = () => new Date().toISOString();
+const ids = (form: FormData) => form.getAll('id').map(String).filter(isUuid).slice(0, 200);
+
+async function move(form: FormData, from: string[], patch: Record<string, unknown>) {
+  const db = adminClient();
+  const list = ids(form);
+  if (!db || list.length === 0) return;
+  await db.from('social_posts').update({ ...patch, updated_at: now() }).in('id', list).in('status', from);
+  revalidatePath('/studio', 'layout');
+}
+
+// « Publish » (une ou toutes) : validé, le robot pourra la publier à l'heure prévue.
+export async function approvePosts(form: FormData) {
+  await move(form, ['to_approve'], { status: 'approved', approved_at: now() });
+}
+// « Not yet » : la publication retourne dans les idées, sans être supprimée.
+export async function postponePost(form: FormData) {
+  await move(form, ['to_approve'], { status: 'draft', approved_at: null });
+}
+// « Undo » : une publication validée, pas encore partie, revient à valider.
+export async function undoApproval(form: FormData) {
+  await move(form, ['approved'], { status: 'to_approve', approved_at: null });
+}
+// Date passée sans trace de publication : « Yes, it went out » ou « No » (elle revient à valider).
+export async function confirmWentOut(form: FormData) {
+  const db = adminClient();
+  const [id] = ids(form);
+  if (!db || !id) return;
+  const { data } = await db.from('social_posts').select('scheduled_at').eq('id', id).maybeSingle();
+  await db.from('social_posts').update({ status: 'published', published_at: data?.scheduled_at ?? now(), published_by: 'studio', updated_at: now() }).eq('id', id).eq('status', 'scheduled');
+  revalidatePath('/studio', 'layout');
+}
+export async function confirmNotOut(form: FormData) {
+  await move(form, ['scheduled'], { status: 'to_approve' });
+}
+// Doublon réglé (l'exemplaire en trop a été supprimé sur X) : le signalement disparaît.
+export async function clearDuplicate(form: FormData) {
+  await move(form, ['published'], { duplicate_note: null });
+}
+
+// ---- Comptes de publication (Studio › Settings)
+export async function addAccount(form: FormData) {
+  const db = adminClient();
+  if (!db) return;
+  const label = String(form.get('label') ?? '').trim().slice(0, 60);
+  const handle = String(form.get('handle') ?? '').trim().replace(/^@/, '').replace(/^https?:\/\/(www\.)?(x|twitter|instagram)\.com\//, '').replace(/\/.*$/, '');
+  const network = form.get('network') === 'instagram' ? 'instagram' : 'x';
+  const project = form.get('project');
+  const color = String(form.get('color') ?? '');
+  const slug = label.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 40);
+  const back = (msg: string) => redirect(`/studio/settings?e=${encodeURIComponent(msg)}#accounts`);
+  if (!label || slug.length < 2) back('Give the account a name.');
+  if (!/^[A-Za-z0-9_.]{1,30}$/.test(handle)) back('The handle is the name after @, letters, digits, _ and . only.');
+  if (!isProject(project)) back('Choose a project.');
+  const { error } = await db.from('studio_social_accounts').insert({ slug, label, handle, network, project, color: /^#[0-9A-Fa-f]{6}$/.test(color) ? color : '#0A66D6' });
+  revalidatePath('/studio', 'layout');
+  if (error) back(error.code === '23505' ? `An account named ${label} already exists.` : 'The account could not be added.');
+  redirect('/studio/settings#accounts');
+}
+export async function setAccountActive(form: FormData) {
+  const db = adminClient();
+  const slug = String(form.get('slug') ?? '');
+  if (!db || !/^[a-z0-9-]{2,40}$/.test(slug)) return;
+  await db.from('studio_social_accounts').update({ active: form.get('active') === '1' }).eq('slug', slug);
   revalidatePath('/studio', 'layout');
 }

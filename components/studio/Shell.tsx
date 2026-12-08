@@ -7,11 +7,13 @@ const NAV = [
   ['Ideas', '/studio/ideas'],
   ['Articles', '/studio/articles'],
   ['Organisation', '/studio/organisation'],
+  ['Settings', '/studio/settings'],
 ] as const;
 
-export default function StudioShell({ active, children }: { active: string; children: React.ReactNode }) {
+// « apple » : fond gris clair des pages en cartes (Publications), comme sur la maquette validée.
+export default function StudioShell({ active, children, tone }: { active: string; children: React.ReactNode; tone?: 'apple' }) {
   return (
-    <div className="min-h-screen bg-bg text-text">
+    <div className={`min-h-screen text-text ${tone === 'apple' ? 'bg-[#F2F2F7]' : 'bg-bg'}`}>
       <header className="border-b border-border bg-panel">
         <div className="mx-auto flex max-w-[1280px] flex-wrap items-center gap-x-6 gap-y-1 px-4 sm:px-6">
           <Link href="/studio" className="flex min-h-[56px] items-baseline gap-2.5 py-3">

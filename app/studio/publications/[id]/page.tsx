@@ -4,7 +4,7 @@ import StudioShell from '@/components/studio/Shell';
 import CopyButton from '@/components/studio/CopyButton';
 import MediaUploader from '@/components/studio/MediaUploader';
 import { savePost, setPublished } from '../../actions';
-import { FORMATS, NETWORKS, PROJECTS, STATUS, dayKey, downloadHref, getPost, isProject, timeOf } from '@/lib/studio';
+import { FORMATS, NETWORKS, PROJECTS, STATUS, dayKey, downloadHref, getAccounts, getPost, isProject, timeOf } from '@/lib/studio';
 
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Publication · Studio', robots: { index: false, follow: false } };
@@ -13,7 +13,7 @@ const field = 'h-11 w-full rounded-lg border border-borderStrong bg-panel px-3 t
 const lab = 'block text-[13px] text-textSecondary';
 
 export default async function PublicationPage({ params, searchParams }: { params: { id: string }; searchParams: { upload?: string; m?: string; p?: string } }) {
-  const p = await getPost(params.id);
+  const [p, { accounts }] = await Promise.all([getPost(params.id), getAccounts()]);
   if (!p) notFound();
   const f = FORMATS[p.format ?? 'chart'] ?? FORMATS.chart;
   const file = p.media_name ?? 'media';
@@ -72,7 +72,7 @@ export default async function PublicationPage({ params, searchParams }: { params
           {searchParams.upload === 'failed' && !p.media_url && (
             <p role="alert" className="mt-2.5 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[13.5px] text-red">The publication was created, but the file could not be sent. Add it again with the button above.</p>
           )}
-          <p className="mt-2.5 text-[13px] text-textMuted">You post it yourself: download the file here on the day, then paste the caption.</p>
+          <p className="mt-2.5 text-[13px] text-textMuted">{p.account ? 'Approve it on the Publications page; until the robot is connected, post it yourself: download the file, then paste the caption.' : 'You post it yourself: download the file here on the day, then paste the caption.'}</p>
           <div className="mt-5 rounded-xl bg-panel2 px-5 py-4 text-[13.5px] text-textSecondary">
             <div className="font-semibold text-text">Check before posting</div>
             Source shown on the visual · no projection mixed with observed data · “Statlas Research” badge if we computed the figure · no country highlighted unless it is in the ranking
@@ -91,6 +91,14 @@ export default async function PublicationPage({ params, searchParams }: { params
               <label className={lab}>Project
                 <select name="project" defaultValue={p.project} className={`mt-1 ${field}`}>{(Object.keys(PROJECTS) as (keyof typeof PROJECTS)[]).map((k) => <option key={k} value={k}>{PROJECTS[k].label}</option>)}</select>
               </label>
+              {accounts.length > 0 && (
+                <label className={`${lab} sm:col-span-2`}>Account (X or Instagram)
+                  <select name="account" defaultValue={p.account ?? ''} className={`mt-1 ${field}`}>
+                    <option value="">None (not a social post)</option>
+                    {accounts.map((a) => <option key={a.slug} value={a.slug}>{a.label} · @{a.handle}{a.active ? '' : ' (off)'}</option>)}
+                  </select>
+                </label>
+              )}
               <label className={lab}>Format
                 <select name="format" defaultValue={p.format ?? 'chart'} className={`mt-1 ${field}`}>{Object.entries(FORMATS).map(([k, v]) => <option key={k} value={k}>{v.label}</option>)}</select>
               </label>
