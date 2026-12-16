@@ -6,6 +6,7 @@ const NAV = [
   ['Metrics', '/studio/metrics'],
   ['Ideas', '/studio/ideas'],
   ['Articles', '/studio/articles'],
+  ['Polls', '/studio/polls'],
   ['Organisation', '/studio/organisation'],
   ['Settings', '/studio/settings'],
 ] as const;

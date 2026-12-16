@@ -1,11 +1,17 @@
 import Link from 'next/link';
 import Nav from './Nav';
+import PollTicker from './polls/PollTicker';
 import { CONTACT_EMAIL, X_URL } from '@/lib/site';
+import { supabase } from '@/lib/supabase';
+import { loadPolls, tickerItems } from '@/lib/polls';
 
-export default function AppShell({ active, children, paper = false }: { active: string; children: React.ReactNode; paper?: boolean }) {
+// Le bandeau des questions est lu avec le reste de la page (gardé une heure) : aucune requête de plus par visite.
+export default async function AppShell({ active, children, paper = false }: { active: string; children: React.ReactNode; paper?: boolean }) {
+  const ticker = tickerItems(await loadPolls(supabase, 12));
   return (
     <div className="min-h-screen flex flex-col">
       <Nav active={active} />
+      <PollTicker items={ticker} renderedAt={Date.now()} paper={paper} />
       <main className={paper ? 'flex-1 bg-paper text-ink' : 'flex-1'}>
         {paper ? children : <div className="mx-auto w-full max-w-[1280px] px-4 sm:px-6 lg:px-8 py-8 lg:py-10">{children}</div>}
       </main>
@@ -16,6 +22,7 @@ export default function AppShell({ active, children, paper = false }: { active: 
           </span>
           <nav aria-label="Footer" className="flex flex-wrap gap-x-6">
             <Link href="/about" className="inline-flex h-11 items-center font-semibold text-text hover:text-accent">About &amp; methodology</Link>
+            <Link href="/polls" className="inline-flex h-11 items-center hover:text-accent">Polls</Link>
             <Link href="/bibliography" className="inline-flex h-11 items-center hover:text-accent">Bibliography</Link>
             <Link href="/api-export" className="inline-flex h-11 items-center hover:text-accent">Export &amp; API</Link>
             <a href={`mailto:${CONTACT_EMAIL}`} className="inline-flex h-11 items-center hover:text-accent">Contact</a>

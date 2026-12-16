@@ -1,0 +1,734 @@
+'use client';
+
+import Link from 'next/link';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { SupabaseClient, User } from '@supabase/supabase-js';
+import { browserClient } from '@/lib/supabase-browser';
+import { AGE_BANDS, USERNAME_RE, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
+import { formatValue, unitLabel } from '@/lib/format';
+import { X_URL } from '@/lib/site';
+
+// Page /polls : voter, s'inscrire par lien reçu par e-mail, puis voir la réponse et les résultats.
+// La page est préparée à l'avance (comme tout le site) ; tout ce qui dépend du lecteur se passe ici, dans le navigateur.
+
+type Country = { id: string; name: string };
+type Profile = { username: string };
+type MyVote = { option_id: string; voted_at: string; receipt_hash: string };
+type ResultRow = { option_id: string; label: string; entity_id: string | null; votes: number; pct: number | null; is_correct: boolean };
+type DataValue = { name: string; value: number; is_projection: boolean };
+type Result = { rows: ResultRow[]; values: DataValue[] };
+type Breakdown = { country: string; group_votes: number; option_id: string; votes: number; pct: number }[];
+type Proof = { closed_at: string; votes: number; final_hash: string };
+type Pending = { pollId: string; optionId: string };
+
+const PENDING_KEY = 'statlas-pending-vote';
+const field = 'h-11 w-full rounded-lg border border-borderStrong bg-panel px-3 text-[16px] text-text outline-none focus:border-accent';
+const lab = 'block text-[13.5px] text-textSecondary';
+const primary = 'inline-flex h-11 items-center justify-center rounded-lg bg-accent px-5 text-[14.5px] font-semibold text-white hover:opacity-90 disabled:opacity-60';
+const secondary = 'inline-flex h-11 items-center justify-center rounded-lg border border-borderStrong bg-panel px-4 text-[14px] font-medium text-text hover:border-text disabled:opacity-60';
+
+function readPending(): Pending | null {
+  try {
+    const v = JSON.parse(localStorage.getItem(PENDING_KEY) ?? 'null');
+    return v && typeof v.pollId === 'string' && typeof v.optionId === 'string' ? v : null;
+  } catch {
+    return null;
+  }
+}
+function writePending(p: Pending | null) {
+  try {
+    if (p) localStorage.setItem(PENDING_KEY, JSON.stringify(p));
+    else localStorage.removeItem(PENDING_KEY);
+  } catch {
+    /* stockage indisponible : le lecteur votera après connexion */
+  }
+}
+
+const fmtDate = (iso: string) => new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+const fmtDateTime = (iso: string) => `${new Date(iso).toISOString().slice(0, 19).replace('T', ' ')} UTC`;
+const votesLabel = (n: number) => `${n.toLocaleString('en-US')} ${n === 1 ? 'vote' : 'votes'}`;
+
+function timeLeft(endIso: string, now: number) {
+  const ms = Date.parse(endIso) - now;
+  if (ms <= 0) return 'Closing';
+  const h = Math.floor(ms / 3600000);
+  if (h >= 48) return `Closes in ${Math.floor(h / 24)} days`;
+  if (h >= 1) return `Closes in ${h} h`;
+  return `Closes in ${Math.max(1, Math.floor(ms / 60000))} min`;
+}
+
+export default function PollsBoard({ initialPolls, initialLinks, countries, renderedAt }: { initialPolls: Poll[]; initialLinks: PollLinks; countries: Country[]; renderedAt: number }) {
+  const sbRef = useRef<SupabaseClient | null>(null);
+  const [polls, setPolls] = useState(initialPolls);
+  const [links, setLinks] = useState(initialLinks);
+  const [now, setNow] = useState(renderedAt);
+  const [ready, setReady] = useState(false);
+  const [user, setUser] = useState<User | null>(null);
+  const [profile, setProfile] = useState<Profile | null | undefined>(undefined);
+  const [profileError, setProfileError] = useState('');
+  const [myVotes, setMyVotes] = useState<Record<string, MyVote>>({});
+  const [results, setResults] = useState<Record<string, Result>>({});
+  const [picks, setPicks] = useState<Record<string, string>>({});
+  const [pending, setPending] = useState<Pending | null>(null);
+  const [busy, setBusy] = useState<Record<string, boolean>>({});
+  const [errors, setErrors] = useState<Record<string, string>>({});
+  const [signIn, setSignIn] = useState(false);
+  const [notice, setNotice] = useState('');
+  const accountRef = useRef<HTMLDivElement>(null);
+
+  const setErr = (id: string, msg: string) => setErrors((e) => ({ ...e, [id]: msg }));
+
+  // Horloge du visiteur + liste à jour (la page elle-même peut dater d'une heure)
+  useEffect(() => {
+    const sb = browserClient();
+    sbRef.current = sb;
+    setNow(Date.now());
+    setPending(readPending());
+    const tick = setInterval(() => setNow(Date.now()), 30000);
+    (async () => {
+      const fresh = await loadPolls(sb);
+      if (fresh.length > 0) {
+        setPolls(fresh);
+        setLinks(await loadPollLinks(sb, fresh));
+      }
+    })();
+    sb.auth.getSession().then(({ data }) => {
+      setUser(data.session?.user ?? null);
+      setReady(true);
+    });
+    const { data: sub } = sb.auth.onAuthStateChange((_event, session) => setUser(session?.user ?? null));
+    return () => {
+      clearInterval(tick);
+      sub.subscription.unsubscribe();
+    };
+  }, []);
+
+  // Compte du lecteur : profil (créé à la première connexion à partir du formulaire d'inscription) et votes déjà faits
+  const userId = user?.id ?? null;
+  useEffect(() => {
+    const sb = sbRef.current;
+    if (!sb || !user) {
+      setProfile(user ? undefined : null);
+      setMyVotes({});
+      setResults({});
+      return;
+    }
+    let off = false;
+    (async () => {
+      let { data: prof } = await sb.from('reader_profiles').select('username').eq('id', user.id).maybeSingle();
+      const meta = (user.user_metadata ?? {}) as Record<string, any>;
+      if (!prof && typeof meta.username === 'string' && USERNAME_RE.test(meta.username)) {
+        const { data: created, error } = await sb
+          .from('reader_profiles')
+          .insert({ id: user.id, username: meta.username, nationality_id: meta.nationality_id || null, residence_id: meta.residence_id || null, age_band: meta.age_band || null })
+          .select('username')
+          .maybeSingle();
+        if (created) prof = created;
+        else if (error?.code === '23505') setProfileError(`The username ${meta.username} is already taken. Choose another one.`);
+      }
+      const { data: votes } = await sb.rpc('my_poll_votes');
+      if (off) return;
+      setProfile((prof as Profile) ?? null);
+      setMyVotes(Object.fromEntries(((votes as any[]) ?? []).map((v) => [v.poll_id, { option_id: v.option_id, voted_at: v.voted_at, receipt_hash: v.receipt_hash }])));
+      setSignIn(false);
+    })();
+    return () => {
+      off = true;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [userId]);
+
+  const loadResult = useCallback(
+    async (poll: Poll) => {
+      const sb = sbRef.current;
+      if (!sb) return;
+      const { data, error } = await sb.rpc('get_poll_results', { p_poll_id: poll.id });
+      if (error) return setErr(poll.id, error.message);
+      const rows: ResultRow[] = ((data as any[]) ?? []).map((r) => ({ ...r, votes: Number(r.votes), pct: r.pct === null ? null : Number(r.pct) }));
+      let values: DataValue[] = [];
+      const ind = poll.indicator_id ? links.indicators[poll.indicator_id] : null;
+      const slugs = poll.options.map((o) => (o.entity_id ? links.entities[o.entity_id]?.slug : null)).filter((s): s is string => !!s);
+      if (poll.poll_type === 'guess' && ind && poll.data_year && slugs.length > 0) {
+        const { data: obs } = await sb.from('obs_values').select('entity_name, value, is_projection').eq('indicator_slug', ind.slug).eq('year', poll.data_year).in('entity_slug', slugs);
+        values = ((obs as any[]) ?? []).map((o) => ({ name: o.entity_name, value: Number(o.value), is_projection: !!o.is_projection })).sort((a, b) => b.value - a.value);
+      }
+      setResults((r) => ({ ...r, [poll.id]: { rows, values } }));
+    },
+    [links]
+  );
+
+  const castVote = useCallback(
+    async (poll: Poll, optionId: string) => {
+      const sb = sbRef.current;
+      if (!sb) return;
+      setBusy((b) => ({ ...b, [poll.id]: true }));
+      setErr(poll.id, '');
+      const { data, error } = await sb.rpc('cast_vote', { p_poll_id: poll.id, p_option_id: optionId });
+      setBusy((b) => ({ ...b, [poll.id]: false }));
+      const row = Array.isArray(data) ? data[0] : data;
+      if (error || !row) return setErr(poll.id, error?.message ?? 'Your vote could not be recorded. Try again.');
+      setMyVotes((v) => ({ ...v, [poll.id]: { option_id: optionId, voted_at: row.voted_at, receipt_hash: row.receipt_hash } }));
+      setPolls((ps) => ps.map((p) => (p.id === poll.id ? { ...p, votes: p.votes + 1 } : p)));
+      await loadResult(poll);
+    },
+    [loadResult]
+  );
+
+  // Vote choisi avant l'inscription : il part dès que le lecteur revient connecté, avec un profil.
+  useEffect(() => {
+    if (!user || !profile || !pending) return;
+    const poll = polls.find((p) => p.id === pending.pollId);
+    writePending(null);
+    setPending(null);
+    if (!poll || myVotes[poll.id] || pollState(poll, Date.now()) !== 'open' || !poll.options.some((o) => o.id === pending.optionId)) return;
+    castVote(poll, pending.optionId).then(() => document.getElementById(poll.slug)?.scrollIntoView({ behavior: 'smooth', block: 'center' }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [userId, profile, pending]);
+
+  // Résultats des questions déjà votées
+  useEffect(() => {
+    if (!user) return;
+    for (const p of polls) if (myVotes[p.id] && !results[p.id] && !errors[p.id]) loadResult(p);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [userId, myVotes, polls]);
+
+  const openSignIn = () => {
+    setSignIn(true);
+    setTimeout(() => accountRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
+  };
+
+  const pick = (poll: Poll, optionId: string) => {
+    setPicks((p) => ({ ...p, [poll.id]: optionId }));
+    setErr(poll.id, '');
+    if (!user) {
+      const next = { pollId: poll.id, optionId };
+      writePending(next);
+      setPending(next);
+    }
+  };
+
+  const { open, closed } = useMemo(() => {
+    const open: Poll[] = [];
+    const closed: Poll[] = [];
+    for (const p of polls) {
+      const s = pollState(p, now);
+      if (s === 'open') open.push(p);
+      else if (s === 'closed') closed.push(p);
+    }
+    open.sort((a, b) => Date.parse(endsAt(a)) - Date.parse(endsAt(b)));
+    closed.sort((a, b) => Date.parse(endsAt(b)) - Date.parse(endsAt(a)));
+    return { open, closed };
+  }, [polls, now]);
+
+  const pendingPoll = pending ? polls.find((p) => p.id === pending.pollId) : undefined;
+  const pendingLabel = pendingPoll?.options.find((o) => o.id === pending?.optionId)?.label;
+
+  const card = (poll: Poll, isOpen: boolean) => (
+    <PollCard
+      key={poll.id}
+      poll={poll}
+      links={links}
+      isOpen={isOpen}
+      now={now}
+      signedIn={!!user}
+      hasProfile={!!profile}
+      vote={myVotes[poll.id]}
+      result={results[poll.id]}
+      picked={picks[poll.id] ?? (pending?.pollId === poll.id ? pending.optionId : undefined)}
+      busy={!!busy[poll.id]}
+      error={errors[poll.id] ?? ''}
+      onPick={(id) => pick(poll, id)}
+      onConfirm={(id) => castVote(poll, id)}
+      onSignIn={openSignIn}
+      onShowResult={() => loadResult(poll)}
+      sb={sbRef.current}
+    />
+  );
+
+  return (
+    <div>
+      <div ref={accountRef} className="scroll-mt-24">
+        {notice && <p role="status" className="mb-4 rounded-lg border border-border bg-panel px-4 py-3 text-[14.5px] text-text">{notice}</p>}
+        {!ready ? null : user ? (
+          profile === undefined ? null : profile ? (
+            <AccountBar
+              username={profile.username}
+              email={user.email ?? ''}
+              onSignOut={async () => {
+                await sbRef.current?.auth.signOut();
+                setNotice('You are signed out.');
+              }}
+              onDelete={async () => {
+                const sb = sbRef.current;
+                if (!sb) return 'Not connected.';
+                const { error } = await sb.rpc('delete_my_reader_account');
+                if (error) return error.message;
+                await sb.auth.signOut({ scope: 'local' });
+                setNotice('Your account is deleted. Your past votes stay in the totals, detached from you.');
+                return '';
+              }}
+            />
+          ) : (
+            <ProfileForm
+              countries={countries}
+              initialError={profileError}
+              onSave={async (values) => {
+                const sb = sbRef.current;
+                if (!sb) return 'Not connected.';
+                const { error } = await sb.from('reader_profiles').insert({ id: user.id, ...values });
+                if (error) return error.code === '23505' ? 'That username is already taken. Choose another one.' : 'Your profile could not be saved. Try again.';
+                setProfile({ username: values.username });
+                return '';
+              }}
+              onSignOut={() => sbRef.current?.auth.signOut()}
+            />
+          )
+        ) : signIn || pending ? (
+          <SignInPanel countries={countries} pendingLabel={pendingLabel} sb={sbRef.current} />
+        ) : (
+          <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-border bg-panel px-4 py-3 sm:px-5">
+            <p className="text-[14.5px] text-textSecondary">Pick an answer below, or sign in to see your results. A free reader account takes one email.</p>
+            <button type="button" onClick={openSignIn} className={secondary}>Sign in</button>
+          </div>
+        )}
+      </div>
+
+      <section aria-labelledby="polls-open" className="mt-8">
+        <h2 id="polls-open" className="border-b-2 border-text pb-1.5 font-serif text-[24px] font-semibold">Open now</h2>
+        {open.length === 0 ? (
+          <p className="mt-4 rounded-xl border border-border bg-panel px-4 py-6 text-[15px] text-textSecondary sm:px-6">
+            No poll is open right now. New questions are announced on{' '}
+            <a href={X_URL} target="_blank" rel="noopener noreferrer" className="font-semibold text-accent hover:underline">X</a>.
+          </p>
+        ) : (
+          <div className="mt-4 space-y-5">{open.map((p) => card(p, true))}</div>
+        )}
+      </section>
+
+      {closed.length > 0 && (
+        <section aria-labelledby="polls-past" className="mt-12">
+          <h2 id="polls-past" className="border-b-2 border-text pb-1.5 font-serif text-[24px] font-semibold">Past results</h2>
+          <div className="mt-4 space-y-5">{closed.map((p) => card(p, false))}</div>
+        </section>
+      )}
+    </div>
+  );
+}
+
+function PollCard({
+  poll, links, isOpen, now, signedIn, hasProfile, vote, result, picked, busy, error, onPick, onConfirm, onSignIn, onShowResult, sb,
+}: {
+  poll: Poll; links: PollLinks; isOpen: boolean; now: number; signedIn: boolean; hasProfile: boolean; vote?: MyVote; result?: Result; picked?: string;
+  busy: boolean; error: string; onPick: (id: string) => void; onConfirm: (id: string) => void; onSignIn: () => void; onShowResult: () => void; sb: SupabaseClient | null;
+}) {
+  const article = poll.article_id ? links.articles[poll.article_id] : null;
+  const indicator = poll.indicator_id ? links.indicators[poll.indicator_id] : null;
+  const canVote = isOpen && !vote;
+  const kind = poll.poll_type === 'guess' ? 'Guess the stat' : 'Debate';
+
+  return (
+    <article id={poll.slug} className="scroll-mt-24 rounded-xl border border-border bg-panel p-4 sm:p-6">
+      <div className="flex flex-wrap justify-between gap-x-4 gap-y-1 text-[13px] text-textMuted">
+        <span className="font-semibold uppercase tracking-[0.12em] text-accent">{kind}</span>
+        <span>
+          {isOpen ? timeLeft(endsAt(poll), now) : `Closed ${fmtDate(endsAt(poll))}`} · {votesLabel(poll.votes)}
+        </span>
+      </div>
+      <h3 className="mt-2 font-serif text-[22px] font-semibold leading-snug sm:text-[24px]">{poll.question}</h3>
+
+      {canVote && (
+        <>
+          <div role="radiogroup" aria-label={poll.question} className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+            {poll.options.map((o) => {
+              const on = picked === o.id;
+              return (
+                <button
+                  key={o.id}
+                  type="button"
+                  role="radio"
+                  aria-checked={on}
+                  disabled={busy}
+                  onClick={() => onPick(o.id)}
+                  className={`flex min-h-[48px] items-center justify-between gap-3 rounded-lg border px-4 py-2.5 text-left text-[16px] ${on ? 'border-accent bg-[#EEF2FD] font-semibold' : 'border-borderStrong bg-panel hover:border-text'}`}
+                >
+                  {o.label}
+                  <span aria-hidden="true" className={`h-4 w-4 shrink-0 rounded-full border-2 ${on ? 'border-accent bg-accent' : 'border-borderStrong'}`} />
+                </button>
+              );
+            })}
+          </div>
+          {picked && !signedIn && (
+            <p className="mt-3 text-[14.5px] text-textSecondary">
+              Your vote is on hold.{' '}
+              <button type="button" onClick={onSignIn} className="font-semibold text-accent underline underline-offset-4">Create a free account or sign in</button>{' '}
+              to confirm it and see the answer.
+            </p>
+          )}
+          {picked && signedIn && !hasProfile && (
+            <p className="mt-3 text-[14.5px] text-textSecondary">
+              <button type="button" onClick={onSignIn} className="font-semibold text-accent underline underline-offset-4">Complete your reader profile</button> to confirm this vote.
+            </p>
+          )}
+          {picked && signedIn && hasProfile && (
+            <div className="mt-4 flex flex-wrap items-center gap-3">
+              <button type="button" disabled={busy} onClick={() => onConfirm(picked)} className={primary}>{busy ? 'Recording…' : 'Confirm my vote'}</button>
+              <span className="text-[13.5px] text-textMuted">A vote is final: it can&rsquo;t be changed afterwards.</span>
+            </div>
+          )}
+        </>
+      )}
+
+      {!canVote && !result && (
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          {signedIn ? (
+            <button type="button" onClick={onShowResult} className={secondary}>Show the result</button>
+          ) : (
+            <>
+              <span className="inline-flex h-8 items-center rounded-full bg-panel2 px-3 text-[13px] font-medium text-textSecondary">Members only</span>
+              <button type="button" onClick={onSignIn} className={secondary}>Sign in to see the result</button>
+            </>
+          )}
+        </div>
+      )}
+
+      {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
+
+      {result && (
+        <div className="mt-4">
+          <ResultBars poll={poll} result={result} vote={vote} />
+          {poll.poll_type === 'guess' && result.values.length > 0 && indicator && (
+            <div className="mt-4 rounded-lg bg-panel2 px-4 py-3">
+              <div className="text-[13px] font-semibold uppercase tracking-[0.1em] text-textSecondary">What the data says</div>
+              <ul className="mt-1.5 text-[15px]">
+                {result.values.map((v) => (
+                  <li key={v.name} className="flex justify-between gap-4 border-b border-border/70 py-1.5 last:border-0">
+                    <span>{v.name}{v.is_projection && <span className="text-textMuted"> (projection)</span>}</span>
+                    <span className="font-mono">{formatValue(v.value, indicator.unit)}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="mt-2 text-[13px] text-textMuted">
+                {indicator.name}, {poll.data_year} · {unitLabel(indicator.unit)}{indicator.source ? ` · Source: ${indicator.source}` : ''}
+              </p>
+            </div>
+          )}
+          <div className="mt-4 flex flex-wrap gap-2.5">
+            {indicator && <Link href={`/rankings/${indicator.slug}`} className={secondary}>Full ranking: {indicator.name}</Link>}
+            {article && <Link href={`/gazette/${article.slug}`} className={secondary}>Read in The Gazette: {article.title}</Link>}
+          </div>
+          <BreakdownBlock poll={poll} sb={sb} />
+          {vote && (
+            <p className="mt-4 break-all text-[12.5px] text-textMuted">
+              Your vote was recorded on {fmtDateTime(vote.voted_at)}. Receipt: <span className="font-mono">{vote.receipt_hash}</span>
+            </p>
+          )}
+        </div>
+      )}
+
+      {!isOpen && <ProofBlock poll={poll} sb={sb} />}
+      <p className="mt-4 text-[12.5px] text-textMuted">
+        Not a representative survey. <a href="#how" className="underline underline-offset-2 hover:text-accent">How polls work</a>
+      </p>
+    </article>
+  );
+}
+
+function ResultBars({ poll, result, vote }: { poll: Poll; result: Result; vote?: MyVote }) {
+  const correct = result.rows.find((r) => r.is_correct);
+  const mine = vote ? result.rows.find((r) => r.option_id === vote.option_id) : undefined;
+  return (
+    <div>
+      {poll.poll_type === 'guess' && correct && (
+        <p className="mb-3 text-[16px]">
+          The answer: <strong className="font-semibold">{correct.label}</strong>
+          {mine && <span className={mine.is_correct ? 'text-green' : 'text-textSecondary'}> · {mine.is_correct ? 'You got it right.' : `You picked ${mine.label}.`}</span>}
+        </p>
+      )}
+      {poll.poll_type === 'debate' && mine && <p className="mb-3 text-[15px] text-textSecondary">You picked {mine.label}.</p>}
+      <ul className="space-y-3">
+        {result.rows.map((r) => (
+          <li key={r.option_id}>
+            <div className="flex justify-between gap-4 text-[14.5px]">
+              <span className={r.is_correct ? 'font-semibold' : ''}>{r.label}{r.is_correct && <span className="text-green"> ✓</span>}</span>
+              <span className="font-mono text-textSecondary">{r.pct === null ? '–' : `${r.pct.toFixed(1)}%`} · {r.votes.toLocaleString('en-US')}</span>
+            </div>
+            <div className="mt-1 h-2 overflow-hidden rounded-full bg-panel2">
+              <div className={`h-full rounded-full ${r.is_correct ? 'bg-green' : 'bg-accent'}`} style={{ width: `${r.pct ?? 0}%` }} />
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+
+function BreakdownBlock({ poll, sb }: { poll: Poll; sb: SupabaseClient | null }) {
+  const [data, setData] = useState<Breakdown | null>(null);
+  const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
+  const load = async () => {
+    if (!sb) return;
+    setBusy(true);
+    const { data, error } = await sb.rpc('get_poll_breakdown', { p_poll_id: poll.id, p_dimension: 'nationality' });
+    setBusy(false);
+    if (error) return setError(error.message);
+    setData(((data as any[]) ?? []).map((r) => ({ ...r, group_votes: Number(r.group_votes), votes: Number(r.votes), pct: Number(r.pct) })));
+  };
+  if (!data) {
+    return (
+      <div className="mt-3">
+        <button type="button" onClick={load} disabled={busy} className={secondary}>{busy ? 'Loading…' : 'Results by nationality'}</button>
+        {error && <p role="alert" className="mt-2 text-[14px] text-red">{error}</p>}
+      </div>
+    );
+  }
+  const groups = Array.from(new Set(data.map((d) => d.country)));
+  if (groups.length === 0) return <p className="mt-3 text-[14px] text-textMuted">Results by nationality appear once 50 readers of the same nationality have voted.</p>;
+  return (
+    <div className="mt-4 overflow-x-auto">
+      <table className="w-full min-w-[420px] text-[14px]">
+        <thead>
+          <tr className="border-b border-border text-left text-[12px] uppercase tracking-[0.08em] text-textMuted">
+            <th className="py-2 pr-3 font-medium">Nationality</th>
+            {poll.options.map((o) => <th key={o.id} className="px-2 py-2 text-right font-medium">{o.label}</th>)}
+            <th className="py-2 pl-2 text-right font-medium">Voters</th>
+          </tr>
+        </thead>
+        <tbody>
+          {groups.map((g) => {
+            const rows = data.filter((d) => d.country === g);
+            return (
+              <tr key={g} className="border-b border-border/60">
+                <td className="py-2 pr-3">{g}</td>
+                {poll.options.map((o) => <td key={o.id} className="px-2 py-2 text-right font-mono">{(rows.find((r) => r.option_id === o.id)?.pct ?? 0).toFixed(1)}%</td>)}
+                <td className="py-2 pl-2 text-right font-mono text-textSecondary">{rows[0]?.group_votes.toLocaleString('en-US')}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
+// Preuve publique d'une question close : nombre de votes et empreinte finale de la chaîne.
+function ProofBlock({ poll, sb }: { poll: Poll; sb: SupabaseClient | null }) {
+  const [proof, setProof] = useState<Proof | null>(null);
+  const [state, setState] = useState<'idle' | 'busy' | 'none'>('idle');
+  const load = async () => {
+    if (!sb) return;
+    setState('busy');
+    const { data } = await sb.rpc('get_poll_final_hash', { p_poll_id: poll.id });
+    const row = Array.isArray(data) ? data[0] : data;
+    if (row) setProof({ closed_at: row.closed_at, votes: Number(row.votes), final_hash: row.final_hash });
+    setState(row ? 'idle' : 'none');
+  };
+  if (proof) {
+    return (
+      <p className="mt-4 break-all rounded-lg bg-panel2 px-3 py-2.5 text-[12.5px] text-textSecondary">
+        Closed {fmtDateTime(proof.closed_at)} with {votesLabel(proof.votes)}. Final fingerprint of the vote chain: <span className="font-mono">{proof.final_hash}</span>
+      </p>
+    );
+  }
+  return (
+    <div className="mt-4">
+      <button type="button" onClick={load} disabled={state === 'busy'} className="text-[13.5px] text-textSecondary underline underline-offset-4 hover:text-accent">
+        {state === 'busy' ? 'Loading…' : 'Audit proof'}
+      </button>
+      {state === 'none' && <span className="ml-2 text-[13.5px] text-textMuted">Not available yet.</span>}
+    </div>
+  );
+}
+
+function AccountBar({ username, email, onSignOut, onDelete }: { username: string; email: string; onSignOut: () => void; onDelete: () => Promise<string> }) {
+  const [confirm, setConfirm] = useState(false);
+  const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
+  return (
+    <div className="rounded-xl border border-border bg-panel px-4 py-3 sm:px-5">
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p className="min-w-0 text-[14.5px] text-textSecondary">
+          Signed in as <strong className="font-semibold text-text">{username}</strong> <span className="break-all text-textMuted">({email})</span>
+        </p>
+        <div className="flex flex-wrap gap-2.5">
+          <button type="button" onClick={onSignOut} className={secondary}>Sign out</button>
+          {!confirm && <button type="button" onClick={() => setConfirm(true)} className={secondary}>Delete my account</button>}
+        </div>
+      </div>
+      {confirm && (
+        <div className="mt-3 border-t border-border pt-3">
+          <p className="text-[14.5px] text-text">Delete your account and profile? Your past votes stay in the totals, detached from you. This can&rsquo;t be undone.</p>
+          <div className="mt-2.5 flex flex-wrap gap-2.5">
+            <button
+              type="button"
+              disabled={busy}
+              onClick={async () => {
+                setBusy(true);
+                const e = await onDelete();
+                setBusy(false);
+                if (e) setError(e);
+              }}
+              className="inline-flex h-11 items-center rounded-lg bg-red px-5 text-[14.5px] font-semibold text-white hover:opacity-90 disabled:opacity-60"
+            >
+              {busy ? 'Deleting…' : 'Delete my account'}
+            </button>
+            <button type="button" onClick={() => setConfirm(false)} className={secondary}>Keep my account</button>
+          </div>
+          {error && <p role="alert" className="mt-2 text-[14px] text-red">{error}</p>}
+        </div>
+      )}
+    </div>
+  );
+}
+
+type ProfileValues = { username: string; nationality_id: string | null; residence_id: string | null; age_band: string | null };
+
+function ProfileFields({ countries, idPrefix }: { countries: Country[]; idPrefix: string }) {
+  return (
+    <>
+      <label className={lab}>
+        Username (public, 3 to 30 letters or digits)
+        <input name="username" required minLength={3} maxLength={30} pattern="[A-Za-z0-9_.\-]{3,30}" autoComplete="username" placeholder="datafan42" className={`mt-1 ${field}`} id={`${idPrefix}-username`} />
+      </label>
+      <label className={lab}>
+        Nationality (optional)
+        <select name="nationality_id" defaultValue="" className={`mt-1 ${field}`}>
+          <option value="">Prefer not to say</option>
+          {countries.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
+        </select>
+      </label>
+      <label className={lab}>
+        Country of residence (optional)
+        <select name="residence_id" defaultValue="" className={`mt-1 ${field}`}>
+          <option value="">Prefer not to say</option>
+          {countries.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
+        </select>
+      </label>
+      <label className={lab}>
+        Age (optional)
+        <select name="age_band" defaultValue="" className={`mt-1 ${field}`}>
+          <option value="">Prefer not to say</option>
+          {AGE_BANDS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+        </select>
+      </label>
+    </>
+  );
+}
+
+function ConsentBox() {
+  return (
+    <label className="mt-4 flex items-start gap-2.5 text-[14px] text-textSecondary">
+      <input type="checkbox" name="consent" required className="mt-1 h-4 w-4 shrink-0" />
+      <span>My votes may be used, anonymised and aggregated, in published analyses. My email is only used to sign me in.</span>
+    </label>
+  );
+}
+
+function profileValues(form: FormData): ProfileValues | string {
+  const username = String(form.get('username') ?? '').trim();
+  if (!USERNAME_RE.test(username)) return 'Choose a username of 3 to 30 letters, digits, dots, dashes or underscores.';
+  if (!form.get('consent')) return 'Tick the box to accept how your votes are used.';
+  const pickId = (k: string) => String(form.get(k) ?? '') || null;
+  return { username, nationality_id: pickId('nationality_id'), residence_id: pickId('residence_id'), age_band: pickId('age_band') };
+}
+
+function ProfileForm({ countries, initialError, onSave, onSignOut }: { countries: Country[]; initialError: string; onSave: (v: ProfileValues) => Promise<string>; onSignOut: () => void }) {
+  const [error, setError] = useState(initialError);
+  const [busy, setBusy] = useState(false);
+  useEffect(() => setError(initialError), [initialError]);
+  return (
+    <form
+      noValidate
+      onSubmit={async (e) => {
+        e.preventDefault();
+        const values = profileValues(new FormData(e.currentTarget));
+        if (typeof values === 'string') return setError(values);
+        setBusy(true);
+        const err = await onSave(values);
+        setBusy(false);
+        setError(err);
+      }}
+      className="rounded-xl border border-border bg-panel p-4 sm:p-6"
+    >
+      <h2 className="font-serif text-[22px] font-semibold">Complete your reader profile</h2>
+      <p className="mt-1 text-[14.5px] text-textSecondary">You are signed in. One last step before your vote counts.</p>
+      <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><ProfileFields countries={countries} idPrefix="profile" /></div>
+      <ConsentBox />
+      {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
+      <div className="mt-4 flex flex-wrap gap-2.5">
+        <button disabled={busy} className={primary}>{busy ? 'Saving…' : 'Save my profile'}</button>
+        <button type="button" onClick={onSignOut} className={secondary}>Sign out</button>
+      </div>
+    </form>
+  );
+}
+
+function SignInPanel({ countries, pendingLabel, sb }: { countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null }) {
+  const [mode, setMode] = useState<'new' | 'returning'>('new');
+  const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [sentTo, setSentTo] = useState('');
+
+  if (sentTo) {
+    return (
+      <div role="status" className="rounded-xl border border-border bg-panel p-4 sm:p-6">
+        <h2 className="font-serif text-[22px] font-semibold">Check your inbox</h2>
+        <p className="mt-1.5 text-[15px] text-textSecondary">
+          We sent a sign-in link to <strong className="font-semibold text-text">{sentTo}</strong>. Open it on this device{pendingLabel ? ' and your vote will be confirmed' : ''}. The link works once and expires after an hour.
+        </p>
+        <button type="button" onClick={() => setSentTo('')} className={`mt-4 ${secondary}`}>Use another email</button>
+      </div>
+    );
+  }
+
+  return (
+    <form
+      noValidate
+      onSubmit={async (e) => {
+        e.preventDefault();
+        if (!sb) return;
+        const form = new FormData(e.currentTarget);
+        const email = String(form.get('email') ?? '').trim().toLowerCase();
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return setError('Enter a valid email address.');
+        let data: Record<string, unknown> | undefined;
+        if (mode === 'new') {
+          const values = profileValues(form);
+          if (typeof values === 'string') return setError(values);
+          data = { ...values, consent: true };
+        }
+        setBusy(true);
+        setError('');
+        const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/polls`, shouldCreateUser: mode === 'new', data } });
+        setBusy(false);
+        if (!error) return setSentTo(email);
+        if (mode === 'returning' && /signups? not allowed/i.test(error.message)) return setError('No reader account uses this email yet. Choose “Create an account”.');
+        if (error.status === 429 || /rate limit|security purposes/i.test(error.message)) return setError('Too many emails were requested. Wait a few minutes, then try again.');
+        setError('The sign-in email could not be sent. Try again in a moment.');
+      }}
+      className="rounded-xl border border-border bg-panel p-4 sm:p-6"
+    >
+      <h2 className="font-serif text-[22px] font-semibold">{mode === 'new' ? 'Create a free reader account' : 'Sign in'}</h2>
+      <p className="mt-1 text-[14.5px] text-textSecondary">
+        {pendingLabel ? <>Your vote for <strong className="font-semibold text-text">{pendingLabel}</strong> is on hold. </> : null}
+        No password: we email you a link that signs you in.
+      </p>
+      <div role="tablist" aria-label="Account" className="mt-4 inline-flex rounded-lg border border-borderStrong p-0.5">
+        {(['new', 'returning'] as const).map((m) => (
+          <button key={m} type="button" role="tab" aria-selected={mode === m} onClick={() => { setMode(m); setError(''); }} className={`h-10 rounded-md px-4 text-[14px] ${mode === m ? 'bg-text font-semibold text-white' : 'text-textSecondary hover:text-text'}`}>
+            {m === 'new' ? 'Create an account' : 'I have an account'}
+          </button>
+        ))}
+      </div>
+      <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        <label className={lab}>
+          Email
+          <input name="email" type="email" required autoComplete="email" placeholder="name@example.com" className={`mt-1 ${field}`} />
+        </label>
+        {mode === 'new' && <ProfileFields countries={countries} idPrefix="signup" />}
+      </div>
+      {mode === 'new' && <ConsentBox />}
+      {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
+      <button disabled={busy} className={`mt-4 ${primary}`}>{busy ? 'Sending…' : 'Email me the link'}</button>
+    </form>
+  );
+}

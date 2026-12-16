@@ -27,3 +27,22 @@ body {
   scrollbar-width: thin;
   scrollbar-color: #cfcabd transparent;
 }
+
+/* Bandeau des questions (components/polls/PollTicker.tsx) : défilement continu, en pause au survol, au clavier ou sur demande. */
+@keyframes poll-ticker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.poll-ticker-track {
+  animation: poll-ticker linear infinite;
+}
+.poll-ticker:hover .poll-ticker-track,
+.poll-ticker:focus-within .poll-ticker-track,
+.poll-ticker[data-paused='true'] .poll-ticker-track {
+  animation-play-state: paused;
+}
+@media (prefers-reduced-motion: reduce) {
+  .poll-ticker { overflow-x: auto; }
+  .poll-ticker-track { animation: none; }
+  .poll-ticker-track [aria-hidden='true'] { display: none; }
+}
