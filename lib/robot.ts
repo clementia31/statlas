@@ -8,10 +8,10 @@ function same(a: string, b: string) {
   return diff === 0;
 }
 
-export function robotRefusal(req: Request): Response | null {
-  const key = (process.env.PUBLISH_ROBOT_KEY ?? '').trim();
+export function robotRefusal(req: Request, envName: 'PUBLISH_ROBOT_KEY' | 'POLL_PROPOSALS_KEY' = 'PUBLISH_ROBOT_KEY'): Response | null {
+  const key = (process.env[envName] ?? '').trim();
   const headers = { 'cache-control': 'no-store', 'x-robots-tag': 'noindex' };
-  if (key.length < 24) return Response.json({ error: 'Robot door closed.' }, { status: 503, headers });
+  if (key.length < 24) return Response.json({ error: 'Door closed.' }, { status: 503, headers });
   const given = (req.headers.get('authorization') ?? '').replace(/^Bearer\s+/i, '').trim();
   return given && same(given, key) ? null : Response.json({ error: 'Wrong or missing key.' }, { status: 401, headers });
 }

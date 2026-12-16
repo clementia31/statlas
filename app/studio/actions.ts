@@ -4,6 +4,7 @@ import { revalidatePath } from 'next/cache';
 import { redirect } from 'next/navigation';
 import { adminClient } from '@/lib/supabase-admin';
 import { BUCKET, FORMATS, NETWORKS, isIdeaKind, isProject, isUuid } from '@/lib/studio';
+import { buildPoll, importProposals, parisToIso as pollTime } from '@/lib/poll-builder';
 
 // Heure de Paris -> instant UTC, été comme hiver (le décalage est lu dans le fuseau, pas fixé à +01:00).
 function parisToIso(date: string, time: string): string | null {
@@ -322,68 +323,45 @@ export async function setAccountActive(form: FormData) {
 // ---- Polls (Studio › Polls)
 const pollsBack = (msg: string) => redirect(`/studio/polls?e=${encodeURIComponent(msg)}#new`);
 
-// Crée une question. « Guess the stat » : la bonne réponse est calculée depuis la base (jamais saisie à la main).
+// Crée une question depuis le formulaire. La fabrication (et le calcul de la bonne réponse) est dans lib/poll-builder.ts.
 export async function createPoll(form: FormData) {
   const db = adminClient();
   if (!db) return;
-  const type = form.get('poll_type') === 'debate' ? 'debate' : 'guess';
-  const question = String(form.get('question') ?? '').trim().replace(/\s+/g, ' ');
-  const opens = parisToIso(String(form.get('opens_date') ?? ''), String(form.get('opens_time') || '09:00'));
-  const closes = parisToIso(String(form.get('closes_date') ?? ''), String(form.get('closes_time') || '09:00'));
-  const publish = form.get('intent') === 'schedule';
-  if (question.length < 5 || question.length > 300) pollsBack('Write the question (5 to 300 characters).');
-  if (!opens || !closes) pollsBack('Give an opening and a closing date.');
-  if (Date.parse(closes!) <= Date.parse(opens!)) pollsBack('The poll must close after it opens.');
-  if (Date.parse(closes!) <= Date.now()) pollsBack('The closing date is already past.');
-
-  let options: { label: string; entity_id: string | null; position: number; is_correct: boolean }[] = [];
-  let indicator_id: string | null = null;
-  let data_year: number | null = null;
-  const articleId = String(form.get('article_id') ?? '');
-
-  if (type === 'guess') {
-    const slug = String(form.get('indicator') ?? '');
-    const year = Number(form.get('year'));
-    const ids = Array.from(new Set(form.getAll('country').map(String).filter(isUuid)));
-    if (ids.length < 2) pollsBack('Choose at least two different countries.');
-    if (!Number.isInteger(year) || year < 1000 || year > 2100) pollsBack('Give the year of the data.');
-    const { data: ind } = await db.from('indicators').select('id, slug, name_default').eq('slug', slug).maybeSingle();
-    if (!ind) pollsBack('Choose an indicator.');
-    const { data: ents } = await db.from('entities').select('id, slug, name_default').in('id', ids);
-    const { data: obs } = await db.from('obs_values').select('entity_slug, value').eq('indicator_slug', slug).eq('year', year).in('entity_slug', (ents ?? []).map((e: any) => e.slug));
-    const value = new Map<string, number>((obs ?? []).map((o: any) => [o.entity_slug, Number(o.value)]));
-    const rows = ids.map((id) => (ents ?? []).find((e: any) => e.id === id)).filter(Boolean) as { id: string; slug: string; name_default: string }[];
-    const missing = rows.find((e) => !Number.isFinite(value.get(e.slug)));
-    if (rows.length !== ids.length || missing) pollsBack(`No ${ind!.name_default} value for ${missing?.name_default ?? 'one of the countries'} in ${year}. Pick another year or country.`);
-    const sorted = [...rows].sort((a, b) => value.get(b.slug)! - value.get(a.slug)!);
-    const lowest = form.get('answer_rule') === 'lowest';
-    const best = lowest ? sorted[sorted.length - 1] : sorted[0];
-    const second = lowest ? sorted[sorted.length - 2] : sorted[1];
-    if (value.get(best.slug) === value.get(second.slug)) pollsBack('Two countries have exactly the same value: there is no single right answer.');
-    options = rows.map((e, i) => ({ label: e.name_default, entity_id: e.id, position: i + 1, is_correct: e.id === best.id }));
-    indicator_id = ind!.id;
-    data_year = year;
-  } else {
-    const labels = Array.from(new Set(String(form.get('options') ?? '').split('\n').map((l) => l.trim().slice(0, 120)).filter(Boolean)));
-    if (labels.length < 2 || labels.length > 8) pollsBack('A debate needs 2 to 8 different options, one per line.');
-    options = labels.map((label, i) => ({ label, entity_id: null, position: i + 1, is_correct: false }));
-  }
-
-  const slug = `${question.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60).replace(/-$/, '')}-${String(form.get('opens_date')).replace(/-/g, '')}`;
-  const { data: poll, error } = await db
-    .from('polls')
-    .insert({ slug, poll_type: type, question, indicator_id, data_year, article_id: isUuid(articleId) ? articleId : null, opens_at: opens, closes_at: closes, in_banner: form.get('in_banner') === 'on', is_published: false })
-    .select('id')
-    .maybeSingle();
-  if (error || !poll) pollsBack(error?.code === '23505' ? 'A poll with the same question already opens that day.' : 'The poll could not be created.');
-  const { error: optError } = await db.from('poll_options').insert(options.map((o) => ({ ...o, poll_id: poll!.id })));
-  if (optError) {
-    await db.from('polls').delete().eq('id', poll!.id);
-    pollsBack('The options could not be saved. Nothing was created.');
-  }
-  if (publish) await db.from('polls').update({ is_published: true }).eq('id', poll!.id);
+  const built = await buildPoll(db, {
+    type: form.get('poll_type') === 'debate' ? 'debate' : 'guess',
+    question: String(form.get('question') ?? ''),
+    indicator: String(form.get('indicator') ?? ''),
+    year: Number(form.get('year')),
+    countries: form.getAll('country').map(String).filter(Boolean),
+    answer: form.get('answer_rule') === 'lowest' ? 'lowest' : 'highest',
+    options: String(form.get('options') ?? '').split('\n'),
+    article: String(form.get('article_id') ?? ''),
+    opens: { date: String(form.get('opens_date') ?? ''), time: String(form.get('opens_time') || '09:00') },
+    closes: { date: String(form.get('closes_date') ?? ''), time: String(form.get('closes_time') || '09:00') },
+    banner: form.get('in_banner') === 'on',
+    publish: form.get('intent') === 'schedule',
+  });
   revalidatePath('/studio/polls');
+  if (!built.ok) pollsBack(built.error);
   redirect('/studio/polls');
+}
+
+// Propositions de Claude collées dans le Studio (même chemin que la porte /api/robot/polls) : des brouillons à valider.
+export async function pasteProposals(form: FormData) {
+  const db = adminClient();
+  if (!db) return;
+  const to = (key: 'e' | 'm', msg: string) => redirect(`/studio/polls?${key}=${encodeURIComponent(msg)}`);
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(String(form.get('proposals') ?? ''));
+  } catch {
+    to('e', 'This text is not a list of proposals. Paste the whole block, from the first bracket to the last.');
+  }
+  const res = await importProposals(db, parsed);
+  revalidatePath('/studio/polls');
+  if (res.error) to('e', res.error);
+  const n = (k: number, w: string) => `${k} ${w}${k === 1 ? '' : 's'}`;
+  to(res.added > 0 ? 'm' : 'e', `${n(res.added, 'proposal')} added to approve${res.refused.length ? `, ${res.refused.length} refused (see below)` : ''}.`);
 }
 
 async function pollChange(form: FormData, run: (db: NonNullable<ReturnType<typeof adminClient>>, id: string) => PromiseLike<{ error: { message: string } | null }>) {
@@ -397,7 +375,33 @@ async function pollChange(form: FormData, run: (db: NonNullable<ReturnType<typeo
   redirect('/studio/polls');
 }
 export async function schedulePoll(form: FormData) {
-  await pollChange(form, (db, id) => db.from('polls').update({ is_published: true }).eq('id', id));
+  await pollChange(form, async (db, id) => {
+    const { data } = await db.from('polls').select('closes_at').eq('id', id).maybeSingle();
+    if (data && Date.parse(data.closes_at) <= Date.now()) return { error: { message: 'The closing date is already past. Change the dates first.' } };
+    return db.from('polls').update({ is_published: true, reviewed_at: now() }).eq('id', id);
+  });
+}
+// « Not yet » : la proposition quitte « To approve » et reste un brouillon dans la liste.
+export async function setProposalAside(form: FormData) {
+  await pollChange(form, (db, id) => db.from('polls').update({ reviewed_at: now() }).eq('id', id).eq('is_published', false));
+}
+// « Change dates » : possible tant que la question n'est pas ouverte (la base refuse ensuite).
+export async function setPollDates(form: FormData) {
+  await pollChange(form, async (db, id) => {
+    const opens = pollTime(String(form.get('opens_date') ?? ''), String(form.get('opens_time') || '09:00'));
+    const closes = pollTime(String(form.get('closes_date') ?? ''), String(form.get('closes_time') || '09:00'));
+    if (!opens || !closes) return { error: { message: 'Give an opening and a closing date.' } };
+    if (Date.parse(closes) <= Date.parse(opens)) return { error: { message: 'The poll must close after it opens.' } };
+    if (Date.parse(closes) <= Date.now()) return { error: { message: 'The closing date is already past.' } };
+    return db.from('polls').update({ opens_at: opens, closes_at: closes }).eq('id', id);
+  });
+}
+export async function dismissRejections() {
+  const db = adminClient();
+  if (!db) return;
+  await db.from('poll_proposal_rejections').update({ dismissed_at: now() }).is('dismissed_at', null);
+  revalidatePath('/studio/polls');
+  redirect('/studio/polls');
 }
 export async function unschedulePoll(form: FormData) {
   await pollChange(form, (db, id) => db.from('polls').update({ is_published: false }).eq('id', id));
