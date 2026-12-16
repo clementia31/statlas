@@ -1,10 +1,13 @@
 import StudioShell, { Eyebrow, Notice } from '@/components/studio/Shell';
 import CopyButton from '@/components/studio/CopyButton';
 import PollForm from '@/components/studio/PollForm';
+import SubmitButton from '@/components/studio/SubmitButton';
 import { closePollNow, createPoll, deletePoll, dismissRejections, pasteProposals, schedulePoll, setPollBanner, setPollDates, setProposalAside, unschedulePoll } from '../actions';
 import { getPollFormData, getStudioPolls, type StudioPoll } from '@/lib/studio-polls';
 
 export const dynamic = 'force-dynamic';
+// Un import de plusieurs questions interroge la base plusieurs fois : on laisse au serveur le temps de finir.
+export const maxDuration = 60;
 export const metadata = { title: 'Polls · Studio', robots: { index: false, follow: false } };
 
 const day = (iso: string) => new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Europe/Paris' });
@@ -32,7 +35,7 @@ function Act({ action, id, label, extra }: { action: (f: FormData) => void; id: 
     <form action={action}>
       <input type="hidden" name="id" value={id} />
       {extra && <input type="hidden" name={extra[0]} value={extra[1]} />}
-      <button className={small}>{label}</button>
+      <SubmitButton className={small}>{label}</SubmitButton>
     </form>
   );
 }
@@ -116,7 +119,7 @@ export default async function StudioPollsPage({ searchParams }: { searchParams: 
                     <label className="block text-[13px] text-textSecondary">at<input type="time" name="opens_time" required defaultValue={hour(p.opens_at)} className={dateField} /></label>
                     <label className="block text-[13px] text-textSecondary">Closes (Paris)<input type="date" name="closes_date" required defaultValue={day(p.closes_at)} className={dateField} /></label>
                     <label className="block text-[13px] text-textSecondary">at<input type="time" name="closes_time" required defaultValue={hour(p.closes_at)} className={dateField} /></label>
-                    <button className={`col-span-2 self-end sm:col-span-1 ${small}`}>Save the dates</button>
+                    <SubmitButton className={`col-span-2 self-end sm:col-span-1 ${small}`} pending="Saving…">Save the dates</SubmitButton>
                   </form>
                 </details>
               </li>
@@ -129,7 +132,7 @@ export default async function StudioPollsPage({ searchParams }: { searchParams: 
             <ul className="mt-1.5 list-disc pl-5">
               {rejections.map((r) => <li key={r.id}>{r.question} — {r.reason}</li>)}
             </ul>
-            <form action={dismissRejections} className="mt-2"><button className={small}>Clear this list</button></form>
+            <form action={dismissRejections} className="mt-2"><SubmitButton className={small}>Clear this list</SubmitButton></form>
           </div>
         )}
         <details className="mt-4">
@@ -137,7 +140,7 @@ export default async function StudioPollsPage({ searchParams }: { searchParams: 
           <form action={pasteProposals} className="mt-1 rounded-xl border border-border bg-panel p-4">
             <label htmlFor="proposals" className="block text-[13px] text-textSecondary">Paste the whole block Claude gave you. Each question arrives here as a draft to approve.</label>
             <textarea id="proposals" name="proposals" required rows={7} spellCheck={false} className="mt-1 w-full rounded-lg border border-borderStrong bg-panel px-3 py-2 font-mono text-[13px]" />
-            <button className="mt-3 h-11 rounded-lg bg-accent px-5 text-[14.5px] font-semibold text-white hover:opacity-90">Add to approve</button>
+            <SubmitButton className="mt-3 h-11 rounded-lg bg-accent px-5 text-[14.5px] font-semibold text-white hover:opacity-90" pending="Adding the questions…">Add to approve</SubmitButton>
           </form>
         </details>
       </section>

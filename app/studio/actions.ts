@@ -357,7 +357,13 @@ export async function pasteProposals(form: FormData) {
   } catch {
     to('e', 'This text is not a list of proposals. Paste the whole block, from the first bracket to the last.');
   }
-  const res = await importProposals(db, parsed);
+  let res: Awaited<ReturnType<typeof importProposals>>;
+  try {
+    res = await importProposals(db, parsed);
+  } catch (e) {
+    console.error('pasteProposals:', e);
+    res = { added: 0, refused: [], error: 'The import stopped before the end. Reload this page to see what arrived, then paste again what is missing.' };
+  }
   revalidatePath('/studio/polls');
   if (res.error) to('e', res.error);
   const n = (k: number, w: string) => `${k} ${w}${k === 1 ? '' : 's'}`;

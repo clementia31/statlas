@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import SubmitButton from './SubmitButton';
 
 type Props = {
   action: (form: FormData) => void;
@@ -112,8 +113,8 @@ export default function PollForm({ action, indicators, countries, articles }: Pr
       </label>
       <p className="mt-2 text-[13px] text-textMuted">Question, options and dates lock when the poll opens. Votes can never be edited or deleted. Schedule at least two hours ahead: the public banner refreshes about once an hour.</p>
       <div className="mt-4 flex flex-wrap gap-2.5">
-        <button name="intent" value="schedule" className="h-11 rounded-lg bg-accent px-5 text-[14.5px] font-semibold text-white hover:opacity-90">Schedule the poll</button>
-        <button name="intent" value="draft" className="h-11 rounded-lg border border-borderStrong bg-panel px-4 text-[14px] font-medium hover:border-text">Save as draft</button>
+        <SubmitButton name="intent" value="schedule" pending="Scheduling…" className="h-11 rounded-lg bg-accent px-5 text-[14.5px] font-semibold text-white hover:opacity-90">Schedule the poll</SubmitButton>
+        <SubmitButton name="intent" value="draft" pending="Saving…" className="h-11 rounded-lg border border-borderStrong bg-panel px-4 text-[14px] font-medium hover:border-text">Save as draft</SubmitButton>
       </div>
     </form>
   );

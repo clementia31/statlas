@@ -35,7 +35,14 @@ export function parisToIso(date: string, time: string): string | null {
   return new Date(guess.getTime() - (shown.getTime() - asUtc.getTime())).toISOString();
 }
 
-export async function buildPoll(db: SupabaseClient, input: PollInput): Promise<PollBuilt> {
+type CountryRow = { id: string; slug: string; name_default: string };
+
+export async function loadCountryRows(db: SupabaseClient): Promise<CountryRow[]> {
+  const { data } = await db.from('entities').select('id, slug, name_default').eq('entity_type', 'country').not('iso_code', 'is', null).limit(1000);
+  return (data as CountryRow[]) ?? [];
+}
+
+export async function buildPoll(db: SupabaseClient, input: PollInput, countryRows?: CountryRow[]): Promise<PollBuilt> {
   const fail = (error: string): PollBuilt => ({ ok: false, error });
   const question = String(input.question ?? '').trim().replace(/\s+/g, ' ');
   const opens = parisToIso(input.opens.date, input.opens.time);
@@ -57,10 +64,10 @@ export async function buildPoll(db: SupabaseClient, input: PollInput): Promise<P
     if (!Number.isInteger(year) || year < 1000 || year > 2100) return fail('Give the year of the data.');
     const { data: ind } = await db.from('indicators').select('id, slug, name_default').eq('slug', String(input.indicator ?? '')).maybeSingle();
     if (!ind) return fail(`Unknown indicator: ${input.indicator || 'none given'}.`);
-    const { data: all } = await db.from('entities').select('id, slug, name_default').eq('entity_type', 'country').not('iso_code', 'is', null).limit(1000);
+    const all = countryRows ?? (await loadCountryRows(db));
     const rows: { id: string; slug: string; name_default: string }[] = [];
     for (const w of wanted) {
-      const found = ((all as any[]) ?? []).find((e) => (UUID.test(w) ? e.id === w : e.slug === w.toLowerCase() || e.name_default.toLowerCase() === w.toLowerCase()));
+      const found = all.find((e) => (UUID.test(w) ? e.id === w : e.slug === w.toLowerCase() || e.name_default.toLowerCase() === w.toLowerCase()));
       if (!found) return fail(`Unknown country: ${w}.`);
       if (rows.some((r) => r.id === found.id)) return fail('Choose different countries.');
       rows.push(found);
@@ -101,11 +108,13 @@ export async function buildPoll(db: SupabaseClient, input: PollInput): Promise<P
     })
     .select('id')
     .maybeSingle();
-  if (error || !poll) return fail(error?.code === '23505' ? 'A poll with the same question already opens that day.' : 'The poll could not be created.');
+  if (error || !poll) return fail(error?.code === '23505' ? 'A poll with the same question already opens that day.' : `The poll could not be created${error?.message ? ` (${error.message})` : ''}.`);
   const { error: optError } = await db.from('poll_options').insert(options.map((o) => ({ ...o, poll_id: poll.id })));
   if (optError) {
     await db.from('polls').delete().eq('id', poll.id);
-    return fail('The options could not be saved. Nothing was created.');
+    console.error('buildPoll options:', optError.message);
+    // Écran privé du Studio : la raison donnée par la base est affichée telle quelle, pour pouvoir corriger vite.
+    return fail(`The options could not be saved (${optError.message}). Nothing was created.`);
   }
   if (input.publish) {
     const { error: pubError } = await db.from('polls').update({ is_published: true }).eq('id', poll.id);
@@ -125,32 +134,38 @@ export async function importProposals(db: SupabaseClient, raw: unknown): Promise
     const m = /^(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})/.exec(String(v ?? ''));
     return { date: m?.[1] ?? '', time: m?.[2] ?? '' };
   };
-  let added = 0;
-  const refused: { question: string; reason: string }[] = [];
-  for (const p of list) {
-    const o = (p && typeof p === 'object' ? p : {}) as Record<string, unknown>;
-    const question = String(o.question ?? '').trim().slice(0, 300);
-    const built = await buildPoll(db, {
-      type: o.type === 'debate' ? 'debate' : 'guess',
-      question,
-      indicator: typeof o.indicator === 'string' ? o.indicator : undefined,
-      year: Number(o.year),
-      countries: Array.isArray(o.countries) ? o.countries.map(String) : [],
-      answer: o.answer === 'lowest' ? 'lowest' : 'highest',
-      options: Array.isArray(o.options) ? o.options.map(String) : [],
-      article: typeof o.article === 'string' ? o.article : undefined,
-      opens: when(o.opens),
-      closes: when(o.closes),
-      banner: o.banner !== false,
-      publish: false,
-      proposedBy: 'claude',
-      note: typeof o.note === 'string' ? o.note : undefined,
-    });
-    if (built.ok) added++;
-    else {
-      refused.push({ question: question || '(no question)', reason: built.error });
-      await db.from('poll_proposal_rejections').insert({ question: question || '(no question)', reason: built.error.slice(0, 400) });
-    }
-  }
+  const countryRows = list.some((p: any) => p?.type !== 'debate') ? await loadCountryRows(db) : [];
+  // Les propositions sont traitées côte à côte (quelques secondes au lieu de dizaines) ; l'ordre d'affichage vient des dates.
+  const results = await Promise.all(
+    list.map(async (p: unknown) => {
+      const o = (p && typeof p === 'object' ? p : {}) as Record<string, unknown>;
+      const question = String(o.question ?? '').trim().slice(0, 300) || '(no question)';
+      try {
+        const built = await buildPoll(db, {
+          type: o.type === 'debate' ? 'debate' : 'guess',
+          question,
+          indicator: typeof o.indicator === 'string' ? o.indicator : undefined,
+          year: Number(o.year),
+          countries: Array.isArray(o.countries) ? o.countries.map(String) : [],
+          answer: o.answer === 'lowest' ? 'lowest' : 'highest',
+          options: Array.isArray(o.options) ? o.options.map(String) : [],
+          article: typeof o.article === 'string' ? o.article : undefined,
+          opens: when(o.opens),
+          closes: when(o.closes),
+          banner: o.banner !== false,
+          publish: false,
+          proposedBy: 'claude',
+          note: typeof o.note === 'string' ? o.note : undefined,
+        }, countryRows);
+        return { question, error: built.ok ? null : built.error };
+      } catch (e) {
+        console.error('importProposals:', e);
+        return { question, error: 'The database did not answer in time. Try this question again.' };
+      }
+    })
+  );
+  const refused = results.filter((r) => r.error).map((r) => ({ question: r.question, reason: r.error as string }));
+  const added = results.length - refused.length;
+  if (refused.length) await db.from('poll_proposal_rejections').insert(refused.map((r) => ({ question: r.question, reason: r.reason.slice(0, 400) })));
   return { added, refused };
 }
