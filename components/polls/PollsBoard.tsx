@@ -117,10 +117,10 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
     (async () => {
       let { data: prof } = await sb.from('reader_profiles').select('username').eq('id', user.id).maybeSingle();
       const meta = (user.user_metadata ?? {}) as Record<string, any>;
-      if (!prof && typeof meta.username === 'string' && USERNAME_RE.test(meta.username)) {
+      if (!prof && typeof meta.username === 'string' && USERNAME_RE.test(meta.username) && meta.nationality_id) {
         const { data: created, error } = await sb
           .from('reader_profiles')
-          .insert({ id: user.id, username: meta.username, nationality_id: meta.nationality_id || null, residence_id: meta.residence_id || null, age_band: meta.age_band || null })
+          .insert({ id: user.id, username: meta.username, nationality_id: meta.nationality_id, residence_id: meta.residence_id || null, age_band: meta.age_band || null })
           .select('username')
           .maybeSingle();
         if (created) prof = created;
@@ -271,6 +271,7 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
           ) : (
             <ProfileForm
               countries={countries}
+              defaults={{ nationality_id: user.user_metadata?.nationality_id || undefined, residence_id: user.user_metadata?.residence_id || undefined, age_band: user.user_metadata?.age_band || undefined }}
               initialError={profileError}
               onSave={async (values) => {
                 const sb = sbRef.current;
@@ -581,9 +582,11 @@ function AccountBar({ username, email, onSignOut, onDelete }: { username: string
   );
 }
 
-type ProfileValues = { username: string; nationality_id: string | null; residence_id: string | null; age_band: string | null };
+type ProfileValues = { username: string; nationality_id: string; residence_id: string | null; age_band: string | null };
 
-function ProfileFields({ countries, idPrefix }: { countries: Country[]; idPrefix: string }) {
+type ProfileDefaults = { nationality_id?: string; residence_id?: string; age_band?: string };
+
+function ProfileFields({ countries, idPrefix, defaults = {} }: { countries: Country[]; idPrefix: string; defaults?: ProfileDefaults }) {
   return (
     <>
       <label className={lab}>
@@ -591,22 +594,22 @@ function ProfileFields({ countries, idPrefix }: { countries: Country[]; idPrefix
         <input name="username" required minLength={3} maxLength={30} pattern="[A-Za-z0-9_.\-]{3,30}" autoComplete="username" placeholder="datafan42" className={`mt-1 ${field}`} id={`${idPrefix}-username`} />
       </label>
       <label className={lab}>
-        Nationality (optional)
-        <select name="nationality_id" defaultValue="" className={`mt-1 ${field}`}>
-          <option value="">Prefer not to say</option>
+        Nationality
+        <select name="nationality_id" required defaultValue={defaults.nationality_id ?? ''} className={`mt-1 ${field}`}>
+          <option value="" disabled>Choose your nationality</option>
           {countries.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
         </select>
       </label>
       <label className={lab}>
         Country of residence (optional)
-        <select name="residence_id" defaultValue="" className={`mt-1 ${field}`}>
+        <select name="residence_id" defaultValue={defaults.residence_id ?? ''} className={`mt-1 ${field}`}>
           <option value="">Prefer not to say</option>
           {countries.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
         </select>
       </label>
       <label className={lab}>
         Age (optional)
-        <select name="age_band" defaultValue="" className={`mt-1 ${field}`}>
+        <select name="age_band" defaultValue={defaults.age_band ?? ''} className={`mt-1 ${field}`}>
           <option value="">Prefer not to say</option>
           {AGE_BANDS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
         </select>
@@ -627,12 +630,14 @@ function ConsentBox() {
 function profileValues(form: FormData): ProfileValues | string {
   const username = String(form.get('username') ?? '').trim();
   if (!USERNAME_RE.test(username)) return 'Choose a username of 3 to 30 letters, digits, dots, dashes or underscores.';
-  if (!form.get('consent')) return 'Tick the box to accept how your votes are used.';
   const pickId = (k: string) => String(form.get(k) ?? '') || null;
-  return { username, nationality_id: pickId('nationality_id'), residence_id: pickId('residence_id'), age_band: pickId('age_band') };
+  const nationality_id = pickId('nationality_id');
+  if (!nationality_id) return 'Choose your nationality. Results are compared by nationality.';
+  if (!form.get('consent')) return 'Tick the box to accept how your votes are used.';
+  return { username, nationality_id, residence_id: pickId('residence_id'), age_band: pickId('age_band') };
 }
 
-function ProfileForm({ countries, initialError, onSave, onSignOut }: { countries: Country[]; initialError: string; onSave: (v: ProfileValues) => Promise<string>; onSignOut: () => void }) {
+function ProfileForm({ countries, defaults, initialError, onSave, onSignOut }: { countries: Country[]; defaults: ProfileDefaults; initialError: string; onSave: (v: ProfileValues) => Promise<string>; onSignOut: () => void }) {
   const [error, setError] = useState(initialError);
   const [busy, setBusy] = useState(false);
   useEffect(() => setError(initialError), [initialError]);
@@ -652,7 +657,7 @@ function ProfileForm({ countries, initialError, onSave, onSignOut }: { countries
     >
       <h2 className="font-serif text-[22px] font-semibold">Complete your reader profile</h2>
       <p className="mt-1 text-[14.5px] text-textSecondary">You are signed in. One last step before your vote counts.</p>
-      <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><ProfileFields countries={countries} idPrefix="profile" /></div>
+      <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><ProfileFields countries={countries} idPrefix="profile" defaults={defaults} /></div>
       <ConsentBox />
       {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
       <div className="mt-4 flex flex-wrap gap-2.5">

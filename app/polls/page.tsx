@@ -35,7 +35,7 @@ export default async function PollsPage() {
             <strong className="font-semibold text-text">Timestamped and auditable.</strong> The server records the time of each vote. Votes can&rsquo;t be edited or deleted, and each one carries a fingerprint of the vote before it, so a later change would break the chain. You get a receipt for your vote, and each closed poll shows the final fingerprint of its chain.
           </p>
           <p>
-            <strong className="font-semibold text-text">What we keep.</strong> Your email, to sign you in. Your username. If you choose to give them: nationality, country of residence and age group, copied onto each vote to compare groups. A group appears in the results only from 50 voters. Individual votes are never shown.
+            <strong className="font-semibold text-text">What we keep.</strong> Your email, to sign you in. Your username. Your nationality, which every reader gives, and, if you choose to give them, your country of residence and age group. These are copied onto each vote to compare groups. A group appears in the results only from 50 voters. Individual votes are never shown.
           </p>
           <p>
             <strong className="font-semibold text-text">Leaving.</strong> You can delete your account at any time from this page. Your past votes then stay in the totals, detached from you. Questions:{' '}
