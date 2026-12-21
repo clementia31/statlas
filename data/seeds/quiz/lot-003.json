@@ -1,0 +1,4097 @@
+[
+ {
+  "theme": "geography",
+  "question": "In which country is Mount Etna?",
+  "options": [
+   "Turkey",
+   "Spain",
+   "Greece",
+   "Italy"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’Etna ?",
+    "options": [
+     "Turquie",
+     "Espagne",
+     "Grèce",
+     "Italie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el Etna?",
+    "options": [
+     "Turquía",
+     "España",
+     "Grecia",
+     "Italia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o Etna?",
+    "options": [
+     "Turquia",
+     "Espanha",
+     "Grécia",
+     "Itália"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’Etna?",
+    "options": [
+     "Turchia",
+     "Spagna",
+     "Grecia",
+     "Italia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится вулкан Этна?",
+    "options": [
+     "Турция",
+     "Испания",
+     "Греция",
+     "Италия"
+    ]
+   },
+   "zh": {
+    "question": "埃特纳火山位于哪个国家？",
+    "options": [
+     "土耳其",
+     "西班牙",
+     "希腊",
+     "意大利"
+    ]
+   },
+   "ja": {
+    "question": "エトナ山はどの国にありますか？",
+    "options": [
+     "トルコ",
+     "スペイン",
+     "ギリシャ",
+     "イタリア"
+    ]
+   },
+   "tr": {
+    "question": "Etna Yanardağı hangi ülkededir?",
+    "options": [
+     "Türkiye",
+     "İspanya",
+     "Yunanistan",
+     "İtalya"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Ätna?",
+    "options": [
+     "Türkei",
+     "Spanien",
+     "Griechenland",
+     "Italien"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Gunung Etna berada?",
+    "options": [
+     "Turki",
+     "Spanyol",
+     "Yunani",
+     "Italia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the Popocatépetl volcano?",
+  "options": [
+   "Colombia",
+   "Guatemala",
+   "Mexico",
+   "Peru"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le volcan Popocatépetl ?",
+    "options": [
+     "Colombie",
+     "Guatemala",
+     "Mexique",
+     "Pérou"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el volcán Popocatépetl?",
+    "options": [
+     "Colombia",
+     "Guatemala",
+     "México",
+     "Perú"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o vulcão Popocatépetl?",
+    "options": [
+     "Colômbia",
+     "Guatemala",
+     "México",
+     "Peru"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il vulcano Popocatépetl?",
+    "options": [
+     "Colombia",
+     "Guatemala",
+     "Messico",
+     "Perù"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится вулкан Попокатепетль?",
+    "options": [
+     "Колумбия",
+     "Гватемала",
+     "Мексика",
+     "Перу"
+    ]
+   },
+   "zh": {
+    "question": "波波卡特佩特火山位于哪个国家？",
+    "options": [
+     "哥伦比亚",
+     "危地马拉",
+     "墨西哥",
+     "秘鲁"
+    ]
+   },
+   "ja": {
+    "question": "ポポカテペトル山はどの国にありますか？",
+    "options": [
+     "コロンビア",
+     "グアテマラ",
+     "メキシコ",
+     "ペルー"
+    ]
+   },
+   "tr": {
+    "question": "Popocatépetl Yanardağı hangi ülkededir?",
+    "options": [
+     "Kolombiya",
+     "Guatemala",
+     "Meksika",
+     "Peru"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Vulkan Popocatépetl?",
+    "options": [
+     "Kolumbien",
+     "Guatemala",
+     "Mexiko",
+     "Peru"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Gunung Popocatépetl berada?",
+    "options": [
+     "Kolombia",
+     "Guatemala",
+     "Meksiko",
+     "Peru"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Ben Nevis?",
+  "options": [
+   "Iceland",
+   "Norway",
+   "United Kingdom",
+   "Ireland"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le Ben Nevis ?",
+    "options": [
+     "Islande",
+     "Norvège",
+     "Royaume-Uni",
+     "Irlande"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el Ben Nevis?",
+    "options": [
+     "Islandia",
+     "Noruega",
+     "Reino Unido",
+     "Irlanda"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o Ben Nevis?",
+    "options": [
+     "Islândia",
+     "Noruega",
+     "Reino Unido",
+     "Irlanda"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il Ben Nevis?",
+    "options": [
+     "Islanda",
+     "Norvegia",
+     "Regno Unito",
+     "Irlanda"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится гора Бен-Невис?",
+    "options": [
+     "Исландия",
+     "Норвегия",
+     "Великобритания",
+     "Ирландия"
+    ]
+   },
+   "zh": {
+    "question": "本内维斯山位于哪个国家？",
+    "options": [
+     "冰岛",
+     "挪威",
+     "英国",
+     "爱尔兰"
+    ]
+   },
+   "ja": {
+    "question": "ベン・ネビス山はどの国にありますか？",
+    "options": [
+     "アイスランド",
+     "ノルウェー",
+     "イギリス",
+     "アイルランド"
+    ]
+   },
+   "tr": {
+    "question": "Ben Nevis Dağı hangi ülkededir?",
+    "options": [
+     "İzlanda",
+     "Norveç",
+     "Birleşik Krallık",
+     "İrlanda"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Ben Nevis?",
+    "options": [
+     "Island",
+     "Norwegen",
+     "Vereinigtes Königreich",
+     "Irland"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Gunung Ben Nevis berada?",
+    "options": [
+     "Islandia",
+     "Norwegia",
+     "Inggris Raya",
+     "Irlandia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Mount Elbrus?",
+  "options": [
+   "Iran",
+   "Turkey",
+   "Russia",
+   "Georgia"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le mont Elbrouz ?",
+    "options": [
+     "Iran",
+     "Turquie",
+     "Russie",
+     "Géorgie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el monte Elbrús?",
+    "options": [
+     "Irán",
+     "Turquía",
+     "Rusia",
+     "Georgia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o monte Elbrus?",
+    "options": [
+     "Irã",
+     "Turquia",
+     "Rússia",
+     "Geórgia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il monte Elbrus?",
+    "options": [
+     "Iran",
+     "Turchia",
+     "Russia",
+     "Georgia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится гора Эльбрус?",
+    "options": [
+     "Иран",
+     "Турция",
+     "Россия",
+     "Грузия"
+    ]
+   },
+   "zh": {
+    "question": "厄尔布鲁士山位于哪个国家？",
+    "options": [
+     "伊朗",
+     "土耳其",
+     "俄罗斯",
+     "格鲁吉亚"
+    ]
+   },
+   "ja": {
+    "question": "エルブルス山はどの国にありますか？",
+    "options": [
+     "イラン",
+     "トルコ",
+     "ロシア",
+     "ジョージア"
+    ]
+   },
+   "tr": {
+    "question": "Elbruz Dağı hangi ülkededir?",
+    "options": [
+     "İran",
+     "Türkiye",
+     "Rusya",
+     "Gürcistan"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Elbrus?",
+    "options": [
+     "Iran",
+     "Türkei",
+     "Russland",
+     "Georgien"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Gunung Elbrus berada?",
+    "options": [
+     "Iran",
+     "Turki",
+     "Rusia",
+     "Georgia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Mount Ararat?",
+  "options": [
+   "Georgia",
+   "Turkey",
+   "Armenia",
+   "Iran"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le mont Ararat ?",
+    "options": [
+     "Géorgie",
+     "Turquie",
+     "Arménie",
+     "Iran"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el monte Ararat?",
+    "options": [
+     "Georgia",
+     "Turquía",
+     "Armenia",
+     "Irán"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o monte Ararat?",
+    "options": [
+     "Geórgia",
+     "Turquia",
+     "Armênia",
+     "Irã"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il monte Ararat?",
+    "options": [
+     "Georgia",
+     "Turchia",
+     "Armenia",
+     "Iran"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится гора Арарат?",
+    "options": [
+     "Грузия",
+     "Турция",
+     "Армения",
+     "Иран"
+    ]
+   },
+   "zh": {
+    "question": "亚拉拉特山位于哪个国家？",
+    "options": [
+     "格鲁吉亚",
+     "土耳其",
+     "亚美尼亚",
+     "伊朗"
+    ]
+   },
+   "ja": {
+    "question": "アララト山はどの国にありますか？",
+    "options": [
+     "ジョージア",
+     "トルコ",
+     "アルメニア",
+     "イラン"
+    ]
+   },
+   "tr": {
+    "question": "Ağrı Dağı hangi ülkededir?",
+    "options": [
+     "Gürcistan",
+     "Türkiye",
+     "Ermenistan",
+     "İran"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Ararat?",
+    "options": [
+     "Georgien",
+     "Türkei",
+     "Armenien",
+     "Iran"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Gunung Ararat berada?",
+    "options": [
+     "Georgia",
+     "Turki",
+     "Armenia",
+     "Iran"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Mount Teide?",
+  "options": [
+   "Italy",
+   "Spain",
+   "Morocco",
+   "Portugal"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le Teide ?",
+    "options": [
+     "Italie",
+     "Espagne",
+     "Maroc",
+     "Portugal"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el Teide?",
+    "options": [
+     "Italia",
+     "España",
+     "Marruecos",
+     "Portugal"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o Teide?",
+    "options": [
+     "Itália",
+     "Espanha",
+     "Marrocos",
+     "Portugal"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il Teide?",
+    "options": [
+     "Italia",
+     "Spagna",
+     "Marocco",
+     "Portogallo"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится вулкан Тейде?",
+    "options": [
+     "Италия",
+     "Испания",
+     "Марокко",
+     "Португалия"
+    ]
+   },
+   "zh": {
+    "question": "泰德峰位于哪个国家？",
+    "options": [
+     "意大利",
+     "西班牙",
+     "摩洛哥",
+     "葡萄牙"
+    ]
+   },
+   "ja": {
+    "question": "テイデ山はどの国にありますか？",
+    "options": [
+     "イタリア",
+     "スペイン",
+     "モロッコ",
+     "ポルトガル"
+    ]
+   },
+   "tr": {
+    "question": "Teide Yanardağı hangi ülkededir?",
+    "options": [
+     "İtalya",
+     "İspanya",
+     "Fas",
+     "Portekiz"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Teide?",
+    "options": [
+     "Italien",
+     "Spanien",
+     "Marokko",
+     "Portugal"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Gunung Teide berada?",
+    "options": [
+     "Italia",
+     "Spanyol",
+     "Maroko",
+     "Portugal"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Lake Balaton?",
+  "options": [
+   "Romania",
+   "Hungary",
+   "Austria",
+   "Croatia"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac Balaton ?",
+    "options": [
+     "Roumanie",
+     "Hongrie",
+     "Autriche",
+     "Croatie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Balatón?",
+    "options": [
+     "Rumania",
+     "Hungría",
+     "Austria",
+     "Croacia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Balaton?",
+    "options": [
+     "Romênia",
+     "Hungria",
+     "Áustria",
+     "Croácia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago Balaton?",
+    "options": [
+     "Romania",
+     "Ungheria",
+     "Austria",
+     "Croazia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Балатон?",
+    "options": [
+     "Румыния",
+     "Венгрия",
+     "Австрия",
+     "Хорватия"
+    ]
+   },
+   "zh": {
+    "question": "巴拉顿湖位于哪个国家？",
+    "options": [
+     "罗马尼亚",
+     "匈牙利",
+     "奥地利",
+     "克罗地亚"
+    ]
+   },
+   "ja": {
+    "question": "バラトン湖はどの国にありますか？",
+    "options": [
+     "ルーマニア",
+     "ハンガリー",
+     "オーストリア",
+     "クロアチア"
+    ]
+   },
+   "tr": {
+    "question": "Balaton Gölü hangi ülkededir?",
+    "options": [
+     "Romanya",
+     "Macaristan",
+     "Avusturya",
+     "Hırvatistan"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Plattensee (Balaton)?",
+    "options": [
+     "Rumänien",
+     "Ungarn",
+     "Österreich",
+     "Kroatien"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Balaton berada?",
+    "options": [
+     "Rumania",
+     "Hungaria",
+     "Austria",
+     "Kroasia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Lake Ladoga?",
+  "options": [
+   "Sweden",
+   "Russia",
+   "Norway",
+   "Finland"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac Ladoga ?",
+    "options": [
+     "Suède",
+     "Russie",
+     "Norvège",
+     "Finlande"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Ladoga?",
+    "options": [
+     "Suecia",
+     "Rusia",
+     "Noruega",
+     "Finlandia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Ladoga?",
+    "options": [
+     "Suécia",
+     "Rússia",
+     "Noruega",
+     "Finlândia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago Ladoga?",
+    "options": [
+     "Svezia",
+     "Russia",
+     "Norvegia",
+     "Finlandia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится Ладожское озеро?",
+    "options": [
+     "Швеция",
+     "Россия",
+     "Норвегия",
+     "Финляндия"
+    ]
+   },
+   "zh": {
+    "question": "拉多加湖位于哪个国家？",
+    "options": [
+     "瑞典",
+     "俄罗斯",
+     "挪威",
+     "芬兰"
+    ]
+   },
+   "ja": {
+    "question": "ラドガ湖はどの国にありますか？",
+    "options": [
+     "スウェーデン",
+     "ロシア",
+     "ノルウェー",
+     "フィンランド"
+    ]
+   },
+   "tr": {
+    "question": "Ladoga Gölü hangi ülkededir?",
+    "options": [
+     "İsveç",
+     "Rusya",
+     "Norveç",
+     "Finlandiya"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Ladogasee?",
+    "options": [
+     "Schweden",
+     "Russland",
+     "Norwegen",
+     "Finnland"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Ladoga berada?",
+    "options": [
+     "Swedia",
+     "Rusia",
+     "Norwegia",
+     "Finlandia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Loch Ness?",
+  "options": [
+   "Iceland",
+   "United Kingdom",
+   "Denmark",
+   "Ireland"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le loch Ness ?",
+    "options": [
+     "Islande",
+     "Royaume-Uni",
+     "Danemark",
+     "Irlande"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Ness?",
+    "options": [
+     "Islandia",
+     "Reino Unido",
+     "Dinamarca",
+     "Irlanda"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Ness?",
+    "options": [
+     "Islândia",
+     "Reino Unido",
+     "Dinamarca",
+     "Irlanda"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il Loch Ness?",
+    "options": [
+     "Islanda",
+     "Regno Unito",
+     "Danimarca",
+     "Irlanda"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Лох-Несс?",
+    "options": [
+     "Исландия",
+     "Великобритания",
+     "Дания",
+     "Ирландия"
+    ]
+   },
+   "zh": {
+    "question": "尼斯湖位于哪个国家？",
+    "options": [
+     "冰岛",
+     "英国",
+     "丹麦",
+     "爱尔兰"
+    ]
+   },
+   "ja": {
+    "question": "ネス湖はどの国にありますか？",
+    "options": [
+     "アイスランド",
+     "イギリス",
+     "デンマーク",
+     "アイルランド"
+    ]
+   },
+   "tr": {
+    "question": "Loch Ness Gölü hangi ülkededir?",
+    "options": [
+     "İzlanda",
+     "Birleşik Krallık",
+     "Danimarka",
+     "İrlanda"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt Loch Ness?",
+    "options": [
+     "Island",
+     "Vereinigtes Königreich",
+     "Dänemark",
+     "Irland"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Loch Ness berada?",
+    "options": [
+     "Islandia",
+     "Inggris Raya",
+     "Denmark",
+     "Irlandia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Lake Tahoe?",
+  "options": [
+   "Mexico",
+   "New Zealand",
+   "United States",
+   "Canada"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac Tahoe ?",
+    "options": [
+     "Mexique",
+     "Nouvelle-Zélande",
+     "États-Unis",
+     "Canada"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Tahoe?",
+    "options": [
+     "México",
+     "Nueva Zelanda",
+     "Estados Unidos",
+     "Canadá"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Tahoe?",
+    "options": [
+     "México",
+     "Nova Zelândia",
+     "Estados Unidos",
+     "Canadá"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago Tahoe?",
+    "options": [
+     "Messico",
+     "Nuova Zelanda",
+     "Stati Uniti",
+     "Canada"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Тахо?",
+    "options": [
+     "Мексика",
+     "Новая Зеландия",
+     "США",
+     "Канада"
+    ]
+   },
+   "zh": {
+    "question": "太浩湖位于哪个国家？",
+    "options": [
+     "墨西哥",
+     "新西兰",
+     "美国",
+     "加拿大"
+    ]
+   },
+   "ja": {
+    "question": "タホ湖はどの国にありますか？",
+    "options": [
+     "メキシコ",
+     "ニュージーランド",
+     "アメリカ合衆国",
+     "カナダ"
+    ]
+   },
+   "tr": {
+    "question": "Tahoe Gölü hangi ülkededir?",
+    "options": [
+     "Meksika",
+     "Yeni Zelanda",
+     "Amerika Birleşik Devletleri",
+     "Kanada"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Lake Tahoe?",
+    "options": [
+     "Mexiko",
+     "Neuseeland",
+     "Vereinigte Staaten",
+     "Kanada"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Tahoe berada?",
+    "options": [
+     "Meksiko",
+     "Selandia Baru",
+     "Amerika Serikat",
+     "Kanada"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Lake Taupo?",
+  "options": [
+   "Australia",
+   "Japan",
+   "New Zealand",
+   "Chile"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac Taupo ?",
+    "options": [
+     "Australie",
+     "Japon",
+     "Nouvelle-Zélande",
+     "Chili"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Taupo?",
+    "options": [
+     "Australia",
+     "Japón",
+     "Nueva Zelanda",
+     "Chile"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Taupo?",
+    "options": [
+     "Austrália",
+     "Japão",
+     "Nova Zelândia",
+     "Chile"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago Taupo?",
+    "options": [
+     "Australia",
+     "Giappone",
+     "Nuova Zelanda",
+     "Cile"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Таупо?",
+    "options": [
+     "Австралия",
+     "Япония",
+     "Новая Зеландия",
+     "Чили"
+    ]
+   },
+   "zh": {
+    "question": "陶波湖位于哪个国家？",
+    "options": [
+     "澳大利亚",
+     "日本",
+     "新西兰",
+     "智利"
+    ]
+   },
+   "ja": {
+    "question": "タウポ湖はどの国にありますか？",
+    "options": [
+     "オーストラリア",
+     "日本",
+     "ニュージーランド",
+     "チリ"
+    ]
+   },
+   "tr": {
+    "question": "Taupo Gölü hangi ülkededir?",
+    "options": [
+     "Avustralya",
+     "Japonya",
+     "Yeni Zelanda",
+     "Şili"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Lake Taupo?",
+    "options": [
+     "Australien",
+     "Japan",
+     "Neuseeland",
+     "Chile"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Taupo berada?",
+    "options": [
+     "Australia",
+     "Jepang",
+     "Selandia Baru",
+     "Cile"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Tonlé Sap lake?",
+  "options": [
+   "Vietnam",
+   "Thailand",
+   "Malaysia",
+   "Cambodia"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac Tonlé Sap ?",
+    "options": [
+     "Viêt Nam",
+     "Thaïlande",
+     "Malaisie",
+     "Cambodge"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Tonlé Sap?",
+    "options": [
+     "Vietnam",
+     "Tailandia",
+     "Malasia",
+     "Camboya"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Tonlé Sap?",
+    "options": [
+     "Vietnã",
+     "Tailândia",
+     "Malásia",
+     "Camboja"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago Tonlé Sap?",
+    "options": [
+     "Vietnam",
+     "Thailandia",
+     "Malaysia",
+     "Cambogia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Тонлесап?",
+    "options": [
+     "Вьетнам",
+     "Таиланд",
+     "Малайзия",
+     "Камбоджа"
+    ]
+   },
+   "zh": {
+    "question": "洞里萨湖位于哪个国家？",
+    "options": [
+     "越南",
+     "泰国",
+     "马来西亚",
+     "柬埔寨"
+    ]
+   },
+   "ja": {
+    "question": "トンレサップ湖はどの国にありますか？",
+    "options": [
+     "ベトナム",
+     "タイ",
+     "マレーシア",
+     "カンボジア"
+    ]
+   },
+   "tr": {
+    "question": "Tonle Sap Gölü hangi ülkededir?",
+    "options": [
+     "Vietnam",
+     "Tayland",
+     "Malezya",
+     "Kamboçya"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Tonle-Sap-See?",
+    "options": [
+     "Vietnam",
+     "Thailand",
+     "Malaysia",
+     "Kambodscha"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Tonle Sap berada?",
+    "options": [
+     "Vietnam",
+     "Thailand",
+     "Malaysia",
+     "Kamboja"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Lake Biwa?",
+  "options": [
+   "China",
+   "South Korea",
+   "Japan",
+   "Vietnam"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac Biwa ?",
+    "options": [
+     "Chine",
+     "Corée du Sud",
+     "Japon",
+     "Viêt Nam"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Biwa?",
+    "options": [
+     "China",
+     "Corea del Sur",
+     "Japón",
+     "Vietnam"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Biwa?",
+    "options": [
+     "China",
+     "Coreia do Sul",
+     "Japão",
+     "Vietnã"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago Biwa?",
+    "options": [
+     "Cina",
+     "Corea del Sud",
+     "Giappone",
+     "Vietnam"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Бива?",
+    "options": [
+     "Китай",
+     "Южная Корея",
+     "Япония",
+     "Вьетнам"
+    ]
+   },
+   "zh": {
+    "question": "琵琶湖位于哪个国家？",
+    "options": [
+     "中国",
+     "韩国",
+     "日本",
+     "越南"
+    ]
+   },
+   "ja": {
+    "question": "琵琶湖はどの国にありますか？",
+    "options": [
+     "中国",
+     "韓国",
+     "日本",
+     "ベトナム"
+    ]
+   },
+   "tr": {
+    "question": "Biwa Gölü hangi ülkededir?",
+    "options": [
+     "Çin",
+     "Güney Kore",
+     "Japonya",
+     "Vietnam"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Biwa-See?",
+    "options": [
+     "China",
+     "Südkorea",
+     "Japan",
+     "Vietnam"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Biwa berada?",
+    "options": [
+     "Tiongkok",
+     "Korea Selatan",
+     "Jepang",
+     "Vietnam"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Lake Urmia?",
+  "options": [
+   "Iran",
+   "Kazakhstan",
+   "Turkey",
+   "Armenia"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac d’Ourmia ?",
+    "options": [
+     "Iran",
+     "Kazakhstan",
+     "Turquie",
+     "Arménie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Urmía?",
+    "options": [
+     "Irán",
+     "Kazajistán",
+     "Turquía",
+     "Armenia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Urmia?",
+    "options": [
+     "Irã",
+     "Cazaquistão",
+     "Turquia",
+     "Armênia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago di Urmia?",
+    "options": [
+     "Iran",
+     "Kazakistan",
+     "Turchia",
+     "Armenia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Урмия?",
+    "options": [
+     "Иран",
+     "Казахстан",
+     "Турция",
+     "Армения"
+    ]
+   },
+   "zh": {
+    "question": "乌尔米耶湖位于哪个国家？",
+    "options": [
+     "伊朗",
+     "哈萨克斯坦",
+     "土耳其",
+     "亚美尼亚"
+    ]
+   },
+   "ja": {
+    "question": "オルーミーイェ湖はどの国にありますか？",
+    "options": [
+     "イラン",
+     "カザフスタン",
+     "トルコ",
+     "アルメニア"
+    ]
+   },
+   "tr": {
+    "question": "Urmiye Gölü hangi ülkededir?",
+    "options": [
+     "İran",
+     "Kazakistan",
+     "Türkiye",
+     "Ermenistan"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Urmiasee?",
+    "options": [
+     "Iran",
+     "Kasachstan",
+     "Türkei",
+     "Armenien"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Urmia berada?",
+    "options": [
+     "Iran",
+     "Kazakhstan",
+     "Turki",
+     "Armenia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Lake Issyk-Kul?",
+  "options": [
+   "Mongolia",
+   "Kazakhstan",
+   "Iran",
+   "Kyrgyzstan"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac Issyk-Koul ?",
+    "options": [
+     "Mongolie",
+     "Kazakhstan",
+     "Iran",
+     "Kirghizstan"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Issyk-Kul?",
+    "options": [
+     "Mongolia",
+     "Kazajistán",
+     "Irán",
+     "Kirguistán"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Issyk-Kul?",
+    "options": [
+     "Mongólia",
+     "Cazaquistão",
+     "Irã",
+     "Quirguistão"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago Issyk-Kul?",
+    "options": [
+     "Mongolia",
+     "Kazakistan",
+     "Iran",
+     "Kirghizistan"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Иссык-Куль?",
+    "options": [
+     "Монголия",
+     "Казахстан",
+     "Иран",
+     "Киргизия"
+    ]
+   },
+   "zh": {
+    "question": "伊塞克湖位于哪个国家？",
+    "options": [
+     "蒙古",
+     "哈萨克斯坦",
+     "伊朗",
+     "吉尔吉斯斯坦"
+    ]
+   },
+   "ja": {
+    "question": "イシク・クル湖はどの国にありますか？",
+    "options": [
+     "モンゴル",
+     "カザフスタン",
+     "イラン",
+     "キルギス"
+    ]
+   },
+   "tr": {
+    "question": "Issık Gölü hangi ülkededir?",
+    "options": [
+     "Moğolistan",
+     "Kazakistan",
+     "İran",
+     "Kırgızistan"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Issyk-Kul-See?",
+    "options": [
+     "Mongolei",
+     "Kasachstan",
+     "Iran",
+     "Kirgisistan"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Issyk-Kul berada?",
+    "options": [
+     "Mongolia",
+     "Kazakhstan",
+     "Iran",
+     "Kirgizstan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Tasmania?",
+  "options": [
+   "Indonesia",
+   "Australia",
+   "United Kingdom",
+   "New Zealand"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve la Tasmanie ?",
+    "options": [
+     "Indonésie",
+     "Australie",
+     "Royaume-Uni",
+     "Nouvelle-Zélande"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está Tasmania?",
+    "options": [
+     "Indonesia",
+     "Australia",
+     "Reino Unido",
+     "Nueva Zelanda"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a Tasmânia?",
+    "options": [
+     "Indonésia",
+     "Austrália",
+     "Reino Unido",
+     "Nova Zelândia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova la Tasmania?",
+    "options": [
+     "Indonesia",
+     "Australia",
+     "Regno Unito",
+     "Nuova Zelanda"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Тасмания?",
+    "options": [
+     "Индонезия",
+     "Австралия",
+     "Великобритания",
+     "Новая Зеландия"
+    ]
+   },
+   "zh": {
+    "question": "塔斯马尼亚岛位于哪个国家？",
+    "options": [
+     "印度尼西亚",
+     "澳大利亚",
+     "英国",
+     "新西兰"
+    ]
+   },
+   "ja": {
+    "question": "タスマニア島はどの国にありますか？",
+    "options": [
+     "インドネシア",
+     "オーストラリア",
+     "イギリス",
+     "ニュージーランド"
+    ]
+   },
+   "tr": {
+    "question": "Tazmanya hangi ülkededir?",
+    "options": [
+     "Endonezya",
+     "Avustralya",
+     "Birleşik Krallık",
+     "Yeni Zelanda"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt Tasmanien?",
+    "options": [
+     "Indonesien",
+     "Australien",
+     "Vereinigtes Königreich",
+     "Neuseeland"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Tasmania berada?",
+    "options": [
+     "Indonesia",
+     "Australia",
+     "Inggris Raya",
+     "Selandia Baru"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Crete?",
+  "options": [
+   "Turkey",
+   "Greece",
+   "Italy",
+   "Croatia"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve la Crète ?",
+    "options": [
+     "Turquie",
+     "Grèce",
+     "Italie",
+     "Croatie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está Creta?",
+    "options": [
+     "Turquía",
+     "Grecia",
+     "Italia",
+     "Croacia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a ilha de Creta?",
+    "options": [
+     "Turquia",
+     "Grécia",
+     "Itália",
+     "Croácia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova Creta?",
+    "options": [
+     "Turchia",
+     "Grecia",
+     "Italia",
+     "Croazia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Крит?",
+    "options": [
+     "Турция",
+     "Греция",
+     "Италия",
+     "Хорватия"
+    ]
+   },
+   "zh": {
+    "question": "克里特岛位于哪个国家？",
+    "options": [
+     "土耳其",
+     "希腊",
+     "意大利",
+     "克罗地亚"
+    ]
+   },
+   "ja": {
+    "question": "クレタ島はどの国にありますか？",
+    "options": [
+     "トルコ",
+     "ギリシャ",
+     "イタリア",
+     "クロアチア"
+    ]
+   },
+   "tr": {
+    "question": "Girit Adası hangi ülkededir?",
+    "options": [
+     "Türkiye",
+     "Yunanistan",
+     "İtalya",
+     "Hırvatistan"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt Kreta?",
+    "options": [
+     "Türkei",
+     "Griechenland",
+     "Italien",
+     "Kroatien"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Kreta berada?",
+    "options": [
+     "Turki",
+     "Yunani",
+     "Italia",
+     "Kroasia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Corsica?",
+  "options": [
+   "Greece",
+   "Spain",
+   "Italy",
+   "France"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve la Corse ?",
+    "options": [
+     "Grèce",
+     "Espagne",
+     "Italie",
+     "France"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está Córcega?",
+    "options": [
+     "Grecia",
+     "España",
+     "Italia",
+     "Francia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a Córsega?",
+    "options": [
+     "Grécia",
+     "Espanha",
+     "Itália",
+     "França"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova la Corsica?",
+    "options": [
+     "Grecia",
+     "Spagna",
+     "Italia",
+     "Francia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Корсика?",
+    "options": [
+     "Греция",
+     "Испания",
+     "Италия",
+     "Франция"
+    ]
+   },
+   "zh": {
+    "question": "科西嘉岛位于哪个国家？",
+    "options": [
+     "希腊",
+     "西班牙",
+     "意大利",
+     "法国"
+    ]
+   },
+   "ja": {
+    "question": "コルシカ島はどの国にありますか？",
+    "options": [
+     "ギリシャ",
+     "スペイン",
+     "イタリア",
+     "フランス"
+    ]
+   },
+   "tr": {
+    "question": "Korsika Adası hangi ülkededir?",
+    "options": [
+     "Yunanistan",
+     "İspanya",
+     "İtalya",
+     "Fransa"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt Korsika?",
+    "options": [
+     "Griechenland",
+     "Spanien",
+     "Italien",
+     "Frankreich"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Korsika berada?",
+    "options": [
+     "Yunani",
+     "Spanyol",
+     "Italia",
+     "Prancis"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Sardinia?",
+  "options": [
+   "Greece",
+   "Spain",
+   "France",
+   "Italy"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve la Sardaigne ?",
+    "options": [
+     "Grèce",
+     "Espagne",
+     "France",
+     "Italie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está Cerdeña?",
+    "options": [
+     "Grecia",
+     "España",
+     "Francia",
+     "Italia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a Sardenha?",
+    "options": [
+     "Grécia",
+     "Espanha",
+     "França",
+     "Itália"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova la Sardegna?",
+    "options": [
+     "Grecia",
+     "Spagna",
+     "Francia",
+     "Italia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Сардиния?",
+    "options": [
+     "Греция",
+     "Испания",
+     "Франция",
+     "Италия"
+    ]
+   },
+   "zh": {
+    "question": "撒丁岛位于哪个国家？",
+    "options": [
+     "希腊",
+     "西班牙",
+     "法国",
+     "意大利"
+    ]
+   },
+   "ja": {
+    "question": "サルデーニャ島はどの国にありますか？",
+    "options": [
+     "ギリシャ",
+     "スペイン",
+     "フランス",
+     "イタリア"
+    ]
+   },
+   "tr": {
+    "question": "Sardinya Adası hangi ülkededir?",
+    "options": [
+     "Yunanistan",
+     "İspanya",
+     "Fransa",
+     "İtalya"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt Sardinien?",
+    "options": [
+     "Griechenland",
+     "Spanien",
+     "Frankreich",
+     "Italien"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Sardinia berada?",
+    "options": [
+     "Yunani",
+     "Spanyol",
+     "Prancis",
+     "Italia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the island of Luzon?",
+  "options": [
+   "Philippines",
+   "Malaysia",
+   "Indonesia",
+   "Japan"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’île de Luçon ?",
+    "options": [
+     "Philippines",
+     "Malaisie",
+     "Indonésie",
+     "Japon"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la isla de Luzón?",
+    "options": [
+     "Filipinas",
+     "Malasia",
+     "Indonesia",
+     "Japón"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a ilha de Luzon?",
+    "options": [
+     "Filipinas",
+     "Malásia",
+     "Indonésia",
+     "Japão"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’isola di Luzon?",
+    "options": [
+     "Filippine",
+     "Malaysia",
+     "Indonesia",
+     "Giappone"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Лусон?",
+    "options": [
+     "Филиппины",
+     "Малайзия",
+     "Индонезия",
+     "Япония"
+    ]
+   },
+   "zh": {
+    "question": "吕宋岛位于哪个国家？",
+    "options": [
+     "菲律宾",
+     "马来西亚",
+     "印度尼西亚",
+     "日本"
+    ]
+   },
+   "ja": {
+    "question": "ルソン島はどの国にありますか？",
+    "options": [
+     "フィリピン",
+     "マレーシア",
+     "インドネシア",
+     "日本"
+    ]
+   },
+   "tr": {
+    "question": "Luzon Adası hangi ülkededir?",
+    "options": [
+     "Filipinler",
+     "Malezya",
+     "Endonezya",
+     "Japonya"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt die Insel Luzon?",
+    "options": [
+     "Philippinen",
+     "Malaysia",
+     "Indonesien",
+     "Japan"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Luzon berada?",
+    "options": [
+     "Filipina",
+     "Malaysia",
+     "Indonesia",
+     "Jepang"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the island of Hainan?",
+  "options": [
+   "China",
+   "Philippines",
+   "Vietnam",
+   "Japan"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’île de Hainan ?",
+    "options": [
+     "Chine",
+     "Philippines",
+     "Viêt Nam",
+     "Japon"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la isla de Hainan?",
+    "options": [
+     "China",
+     "Filipinas",
+     "Vietnam",
+     "Japón"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a ilha de Hainan?",
+    "options": [
+     "China",
+     "Filipinas",
+     "Vietnã",
+     "Japão"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’isola di Hainan?",
+    "options": [
+     "Cina",
+     "Filippine",
+     "Vietnam",
+     "Giappone"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Хайнань?",
+    "options": [
+     "Китай",
+     "Филиппины",
+     "Вьетнам",
+     "Япония"
+    ]
+   },
+   "zh": {
+    "question": "海南岛位于哪个国家？",
+    "options": [
+     "中国",
+     "菲律宾",
+     "越南",
+     "日本"
+    ]
+   },
+   "ja": {
+    "question": "海南島はどの国にありますか？",
+    "options": [
+     "中国",
+     "フィリピン",
+     "ベトナム",
+     "日本"
+    ]
+   },
+   "tr": {
+    "question": "Hainan Adası hangi ülkededir?",
+    "options": [
+     "Çin",
+     "Filipinler",
+     "Vietnam",
+     "Japonya"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt die Insel Hainan?",
+    "options": [
+     "China",
+     "Philippinen",
+     "Vietnam",
+     "Japan"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Hainan berada?",
+    "options": [
+     "Tiongkok",
+     "Filipina",
+     "Vietnam",
+     "Jepang"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Vancouver Island?",
+  "options": [
+   "United Kingdom",
+   "Australia",
+   "Canada",
+   "United States"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’île de Vancouver ?",
+    "options": [
+     "Royaume-Uni",
+     "Australie",
+     "Canada",
+     "États-Unis"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la isla de Vancouver?",
+    "options": [
+     "Reino Unido",
+     "Australia",
+     "Canadá",
+     "Estados Unidos"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a ilha de Vancouver?",
+    "options": [
+     "Reino Unido",
+     "Austrália",
+     "Canadá",
+     "Estados Unidos"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’isola di Vancouver?",
+    "options": [
+     "Regno Unito",
+     "Australia",
+     "Canada",
+     "Stati Uniti"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Ванкувер?",
+    "options": [
+     "Великобритания",
+     "Австралия",
+     "Канада",
+     "США"
+    ]
+   },
+   "zh": {
+    "question": "温哥华岛位于哪个国家？",
+    "options": [
+     "英国",
+     "澳大利亚",
+     "加拿大",
+     "美国"
+    ]
+   },
+   "ja": {
+    "question": "バンクーバー島はどの国にありますか？",
+    "options": [
+     "イギリス",
+     "オーストラリア",
+     "カナダ",
+     "アメリカ合衆国"
+    ]
+   },
+   "tr": {
+    "question": "Vancouver Adası hangi ülkededir?",
+    "options": [
+     "Birleşik Krallık",
+     "Avustralya",
+     "Kanada",
+     "Amerika Birleşik Devletleri"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt Vancouver Island?",
+    "options": [
+     "Vereinigtes Königreich",
+     "Australien",
+     "Kanada",
+     "Vereinigte Staaten"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Vancouver berada?",
+    "options": [
+     "Inggris Raya",
+     "Australia",
+     "Kanada",
+     "Amerika Serikat"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Baffin Island?",
+  "options": [
+   "Iceland",
+   "Russia",
+   "Norway",
+   "Canada"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’île de Baffin ?",
+    "options": [
+     "Islande",
+     "Russie",
+     "Norvège",
+     "Canada"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la isla de Baffin?",
+    "options": [
+     "Islandia",
+     "Rusia",
+     "Noruega",
+     "Canadá"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a ilha de Baffin?",
+    "options": [
+     "Islândia",
+     "Rússia",
+     "Noruega",
+     "Canadá"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’isola di Baffin?",
+    "options": [
+     "Islanda",
+     "Russia",
+     "Norvegia",
+     "Canada"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Баффинова Земля?",
+    "options": [
+     "Исландия",
+     "Россия",
+     "Норвегия",
+     "Канада"
+    ]
+   },
+   "zh": {
+    "question": "巴芬岛位于哪个国家？",
+    "options": [
+     "冰岛",
+     "俄罗斯",
+     "挪威",
+     "加拿大"
+    ]
+   },
+   "ja": {
+    "question": "バフィン島はどの国にありますか？",
+    "options": [
+     "アイスランド",
+     "ロシア",
+     "ノルウェー",
+     "カナダ"
+    ]
+   },
+   "tr": {
+    "question": "Baffin Adası hangi ülkededir?",
+    "options": [
+     "İzlanda",
+     "Rusya",
+     "Norveç",
+     "Kanada"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt die Baffininsel?",
+    "options": [
+     "Island",
+     "Russland",
+     "Norwegen",
+     "Kanada"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Baffin berada?",
+    "options": [
+     "Islandia",
+     "Rusia",
+     "Norwegia",
+     "Kanada"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the Kamchatka Peninsula?",
+  "options": [
+   "United States",
+   "China",
+   "Russia",
+   "Japan"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve la péninsule du Kamtchatka ?",
+    "options": [
+     "États-Unis",
+     "Chine",
+     "Russie",
+     "Japon"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la península de Kamchatka?",
+    "options": [
+     "Estados Unidos",
+     "China",
+     "Rusia",
+     "Japón"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a península de Kamchatka?",
+    "options": [
+     "Estados Unidos",
+     "China",
+     "Rússia",
+     "Japão"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova la penisola della Kamčatka?",
+    "options": [
+     "Stati Uniti",
+     "Cina",
+     "Russia",
+     "Giappone"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится полуостров Камчатка?",
+    "options": [
+     "США",
+     "Китай",
+     "Россия",
+     "Япония"
+    ]
+   },
+   "zh": {
+    "question": "堪察加半岛位于哪个国家？",
+    "options": [
+     "美国",
+     "中国",
+     "俄罗斯",
+     "日本"
+    ]
+   },
+   "ja": {
+    "question": "カムチャツカ半島はどの国にありますか？",
+    "options": [
+     "アメリカ合衆国",
+     "中国",
+     "ロシア",
+     "日本"
+    ]
+   },
+   "tr": {
+    "question": "Kamçatka Yarımadası hangi ülkededir?",
+    "options": [
+     "Amerika Birleşik Devletleri",
+     "Çin",
+     "Rusya",
+     "Japonya"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt die Halbinsel Kamtschatka?",
+    "options": [
+     "Vereinigte Staaten",
+     "China",
+     "Russland",
+     "Japan"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Semenanjung Kamchatka berada?",
+    "options": [
+     "Amerika Serikat",
+     "Tiongkok",
+     "Rusia",
+     "Jepang"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Anatolia?",
+  "options": [
+   "Greece",
+   "Morocco",
+   "Turkey",
+   "Iran"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’Anatolie ?",
+    "options": [
+     "Grèce",
+     "Maroc",
+     "Turquie",
+     "Iran"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está Anatolia?",
+    "options": [
+     "Grecia",
+     "Marruecos",
+     "Turquía",
+     "Irán"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a Anatólia?",
+    "options": [
+     "Grécia",
+     "Marrocos",
+     "Turquia",
+     "Irã"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’Anatolia?",
+    "options": [
+     "Grecia",
+     "Marocco",
+     "Turchia",
+     "Iran"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится Анатолия?",
+    "options": [
+     "Греция",
+     "Марокко",
+     "Турция",
+     "Иран"
+    ]
+   },
+   "zh": {
+    "question": "安纳托利亚位于哪个国家？",
+    "options": [
+     "希腊",
+     "摩洛哥",
+     "土耳其",
+     "伊朗"
+    ]
+   },
+   "ja": {
+    "question": "アナトリアはどの国にありますか？",
+    "options": [
+     "ギリシャ",
+     "モロッコ",
+     "トルコ",
+     "イラン"
+    ]
+   },
+   "tr": {
+    "question": "Anadolu hangi ülkededir?",
+    "options": [
+     "Yunanistan",
+     "Fas",
+     "Türkiye",
+     "İran"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt Anatolien?",
+    "options": [
+     "Griechenland",
+     "Marokko",
+     "Türkei",
+     "Iran"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Anatolia berada?",
+    "options": [
+     "Yunani",
+     "Maroko",
+     "Turki",
+     "Iran"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the Peloponnese?",
+  "options": [
+   "Greece",
+   "Croatia",
+   "Turkey",
+   "Italy"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le Péloponnèse ?",
+    "options": [
+     "Grèce",
+     "Croatie",
+     "Turquie",
+     "Italie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el Peloponeso?",
+    "options": [
+     "Grecia",
+     "Croacia",
+     "Turquía",
+     "Italia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o Peloponeso?",
+    "options": [
+     "Grécia",
+     "Croácia",
+     "Turquia",
+     "Itália"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il Peloponneso?",
+    "options": [
+     "Grecia",
+     "Croazia",
+     "Turchia",
+     "Italia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится полуостров Пелопоннес?",
+    "options": [
+     "Греция",
+     "Хорватия",
+     "Турция",
+     "Италия"
+    ]
+   },
+   "zh": {
+    "question": "伯罗奔尼撒半岛位于哪个国家？",
+    "options": [
+     "希腊",
+     "克罗地亚",
+     "土耳其",
+     "意大利"
+    ]
+   },
+   "ja": {
+    "question": "ペロポネソス半島はどの国にありますか？",
+    "options": [
+     "ギリシャ",
+     "クロアチア",
+     "トルコ",
+     "イタリア"
+    ]
+   },
+   "tr": {
+    "question": "Mora Yarımadası (Peloponez) hangi ülkededir?",
+    "options": [
+     "Yunanistan",
+     "Hırvatistan",
+     "Türkiye",
+     "İtalya"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Peloponnes?",
+    "options": [
+     "Griechenland",
+     "Kroatien",
+     "Türkei",
+     "Italien"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Semenanjung Peloponnesos berada?",
+    "options": [
+     "Yunani",
+     "Kroasia",
+     "Turki",
+     "Italia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the Massif Central?",
+  "options": [
+   "Spain",
+   "Italy",
+   "Portugal",
+   "France"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le Massif central ?",
+    "options": [
+     "Espagne",
+     "Italie",
+     "Portugal",
+     "France"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el Macizo Central?",
+    "options": [
+     "España",
+     "Italia",
+     "Portugal",
+     "Francia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o Maciço Central?",
+    "options": [
+     "Espanha",
+     "Itália",
+     "Portugal",
+     "França"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il Massiccio Centrale?",
+    "options": [
+     "Spagna",
+     "Italia",
+     "Portogallo",
+     "Francia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится Центральный массив (Massif central)?",
+    "options": [
+     "Испания",
+     "Италия",
+     "Португалия",
+     "Франция"
+    ]
+   },
+   "zh": {
+    "question": "中央高原（Massif Central）位于哪个国家？",
+    "options": [
+     "西班牙",
+     "意大利",
+     "葡萄牙",
+     "法国"
+    ]
+   },
+   "ja": {
+    "question": "中央高地（マッシフ・サントラル）はどの国にありますか？",
+    "options": [
+     "スペイン",
+     "イタリア",
+     "ポルトガル",
+     "フランス"
+    ]
+   },
+   "tr": {
+    "question": "Massif Central (Orta Masif) hangi ülkededir?",
+    "options": [
+     "İspanya",
+     "İtalya",
+     "Portekiz",
+     "Fransa"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt das Zentralmassiv?",
+    "options": [
+     "Spanien",
+     "Italien",
+     "Portugal",
+     "Frankreich"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Massif Central berada?",
+    "options": [
+     "Spanyol",
+     "Italia",
+     "Portugal",
+     "Prancis"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the Sierra Madre Occidental?",
+  "options": [
+   "Mexico",
+   "Spain",
+   "Colombia",
+   "Peru"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve la Sierra Madre occidentale ?",
+    "options": [
+     "Mexique",
+     "Espagne",
+     "Colombie",
+     "Pérou"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la Sierra Madre Occidental?",
+    "options": [
+     "México",
+     "España",
+     "Colombia",
+     "Perú"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a Sierra Madre Ocidental?",
+    "options": [
+     "México",
+     "Espanha",
+     "Colômbia",
+     "Peru"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova la Sierra Madre Occidentale?",
+    "options": [
+     "Messico",
+     "Spagna",
+     "Colombia",
+     "Perù"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится Западная Сьерра-Мадре?",
+    "options": [
+     "Мексика",
+     "Испания",
+     "Колумбия",
+     "Перу"
+    ]
+   },
+   "zh": {
+    "question": "西马德雷山脉位于哪个国家？",
+    "options": [
+     "墨西哥",
+     "西班牙",
+     "哥伦比亚",
+     "秘鲁"
+    ]
+   },
+   "ja": {
+    "question": "西シエラマドレ山脈はどの国にありますか？",
+    "options": [
+     "メキシコ",
+     "スペイン",
+     "コロンビア",
+     "ペルー"
+    ]
+   },
+   "tr": {
+    "question": "Batı Sierra Madre Dağları hangi ülkededir?",
+    "options": [
+     "Meksika",
+     "İspanya",
+     "Kolombiya",
+     "Peru"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt die Sierra Madre Occidental?",
+    "options": [
+     "Mexiko",
+     "Spanien",
+     "Kolumbien",
+     "Peru"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pegunungan Sierra Madre Occidental berada?",
+    "options": [
+     "Meksiko",
+     "Spanyol",
+     "Kolombia",
+     "Peru"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the Baja California Peninsula?",
+  "options": [
+   "Chile",
+   "United States",
+   "Spain",
+   "Mexico"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve la péninsule de Basse-Californie ?",
+    "options": [
+     "Chili",
+     "États-Unis",
+     "Espagne",
+     "Mexique"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la península de Baja California?",
+    "options": [
+     "Chile",
+     "Estados Unidos",
+     "España",
+     "México"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a península da Baixa Califórnia?",
+    "options": [
+     "Chile",
+     "Estados Unidos",
+     "Espanha",
+     "México"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova la penisola della Bassa California?",
+    "options": [
+     "Cile",
+     "Stati Uniti",
+     "Spagna",
+     "Messico"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится полуостров Калифорния?",
+    "options": [
+     "Чили",
+     "США",
+     "Испания",
+     "Мексика"
+    ]
+   },
+   "zh": {
+    "question": "下加利福尼亚半岛位于哪个国家？",
+    "options": [
+     "智利",
+     "美国",
+     "西班牙",
+     "墨西哥"
+    ]
+   },
+   "ja": {
+    "question": "バハ・カリフォルニア半島はどの国にありますか？",
+    "options": [
+     "チリ",
+     "アメリカ合衆国",
+     "スペイン",
+     "メキシコ"
+    ]
+   },
+   "tr": {
+    "question": "Baja California Yarımadası hangi ülkededir?",
+    "options": [
+     "Şili",
+     "Amerika Birleşik Devletleri",
+     "İspanya",
+     "Meksika"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt die Halbinsel Niederkalifornien?",
+    "options": [
+     "Chile",
+     "Vereinigte Staaten",
+     "Spanien",
+     "Mexiko"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Semenanjung Baja California berada?",
+    "options": [
+     "Cile",
+     "Amerika Serikat",
+     "Spanyol",
+     "Meksiko"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Great Bear Lake?",
+  "options": [
+   "Russia",
+   "Canada",
+   "Finland",
+   "United States"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le Grand lac de l’Ours ?",
+    "options": [
+     "Russie",
+     "Canada",
+     "Finlande",
+     "États-Unis"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el Gran Lago del Oso?",
+    "options": [
+     "Rusia",
+     "Canadá",
+     "Finlandia",
+     "Estados Unidos"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o Grande Lago do Urso?",
+    "options": [
+     "Rússia",
+     "Canadá",
+     "Finlândia",
+     "Estados Unidos"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il Grande Lago degli Orsi?",
+    "options": [
+     "Russia",
+     "Canada",
+     "Finlandia",
+     "Stati Uniti"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится Большое Медвежье озеро?",
+    "options": [
+     "Россия",
+     "Канада",
+     "Финляндия",
+     "США"
+    ]
+   },
+   "zh": {
+    "question": "大熊湖位于哪个国家？",
+    "options": [
+     "俄罗斯",
+     "加拿大",
+     "芬兰",
+     "美国"
+    ]
+   },
+   "ja": {
+    "question": "グレートベア湖はどの国にありますか？",
+    "options": [
+     "ロシア",
+     "カナダ",
+     "フィンランド",
+     "アメリカ合衆国"
+    ]
+   },
+   "tr": {
+    "question": "Büyük Ayı Gölü hangi ülkededir?",
+    "options": [
+     "Rusya",
+     "Kanada",
+     "Finlandiya",
+     "Amerika Birleşik Devletleri"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Große Bärensee?",
+    "options": [
+     "Russland",
+     "Kanada",
+     "Finnland",
+     "Vereinigte Staaten"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Great Bear berada?",
+    "options": [
+     "Rusia",
+     "Kanada",
+     "Finlandia",
+     "Amerika Serikat"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Lake Tana?",
+  "options": [
+   "Ethiopia",
+   "Morocco",
+   "Kenya",
+   "Tanzania"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac Tana ?",
+    "options": [
+     "Éthiopie",
+     "Maroc",
+     "Kenya",
+     "Tanzanie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Tana?",
+    "options": [
+     "Etiopía",
+     "Marruecos",
+     "Kenia",
+     "Tanzania"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Tana?",
+    "options": [
+     "Etiópia",
+     "Marrocos",
+     "Quênia",
+     "Tanzânia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago Tana?",
+    "options": [
+     "Etiopia",
+     "Marocco",
+     "Kenya",
+     "Tanzania"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Тана?",
+    "options": [
+     "Эфиопия",
+     "Марокко",
+     "Кения",
+     "Танзания"
+    ]
+   },
+   "zh": {
+    "question": "塔纳湖位于哪个国家？",
+    "options": [
+     "埃塞俄比亚",
+     "摩洛哥",
+     "肯尼亚",
+     "坦桑尼亚"
+    ]
+   },
+   "ja": {
+    "question": "タナ湖はどの国にありますか？",
+    "options": [
+     "エチオピア",
+     "モロッコ",
+     "ケニア",
+     "タンザニア"
+    ]
+   },
+   "tr": {
+    "question": "Tana Gölü hangi ülkededir?",
+    "options": [
+     "Etiyopya",
+     "Fas",
+     "Kenya",
+     "Tanzanya"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt der Tanasee?",
+    "options": [
+     "Äthiopien",
+     "Marokko",
+     "Kenia",
+     "Tansania"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Danau Tana berada?",
+    "options": [
+     "Etiopia",
+     "Maroko",
+     "Kenya",
+     "Tanzania"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the island of Gotland?",
+  "options": [
+   "Sweden",
+   "Denmark",
+   "Finland",
+   "Norway"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’île de Gotland ?",
+    "options": [
+     "Suède",
+     "Danemark",
+     "Finlande",
+     "Norvège"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la isla de Gotland?",
+    "options": [
+     "Suecia",
+     "Dinamarca",
+     "Finlandia",
+     "Noruega"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a ilha de Gotland?",
+    "options": [
+     "Suécia",
+     "Dinamarca",
+     "Finlândia",
+     "Noruega"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’isola di Gotland?",
+    "options": [
+     "Svezia",
+     "Danimarca",
+     "Finlandia",
+     "Norvegia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Готланд?",
+    "options": [
+     "Швеция",
+     "Дания",
+     "Финляндия",
+     "Норвегия"
+    ]
+   },
+   "zh": {
+    "question": "哥得兰岛位于哪个国家？",
+    "options": [
+     "瑞典",
+     "丹麦",
+     "芬兰",
+     "挪威"
+    ]
+   },
+   "ja": {
+    "question": "ゴットランド島はどの国にありますか？",
+    "options": [
+     "スウェーデン",
+     "デンマーク",
+     "フィンランド",
+     "ノルウェー"
+    ]
+   },
+   "tr": {
+    "question": "Gotland Adası hangi ülkededir?",
+    "options": [
+     "İsveç",
+     "Danimarka",
+     "Finlandiya",
+     "Norveç"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt die Insel Gotland?",
+    "options": [
+     "Schweden",
+     "Dänemark",
+     "Finnland",
+     "Norwegen"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Gotland berada?",
+    "options": [
+     "Swedia",
+     "Denmark",
+     "Finlandia",
+     "Norwegia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Mallorca?",
+  "options": [
+   "Spain",
+   "Portugal",
+   "Italy",
+   "Greece"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve Majorque ?",
+    "options": [
+     "Espagne",
+     "Portugal",
+     "Italie",
+     "Grèce"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está Mallorca?",
+    "options": [
+     "España",
+     "Portugal",
+     "Italia",
+     "Grecia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a ilha de Maiorca?",
+    "options": [
+     "Espanha",
+     "Portugal",
+     "Itália",
+     "Grécia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova Maiorca?",
+    "options": [
+     "Spagna",
+     "Portogallo",
+     "Italia",
+     "Grecia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Мальорка?",
+    "options": [
+     "Испания",
+     "Португалия",
+     "Италия",
+     "Греция"
+    ]
+   },
+   "zh": {
+    "question": "马略卡岛位于哪个国家？",
+    "options": [
+     "西班牙",
+     "葡萄牙",
+     "意大利",
+     "希腊"
+    ]
+   },
+   "ja": {
+    "question": "マヨルカ島はどの国にありますか？",
+    "options": [
+     "スペイン",
+     "ポルトガル",
+     "イタリア",
+     "ギリシャ"
+    ]
+   },
+   "tr": {
+    "question": "Mallorca Adası hangi ülkededir?",
+    "options": [
+     "İspanya",
+     "Portekiz",
+     "İtalya",
+     "Yunanistan"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt Mallorca?",
+    "options": [
+     "Spanien",
+     "Portugal",
+     "Italien",
+     "Griechenland"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Mallorca berada?",
+    "options": [
+     "Spanyol",
+     "Portugal",
+     "Italia",
+     "Yunani"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the island of Honshu?",
+  "options": [
+   "South Korea",
+   "Philippines",
+   "Japan",
+   "China"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’île de Honshū ?",
+    "options": [
+     "Corée du Sud",
+     "Philippines",
+     "Japon",
+     "Chine"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la isla de Honshu?",
+    "options": [
+     "Corea del Sur",
+     "Filipinas",
+     "Japón",
+     "China"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a ilha de Honshu?",
+    "options": [
+     "Coreia do Sul",
+     "Filipinas",
+     "Japão",
+     "China"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’isola di Honshū?",
+    "options": [
+     "Corea del Sud",
+     "Filippine",
+     "Giappone",
+     "Cina"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Хонсю?",
+    "options": [
+     "Южная Корея",
+     "Филиппины",
+     "Япония",
+     "Китай"
+    ]
+   },
+   "zh": {
+    "question": "本州岛位于哪个国家？",
+    "options": [
+     "韩国",
+     "菲律宾",
+     "日本",
+     "中国"
+    ]
+   },
+   "ja": {
+    "question": "本州はどの国にありますか？",
+    "options": [
+     "韓国",
+     "フィリピン",
+     "日本",
+     "中国"
+    ]
+   },
+   "tr": {
+    "question": "Honşu Adası hangi ülkededir?",
+    "options": [
+     "Güney Kore",
+     "Filipinler",
+     "Japonya",
+     "Çin"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt die Insel Honshū?",
+    "options": [
+     "Südkorea",
+     "Philippinen",
+     "Japan",
+     "China"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pulau Honshu berada?",
+    "options": [
+     "Korea Selatan",
+     "Filipina",
+     "Jepang",
+     "Tiongkok"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country are the Transylvanian Alps?",
+  "options": [
+   "Romania",
+   "Italy",
+   "Austria",
+   "Hungary"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouvent les Alpes de Transylvanie ?",
+    "options": [
+     "Roumanie",
+     "Italie",
+     "Autriche",
+     "Hongrie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país están los Alpes de Transilvania?",
+    "options": [
+     "Rumania",
+     "Italia",
+     "Austria",
+     "Hungría"
+    ]
+   },
+   "pt": {
+    "question": "Em que país ficam os Alpes da Transilvânia?",
+    "options": [
+     "Romênia",
+     "Itália",
+     "Áustria",
+     "Hungria"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trovano le Alpi Transilvaniche?",
+    "options": [
+     "Romania",
+     "Italia",
+     "Austria",
+     "Ungheria"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находятся Трансильванские Альпы?",
+    "options": [
+     "Румыния",
+     "Италия",
+     "Австрия",
+     "Венгрия"
+    ]
+   },
+   "zh": {
+    "question": "特兰西瓦尼亚阿尔卑斯山脉位于哪个国家？",
+    "options": [
+     "罗马尼亚",
+     "意大利",
+     "奥地利",
+     "匈牙利"
+    ]
+   },
+   "ja": {
+    "question": "トランシルヴァニアアルプス山脈はどの国にありますか？",
+    "options": [
+     "ルーマニア",
+     "イタリア",
+     "オーストリア",
+     "ハンガリー"
+    ]
+   },
+   "tr": {
+    "question": "Transilvanya Alpleri hangi ülkededir?",
+    "options": [
+     "Romanya",
+     "İtalya",
+     "Avusturya",
+     "Macaristan"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegen die Transsilvanischen Alpen?",
+    "options": [
+     "Rumänien",
+     "Italien",
+     "Österreich",
+     "Ungarn"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pegunungan Alpen Transilvania berada?",
+    "options": [
+     "Rumania",
+     "Italia",
+     "Austria",
+     "Hungaria"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the Great Dividing Range?",
+  "options": [
+   "Australia",
+   "United States",
+   "New Zealand",
+   "Canada"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve la Great Dividing Range ?",
+    "options": [
+     "Australie",
+     "États-Unis",
+     "Nouvelle-Zélande",
+     "Canada"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la Gran Cordillera Divisoria?",
+    "options": [
+     "Australia",
+     "Estados Unidos",
+     "Nueva Zelanda",
+     "Canadá"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a Grande Cordilheira Divisória?",
+    "options": [
+     "Austrália",
+     "Estados Unidos",
+     "Nova Zelândia",
+     "Canadá"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova la Grande Catena Divisoria?",
+    "options": [
+     "Australia",
+     "Stati Uniti",
+     "Nuova Zelanda",
+     "Canada"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится Большой Водораздельный хребет?",
+    "options": [
+     "Австралия",
+     "США",
+     "Новая Зеландия",
+     "Канада"
+    ]
+   },
+   "zh": {
+    "question": "大分水岭位于哪个国家？",
+    "options": [
+     "澳大利亚",
+     "美国",
+     "新西兰",
+     "加拿大"
+    ]
+   },
+   "ja": {
+    "question": "グレートディバイディング山脈はどの国にありますか？",
+    "options": [
+     "オーストラリア",
+     "アメリカ合衆国",
+     "ニュージーランド",
+     "カナダ"
+    ]
+   },
+   "tr": {
+    "question": "Büyük Bölücü Sıradağlar hangi ülkededir?",
+    "options": [
+     "Avustralya",
+     "Amerika Birleşik Devletleri",
+     "Yeni Zelanda",
+     "Kanada"
+    ]
+   },
+   "de": {
+    "question": "In welchem Land liegt die Great Dividing Range?",
+    "options": [
+     "Australien",
+     "Vereinigte Staaten",
+     "Neuseeland",
+     "Kanada"
+    ]
+   },
+   "id": {
+    "question": "Di negara mana Pegunungan Great Dividing berada?",
+    "options": [
+     "Australia",
+     "Amerika Serikat",
+     "Selandia Baru",
+     "Kanada"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is the Vinson Massif?",
+  "options": [
+   "Asia",
+   "Antarctica",
+   "Oceania",
+   "South America"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le massif Vinson ?",
+    "options": [
+     "Asie",
+     "Antarctique",
+     "Océanie",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el macizo Vinson?",
+    "options": [
+     "Asia",
+     "Antártida",
+     "Oceanía",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o maciço Vinson?",
+    "options": [
+     "Ásia",
+     "Antártida",
+     "Oceania",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova il massiccio Vinson?",
+    "options": [
+     "Asia",
+     "Antartide",
+     "Oceania",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится массив Винсон?",
+    "options": [
+     "Азия",
+     "Антарктида",
+     "Океания",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "文森山位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "南极洲",
+     "大洋洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "ヴィンソン・マシフはどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "南極大陸",
+     "オセアニア",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Vinson Masifi hangi kıtadadır?",
+    "options": [
+     "Asya",
+     "Antarktika",
+     "Okyanusya",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt das Vinson-Massiv?",
+    "options": [
+     "Asien",
+     "Antarktika",
+     "Ozeanien",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Gunung Vinson berada?",
+    "options": [
+     "Asia",
+     "Antarktika",
+     "Oseania",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which is the highest mountain in Africa?",
+  "options": [
+   "Mount Kenya",
+   "Ras Dejen",
+   "Kilimanjaro",
+   "Mount Stanley"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Quelle est la plus haute montagne d’Afrique ?",
+    "options": [
+     "Mont Kenya",
+     "Ras Dashan",
+     "Kilimandjaro",
+     "Mont Stanley"
+    ]
+   },
+   "es": {
+    "question": "¿Cuál es la montaña más alta de África?",
+    "options": [
+     "Monte Kenia",
+     "Ras Dashen",
+     "Kilimanjaro",
+     "Monte Stanley"
+    ]
+   },
+   "pt": {
+    "question": "Qual é a montanha mais alta da África?",
+    "options": [
+     "Monte Quênia",
+     "Ras Dashen",
+     "Kilimanjaro",
+     "Monte Stanley"
+    ]
+   },
+   "it": {
+    "question": "Qual è la montagna più alta dell’Africa?",
+    "options": [
+     "Monte Kenya",
+     "Ras Dascian",
+     "Kilimangiaro",
+     "Monte Stanley"
+    ]
+   },
+   "ru": {
+    "question": "Какая гора самая высокая в Африке?",
+    "options": [
+     "Гора Кения",
+     "Рас-Дашэн",
+     "Килиманджаро",
+     "Пик Стэнли"
+    ]
+   },
+   "zh": {
+    "question": "非洲最高的山是哪一座？",
+    "options": [
+     "肯尼亚山",
+     "达尚峰",
+     "乞力马扎罗山",
+     "斯坦利山"
+    ]
+   },
+   "ja": {
+    "question": "アフリカで最も高い山はどれですか？",
+    "options": [
+     "ケニア山",
+     "ラス・ダシャン山",
+     "キリマンジャロ",
+     "スタンリー山"
+    ]
+   },
+   "tr": {
+    "question": "Afrika’nın en yüksek dağı hangisidir?",
+    "options": [
+     "Kenya Dağı",
+     "Ras Daşen",
+     "Kilimanjaro",
+     "Stanley Dağı"
+    ]
+   },
+   "de": {
+    "question": "Welcher ist der höchste Berg Afrikas?",
+    "options": [
+     "Mount Kenya",
+     "Ras Daschän",
+     "Kilimandscharo",
+     "Mount Stanley"
+    ]
+   },
+   "id": {
+    "question": "Gunung apa yang tertinggi di Afrika?",
+    "options": [
+     "Gunung Kenya",
+     "Ras Dashen",
+     "Kilimanjaro",
+     "Gunung Stanley"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which of these mountains is the highest?",
+  "options": [
+   "Denali",
+   "Mount Elbrus",
+   "Aconcagua",
+   "Kilimanjaro"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Laquelle de ces montagnes est la plus haute ?",
+    "options": [
+     "Denali",
+     "Elbrouz",
+     "Aconcagua",
+     "Kilimandjaro"
+    ]
+   },
+   "es": {
+    "question": "¿Cuál de estas montañas es la más alta?",
+    "options": [
+     "Denali",
+     "Elbrús",
+     "Aconcagua",
+     "Kilimanjaro"
+    ]
+   },
+   "pt": {
+    "question": "Qual destas montanhas é a mais alta?",
+    "options": [
+     "Denali",
+     "Elbrus",
+     "Aconcágua",
+     "Kilimanjaro"
+    ]
+   },
+   "it": {
+    "question": "Quale di queste montagne è la più alta?",
+    "options": [
+     "Denali",
+     "Elbrus",
+     "Aconcagua",
+     "Kilimangiaro"
+    ]
+   },
+   "ru": {
+    "question": "Какая из этих гор самая высокая?",
+    "options": [
+     "Денали",
+     "Эльбрус",
+     "Аконкагуа",
+     "Килиманджаро"
+    ]
+   },
+   "zh": {
+    "question": "下列哪座山最高？",
+    "options": [
+     "德纳利山",
+     "厄尔布鲁士山",
+     "阿空加瓜山",
+     "乞力马扎罗山"
+    ]
+   },
+   "ja": {
+    "question": "次の山のうち、最も高いのはどれですか？",
+    "options": [
+     "デナリ",
+     "エルブルス山",
+     "アコンカグア",
+     "キリマンジャロ"
+    ]
+   },
+   "tr": {
+    "question": "Bu dağlardan hangisi en yüksektir?",
+    "options": [
+     "Denali",
+     "Elbruz",
+     "Aconcagua",
+     "Kilimanjaro"
+    ]
+   },
+   "de": {
+    "question": "Welcher dieser Berge ist der höchste?",
+    "options": [
+     "Denali",
+     "Elbrus",
+     "Aconcagua",
+     "Kilimandscharo"
+    ]
+   },
+   "id": {
+    "question": "Manakah gunung tertinggi di antara berikut ini?",
+    "options": [
+     "Denali",
+     "Elbrus",
+     "Aconcagua",
+     "Kilimanjaro"
+    ]
+   }
+  }
+ }
+]
