@@ -1,0 +1,2652 @@
+[
+ {
+  "theme": "geography",
+  "question": "Which continent is home to Siberia?",
+  "options": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "South America"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la Sibérie ?",
+    "options": [
+     "Europe",
+     "Asie",
+     "Afrique",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga Siberia?",
+    "options": [
+     "Europa",
+     "Asia",
+     "África",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a Sibéria?",
+    "options": [
+     "Europa",
+     "Ásia",
+     "África",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la Siberia?",
+    "options": [
+     "Europa",
+     "Asia",
+     "Africa",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Сибирь?",
+    "options": [
+     "Европа",
+     "Азия",
+     "Африка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "西伯利亚位于哪个大洲？",
+    "options": [
+     "欧洲",
+     "亚洲",
+     "非洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "シベリアはどの大陸にありますか？",
+    "options": [
+     "ヨーロッパ",
+     "アジア",
+     "アフリカ",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Sibirya hangi kıtadadır?",
+    "options": [
+     "Avrupa",
+     "Asya",
+     "Afrika",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt Sibirien?",
+    "options": [
+     "Europa",
+     "Asien",
+     "Afrika",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Siberia berada?",
+    "options": [
+     "Eropa",
+     "Asia",
+     "Afrika",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Arabian Peninsula?",
+  "options": [
+   "Africa",
+   "Asia",
+   "North America",
+   "South America"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la péninsule Arabique ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la península arábiga?",
+    "options": [
+     "África",
+     "Asia",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a Península Arábica?",
+    "options": [
+     "África",
+     "Ásia",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la penisola arabica?",
+    "options": [
+     "Africa",
+     "Asia",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Аравийский полуостров?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "阿拉伯半岛位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "アラビア半島はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Arap Yarımadası hangi kıtadadır?",
+    "options": [
+     "Afrika",
+     "Asya",
+     "Kuzey Amerika",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Arabische Halbinsel?",
+    "options": [
+     "Afrika",
+     "Asien",
+     "Nordamerika",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Jazirah Arab berada?",
+    "options": [
+     "Afrika",
+     "Asia",
+     "Amerika Utara",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Tibetan Plateau?",
+  "options": [
+   "Europe",
+   "South America",
+   "North America",
+   "Asia"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite le plateau tibétain ?",
+    "options": [
+     "Europe",
+     "Amérique du Sud",
+     "Amérique du Nord",
+     "Asie"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la meseta tibetana?",
+    "options": [
+     "Europa",
+     "América del Sur",
+     "América del Norte",
+     "Asia"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga o planalto tibetano?",
+    "options": [
+     "Europa",
+     "América do Sul",
+     "América do Norte",
+     "Ásia"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita l’altopiano del Tibet?",
+    "options": [
+     "Europa",
+     "America del Sud",
+     "America del Nord",
+     "Asia"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Тибетское нагорье?",
+    "options": [
+     "Европа",
+     "Южная Америка",
+     "Северная Америка",
+     "Азия"
+    ]
+   },
+   "zh": {
+    "question": "青藏高原位于哪个大洲？",
+    "options": [
+     "欧洲",
+     "南美洲",
+     "北美洲",
+     "亚洲"
+    ]
+   },
+   "ja": {
+    "question": "チベット高原はどの大陸にありますか？",
+    "options": [
+     "ヨーロッパ",
+     "南アメリカ",
+     "北アメリカ",
+     "アジア"
+    ]
+   },
+   "tr": {
+    "question": "Tibet Platosu hangi kıtadadır?",
+    "options": [
+     "Avrupa",
+     "Güney Amerika",
+     "Kuzey Amerika",
+     "Asya"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt das Hochland von Tibet?",
+    "options": [
+     "Europa",
+     "Südamerika",
+     "Nordamerika",
+     "Asien"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Dataran Tinggi Tibet berada?",
+    "options": [
+     "Eropa",
+     "Amerika Selatan",
+     "Amerika Utara",
+     "Asia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Tian Shan mountains?",
+  "options": [
+   "North America",
+   "Europe",
+   "Asia",
+   "Africa"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite les monts Tian Shan ?",
+    "options": [
+     "Amérique du Nord",
+     "Europe",
+     "Asie",
+     "Afrique"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga las montañas Tian Shan?",
+    "options": [
+     "América del Norte",
+     "Europa",
+     "Asia",
+     "África"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga as montanhas Tian Shan?",
+    "options": [
+     "América do Norte",
+     "Europa",
+     "Ásia",
+     "África"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita i monti Tian Shan?",
+    "options": [
+     "America del Nord",
+     "Europa",
+     "Asia",
+     "Africa"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся горы Тянь-Шань?",
+    "options": [
+     "Северная Америка",
+     "Европа",
+     "Азия",
+     "Африка"
+    ]
+   },
+   "zh": {
+    "question": "天山山脉位于哪个大洲？",
+    "options": [
+     "北美洲",
+     "欧洲",
+     "亚洲",
+     "非洲"
+    ]
+   },
+   "ja": {
+    "question": "天山山脈はどの大陸にありますか？",
+    "options": [
+     "北アメリカ",
+     "ヨーロッパ",
+     "アジア",
+     "アフリカ"
+    ]
+   },
+   "tr": {
+    "question": "Tanrı Dağları hangi kıtadadır?",
+    "options": [
+     "Kuzey Amerika",
+     "Avrupa",
+     "Asya",
+     "Afrika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt das Tian-Shan-Gebirge?",
+    "options": [
+     "Nordamerika",
+     "Europa",
+     "Asien",
+     "Afrika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Pegunungan Tian Shan berada?",
+    "options": [
+     "Amerika Utara",
+     "Eropa",
+     "Asia",
+     "Afrika"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Hindu Kush?",
+  "options": [
+   "South America",
+   "North America",
+   "Europe",
+   "Asia"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite l’Hindou Kouch ?",
+    "options": [
+     "Amérique du Sud",
+     "Amérique du Nord",
+     "Europe",
+     "Asie"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga el Hindú Kush?",
+    "options": [
+     "América del Sur",
+     "América del Norte",
+     "Europa",
+     "Asia"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga o Hindu Kush?",
+    "options": [
+     "América do Sul",
+     "América do Norte",
+     "Europa",
+     "Ásia"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita l’Hindu Kush?",
+    "options": [
+     "America del Sud",
+     "America del Nord",
+     "Europa",
+     "Asia"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Гиндукуш?",
+    "options": [
+     "Южная Америка",
+     "Северная Америка",
+     "Европа",
+     "Азия"
+    ]
+   },
+   "zh": {
+    "question": "兴都库什山脉位于哪个大洲？",
+    "options": [
+     "南美洲",
+     "北美洲",
+     "欧洲",
+     "亚洲"
+    ]
+   },
+   "ja": {
+    "question": "ヒンドゥークシュ山脈はどの大陸にありますか？",
+    "options": [
+     "南アメリカ",
+     "北アメリカ",
+     "ヨーロッパ",
+     "アジア"
+    ]
+   },
+   "tr": {
+    "question": "Hindukuş Dağları hangi kıtadadır?",
+    "options": [
+     "Güney Amerika",
+     "Kuzey Amerika",
+     "Avrupa",
+     "Asya"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt der Hindukusch?",
+    "options": [
+     "Südamerika",
+     "Nordamerika",
+     "Europa",
+     "Asien"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Pegunungan Hindu Kush berada?",
+    "options": [
+     "Amerika Selatan",
+     "Amerika Utara",
+     "Eropa",
+     "Asia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Thar Desert?",
+  "options": [
+   "Oceania",
+   "South America",
+   "Africa",
+   "Asia"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite le désert du Thar ?",
+    "options": [
+     "Océanie",
+     "Amérique du Sud",
+     "Afrique",
+     "Asie"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga el desierto de Thar?",
+    "options": [
+     "Oceanía",
+     "América del Sur",
+     "África",
+     "Asia"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga o deserto do Thar?",
+    "options": [
+     "Oceania",
+     "América do Sul",
+     "África",
+     "Ásia"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita il deserto del Thar?",
+    "options": [
+     "Oceania",
+     "America del Sud",
+     "Africa",
+     "Asia"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится пустыня Тар?",
+    "options": [
+     "Океания",
+     "Южная Америка",
+     "Африка",
+     "Азия"
+    ]
+   },
+   "zh": {
+    "question": "塔尔沙漠位于哪个大洲？",
+    "options": [
+     "大洋洲",
+     "南美洲",
+     "非洲",
+     "亚洲"
+    ]
+   },
+   "ja": {
+    "question": "タール砂漠はどの大陸にありますか？",
+    "options": [
+     "オセアニア",
+     "南アメリカ",
+     "アフリカ",
+     "アジア"
+    ]
+   },
+   "tr": {
+    "question": "Thar Çölü hangi kıtadadır?",
+    "options": [
+     "Okyanusya",
+     "Güney Amerika",
+     "Afrika",
+     "Asya"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Wüste Thar?",
+    "options": [
+     "Ozeanien",
+     "Südamerika",
+     "Afrika",
+     "Asien"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Gurun Thar berada?",
+    "options": [
+     "Oseania",
+     "Amerika Selatan",
+     "Afrika",
+     "Asia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to Scandinavia?",
+  "options": [
+   "North America",
+   "Oceania",
+   "Africa",
+   "Europe"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la Scandinavie ?",
+    "options": [
+     "Amérique du Nord",
+     "Océanie",
+     "Afrique",
+     "Europe"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga Escandinavia?",
+    "options": [
+     "América del Norte",
+     "Oceanía",
+     "África",
+     "Europa"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a Escandinávia?",
+    "options": [
+     "América do Norte",
+     "Oceania",
+     "África",
+     "Europa"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la Scandinavia?",
+    "options": [
+     "America del Nord",
+     "Oceania",
+     "Africa",
+     "Europa"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Скандинавия?",
+    "options": [
+     "Северная Америка",
+     "Океания",
+     "Африка",
+     "Европа"
+    ]
+   },
+   "zh": {
+    "question": "斯堪的纳维亚位于哪个大洲？",
+    "options": [
+     "北美洲",
+     "大洋洲",
+     "非洲",
+     "欧洲"
+    ]
+   },
+   "ja": {
+    "question": "スカンディナヴィアはどの大陸にありますか？",
+    "options": [
+     "北アメリカ",
+     "オセアニア",
+     "アフリカ",
+     "ヨーロッパ"
+    ]
+   },
+   "tr": {
+    "question": "İskandinavya hangi kıtadadır?",
+    "options": [
+     "Kuzey Amerika",
+     "Okyanusya",
+     "Afrika",
+     "Avrupa"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt Skandinavien?",
+    "options": [
+     "Nordamerika",
+     "Ozeanien",
+     "Afrika",
+     "Europa"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Skandinavia berada?",
+    "options": [
+     "Amerika Utara",
+     "Oseania",
+     "Afrika",
+     "Eropa"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Iberian Peninsula?",
+  "options": [
+   "Europe",
+   "Oceania",
+   "Asia",
+   "South America"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la péninsule Ibérique ?",
+    "options": [
+     "Europe",
+     "Océanie",
+     "Asie",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la península ibérica?",
+    "options": [
+     "Europa",
+     "Oceanía",
+     "Asia",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a Península Ibérica?",
+    "options": [
+     "Europa",
+     "Oceania",
+     "Ásia",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la penisola iberica?",
+    "options": [
+     "Europa",
+     "Oceania",
+     "Asia",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Пиренейский полуостров?",
+    "options": [
+     "Европа",
+     "Океания",
+     "Азия",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "伊比利亚半岛位于哪个大洲？",
+    "options": [
+     "欧洲",
+     "大洋洲",
+     "亚洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "イベリア半島はどの大陸にありますか？",
+    "options": [
+     "ヨーロッパ",
+     "オセアニア",
+     "アジア",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "İber Yarımadası hangi kıtadadır?",
+    "options": [
+     "Avrupa",
+     "Okyanusya",
+     "Asya",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Iberische Halbinsel?",
+    "options": [
+     "Europa",
+     "Ozeanien",
+     "Asien",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Semenanjung Iberia berada?",
+    "options": [
+     "Eropa",
+     "Oseania",
+     "Asia",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Balkan Peninsula?",
+  "options": [
+   "Oceania",
+   "Africa",
+   "South America",
+   "Europe"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la péninsule des Balkans ?",
+    "options": [
+     "Océanie",
+     "Afrique",
+     "Amérique du Sud",
+     "Europe"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la península balcánica?",
+    "options": [
+     "Oceanía",
+     "África",
+     "América del Sur",
+     "Europa"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a Península Balcânica?",
+    "options": [
+     "Oceania",
+     "África",
+     "América do Sul",
+     "Europa"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la penisola balcanica?",
+    "options": [
+     "Oceania",
+     "Africa",
+     "America del Sud",
+     "Europa"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Балканский полуостров?",
+    "options": [
+     "Океания",
+     "Африка",
+     "Южная Америка",
+     "Европа"
+    ]
+   },
+   "zh": {
+    "question": "巴尔干半岛位于哪个大洲？",
+    "options": [
+     "大洋洲",
+     "非洲",
+     "南美洲",
+     "欧洲"
+    ]
+   },
+   "ja": {
+    "question": "バルカン半島はどの大陸にありますか？",
+    "options": [
+     "オセアニア",
+     "アフリカ",
+     "南アメリカ",
+     "ヨーロッパ"
+    ]
+   },
+   "tr": {
+    "question": "Balkan Yarımadası hangi kıtadadır?",
+    "options": [
+     "Okyanusya",
+     "Afrika",
+     "Güney Amerika",
+     "Avrupa"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Balkanhalbinsel?",
+    "options": [
+     "Ozeanien",
+     "Afrika",
+     "Südamerika",
+     "Europa"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Semenanjung Balkan berada?",
+    "options": [
+     "Oseania",
+     "Afrika",
+     "Amerika Selatan",
+     "Eropa"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Apennines?",
+  "options": [
+   "Europe",
+   "Africa",
+   "North America",
+   "Oceania"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite les Apennins ?",
+    "options": [
+     "Europe",
+     "Afrique",
+     "Amérique du Nord",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga los Apeninos?",
+    "options": [
+     "Europa",
+     "África",
+     "América del Norte",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga os Apeninos?",
+    "options": [
+     "Europa",
+     "África",
+     "América do Norte",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita gli Appennini?",
+    "options": [
+     "Europa",
+     "Africa",
+     "America del Nord",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Апеннины?",
+    "options": [
+     "Европа",
+     "Африка",
+     "Северная Америка",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "亚平宁山脉位于哪个大洲？",
+    "options": [
+     "欧洲",
+     "非洲",
+     "北美洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "アペニン山脈はどの大陸にありますか？",
+    "options": [
+     "ヨーロッパ",
+     "アフリカ",
+     "北アメリカ",
+     "オセアニア"
+    ]
+   },
+   "tr": {
+    "question": "Apenin Dağları hangi kıtadadır?",
+    "options": [
+     "Avrupa",
+     "Afrika",
+     "Kuzey Amerika",
+     "Okyanusya"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegen die Apenninen?",
+    "options": [
+     "Europa",
+     "Afrika",
+     "Nordamerika",
+     "Ozeanien"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Pegunungan Apennini berada?",
+    "options": [
+     "Eropa",
+     "Afrika",
+     "Amerika Utara",
+     "Oseania"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Kola Peninsula?",
+  "options": [
+   "Oceania",
+   "South America",
+   "Africa",
+   "Europe"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la péninsule de Kola ?",
+    "options": [
+     "Océanie",
+     "Amérique du Sud",
+     "Afrique",
+     "Europe"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la península de Kola?",
+    "options": [
+     "Oceanía",
+     "América del Sur",
+     "África",
+     "Europa"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a Península de Kola?",
+    "options": [
+     "Oceania",
+     "América do Sul",
+     "África",
+     "Europa"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la penisola di Kola?",
+    "options": [
+     "Oceania",
+     "America del Sud",
+     "Africa",
+     "Europa"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Кольский полуостров?",
+    "options": [
+     "Океания",
+     "Южная Америка",
+     "Африка",
+     "Европа"
+    ]
+   },
+   "zh": {
+    "question": "科拉半岛位于哪个大洲？",
+    "options": [
+     "大洋洲",
+     "南美洲",
+     "非洲",
+     "欧洲"
+    ]
+   },
+   "ja": {
+    "question": "コラ半島はどの大陸にありますか？",
+    "options": [
+     "オセアニア",
+     "南アメリカ",
+     "アフリカ",
+     "ヨーロッパ"
+    ]
+   },
+   "tr": {
+    "question": "Kola Yarımadası hangi kıtadadır?",
+    "options": [
+     "Okyanusya",
+     "Güney Amerika",
+     "Afrika",
+     "Avrupa"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Halbinsel Kola?",
+    "options": [
+     "Ozeanien",
+     "Südamerika",
+     "Afrika",
+     "Europa"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Semenanjung Kola berada?",
+    "options": [
+     "Oseania",
+     "Amerika Selatan",
+     "Afrika",
+     "Eropa"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to Alaska?",
+  "options": [
+   "Oceania",
+   "Asia",
+   "North America",
+   "South America"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite l’Alaska ?",
+    "options": [
+     "Océanie",
+     "Asie",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga Alaska?",
+    "options": [
+     "Oceanía",
+     "Asia",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga o Alasca?",
+    "options": [
+     "Oceania",
+     "Ásia",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita l’Alaska?",
+    "options": [
+     "Oceania",
+     "Asia",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Аляска?",
+    "options": [
+     "Океания",
+     "Азия",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "阿拉斯加位于哪个大洲？",
+    "options": [
+     "大洋洲",
+     "亚洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "アラスカはどの大陸にありますか？",
+    "options": [
+     "オセアニア",
+     "アジア",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Alaska hangi kıtadadır?",
+    "options": [
+     "Okyanusya",
+     "Asya",
+     "Kuzey Amerika",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt Alaska?",
+    "options": [
+     "Ozeanien",
+     "Asien",
+     "Nordamerika",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Alaska berada?",
+    "options": [
+     "Oseania",
+     "Asia",
+     "Amerika Utara",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Great Plains?",
+  "options": [
+   "Oceania",
+   "South America",
+   "Asia",
+   "North America"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite les Grandes Plaines ?",
+    "options": [
+     "Océanie",
+     "Amérique du Sud",
+     "Asie",
+     "Amérique du Nord"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga las Grandes Llanuras?",
+    "options": [
+     "Oceanía",
+     "América del Sur",
+     "Asia",
+     "América del Norte"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga as Grandes Planícies?",
+    "options": [
+     "Oceania",
+     "América do Sul",
+     "Ásia",
+     "América do Norte"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita le Grandi Pianure?",
+    "options": [
+     "Oceania",
+     "America del Sud",
+     "Asia",
+     "America del Nord"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Великие равнины?",
+    "options": [
+     "Океания",
+     "Южная Америка",
+     "Азия",
+     "Северная Америка"
+    ]
+   },
+   "zh": {
+    "question": "大平原位于哪个大洲？",
+    "options": [
+     "大洋洲",
+     "南美洲",
+     "亚洲",
+     "北美洲"
+    ]
+   },
+   "ja": {
+    "question": "グレートプレーンズはどの大陸にありますか？",
+    "options": [
+     "オセアニア",
+     "南アメリカ",
+     "アジア",
+     "北アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Büyük Ovalar hangi kıtadadır?",
+    "options": [
+     "Okyanusya",
+     "Güney Amerika",
+     "Asya",
+     "Kuzey Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegen die Great Plains?",
+    "options": [
+     "Ozeanien",
+     "Südamerika",
+     "Asien",
+     "Nordamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Great Plains berada?",
+    "options": [
+     "Oseania",
+     "Amerika Selatan",
+     "Asia",
+     "Amerika Utara"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Yucatán Peninsula?",
+  "options": [
+   "Africa",
+   "North America",
+   "Europe",
+   "South America"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la péninsule du Yucatán ?",
+    "options": [
+     "Afrique",
+     "Amérique du Nord",
+     "Europe",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la península de Yucatán?",
+    "options": [
+     "África",
+     "América del Norte",
+     "Europa",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a Península de Iucatã?",
+    "options": [
+     "África",
+     "América do Norte",
+     "Europa",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la penisola dello Yucatán?",
+    "options": [
+     "Africa",
+     "America del Nord",
+     "Europa",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится полуостров Юкатан?",
+    "options": [
+     "Африка",
+     "Северная Америка",
+     "Европа",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "尤卡坦半岛位于哪个大洲？",
+    "options": [
+     "非洲",
+     "北美洲",
+     "欧洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "ユカタン半島はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "北アメリカ",
+     "ヨーロッパ",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Yucatán Yarımadası hangi kıtadadır?",
+    "options": [
+     "Afrika",
+     "Kuzey Amerika",
+     "Avrupa",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Halbinsel Yucatán?",
+    "options": [
+     "Afrika",
+     "Nordamerika",
+     "Europa",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Semenanjung Yucatán berada?",
+    "options": [
+     "Afrika",
+     "Amerika Utara",
+     "Eropa",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Cascade Range?",
+  "options": [
+   "Africa",
+   "North America",
+   "Oceania",
+   "Europe"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la chaîne des Cascades ?",
+    "options": [
+     "Afrique",
+     "Amérique du Nord",
+     "Océanie",
+     "Europe"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la cordillera de las Cascadas?",
+    "options": [
+     "África",
+     "América del Norte",
+     "Oceanía",
+     "Europa"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a cordilheira das Cascatas?",
+    "options": [
+     "África",
+     "América do Norte",
+     "Oceania",
+     "Europa"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la Catena delle Cascate?",
+    "options": [
+     "Africa",
+     "America del Nord",
+     "Oceania",
+     "Europa"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Каскадные горы?",
+    "options": [
+     "Африка",
+     "Северная Америка",
+     "Океания",
+     "Европа"
+    ]
+   },
+   "zh": {
+    "question": "喀斯喀特山脉位于哪个大洲？",
+    "options": [
+     "非洲",
+     "北美洲",
+     "大洋洲",
+     "欧洲"
+    ]
+   },
+   "ja": {
+    "question": "カスケード山脈はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "北アメリカ",
+     "オセアニア",
+     "ヨーロッパ"
+    ]
+   },
+   "tr": {
+    "question": "Cascade Sıradağları hangi kıtadadır?",
+    "options": [
+     "Afrika",
+     "Kuzey Amerika",
+     "Okyanusya",
+     "Avrupa"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Kaskadenkette?",
+    "options": [
+     "Afrika",
+     "Nordamerika",
+     "Ozeanien",
+     "Europa"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Pegunungan Cascade berada?",
+    "options": [
+     "Afrika",
+     "Amerika Utara",
+     "Oseania",
+     "Eropa"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Colorado Plateau?",
+  "options": [
+   "Asia",
+   "Africa",
+   "North America",
+   "Oceania"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite le plateau du Colorado ?",
+    "options": [
+     "Asie",
+     "Afrique",
+     "Amérique du Nord",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la meseta del Colorado?",
+    "options": [
+     "Asia",
+     "África",
+     "América del Norte",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga o planalto do Colorado?",
+    "options": [
+     "Ásia",
+     "África",
+     "América do Norte",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita l’altopiano del Colorado?",
+    "options": [
+     "Asia",
+     "Africa",
+     "America del Nord",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится плато Колорадо?",
+    "options": [
+     "Азия",
+     "Африка",
+     "Северная Америка",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "科罗拉多高原位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "非洲",
+     "北美洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "コロラド高原はどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "アフリカ",
+     "北アメリカ",
+     "オセアニア"
+    ]
+   },
+   "tr": {
+    "question": "Colorado Platosu hangi kıtadadır?",
+    "options": [
+     "Asya",
+     "Afrika",
+     "Kuzey Amerika",
+     "Okyanusya"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt das Colorado-Plateau?",
+    "options": [
+     "Asien",
+     "Afrika",
+     "Nordamerika",
+     "Ozeanien"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Dataran Tinggi Colorado berada?",
+    "options": [
+     "Asia",
+     "Afrika",
+     "Amerika Utara",
+     "Oseania"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Pampas?",
+  "options": [
+   "South America",
+   "North America",
+   "Europe",
+   "Africa"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la Pampa ?",
+    "options": [
+     "Amérique du Sud",
+     "Amérique du Nord",
+     "Europe",
+     "Afrique"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la Pampa?",
+    "options": [
+     "América del Sur",
+     "América del Norte",
+     "Europa",
+     "África"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga os Pampas?",
+    "options": [
+     "América do Sul",
+     "América do Norte",
+     "Europa",
+     "África"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la Pampa?",
+    "options": [
+     "America del Sud",
+     "America del Nord",
+     "Europa",
+     "Africa"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Пампа?",
+    "options": [
+     "Южная Америка",
+     "Северная Америка",
+     "Европа",
+     "Африка"
+    ]
+   },
+   "zh": {
+    "question": "潘帕斯草原位于哪个大洲？",
+    "options": [
+     "南美洲",
+     "北美洲",
+     "欧洲",
+     "非洲"
+    ]
+   },
+   "ja": {
+    "question": "パンパはどの大陸にありますか？",
+    "options": [
+     "南アメリカ",
+     "北アメリカ",
+     "ヨーロッパ",
+     "アフリカ"
+    ]
+   },
+   "tr": {
+    "question": "Pampa hangi kıtadadır?",
+    "options": [
+     "Güney Amerika",
+     "Kuzey Amerika",
+     "Avrupa",
+     "Afrika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Pampa?",
+    "options": [
+     "Südamerika",
+     "Nordamerika",
+     "Europa",
+     "Afrika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Pampa berada?",
+    "options": [
+     "Amerika Selatan",
+     "Amerika Utara",
+     "Eropa",
+     "Afrika"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Pantanal?",
+  "options": [
+   "South America",
+   "North America",
+   "Africa",
+   "Europe"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite le Pantanal ?",
+    "options": [
+     "Amérique du Sud",
+     "Amérique du Nord",
+     "Afrique",
+     "Europe"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga el Pantanal?",
+    "options": [
+     "América del Sur",
+     "América del Norte",
+     "África",
+     "Europa"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga o Pantanal?",
+    "options": [
+     "América do Sul",
+     "América do Norte",
+     "África",
+     "Europa"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita il Pantanal?",
+    "options": [
+     "America del Sud",
+     "America del Nord",
+     "Africa",
+     "Europa"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Пантанал?",
+    "options": [
+     "Южная Америка",
+     "Северная Америка",
+     "Африка",
+     "Европа"
+    ]
+   },
+   "zh": {
+    "question": "潘塔纳尔湿地位于哪个大洲？",
+    "options": [
+     "南美洲",
+     "北美洲",
+     "非洲",
+     "欧洲"
+    ]
+   },
+   "ja": {
+    "question": "パンタナルはどの大陸にありますか？",
+    "options": [
+     "南アメリカ",
+     "北アメリカ",
+     "アフリカ",
+     "ヨーロッパ"
+    ]
+   },
+   "tr": {
+    "question": "Pantanal hangi kıtadadır?",
+    "options": [
+     "Güney Amerika",
+     "Kuzey Amerika",
+     "Afrika",
+     "Avrupa"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt das Pantanal?",
+    "options": [
+     "Südamerika",
+     "Nordamerika",
+     "Afrika",
+     "Europa"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Pantanal berada?",
+    "options": [
+     "Amerika Selatan",
+     "Amerika Utara",
+     "Afrika",
+     "Eropa"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Altiplano?",
+  "options": [
+   "Asia",
+   "South America",
+   "Africa",
+   "North America"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite l’Altiplano ?",
+    "options": [
+     "Asie",
+     "Amérique du Sud",
+     "Afrique",
+     "Amérique du Nord"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga el Altiplano?",
+    "options": [
+     "Asia",
+     "América del Sur",
+     "África",
+     "América del Norte"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga o Altiplano?",
+    "options": [
+     "Ásia",
+     "América do Sul",
+     "África",
+     "América do Norte"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita l’Altiplano?",
+    "options": [
+     "Asia",
+     "America del Sud",
+     "Africa",
+     "America del Nord"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится плато Альтиплано?",
+    "options": [
+     "Азия",
+     "Южная Америка",
+     "Африка",
+     "Северная Америка"
+    ]
+   },
+   "zh": {
+    "question": "阿尔蒂普拉诺高原位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "南美洲",
+     "非洲",
+     "北美洲"
+    ]
+   },
+   "ja": {
+    "question": "アルティプラーノはどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "南アメリカ",
+     "アフリカ",
+     "北アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Altiplano hangi kıtadadır?",
+    "options": [
+     "Asya",
+     "Güney Amerika",
+     "Afrika",
+     "Kuzey Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt der Altiplano?",
+    "options": [
+     "Asien",
+     "Südamerika",
+     "Afrika",
+     "Nordamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Altiplano berada?",
+    "options": [
+     "Asia",
+     "Amerika Selatan",
+     "Afrika",
+     "Amerika Utara"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Gran Chaco?",
+  "options": [
+   "Asia",
+   "Europe",
+   "North America",
+   "South America"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite le Gran Chaco ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga el Gran Chaco?",
+    "options": [
+     "Asia",
+     "Europa",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga o Gran Chaco?",
+    "options": [
+     "Ásia",
+     "Europa",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita il Gran Chaco?",
+    "options": [
+     "Asia",
+     "Europa",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Гран-Чако?",
+    "options": [
+     "Азия",
+     "Европа",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "大查科位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "欧洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "グランチャコはどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "ヨーロッパ",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Gran Chaco hangi kıtadadır?",
+    "options": [
+     "Asya",
+     "Avrupa",
+     "Kuzey Amerika",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt der Gran Chaco?",
+    "options": [
+     "Asien",
+     "Europa",
+     "Nordamerika",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Gran Chaco berada?",
+    "options": [
+     "Asia",
+     "Eropa",
+     "Amerika Utara",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Llanos?",
+  "options": [
+   "Africa",
+   "North America",
+   "Europe",
+   "South America"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite les Llanos ?",
+    "options": [
+     "Afrique",
+     "Amérique du Nord",
+     "Europe",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga los Llanos?",
+    "options": [
+     "África",
+     "América del Norte",
+     "Europa",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga os Llanos?",
+    "options": [
+     "África",
+     "América do Norte",
+     "Europa",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita i Llanos?",
+    "options": [
+     "Africa",
+     "America del Nord",
+     "Europa",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся равнины Льянос?",
+    "options": [
+     "Африка",
+     "Северная Америка",
+     "Европа",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "亚诺斯平原位于哪个大洲？",
+    "options": [
+     "非洲",
+     "北美洲",
+     "欧洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "リャノはどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "北アメリカ",
+     "ヨーロッパ",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Llanos hangi kıtadadır?",
+    "options": [
+     "Afrika",
+     "Kuzey Amerika",
+     "Avrupa",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegen die Llanos?",
+    "options": [
+     "Afrika",
+     "Nordamerika",
+     "Europa",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Llanos berada?",
+    "options": [
+     "Afrika",
+     "Amerika Utara",
+     "Eropa",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Great Victoria Desert?",
+  "options": [
+   "North America",
+   "Africa",
+   "Oceania",
+   "Asia"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite le Grand Désert de Victoria ?",
+    "options": [
+     "Amérique du Nord",
+     "Afrique",
+     "Océanie",
+     "Asie"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga el Gran Desierto de Victoria?",
+    "options": [
+     "América del Norte",
+     "África",
+     "Oceanía",
+     "Asia"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga o Grande Deserto de Vitória?",
+    "options": [
+     "América do Norte",
+     "África",
+     "Oceania",
+     "Ásia"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita il Gran Deserto Victoria?",
+    "options": [
+     "America del Nord",
+     "Africa",
+     "Oceania",
+     "Asia"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Большая пустыня Виктория?",
+    "options": [
+     "Северная Америка",
+     "Африка",
+     "Океания",
+     "Азия"
+    ]
+   },
+   "zh": {
+    "question": "维多利亚大沙漠位于哪个大洲？",
+    "options": [
+     "北美洲",
+     "非洲",
+     "大洋洲",
+     "亚洲"
+    ]
+   },
+   "ja": {
+    "question": "グレートビクトリア砂漠はどの大陸にありますか？",
+    "options": [
+     "北アメリカ",
+     "アフリカ",
+     "オセアニア",
+     "アジア"
+    ]
+   },
+   "tr": {
+    "question": "Büyük Victoria Çölü hangi kıtadadır?",
+    "options": [
+     "Kuzey Amerika",
+     "Afrika",
+     "Okyanusya",
+     "Asya"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Große Victoria-Wüste?",
+    "options": [
+     "Nordamerika",
+     "Afrika",
+     "Ozeanien",
+     "Asien"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Gurun Victoria Besar berada?",
+    "options": [
+     "Amerika Utara",
+     "Afrika",
+     "Oseania",
+     "Asia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Nullarbor Plain?",
+  "options": [
+   "Oceania",
+   "Europe",
+   "Asia",
+   "South America"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la plaine de Nullarbor ?",
+    "options": [
+     "Océanie",
+     "Europe",
+     "Asie",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la llanura de Nullarbor?",
+    "options": [
+     "Oceanía",
+     "Europa",
+     "Asia",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a planície de Nullarbor?",
+    "options": [
+     "Oceania",
+     "Europa",
+     "Ásia",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la pianura di Nullarbor?",
+    "options": [
+     "Oceania",
+     "Europa",
+     "Asia",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится равнина Налларбор?",
+    "options": [
+     "Океания",
+     "Европа",
+     "Азия",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "纳拉伯平原位于哪个大洲？",
+    "options": [
+     "大洋洲",
+     "欧洲",
+     "亚洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "ナラボー平原はどの大陸にありますか？",
+    "options": [
+     "オセアニア",
+     "ヨーロッパ",
+     "アジア",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Nullarbor Ovası hangi kıtadadır?",
+    "options": [
+     "Okyanusya",
+     "Avrupa",
+     "Asya",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Nullarbor-Ebene?",
+    "options": [
+     "Ozeanien",
+     "Europa",
+     "Asien",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Dataran Nullarbor berada?",
+    "options": [
+     "Oseania",
+     "Eropa",
+     "Asia",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to the Cape York Peninsula?",
+  "options": [
+   "Oceania",
+   "North America",
+   "Europe",
+   "South America"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la péninsule du cap York ?",
+    "options": [
+     "Océanie",
+     "Amérique du Nord",
+     "Europe",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la península del Cabo York?",
+    "options": [
+     "Oceanía",
+     "América del Norte",
+     "Europa",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a Península do Cabo York?",
+    "options": [
+     "Oceania",
+     "América do Norte",
+     "Europa",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la penisola di Capo York?",
+    "options": [
+     "Oceania",
+     "America del Nord",
+     "Europa",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится полуостров Кейп-Йорк?",
+    "options": [
+     "Океания",
+     "Северная Америка",
+     "Европа",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "约克角半岛位于哪个大洲？",
+    "options": [
+     "大洋洲",
+     "北美洲",
+     "欧洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "ヨーク岬半島はどの大陸にありますか？",
+    "options": [
+     "オセアニア",
+     "北アメリカ",
+     "ヨーロッパ",
+     "南アメリカ"
+    ]
+   },
+   "tr": {
+    "question": "Cape York Yarımadası hangi kıtadadır?",
+    "options": [
+     "Okyanusya",
+     "Kuzey Amerika",
+     "Avrupa",
+     "Güney Amerika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt die Kap-York-Halbinsel?",
+    "options": [
+     "Ozeanien",
+     "Nordamerika",
+     "Europa",
+     "Südamerika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Semenanjung Cape York berada?",
+    "options": [
+     "Oseania",
+     "Amerika Utara",
+     "Eropa",
+     "Amerika Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "Which continent is home to Arnhem Land?",
+  "options": [
+   "Asia",
+   "North America",
+   "Oceania",
+   "Africa"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "note": "Lot 9: continent of a well-known region; no African answer, to rebalance geography.",
+  "i18n": {
+   "fr": {
+    "question": "Quel continent abrite la terre d’Arnhem ?",
+    "options": [
+     "Asie",
+     "Amérique du Nord",
+     "Océanie",
+     "Afrique"
+    ]
+   },
+   "es": {
+    "question": "¿Qué continente alberga la Tierra de Arnhem?",
+    "options": [
+     "Asia",
+     "América del Norte",
+     "Oceanía",
+     "África"
+    ]
+   },
+   "pt": {
+    "question": "Que continente abriga a Terra de Arnhem?",
+    "options": [
+     "Ásia",
+     "América do Norte",
+     "Oceania",
+     "África"
+    ]
+   },
+   "it": {
+    "question": "Quale continente ospita la Terra di Arnhem?",
+    "options": [
+     "Asia",
+     "America del Nord",
+     "Oceania",
+     "Africa"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Арнем-Ленд?",
+    "options": [
+     "Азия",
+     "Северная Америка",
+     "Океания",
+     "Африка"
+    ]
+   },
+   "zh": {
+    "question": "阿纳姆地位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "北美洲",
+     "大洋洲",
+     "非洲"
+    ]
+   },
+   "ja": {
+    "question": "アーネムランドはどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "北アメリカ",
+     "オセアニア",
+     "アフリカ"
+    ]
+   },
+   "tr": {
+    "question": "Arnhem Land hangi kıtadadır?",
+    "options": [
+     "Asya",
+     "Kuzey Amerika",
+     "Okyanusya",
+     "Afrika"
+    ]
+   },
+   "de": {
+    "question": "Auf welchem Kontinent liegt das Arnhemland?",
+    "options": [
+     "Asien",
+     "Nordamerika",
+     "Ozeanien",
+     "Afrika"
+    ]
+   },
+   "id": {
+    "question": "Di benua mana Arnhem Land berada?",
+    "options": [
+     "Asia",
+     "Amerika Utara",
+     "Oseania",
+     "Afrika"
+    ]
+   }
+  }
+ }
+]
