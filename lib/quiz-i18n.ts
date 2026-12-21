@@ -1,3 +1,4 @@
+import { rankPrompt } from './quiz-ranks-i18n';
 import { cityName } from './quiz-cities';
 import { PROMPTS_MORE } from './quiz-prompts-more';
 // Statlas Quiz : traductions du jeu (carte de jeu, questions, noms de pays).
@@ -1502,7 +1503,7 @@ export function questionText(lang: QuizLang, kind: string, prompt: string, iso?:
   if (kind === 'flag') return (short ? t.flagOf : t.flagQuestion)(countryName(iso, lang, prompt));
   if (kind === 'capital') return t.capitalQuestion(countryName(iso, lang, prompt));
   if (kind === 'capital_of') return t.capitalOfQuestion(cityName(lang, prompt));
-  return promptIn(lang, prompt);
+  return rankPrompt(lang, prompt) ?? promptIn(lang, prompt);
 }
 
 // Année de la donnée, dite dans la question elle-même (demande de Clem, 21 déc. 2026 : une inflation ou un PIB sans année prête à confusion).
