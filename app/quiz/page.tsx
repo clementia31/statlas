@@ -14,6 +14,8 @@ export const metadata = {
   title: `${QUIZ_NAME}: which country knows the world best? | Statlas`,
   description: 'Five questions on world statistics and flags. Every answer counts for your country. Answers come from sourced data.',
   alternates: { canonical: '/quiz' },
+  // Ce que X et Facebook affichent quand un joueur partage le jeu
+  openGraph: { title: `${QUIZ_NAME}: which country knows the world best?`, description: 'Five questions, 15 seconds each. Every answer counts for your country.', url: '/quiz', type: 'website' },
 };
 
 const nf = new Intl.NumberFormat('en-US');

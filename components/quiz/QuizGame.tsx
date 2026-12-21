@@ -323,9 +323,12 @@ function Result({ game, reveals, final, username, onAgain, lang, countries }: { 
   const score = final.score ?? reveals.filter((r) => r.is_correct).length;
   const c = final.country ?? null;
   const [shareUrl, setShareUrl] = useState('');
+  // Facebook ne reprend que l'adresse : le titre et l'image viennent de la page (app/quiz/opengraph-image.tsx).
+  const [fbUrl, setFbUrl] = useState('');
   useEffect(() => {
     const text = c ? t.share(score, QUIZ_QUESTIONS, cName, flagEmoji(c.iso)) : t.shareAlone(score, QUIZ_QUESTIONS);
     setShareUrl(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(`${window.location.origin}/quiz`)}`);
+    setFbUrl(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${window.location.origin}/quiz`)}`);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [c, score, lang]);
 
@@ -349,6 +352,7 @@ function Result({ game, reveals, final, username, onAgain, lang, countries }: { 
       <div className="mt-5 flex flex-wrap gap-2.5">
         <button type="button" onClick={onAgain} className={primary}>{t.playAgain}</button>
         {shareUrl && <a href={shareUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareX}</a>}
+        {fbUrl && <a href={fbUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareFacebook}</a>}
         <a href="#ranking" className={secondary + ' h-12'}>{t.seeRanking}</a>
       </div>
 

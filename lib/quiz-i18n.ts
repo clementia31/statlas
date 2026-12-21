@@ -72,6 +72,7 @@ type Ui = {
   unranked: (name: string, games: string, needed: string) => string;
   playAgain: string;
   shareX: string;
+  shareFacebook: string;
   answers: string;
   flagOf: (country: string) => string;
   rightLabel: string;
@@ -114,6 +115,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     unranked: (name, games, needed) => `${name} · games played: ${games}. Games still needed to enter the ranking: ${needed}.`,
     playAgain: 'Play again',
     shareX: 'Share on X',
+    shareFacebook: 'Share on Facebook',
     answers: 'The answers',
     flagOf: (c) => `The flag of ${c}`,
     rightLabel: 'Correct: ',
@@ -154,6 +156,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     unranked: (name, games, needed) => `${name} · parties jouées : ${games}. Parties manquantes pour entrer au classement : ${needed}.`,
     playAgain: 'Rejouer',
     shareX: 'Partager sur X',
+    shareFacebook: 'Partager sur Facebook',
     answers: 'Les réponses',
     flagOf: (c) => `Drapeau : ${c}`,
     rightLabel: 'Juste : ',
@@ -194,6 +197,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     unranked: (name, games, needed) => `${name} · partidas jugadas: ${games}. Partidas que faltan para entrar en la clasificación: ${needed}.`,
     playAgain: 'Jugar de nuevo',
     shareX: 'Compartir en X',
+    shareFacebook: 'Compartir en Facebook',
     answers: 'Las respuestas',
     flagOf: (c) => `Bandera: ${c}`,
     rightLabel: 'Correcta: ',
@@ -234,6 +238,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     unranked: (name, games, needed) => `${name} · partidas jogadas: ${games}. Partidas que faltam para entrar na classificação: ${needed}.`,
     playAgain: 'Jogar de novo',
     shareX: 'Compartilhar no X',
+    shareFacebook: 'Compartilhar no Facebook',
     answers: 'As respostas',
     flagOf: (c) => `Bandeira: ${c}`,
     rightLabel: 'Certa: ',
@@ -274,6 +279,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     unranked: (name, games, needed) => `${name} · partite giocate: ${games}. Partite mancanti per entrare in classifica: ${needed}.`,
     playAgain: 'Gioca ancora',
     shareX: 'Condividi su X',
+    shareFacebook: 'Condividi su Facebook',
     answers: 'Le risposte',
     flagOf: (c) => `Bandiera: ${c}`,
     rightLabel: 'Esatta: ',
@@ -314,6 +320,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     unranked: (name, games, needed) => `${name}: сыграно игр: ${games}. До попадания в рейтинг осталось: ${needed}.`,
     playAgain: 'Сыграть ещё раз',
     shareX: 'Поделиться в X',
+    shareFacebook: 'Поделиться в Facebook',
     answers: 'Ответы',
     flagOf: (c) => `Флаг: ${c}`,
     rightLabel: 'Верно: ',
@@ -354,6 +361,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     unranked: (name, games, needed) => `${name}：已进行 ${games} 局，还需 ${needed} 局才能上榜。`,
     playAgain: '再玩一局',
     shareX: '分享到 X',
+    shareFacebook: '分享到 Facebook',
     answers: '答案回顾',
     flagOf: (c) => `国旗：${c}`,
     rightLabel: '正确：',
@@ -394,6 +402,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     unranked: (name, games, needed) => `${name}：これまでに${games}ゲーム。ランキング入りまであと${needed}ゲームです。`,
     playAgain: 'もう一度プレイ',
     shareX: 'Xで共有',
+    shareFacebook: 'Facebookで共有',
     answers: '答え合わせ',
     flagOf: (c) => `国旗：${c}`,
     rightLabel: '正解：',
