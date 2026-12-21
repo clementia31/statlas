@@ -1,0 +1,3026 @@
+[
+ {
+  "theme": "history",
+  "question": "In which year did the Wright brothers make the first powered flight?",
+  "options": [
+   "1893",
+   "1903",
+   "1913",
+   "1923"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année les frères Wright ont-ils réalisé le premier vol motorisé ?"
+   },
+   "es": {
+    "question": "¿En qué año realizaron los hermanos Wright el primer vuelo con motor?"
+   },
+   "pt": {
+    "question": "Em que ano os irmãos Wright realizaram o primeiro voo motorizado?"
+   },
+   "it": {
+    "question": "In che anno i fratelli Wright compirono il primo volo a motore?"
+   },
+   "ru": {
+    "question": "В каком году братья Райт совершили первый полёт на самолёте с двигателем?"
+   },
+   "zh": {
+    "question": "莱特兄弟在哪一年完成了首次动力飞行？"
+   },
+   "ja": {
+    "question": "ライト兄弟が初の動力飛行に成功したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Australian colonies unite to form the Commonwealth of Australia?",
+  "options": [
+   "1851",
+   "1876",
+   "1901",
+   "1926"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année les colonies australiennes se sont-elles unies pour former le Commonwealth d’Australie ?"
+   },
+   "es": {
+    "question": "¿En qué año se unieron las colonias australianas para formar la Mancomunidad de Australia?"
+   },
+   "pt": {
+    "question": "Em que ano as colônias australianas se uniram para formar a Comunidade da Austrália?"
+   },
+   "it": {
+    "question": "In che anno le colonie australiane si unirono per formare il Commonwealth dell’Australia?"
+   },
+   "ru": {
+    "question": "В каком году австралийские колонии объединились в Австралийский Союз?"
+   },
+   "zh": {
+    "question": "澳大利亚各殖民地在哪一年联合组成澳大利亚联邦？"
+   },
+   "ja": {
+    "question": "オーストラリアの各植民地が連邦を結成したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Titanic sink?",
+  "options": [
+   "1905",
+   "1912",
+   "1919",
+   "1926"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année le Titanic a-t-il coulé ?"
+   },
+   "es": {
+    "question": "¿En qué año se hundió el Titanic?"
+   },
+   "pt": {
+    "question": "Em que ano o Titanic afundou?"
+   },
+   "it": {
+    "question": "In che anno affondò il Titanic?"
+   },
+   "ru": {
+    "question": "В каком году затонул «Титаник»?"
+   },
+   "zh": {
+    "question": "泰坦尼克号在哪一年沉没？"
+   },
+   "ja": {
+    "question": "タイタニック号が沈没したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the First World War begin?",
+  "options": [
+   "1904",
+   "1910",
+   "1914",
+   "1918"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Première Guerre mondiale a-t-elle commencé ?"
+   },
+   "es": {
+    "question": "¿En qué año comenzó la Primera Guerra Mundial?"
+   },
+   "pt": {
+    "question": "Em que ano começou a Primeira Guerra Mundial?"
+   },
+   "it": {
+    "question": "In che anno iniziò la Prima guerra mondiale?"
+   },
+   "ru": {
+    "question": "В каком году началась Первая мировая война?"
+   },
+   "zh": {
+    "question": "第一次世界大战在哪一年爆发？"
+   },
+   "ja": {
+    "question": "第一次世界大戦が始まったのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the October Revolution take place in Russia?",
+  "options": [
+   "1911",
+   "1914",
+   "1917",
+   "1921"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la révolution d’Octobre a-t-elle eu lieu en Russie ?"
+   },
+   "es": {
+    "question": "¿En qué año tuvo lugar la Revolución de Octubre en Rusia?"
+   },
+   "pt": {
+    "question": "Em que ano ocorreu a Revolução de Outubro na Rússia?"
+   },
+   "it": {
+    "question": "In che anno avvenne la Rivoluzione d’ottobre in Russia?"
+   },
+   "ru": {
+    "question": "В каком году в России произошла Октябрьская революция?"
+   },
+   "zh": {
+    "question": "俄国十月革命发生在哪一年？"
+   },
+   "ja": {
+    "question": "ロシアで十月革命が起きたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the attack on Pearl Harbor take place?",
+  "options": [
+   "1939",
+   "1941",
+   "1943",
+   "1945"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’attaque de Pearl Harbor a-t-elle eu lieu ?"
+   },
+   "es": {
+    "question": "¿En qué año tuvo lugar el ataque a Pearl Harbor?"
+   },
+   "pt": {
+    "question": "Em que ano ocorreu o ataque a Pearl Harbor?"
+   },
+   "it": {
+    "question": "In che anno avvenne l’attacco di Pearl Harbor?"
+   },
+   "ru": {
+    "question": "В каком году произошло нападение на Пёрл-Харбор?"
+   },
+   "zh": {
+    "question": "珍珠港事件发生在哪一年？"
+   },
+   "ja": {
+    "question": "真珠湾攻撃が行われたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Second World War end?",
+  "options": [
+   "1943",
+   "1944",
+   "1945",
+   "1946"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Seconde Guerre mondiale s’est-elle terminée ?"
+   },
+   "es": {
+    "question": "¿En qué año terminó la Segunda Guerra Mundial?"
+   },
+   "pt": {
+    "question": "Em que ano terminou a Segunda Guerra Mundial?"
+   },
+   "it": {
+    "question": "In che anno finì la Seconda guerra mondiale?"
+   },
+   "ru": {
+    "question": "В каком году закончилась Вторая мировая война?"
+   },
+   "zh": {
+    "question": "第二次世界大战在哪一年结束？"
+   },
+   "ja": {
+    "question": "第二次世界大戦が終わったのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did India become independent?",
+  "options": [
+   "1937",
+   "1942",
+   "1947",
+   "1952"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’Inde est-elle devenue indépendante ?"
+   },
+   "es": {
+    "question": "¿En qué año se independizó la India?"
+   },
+   "pt": {
+    "question": "Em que ano a Índia se tornou independente?"
+   },
+   "it": {
+    "question": "In che anno l’India divenne indipendente?"
+   },
+   "ru": {
+    "question": "В каком году Индия стала независимой?"
+   },
+   "zh": {
+    "question": "印度在哪一年独立？"
+   },
+   "ja": {
+    "question": "インドが独立したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was the People’s Republic of China proclaimed?",
+  "options": [
+   "1939",
+   "1945",
+   "1949",
+   "1956"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la République populaire de Chine a-t-elle été proclamée ?"
+   },
+   "es": {
+    "question": "¿En qué año se proclamó la República Popular China?"
+   },
+   "pt": {
+    "question": "Em que ano foi proclamada a República Popular da China?"
+   },
+   "it": {
+    "question": "In che anno fu proclamata la Repubblica Popolare Cinese?"
+   },
+   "ru": {
+    "question": "В каком году была провозглашена Китайская Народная Республика?"
+   },
+   "zh": {
+    "question": "中华人民共和国成立于哪一年？"
+   },
+   "ja": {
+    "question": "中華人民共和国が成立したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Korean War begin?",
+  "options": [
+   "1945",
+   "1950",
+   "1955",
+   "1960"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la guerre de Corée a-t-elle commencé ?"
+   },
+   "es": {
+    "question": "¿En qué año comenzó la guerra de Corea?"
+   },
+   "pt": {
+    "question": "Em que ano começou a Guerra da Coreia?"
+   },
+   "it": {
+    "question": "In che anno iniziò la guerra di Corea?"
+   },
+   "ru": {
+    "question": "В каком году началась Корейская война?"
+   },
+   "zh": {
+    "question": "朝鲜战争在哪一年爆发？"
+   },
+   "ja": {
+    "question": "朝鮮戦争が始まったのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Ghana become independent?",
+  "options": [
+   "1947",
+   "1957",
+   "1963",
+   "1975"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année le Ghana est-il devenu indépendant ?"
+   },
+   "es": {
+    "question": "¿En qué año se independizó Ghana?"
+   },
+   "pt": {
+    "question": "Em que ano Gana se tornou independente?"
+   },
+   "it": {
+    "question": "In che anno il Ghana divenne indipendente?"
+   },
+   "ru": {
+    "question": "В каком году Гана стала независимой?"
+   },
+   "zh": {
+    "question": "加纳在哪一年独立？"
+   },
+   "ja": {
+    "question": "ガーナが独立したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was Sputnik, the first artificial satellite, launched?",
+  "options": [
+   "1949",
+   "1953",
+   "1957",
+   "1961"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Spoutnik, le premier satellite artificiel, a-t-il été lancé ?"
+   },
+   "es": {
+    "question": "¿En qué año se lanzó el Sputnik, el primer satélite artificial?"
+   },
+   "pt": {
+    "question": "Em que ano foi lançado o Sputnik, o primeiro satélite artificial?"
+   },
+   "it": {
+    "question": "In che anno fu lanciato lo Sputnik, il primo satellite artificiale?"
+   },
+   "ru": {
+    "question": "В каком году был запущен «Спутник», первый искусственный спутник Земли?"
+   },
+   "zh": {
+    "question": "第一颗人造卫星“斯普特尼克”在哪一年发射？"
+   },
+   "ja": {
+    "question": "世界初の人工衛星スプートニクが打ち上げられたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Cuban Revolution end with Fidel Castro taking power?",
+  "options": [
+   "1949",
+   "1955",
+   "1959",
+   "1965"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la révolution cubaine s’est-elle achevée par l’arrivée au pouvoir de Fidel Castro ?"
+   },
+   "es": {
+    "question": "¿En qué año terminó la Revolución cubana con la llegada al poder de Fidel Castro?"
+   },
+   "pt": {
+    "question": "Em que ano a Revolução Cubana terminou com a chegada de Fidel Castro ao poder?"
+   },
+   "it": {
+    "question": "In che anno la rivoluzione cubana si concluse con la presa del potere di Fidel Castro?"
+   },
+   "ru": {
+    "question": "В каком году Кубинская революция завершилась приходом к власти Фиделя Кастро?"
+   },
+   "zh": {
+    "question": "古巴革命在哪一年以菲德尔·卡斯特罗掌权告终？"
+   },
+   "ja": {
+    "question": "キューバ革命がフィデル・カストロの政権掌握によって終結したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did humans first walk on the Moon?",
+  "options": [
+   "1961",
+   "1965",
+   "1969",
+   "1973"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’être humain a-t-il marché sur la Lune pour la première fois ?"
+   },
+   "es": {
+    "question": "¿En qué año caminó el ser humano por primera vez sobre la Luna?"
+   },
+   "pt": {
+    "question": "Em que ano o ser humano pisou na Lua pela primeira vez?"
+   },
+   "it": {
+    "question": "In che anno l’uomo camminò per la prima volta sulla Luna?"
+   },
+   "ru": {
+    "question": "В каком году человек впервые ступил на Луну?"
+   },
+   "zh": {
+    "question": "人类在哪一年首次登上月球？"
+   },
+   "ja": {
+    "question": "人類が初めて月面を歩いたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Iranian Revolution take place?",
+  "options": [
+   "1969",
+   "1973",
+   "1979",
+   "1989"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la révolution iranienne a-t-elle eu lieu ?"
+   },
+   "es": {
+    "question": "¿En qué año tuvo lugar la Revolución iraní?"
+   },
+   "pt": {
+    "question": "Em que ano ocorreu a Revolução Iraniana?"
+   },
+   "it": {
+    "question": "In che anno avvenne la rivoluzione iraniana?"
+   },
+   "ru": {
+    "question": "В каком году произошла Иранская революция?"
+   },
+   "zh": {
+    "question": "伊朗革命发生在哪一年？"
+   },
+   "ja": {
+    "question": "イラン革命が起きたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Chernobyl nuclear disaster occur?",
+  "options": [
+   "1979",
+   "1982",
+   "1986",
+   "1991"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la catastrophe nucléaire de Tchernobyl a-t-elle eu lieu ?"
+   },
+   "es": {
+    "question": "¿En qué año ocurrió el accidente nuclear de Chernóbil?"
+   },
+   "pt": {
+    "question": "Em que ano ocorreu o acidente nuclear de Chernobyl?"
+   },
+   "it": {
+    "question": "In che anno avvenne il disastro nucleare di Černobyl’?"
+   },
+   "ru": {
+    "question": "В каком году произошла авария на Чернобыльской АЭС?"
+   },
+   "zh": {
+    "question": "切尔诺贝利核事故发生在哪一年？"
+   },
+   "ja": {
+    "question": "チェルノブイリ原子力発電所事故が起きたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Berlin Wall fall?",
+  "options": [
+   "1985",
+   "1989",
+   "1991",
+   "1993"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année le mur de Berlin est-il tombé ?"
+   },
+   "es": {
+    "question": "¿En qué año cayó el Muro de Berlín?"
+   },
+   "pt": {
+    "question": "Em que ano caiu o Muro de Berlim?"
+   },
+   "it": {
+    "question": "In che anno cadde il Muro di Berlino?"
+   },
+   "ru": {
+    "question": "В каком году пала Берлинская стена?"
+   },
+   "zh": {
+    "question": "柏林墙在哪一年倒塌？"
+   },
+   "ja": {
+    "question": "ベルリンの壁が崩壊したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was the Soviet Union dissolved?",
+  "options": [
+   "1985",
+   "1989",
+   "1991",
+   "1993"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’Union soviétique a-t-elle été dissoute ?"
+   },
+   "es": {
+    "question": "¿En qué año se disolvió la Unión Soviética?"
+   },
+   "pt": {
+    "question": "Em que ano a União Soviética foi dissolvida?"
+   },
+   "it": {
+    "question": "In che anno fu sciolta l’Unione Sovietica?"
+   },
+   "ru": {
+    "question": "В каком году распался Советский Союз?"
+   },
+   "zh": {
+    "question": "苏联在哪一年解体？"
+   },
+   "ja": {
+    "question": "ソビエト連邦が解体されたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was Nelson Mandela elected President of South Africa?",
+  "options": [
+   "1984",
+   "1990",
+   "1994",
+   "1999"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Nelson Mandela a-t-il été élu président de l’Afrique du Sud ?"
+   },
+   "es": {
+    "question": "¿En qué año fue elegido Nelson Mandela presidente de Sudáfrica?"
+   },
+   "pt": {
+    "question": "Em que ano Nelson Mandela foi eleito presidente da África do Sul?"
+   },
+   "it": {
+    "question": "In che anno Nelson Mandela fu eletto presidente del Sudafrica?"
+   },
+   "ru": {
+    "question": "В каком году Нельсон Мандела был избран президентом ЮАР?"
+   },
+   "zh": {
+    "question": "纳尔逊·曼德拉在哪一年当选南非总统？"
+   },
+   "ja": {
+    "question": "ネルソン・マンデラが南アフリカ大統領に選出されたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent are the Alps?",
+  "options": [
+   "Africa",
+   "Europe",
+   "North America",
+   "Oceania"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouvent les Alpes ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Amérique du Nord",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente están los Alpes?",
+    "options": [
+     "África",
+     "Europa",
+     "América del Norte",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente ficam os Alpes?",
+    "options": [
+     "África",
+     "Europa",
+     "América do Norte",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trovano le Alpi?",
+    "options": [
+     "Africa",
+     "Europa",
+     "America del Nord",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Альпы?",
+    "options": [
+     "Африка",
+     "Европа",
+     "Северная Америка",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "阿尔卑斯山脉位于哪个大洲？",
+    "options": [
+     "非洲",
+     "欧洲",
+     "北美洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "アルプス山脈はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "ヨーロッパ",
+     "北アメリカ",
+     "オセアニア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent are the Himalayas?",
+  "options": [
+   "Africa",
+   "Asia",
+   "South America",
+   "Oceania"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve l’Himalaya ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Amérique du Sud",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el Himalaya?",
+    "options": [
+     "África",
+     "Asia",
+     "América del Sur",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o Himalaia?",
+    "options": [
+     "África",
+     "Ásia",
+     "América do Sul",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova l’Himalaya?",
+    "options": [
+     "Africa",
+     "Asia",
+     "America del Sud",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Гималаи?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Южная Америка",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "喜马拉雅山脉位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "南美洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "ヒマラヤ山脈はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "南アメリカ",
+     "オセアニア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent are the Andes?",
+  "options": [
+   "Asia",
+   "Europe",
+   "South America",
+   "Oceania"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve la cordillère des Andes ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Amérique du Sud",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está la cordillera de los Andes?",
+    "options": [
+     "Asia",
+     "Europa",
+     "América del Sur",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica a cordilheira dos Andes?",
+    "options": [
+     "Ásia",
+     "Europa",
+     "América do Sul",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trovano le Ande?",
+    "options": [
+     "Asia",
+     "Europa",
+     "America del Sud",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Анды?",
+    "options": [
+     "Азия",
+     "Европа",
+     "Южная Америка",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "安第斯山脉位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "欧洲",
+     "南美洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "アンデス山脈はどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "ヨーロッパ",
+     "南アメリカ",
+     "オセアニア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent are the Rocky Mountains?",
+  "options": [
+   "Africa",
+   "Asia",
+   "North America",
+   "South America"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouvent les montagnes Rocheuses ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente están las Montañas Rocosas?",
+    "options": [
+     "África",
+     "Asia",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente ficam as Montanhas Rochosas?",
+    "options": [
+     "África",
+     "Ásia",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trovano le Montagne Rocciose?",
+    "options": [
+     "Africa",
+     "Asia",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Скалистые горы?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "落基山脉位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "ロッキー山脈はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent are the Appalachian Mountains?",
+  "options": [
+   "Asia",
+   "Europe",
+   "North America",
+   "Oceania"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouvent les Appalaches ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Amérique du Nord",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente están los montes Apalaches?",
+    "options": [
+     "Asia",
+     "Europa",
+     "América del Norte",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente ficam os Apalaches?",
+    "options": [
+     "Ásia",
+     "Europa",
+     "América do Norte",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trovano i Monti Appalachi?",
+    "options": [
+     "Asia",
+     "Europa",
+     "America del Nord",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Аппалачи?",
+    "options": [
+     "Азия",
+     "Европа",
+     "Северная Америка",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "阿巴拉契亚山脉位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "欧洲",
+     "北美洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "アパラチア山脈はどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "ヨーロッパ",
+     "北アメリカ",
+     "オセアニア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent are the Atlas Mountains?",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "North America"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve l’Atlas ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Europe",
+     "Amérique du Nord"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está la cordillera del Atlas?",
+    "options": [
+     "África",
+     "Asia",
+     "Europa",
+     "América del Norte"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica a cordilheira do Atlas?",
+    "options": [
+     "África",
+     "Ásia",
+     "Europa",
+     "América do Norte"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova la catena dell’Atlante?",
+    "options": [
+     "Africa",
+     "Asia",
+     "Europa",
+     "America del Nord"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Атласские горы?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Европа",
+     "Северная Америка"
+    ]
+   },
+   "zh": {
+    "question": "阿特拉斯山脉位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "欧洲",
+     "北美洲"
+    ]
+   },
+   "ja": {
+    "question": "アトラス山脈はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "ヨーロッパ",
+     "北アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent are the Pyrenees?",
+  "options": [
+   "Africa",
+   "Europe",
+   "North America",
+   "South America"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouvent les Pyrénées ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente están los Pirineos?",
+    "options": [
+     "África",
+     "Europa",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente ficam os Pireneus?",
+    "options": [
+     "África",
+     "Europa",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trovano i Pirenei?",
+    "options": [
+     "Africa",
+     "Europa",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Пиренеи?",
+    "options": [
+     "Африка",
+     "Европа",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "比利牛斯山脉位于哪个大洲？",
+    "options": [
+     "非洲",
+     "欧洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "ピレネー山脈はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "ヨーロッパ",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is the Sahara?",
+  "options": [
+   "Africa",
+   "Asia",
+   "North America",
+   "South America"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le Sahara ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el Sahara?",
+    "options": [
+     "África",
+     "Asia",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o Saara?",
+    "options": [
+     "África",
+     "Ásia",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova il Sahara?",
+    "options": [
+     "Africa",
+     "Asia",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Сахара?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "撒哈拉沙漠位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "サハラ砂漠はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is the Gobi Desert?",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le désert de Gobi ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Europe",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el desierto de Gobi?",
+    "options": [
+     "África",
+     "Asia",
+     "Europa",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o deserto de Gobi?",
+    "options": [
+     "África",
+     "Ásia",
+     "Europa",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova il deserto del Gobi?",
+    "options": [
+     "Africa",
+     "Asia",
+     "Europa",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится пустыня Гоби?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Европа",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "戈壁沙漠位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "欧洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "ゴビ砂漠はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "ヨーロッパ",
+     "南アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is the Kalahari Desert?",
+  "options": [
+   "Africa",
+   "Europe",
+   "North America",
+   "South America"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le désert du Kalahari ?",
+    "options": [
+     "Afrique",
+     "Europe",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el desierto del Kalahari?",
+    "options": [
+     "África",
+     "Europa",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o deserto do Kalahari?",
+    "options": [
+     "África",
+     "Europa",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova il deserto del Kalahari?",
+    "options": [
+     "Africa",
+     "Europa",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится пустыня Калахари?",
+    "options": [
+     "Африка",
+     "Европа",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "卡拉哈里沙漠位于哪个大洲？",
+    "options": [
+     "非洲",
+     "欧洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "カラハリ砂漠はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "ヨーロッパ",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is Patagonia?",
+  "options": [
+   "Asia",
+   "Europe",
+   "South America",
+   "Oceania"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve la Patagonie ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Amérique du Sud",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está la Patagonia?",
+    "options": [
+     "Asia",
+     "Europa",
+     "América del Sur",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica a Patagônia?",
+    "options": [
+     "Ásia",
+     "Europa",
+     "América do Sul",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova la Patagonia?",
+    "options": [
+     "Asia",
+     "Europa",
+     "America del Sud",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Патагония?",
+    "options": [
+     "Азия",
+     "Европа",
+     "Южная Америка",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "巴塔哥尼亚位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "欧洲",
+     "南美洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "パタゴニアはどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "ヨーロッパ",
+     "南アメリカ",
+     "オセアニア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent are the Carpathian Mountains?",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "North America"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouvent les Carpates ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Europe",
+     "Amérique du Nord"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente están los montes Cárpatos?",
+    "options": [
+     "África",
+     "Asia",
+     "Europa",
+     "América del Norte"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente ficam os Cárpatos?",
+    "options": [
+     "África",
+     "Ásia",
+     "Europa",
+     "América do Norte"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trovano i Carpazi?",
+    "options": [
+     "Africa",
+     "Asia",
+     "Europa",
+     "America del Nord"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Карпаты?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Европа",
+     "Северная Америка"
+    ]
+   },
+   "zh": {
+    "question": "喀尔巴阡山脉位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "欧洲",
+     "北美洲"
+    ]
+   },
+   "ja": {
+    "question": "カルパティア山脈はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "ヨーロッパ",
+     "北アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is the island of Borneo?",
+  "options": [
+   "Africa",
+   "Asia",
+   "North America",
+   "South America"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve l’île de Bornéo ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está la isla de Borneo?",
+    "options": [
+     "África",
+     "Asia",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica a ilha de Bornéu?",
+    "options": [
+     "África",
+     "Ásia",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova l’isola del Borneo?",
+    "options": [
+     "Africa",
+     "Asia",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится остров Калимантан (Борнео)?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "婆罗洲位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "ボルネオ島はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent are the Drakensberg mountains?",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "North America"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le massif du Drakensberg ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Europe",
+     "Amérique du Nord"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente están los montes Drakensberg?",
+    "options": [
+     "África",
+     "Asia",
+     "Europa",
+     "América del Norte"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica a cordilheira do Drakensberg?",
+    "options": [
+     "África",
+     "Ásia",
+     "Europa",
+     "América do Norte"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trovano i Monti dei Draghi?",
+    "options": [
+     "Africa",
+     "Asia",
+     "Europa",
+     "America del Nord"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находятся Драконовы горы?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Европа",
+     "Северная Америка"
+    ]
+   },
+   "zh": {
+    "question": "德拉肯斯山脉位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "欧洲",
+     "北美洲"
+    ]
+   },
+   "ja": {
+    "question": "ドラケンスバーグ山脈はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "ヨーロッパ",
+     "北アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is Mont Blanc?",
+  "options": [
+   "Asia",
+   "Europe",
+   "North America",
+   "South America"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le mont Blanc ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el Mont Blanc?",
+    "options": [
+     "Asia",
+     "Europa",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o Monte Branco?",
+    "options": [
+     "Ásia",
+     "Europa",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova il Monte Bianco?",
+    "options": [
+     "Asia",
+     "Europa",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Монблан?",
+    "options": [
+     "Азия",
+     "Европа",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "勃朗峰位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "欧洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "モンブランはどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "ヨーロッパ",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is Mount Everest?",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "North America"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve l’Everest ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Europe",
+     "Amérique du Nord"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el Everest?",
+    "options": [
+     "África",
+     "Asia",
+     "Europa",
+     "América del Norte"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o Everest?",
+    "options": [
+     "África",
+     "Ásia",
+     "Europa",
+     "América do Norte"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova l’Everest?",
+    "options": [
+     "Africa",
+     "Asia",
+     "Europa",
+     "America del Nord"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Эверест?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Европа",
+     "Северная Америка"
+    ]
+   },
+   "zh": {
+    "question": "珠穆朗玛峰位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "欧洲",
+     "北美洲"
+    ]
+   },
+   "ja": {
+    "question": "エベレストはどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "ヨーロッパ",
+     "北アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is Lake Victoria?",
+  "options": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "Oceania"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le lac Victoria ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Europe",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el lago Victoria?",
+    "options": [
+     "África",
+     "Asia",
+     "Europa",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o lago Vitória?",
+    "options": [
+     "África",
+     "Ásia",
+     "Europa",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova il lago Vittoria?",
+    "options": [
+     "Africa",
+     "Asia",
+     "Europa",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится озеро Виктория?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Европа",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "维多利亚湖位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "欧洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "ビクトリア湖はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "ヨーロッパ",
+     "オセアニア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is Lake Titicaca?",
+  "options": [
+   "Asia",
+   "Europe",
+   "North America",
+   "South America"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le lac Titicaca ?",
+    "options": [
+     "Asie",
+     "Europe",
+     "Amérique du Nord",
+     "Amérique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el lago Titicaca?",
+    "options": [
+     "Asia",
+     "Europa",
+     "América del Norte",
+     "América del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o lago Titicaca?",
+    "options": [
+     "Ásia",
+     "Europa",
+     "América do Norte",
+     "América do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova il lago Titicaca?",
+    "options": [
+     "Asia",
+     "Europa",
+     "America del Nord",
+     "America del Sud"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится озеро Титикака?",
+    "options": [
+     "Азия",
+     "Европа",
+     "Северная Америка",
+     "Южная Америка"
+    ]
+   },
+   "zh": {
+    "question": "的的喀喀湖位于哪个大洲？",
+    "options": [
+     "亚洲",
+     "欧洲",
+     "北美洲",
+     "南美洲"
+    ]
+   },
+   "ja": {
+    "question": "チチカカ湖はどの大陸にありますか？",
+    "options": [
+     "アジア",
+     "ヨーロッパ",
+     "北アメリカ",
+     "南アメリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is Lake Tanganyika?",
+  "options": [
+   "Africa",
+   "Asia",
+   "North America",
+   "Oceania"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le lac Tanganyika ?",
+    "options": [
+     "Afrique",
+     "Asie",
+     "Amérique du Nord",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el lago Tanganica?",
+    "options": [
+     "África",
+     "Asia",
+     "América del Norte",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o lago Tanganica?",
+    "options": [
+     "África",
+     "Ásia",
+     "América do Norte",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova il lago Tanganica?",
+    "options": [
+     "Africa",
+     "Asia",
+     "America del Nord",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится озеро Танганьика?",
+    "options": [
+     "Африка",
+     "Азия",
+     "Северная Америка",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "坦噶尼喀湖位于哪个大洲？",
+    "options": [
+     "非洲",
+     "亚洲",
+     "北美洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "タンガニーカ湖はどの大陸にありますか？",
+    "options": [
+     "アフリカ",
+     "アジア",
+     "北アメリカ",
+     "オセアニア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "On which continent is Lake Geneva?",
+  "options": [
+   "Europe",
+   "North America",
+   "South America",
+   "Oceania"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Sur quel continent se trouve le lac Léman ?",
+    "options": [
+     "Europe",
+     "Amérique du Nord",
+     "Amérique du Sud",
+     "Océanie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué continente está el lago Lemán?",
+    "options": [
+     "Europa",
+     "América del Norte",
+     "América del Sur",
+     "Oceanía"
+    ]
+   },
+   "pt": {
+    "question": "Em que continente fica o lago Léman?",
+    "options": [
+     "Europa",
+     "América do Norte",
+     "América do Sul",
+     "Oceania"
+    ]
+   },
+   "it": {
+    "question": "In quale continente si trova il lago di Ginevra?",
+    "options": [
+     "Europa",
+     "America del Nord",
+     "America del Sud",
+     "Oceania"
+    ]
+   },
+   "ru": {
+    "question": "На каком континенте находится Женевское озеро?",
+    "options": [
+     "Европа",
+     "Северная Америка",
+     "Южная Америка",
+     "Океания"
+    ]
+   },
+   "zh": {
+    "question": "日内瓦湖位于哪个大洲？",
+    "options": [
+     "欧洲",
+     "北美洲",
+     "南美洲",
+     "大洋洲"
+    ]
+   },
+   "ja": {
+    "question": "レマン湖はどの大陸にありますか？",
+    "options": [
+     "ヨーロッパ",
+     "北アメリカ",
+     "南アメリカ",
+     "オセアニア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Mount Fuji?",
+  "options": [
+   "Japan",
+   "South Korea",
+   "China",
+   "Philippines"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le mont Fuji ?",
+    "options": [
+     "Japon",
+     "Corée du Sud",
+     "Chine",
+     "Philippines"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el monte Fuji?",
+    "options": [
+     "Japón",
+     "Corea del Sur",
+     "China",
+     "Filipinas"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o monte Fuji?",
+    "options": [
+     "Japão",
+     "Coreia do Sul",
+     "China",
+     "Filipinas"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il monte Fuji?",
+    "options": [
+     "Giappone",
+     "Corea del Sud",
+     "Cina",
+     "Filippine"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится гора Фудзи?",
+    "options": [
+     "Япония",
+     "Южная Корея",
+     "Китай",
+     "Филиппины"
+    ]
+   },
+   "zh": {
+    "question": "富士山位于哪个国家？",
+    "options": [
+     "日本",
+     "韩国",
+     "中国",
+     "菲律宾"
+    ]
+   },
+   "ja": {
+    "question": "富士山はどの国にありますか？",
+    "options": [
+     "日本",
+     "韓国",
+     "中国",
+     "フィリピン"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Mount Kilimanjaro?",
+  "options": [
+   "Ethiopia",
+   "Tanzania",
+   "Uganda",
+   "Kenya"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le Kilimandjaro ?",
+    "options": [
+     "Éthiopie",
+     "Tanzanie",
+     "Ouganda",
+     "Kenya"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el Kilimanjaro?",
+    "options": [
+     "Etiopía",
+     "Tanzania",
+     "Uganda",
+     "Kenia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o Kilimanjaro?",
+    "options": [
+     "Etiópia",
+     "Tanzânia",
+     "Uganda",
+     "Quênia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il Kilimangiaro?",
+    "options": [
+     "Etiopia",
+     "Tanzania",
+     "Uganda",
+     "Kenya"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится гора Килиманджаро?",
+    "options": [
+     "Эфиопия",
+     "Танзания",
+     "Уганда",
+     "Кения"
+    ]
+   },
+   "zh": {
+    "question": "乞力马扎罗山位于哪个国家？",
+    "options": [
+     "埃塞俄比亚",
+     "坦桑尼亚",
+     "乌干达",
+     "肯尼亚"
+    ]
+   },
+   "ja": {
+    "question": "キリマンジャロはどの国にありますか？",
+    "options": [
+     "エチオピア",
+     "タンザニア",
+     "ウガンダ",
+     "ケニア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Sicily?",
+  "options": [
+   "Spain",
+   "Italy",
+   "Greece",
+   "Malta"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve la Sicile ?",
+    "options": [
+     "Espagne",
+     "Italie",
+     "Grèce",
+     "Malte"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está Sicilia?",
+    "options": [
+     "España",
+     "Italia",
+     "Grecia",
+     "Malta"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a Sicília?",
+    "options": [
+     "Espanha",
+     "Itália",
+     "Grécia",
+     "Malta"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova la Sicilia?",
+    "options": [
+     "Spagna",
+     "Italia",
+     "Grecia",
+     "Malta"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится Сицилия?",
+    "options": [
+     "Испания",
+     "Италия",
+     "Греция",
+     "Мальта"
+    ]
+   },
+   "zh": {
+    "question": "西西里岛位于哪个国家？",
+    "options": [
+     "西班牙",
+     "意大利",
+     "希腊",
+     "马耳他"
+    ]
+   },
+   "ja": {
+    "question": "シチリア島はどの国にありますか？",
+    "options": [
+     "スペイン",
+     "イタリア",
+     "ギリシャ",
+     "マルタ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Aconcagua?",
+  "options": [
+   "Peru",
+   "Chile",
+   "Bolivia",
+   "Argentina"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’Aconcagua ?",
+    "options": [
+     "Pérou",
+     "Chili",
+     "Bolivie",
+     "Argentine"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el Aconcagua?",
+    "options": [
+     "Perú",
+     "Chile",
+     "Bolivia",
+     "Argentina"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o Aconcágua?",
+    "options": [
+     "Peru",
+     "Chile",
+     "Bolívia",
+     "Argentina"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’Aconcagua?",
+    "options": [
+     "Perù",
+     "Cile",
+     "Bolivia",
+     "Argentina"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится гора Аконкагуа?",
+    "options": [
+     "Перу",
+     "Чили",
+     "Боливия",
+     "Аргентина"
+    ]
+   },
+   "zh": {
+    "question": "阿空加瓜山位于哪个国家？",
+    "options": [
+     "秘鲁",
+     "智利",
+     "玻利维亚",
+     "阿根廷"
+    ]
+   },
+   "ja": {
+    "question": "アコンカグアはどの国にありますか？",
+    "options": [
+     "ペルー",
+     "チリ",
+     "ボリビア",
+     "アルゼンチン"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Denali?",
+  "options": [
+   "Canada",
+   "Norway",
+   "United States",
+   "Russia"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le Denali ?",
+    "options": [
+     "Canada",
+     "Norvège",
+     "États-Unis",
+     "Russie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el Denali?",
+    "options": [
+     "Canadá",
+     "Noruega",
+     "Estados Unidos",
+     "Rusia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o Denali?",
+    "options": [
+     "Canadá",
+     "Noruega",
+     "Estados Unidos",
+     "Rússia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il Denali?",
+    "options": [
+     "Canada",
+     "Norvegia",
+     "Stati Uniti",
+     "Russia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится гора Денали?",
+    "options": [
+     "Канада",
+     "Норвегия",
+     "США",
+     "Россия"
+    ]
+   },
+   "zh": {
+    "question": "德纳利山位于哪个国家？",
+    "options": [
+     "加拿大",
+     "挪威",
+     "美国",
+     "俄罗斯"
+    ]
+   },
+   "ja": {
+    "question": "デナリはどの国にありますか？",
+    "options": [
+     "カナダ",
+     "ノルウェー",
+     "アメリカ合衆国",
+     "ロシア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Mount Kosciuszko?",
+  "options": [
+   "New Zealand",
+   "Australia",
+   "Poland",
+   "South Africa"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le mont Kosciuszko ?",
+    "options": [
+     "Nouvelle-Zélande",
+     "Australie",
+     "Pologne",
+     "Afrique du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el monte Kosciuszko?",
+    "options": [
+     "Nueva Zelanda",
+     "Australia",
+     "Polonia",
+     "Sudáfrica"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o monte Kosciuszko?",
+    "options": [
+     "Nova Zelândia",
+     "Austrália",
+     "Polônia",
+     "África do Sul"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il monte Kosciuszko?",
+    "options": [
+     "Nuova Zelanda",
+     "Australia",
+     "Polonia",
+     "Sudafrica"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится гора Косцюшко?",
+    "options": [
+     "Новая Зеландия",
+     "Австралия",
+     "Польша",
+     "ЮАР"
+    ]
+   },
+   "zh": {
+    "question": "科修斯科山位于哪个国家？",
+    "options": [
+     "新西兰",
+     "澳大利亚",
+     "波兰",
+     "南非"
+    ]
+   },
+   "ja": {
+    "question": "コジオスコ山はどの国にありますか？",
+    "options": [
+     "ニュージーランド",
+     "オーストラリア",
+     "ポーランド",
+     "南アフリカ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the Atacama Desert?",
+  "options": [
+   "Peru",
+   "Argentina",
+   "Chile",
+   "Mexico"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le désert d’Atacama ?",
+    "options": [
+     "Pérou",
+     "Argentine",
+     "Chili",
+     "Mexique"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el desierto de Atacama?",
+    "options": [
+     "Perú",
+     "Argentina",
+     "Chile",
+     "México"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o deserto do Atacama?",
+    "options": [
+     "Peru",
+     "Argentina",
+     "Chile",
+     "México"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il deserto di Atacama?",
+    "options": [
+     "Perù",
+     "Argentina",
+     "Cile",
+     "Messico"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится пустыня Атакама?",
+    "options": [
+     "Перу",
+     "Аргентина",
+     "Чили",
+     "Мексика"
+    ]
+   },
+   "zh": {
+    "question": "阿塔卡马沙漠位于哪个国家？",
+    "options": [
+     "秘鲁",
+     "阿根廷",
+     "智利",
+     "墨西哥"
+    ]
+   },
+   "ja": {
+    "question": "アタカマ砂漠はどの国にありますか？",
+    "options": [
+     "ペルー",
+     "アルゼンチン",
+     "チリ",
+     "メキシコ"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the island of Sumatra?",
+  "options": [
+   "Philippines",
+   "Thailand",
+   "Malaysia",
+   "Indonesia"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve l’île de Sumatra ?",
+    "options": [
+     "Philippines",
+     "Thaïlande",
+     "Malaisie",
+     "Indonésie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la isla de Sumatra?",
+    "options": [
+     "Filipinas",
+     "Tailandia",
+     "Malasia",
+     "Indonesia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica a ilha de Sumatra?",
+    "options": [
+     "Filipinas",
+     "Tailândia",
+     "Malásia",
+     "Indonésia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’isola di Sumatra?",
+    "options": [
+     "Filippine",
+     "Thailandia",
+     "Malaysia",
+     "Indonesia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится остров Суматра?",
+    "options": [
+     "Филиппины",
+     "Таиланд",
+     "Малайзия",
+     "Индонезия"
+    ]
+   },
+   "zh": {
+    "question": "苏门答腊岛位于哪个国家？",
+    "options": [
+     "菲律宾",
+     "泰国",
+     "马来西亚",
+     "印度尼西亚"
+    ]
+   },
+   "ja": {
+    "question": "スマトラ島はどの国にありますか？",
+    "options": [
+     "フィリピン",
+     "タイ",
+     "マレーシア",
+     "インドネシア"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is the Deccan Plateau?",
+  "options": [
+   "Iran",
+   "China",
+   "India",
+   "Pakistan"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le plateau du Deccan ?",
+    "options": [
+     "Iran",
+     "Chine",
+     "Inde",
+     "Pakistan"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está la meseta del Decán?",
+    "options": [
+     "Irán",
+     "China",
+     "India",
+     "Pakistán"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o planalto do Decão?",
+    "options": [
+     "Irã",
+     "China",
+     "Índia",
+     "Paquistão"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova l’altopiano del Deccan?",
+    "options": [
+     "Iran",
+     "Cina",
+     "India",
+     "Pakistan"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится плоскогорье Декан?",
+    "options": [
+     "Иран",
+     "Китай",
+     "Индия",
+     "Пакистан"
+    ]
+   },
+   "zh": {
+    "question": "德干高原位于哪个国家？",
+    "options": [
+     "伊朗",
+     "中国",
+     "印度",
+     "巴基斯坦"
+    ]
+   },
+   "ja": {
+    "question": "デカン高原はどの国にありますか？",
+    "options": [
+     "イラン",
+     "中国",
+     "インド",
+     "パキスタン"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "geography",
+  "question": "In which country is Lake Baikal?",
+  "options": [
+   "Russia",
+   "Kazakhstan",
+   "Canada",
+   "Mongolia"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Natural Earth",
+  "i18n": {
+   "fr": {
+    "question": "Dans quel pays se trouve le lac Baïkal ?",
+    "options": [
+     "Russie",
+     "Kazakhstan",
+     "Canada",
+     "Mongolie"
+    ]
+   },
+   "es": {
+    "question": "¿En qué país está el lago Baikal?",
+    "options": [
+     "Rusia",
+     "Kazajistán",
+     "Canadá",
+     "Mongolia"
+    ]
+   },
+   "pt": {
+    "question": "Em que país fica o lago Baikal?",
+    "options": [
+     "Rússia",
+     "Cazaquistão",
+     "Canadá",
+     "Mongólia"
+    ]
+   },
+   "it": {
+    "question": "In quale paese si trova il lago Bajkal?",
+    "options": [
+     "Russia",
+     "Kazakistan",
+     "Canada",
+     "Mongolia"
+    ]
+   },
+   "ru": {
+    "question": "В какой стране находится озеро Байкал?",
+    "options": [
+     "Россия",
+     "Казахстан",
+     "Канада",
+     "Монголия"
+    ]
+   },
+   "zh": {
+    "question": "贝加尔湖位于哪个国家？",
+    "options": [
+     "俄罗斯",
+     "哈萨克斯坦",
+     "加拿大",
+     "蒙古"
+    ]
+   },
+   "ja": {
+    "question": "バイカル湖はどの国にありますか？",
+    "options": [
+     "ロシア",
+     "カザフスタン",
+     "カナダ",
+     "モンゴル"
+    ]
+   }
+  }
+ }
+]
