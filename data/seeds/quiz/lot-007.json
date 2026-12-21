@@ -1,0 +1,362 @@
+[
+ {
+  "theme": "history",
+  "question": "In which year did the English Bill of Rights take effect?",
+  "options": [
+   "1215",
+   "1628",
+   "1649",
+   "1689"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 17th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Déclaration des droits (Bill of Rights) anglaise est-elle entrée en vigueur ?"
+   },
+   "es": {
+    "question": "¿En qué año entró en vigor la Declaración de Derechos (Bill of Rights) inglesa?"
+   },
+   "pt": {
+    "question": "Em que ano entrou em vigor a Declaração de Direitos (Bill of Rights) inglesa?"
+   },
+   "it": {
+    "question": "In che anno entrò in vigore il Bill of Rights inglese?"
+   },
+   "ru": {
+    "question": "В каком году вступил в силу английский Билль о правах?"
+   },
+   "zh": {
+    "question": "英国《权利法案》在哪一年生效？"
+   },
+   "ja": {
+    "question": "イングランドの権利章典が発効したのは何年ですか？"
+   },
+   "tr": {
+    "question": "İngiliz Haklar Bildirgesi (Bill of Rights) hangi yıl yürürlüğe girdi?"
+   },
+   "de": {
+    "question": "In welchem Jahr trat die englische Bill of Rights in Kraft?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Bill of Rights Inggris mulai berlaku?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Edict of Fontainebleau outlaw Protestantism in France?",
+  "options": [
+   "1572",
+   "1598",
+   "1685",
+   "1715"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 17th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’édit de Fontainebleau a-t-il interdit le protestantisme en France ?"
+   },
+   "es": {
+    "question": "¿En qué año prohibió el Edicto de Fontainebleau el protestantismo en Francia?"
+   },
+   "pt": {
+    "question": "Em que ano o Édito de Fontainebleau proibiu o protestantismo na França?"
+   },
+   "it": {
+    "question": "In che anno l’editto di Fontainebleau mise fuori legge il protestantesimo in Francia?"
+   },
+   "ru": {
+    "question": "В каком году эдикт Фонтенбло запретил протестантизм во Франции?"
+   },
+   "zh": {
+    "question": "《枫丹白露敕令》在哪一年在法国取缔新教？"
+   },
+   "ja": {
+    "question": "フォンテーヌブローの勅令によってフランスでプロテスタントが禁止されたのは何年ですか？"
+   },
+   "tr": {
+    "question": "Fontainebleau Fermanı Fransa’da Protestanlığı hangi yıl yasakladı?"
+   },
+   "de": {
+    "question": "In welchem Jahr verbot das Edikt von Fontainebleau den Protestantismus in Frankreich?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Edik Fontainebleau melarang Protestanisme di Prancis?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Galileo arrive in Rome for his trial before the Inquisition?",
+  "options": [
+   "1543",
+   "1633",
+   "1687",
+   "1721"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 17th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Galilée est-il arrivé à Rome pour son procès devant l’Inquisition ?"
+   },
+   "es": {
+    "question": "¿En qué año llegó Galileo a Roma para su juicio ante la Inquisición?"
+   },
+   "pt": {
+    "question": "Em que ano Galileu chegou a Roma para o seu julgamento perante a Inquisição?"
+   },
+   "it": {
+    "question": "In che anno Galileo arrivò a Roma per il processo davanti all’Inquisizione?"
+   },
+   "ru": {
+    "question": "В каком году Галилей прибыл в Рим на суд инквизиции?"
+   },
+   "zh": {
+    "question": "伽利略在哪一年抵达罗马接受宗教裁判所审判？"
+   },
+   "ja": {
+    "question": "ガリレオが異端審問の裁判のためにローマに到着したのは何年ですか？"
+   },
+   "tr": {
+    "question": "Galileo, Engizisyon önündeki yargılanması için Roma’ya hangi yıl geldi?"
+   },
+   "de": {
+    "question": "In welchem Jahr traf Galileo zu seinem Prozess vor der Inquisition in Rom ein?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Galileo tiba di Roma untuk diadili oleh Inkuisisi?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was the Battle of Castillon, the last engagement of the Hundred Years’ War, fought?",
+  "options": [
+   "1453",
+   "1477",
+   "1494",
+   "1515"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Wikipedia, 15th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année a eu lieu la bataille de Castillon, dernier engagement de la guerre de Cent Ans ?"
+   },
+   "es": {
+    "question": "¿En qué año tuvo lugar la batalla de Castillon, último combate de la guerra de los Cien Años?"
+   },
+   "pt": {
+    "question": "Em que ano ocorreu a Batalha de Castillon, o último combate da Guerra dos Cem Anos?"
+   },
+   "it": {
+    "question": "In che anno si combatté la battaglia di Castillon, ultimo scontro della guerra dei cent’anni?"
+   },
+   "ru": {
+    "question": "В каком году произошла битва при Кастийоне, последнее сражение Столетней войны?"
+   },
+   "zh": {
+    "question": "百年战争的最后一战卡斯蒂永战役发生在哪一年？"
+   },
+   "ja": {
+    "question": "百年戦争最後の戦いであるカスティヨンの戦いが起きたのは何年ですか？"
+   },
+   "tr": {
+    "question": "Yüz Yıl Savaşları’nın son çarpışması olan Castillon Muharebesi hangi yıl yapıldı?"
+   },
+   "de": {
+    "question": "In welchem Jahr fand die Schlacht bei Castillon statt, das letzte Gefecht des Hundertjährigen Krieges?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Pertempuran Castillon, pertempuran terakhir Perang Seratus Tahun, terjadi?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Britain and France sign the Entente Cordiale?",
+  "options": [
+   "1871",
+   "1890",
+   "1904",
+   "1914"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la France et le Royaume-Uni ont-ils signé l’Entente cordiale ?"
+   },
+   "es": {
+    "question": "¿En qué año firmaron Francia y el Reino Unido la Entente Cordiale?"
+   },
+   "pt": {
+    "question": "Em que ano a França e o Reino Unido assinaram a Entente Cordiale?"
+   },
+   "it": {
+    "question": "In che anno Francia e Regno Unito firmarono l’Entente cordiale?"
+   },
+   "ru": {
+    "question": "В каком году Великобритания и Франция подписали «Сердечное согласие» (Антанту)?"
+   },
+   "zh": {
+    "question": "英国和法国在哪一年签订《英法协约》？"
+   },
+   "ja": {
+    "question": "イギリスとフランスが英仏協商を結んだのは何年ですか？"
+   },
+   "tr": {
+    "question": "Britanya ve Fransa Entente Cordiale’i hangi yıl imzaladı?"
+   },
+   "de": {
+    "question": "In welchem Jahr unterzeichneten Großbritannien und Frankreich die Entente cordiale?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Britania dan Prancis menandatangani Entente Cordiale?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the conquest of Ceuta mark the beginning of the Portuguese Empire?",
+  "options": [
+   "1249",
+   "1340",
+   "1385",
+   "1415"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Wikipedia, Timeline of geopolitical changes (before 1500)",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la conquête de Ceuta a-t-elle marqué le début de l’Empire portugais ?"
+   },
+   "es": {
+    "question": "¿En qué año la conquista de Ceuta marcó el inicio del Imperio portugués?"
+   },
+   "pt": {
+    "question": "Em que ano a conquista de Ceuta marcou o início do Império Português?"
+   },
+   "it": {
+    "question": "In che anno la conquista di Ceuta segnò l’inizio dell’Impero portoghese?"
+   },
+   "ru": {
+    "question": "В каком году завоевание Сеуты положило начало Португальской империи?"
+   },
+   "zh": {
+    "question": "葡萄牙在哪一年攻占休达，葡萄牙帝国由此开始？"
+   },
+   "ja": {
+    "question": "セウタ攻略によってポルトガル海上帝国が始まったのは何年ですか？"
+   },
+   "tr": {
+    "question": "Ceuta’nın fethi Portekiz İmparatorluğu’nun başlangıcını hangi yıl oluşturdu?"
+   },
+   "de": {
+    "question": "In welchem Jahr markierte die Eroberung von Ceuta den Beginn des portugiesischen Weltreichs?"
+   },
+   "id": {
+    "question": "Pada tahun berapa penaklukan Ceuta menandai awal Imperium Portugal?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did James VI of Scotland also become King James I of England?",
+  "options": [
+   "1603",
+   "1649",
+   "1688",
+   "1707"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Wikipedia, Timeline of Scottish history",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Jacques VI d’Écosse est-il aussi devenu Jacques Ier d’Angleterre ?"
+   },
+   "es": {
+    "question": "¿En qué año Jacobo VI de Escocia se convirtió también en Jacobo I de Inglaterra?"
+   },
+   "pt": {
+    "question": "Em que ano Jaime VI da Escócia se tornou também Jaime I de Inglaterra?"
+   },
+   "it": {
+    "question": "In che anno Giacomo VI di Scozia divenne anche Giacomo I d’Inghilterra?"
+   },
+   "ru": {
+    "question": "В каком году Яков VI Шотландский стал также королём Англии Яковом I?"
+   },
+   "zh": {
+    "question": "苏格兰国王詹姆斯六世在哪一年同时成为英格兰国王詹姆斯一世？"
+   },
+   "ja": {
+    "question": "スコットランド王ジェームズ6世がイングランド王ジェームズ1世を兼ねたのは何年ですか？"
+   },
+   "tr": {
+    "question": "İskoçya Kralı VI. James hangi yıl aynı zamanda İngiltere Kralı I. James oldu?"
+   },
+   "de": {
+    "question": "In welchem Jahr wurde Jakob VI. von Schottland auch König Jakob I. von England?"
+   },
+   "id": {
+    "question": "Pada tahun berapa James VI dari Skotlandia juga menjadi Raja James I dari Inggris?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Ottoman Empire conquer Egypt from the Mamluks?",
+  "options": [
+   "1453",
+   "1517",
+   "1571",
+   "1683"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, Timeline of geopolitical changes (1500–1899)",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’Empire ottoman a-t-il conquis l’Égypte des Mamelouks ?"
+   },
+   "es": {
+    "question": "¿En qué año conquistó el Imperio otomano el Egipto de los mamelucos?"
+   },
+   "pt": {
+    "question": "Em que ano o Império Otomano conquistou o Egito dos mamelucos?"
+   },
+   "it": {
+    "question": "In che anno l’Impero ottomano conquistò l’Egitto dei Mamelucchi?"
+   },
+   "ru": {
+    "question": "В каком году Османская империя отвоевала Египет у мамлюков?"
+   },
+   "zh": {
+    "question": "奥斯曼帝国在哪一年从马穆鲁克手中征服埃及？"
+   },
+   "ja": {
+    "question": "オスマン帝国がマムルーク朝からエジプトを征服したのは何年ですか？"
+   },
+   "tr": {
+    "question": "Osmanlı İmparatorluğu Mısır’ı Memlüklerden hangi yıl aldı?"
+   },
+   "de": {
+    "question": "In welchem Jahr eroberte das Osmanische Reich Ägypten von den Mamluken?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Kesultanan Utsmaniyah merebut Mesir dari Mamluk?"
+   }
+  }
+ }
+]
