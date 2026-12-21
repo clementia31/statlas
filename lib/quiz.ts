@@ -56,8 +56,22 @@ export type QuizReveal = {
   duel?: QuizDuelEnd;
 };
 
-export async function loadQuizRanking(db: SupabaseClient): Promise<QuizRankRow[]> {
-  const { data, error } = await db.rpc('get_quiz_ranking', { p_theme: 'all' }, { get: true });
+// Points et bilan du joueur (migration 069). game : la partie qui vient de finir ; themes : du meilleur au moins bon (10 réponses au moins).
+export type QuizScore = {
+  game: { points: number; max: number; bonus: number; levels: number[]; correct: boolean[]; practice: boolean } | null;
+  me: { points: number; bonus: number; answers: number; games: number; strike: number; best_strike: number; pct: number | null; players: number; answers_needed: number; better_than: number | null } | null;
+  themes: { theme: string; answers: number; pct: number }[];
+};
+
+// Classement général et par thème, lus avec la page (gardés une heure) : le navigateur ne lit pas la base pour changer de thème.
+export async function loadQuizRankings(db: SupabaseClient): Promise<Record<string, QuizRankRow[]>> {
+  const ids = ['all', ...QUIZ_THEMES.map((t) => t.id).filter((id): id is string => !!id)];
+  const rows = await Promise.all(ids.map((id) => loadQuizRanking(db, id)));
+  return Object.fromEntries(ids.map((id, i) => [id, rows[i]]));
+}
+
+export async function loadQuizRanking(db: SupabaseClient, theme = 'all'): Promise<QuizRankRow[]> {
+  const { data, error } = await db.rpc('get_quiz_ranking', { p_theme: theme }, { get: true });
   if (error) {
     console.error('loadQuizRanking:', error.message);
     return [];

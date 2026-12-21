@@ -12,7 +12,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   en: {
     kicker: 'Quiz', description: 'Five questions on world statistics and flags. Every answer counts for your country.',
     rankingTitle: 'Which country knows the world best?',
-    rankingLead: (g, n, min) => `Share of correct answers by players’ nationality. ${g} ${n === 1 ? 'game' : 'games'} played so far. A country is ranked from ${min} games. Updated every hour.`,
+    rankingLead: (g, n, min) => `Share of possible points won by players of each nationality. ${g} ${n === 1 ? 'game' : 'games'} played so far. A country is ranked from ${min} games. Updated every hour.`,
     rankingEmpty: (min) => `No country is ranked yet. The first one to reach ${min} games opens the table.`,
     country: 'Country', correct: 'Correct', games: 'Games',
     howTitle: 'How the quiz works',
@@ -26,7 +26,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   fr: {
     kicker: 'Quiz', description: 'Cinq questions sur les statistiques mondiales et les drapeaux. Chaque réponse compte pour votre pays.',
     rankingTitle: 'Quel pays connaît le mieux le monde ?',
-    rankingLead: (g, n, min) => `Part de bonnes réponses selon la nationalité des joueurs. ${g} ${n === 1 ? 'partie jouée' : 'parties jouées'} à ce jour. Un pays entre au classement à partir de ${min} parties. Mis à jour toutes les heures.`,
+    rankingLead: (g, n, min) => `Part des points possibles gagnés, selon la nationalité des joueurs. ${g} ${n === 1 ? 'partie jouée' : 'parties jouées'} à ce jour. Un pays entre au classement à partir de ${min} parties. Mis à jour toutes les heures.`,
     rankingEmpty: (min) => `Aucun pays n’est encore classé. Le premier à atteindre ${min} parties ouvre le tableau.`,
     country: 'Pays', correct: 'Bonnes réponses', games: 'Parties',
     howTitle: 'Comment fonctionne le quiz',
@@ -40,7 +40,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   es: {
     kicker: 'Quiz', description: 'Cinco preguntas sobre estadísticas mundiales y banderas. Cada respuesta cuenta para tu país.',
     rankingTitle: '¿Qué país conoce mejor el mundo?',
-    rankingLead: (g, n, min) => `Porcentaje de respuestas correctas según la nacionalidad de los jugadores. ${g} ${n === 1 ? 'partida jugada' : 'partidas jugadas'} hasta ahora. Un país entra en la clasificación a partir de ${min} partidas. Se actualiza cada hora.`,
+    rankingLead: (g, n, min) => `Porcentaje de los puntos posibles ganados, según la nacionalidad de los jugadores. ${g} ${n === 1 ? 'partida jugada' : 'partidas jugadas'} hasta ahora. Un país entra en la clasificación a partir de ${min} partidas. Se actualiza cada hora.`,
     rankingEmpty: (min) => `Ningún país está clasificado todavía. El primero en llegar a ${min} partidas abre la tabla.`,
     country: 'País', correct: 'Aciertos', games: 'Partidas',
     howTitle: 'Cómo funciona el quiz',
@@ -54,7 +54,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   pt: {
     kicker: 'Quiz', description: 'Cinco perguntas sobre estatísticas mundiais e bandeiras. Cada resposta conta para o seu país.',
     rankingTitle: 'Qual país conhece melhor o mundo?',
-    rankingLead: (g, n, min) => `Percentual de respostas certas por nacionalidade dos jogadores. ${g} ${n === 1 ? 'partida jogada' : 'partidas jogadas'} até agora. Um país entra no ranking a partir de ${min} partidas. Atualizado a cada hora.`,
+    rankingLead: (g, n, min) => `Percentual dos pontos possíveis ganhos, por nacionalidade dos jogadores. ${g} ${n === 1 ? 'partida jogada' : 'partidas jogadas'} até agora. Um país entra no ranking a partir de ${min} partidas. Atualizado a cada hora.`,
     rankingEmpty: (min) => `Nenhum país está no ranking ainda. O primeiro a chegar a ${min} partidas abre a tabela.`,
     country: 'País', correct: 'Acertos', games: 'Partidas',
     howTitle: 'Como o quiz funciona',
@@ -68,7 +68,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   it: {
     kicker: 'Quiz', description: 'Cinque domande su statistiche mondiali e bandiere. Ogni risposta conta per il tuo paese.',
     rankingTitle: 'Quale paese conosce meglio il mondo?',
-    rankingLead: (g, n, min) => `Percentuale di risposte corrette per nazionalità dei giocatori. ${g} ${n === 1 ? 'partita giocata' : 'partite giocate'} finora. Un paese entra in classifica a partire da ${min} partite. Aggiornata ogni ora.`,
+    rankingLead: (g, n, min) => `Percentuale dei punti possibili ottenuti, per nazionalità dei giocatori. ${g} ${n === 1 ? 'partita giocata' : 'partite giocate'} finora. Un paese entra in classifica a partire da ${min} partite. Aggiornata ogni ora.`,
     rankingEmpty: (min) => `Nessun paese è ancora in classifica. Il primo a raggiungere ${min} partite apre la tabella.`,
     country: 'Paese', correct: 'Risposte corrette', games: 'Partite',
     howTitle: 'Come funziona il quiz',
@@ -82,7 +82,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   ru: {
     kicker: 'Викторина', description: 'Пять вопросов о мировой статистике и флагах. Каждый ответ идёт в зачёт вашей страны.',
     rankingTitle: 'Какая страна лучше всех знает мир?',
-    rankingLead: (g, _n, min) => `Доля правильных ответов по гражданству игроков. Сыграно игр: ${g}. Страна попадает в рейтинг после ${min} игр. Обновляется каждый час.`,
+    rankingLead: (g, _n, min) => `Доля набранных очков от возможных, по гражданству игроков. Сыграно игр: ${g}. Страна попадает в рейтинг после ${min} игр. Обновляется каждый час.`,
     rankingEmpty: (min) => `В рейтинге пока нет ни одной страны. Таблицу откроет первая страна, набравшая ${min} игр.`,
     country: 'Страна', correct: 'Верно', games: 'Игры',
     howTitle: 'Как устроена викторина',
@@ -96,7 +96,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   zh: {
     kicker: '问答', description: '五道关于世界统计数据和国旗的题目。每个答案都计入您的国家。',
     rankingTitle: '哪个国家最了解世界？',
-    rankingLead: (g, _n, min) => `按玩家国籍统计的答对比例。目前已进行 ${g} 局。一个国家满 ${min} 局后进入排名。每小时更新。`,
+    rankingLead: (g, _n, min) => `按玩家国籍统计的得分率（实得分数占可得分数的比例）。目前已进行 ${g} 局。一个国家满 ${min} 局后进入排名。每小时更新。`,
     rankingEmpty: (min) => `目前还没有国家进入排名。第一个达到 ${min} 局的国家将开启榜单。`,
     country: '国家', correct: '答对率', games: '局数',
     howTitle: '问答规则',
@@ -110,7 +110,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   ja: {
     kicker: 'クイズ', description: '世界の統計と国旗に関する5問。すべての回答があなたの国の成績になります。',
     rankingTitle: '世界を最もよく知っている国は？',
-    rankingLead: (g, _n, min) => `プレイヤーの国籍別の正答率です。これまでに ${g} ゲームがプレイされました。${min} ゲームに達した国がランキングに入ります。1時間ごとに更新。`,
+    rankingLead: (g, _n, min) => `プレイヤーの国籍別の得点率（獲得可能なポイントに対する割合）です。これまでに ${g} ゲームがプレイされました。${min} ゲームに達した国がランキングに入ります。1時間ごとに更新。`,
     rankingEmpty: (min) => `まだランキングに入った国はありません。最初に ${min} ゲームに達した国がランキングを開きます。`,
     country: '国', correct: '正答率', games: 'ゲーム数',
     howTitle: 'クイズのしくみ',
@@ -124,7 +124,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   tr: {
     kicker: 'Yarışma', description: 'Dünya istatistikleri ve bayraklar üzerine beş soru. Her cevap ülken için sayılır.',
     rankingTitle: 'Dünyayı en iyi hangi ülke tanıyor?',
-    rankingLead: (g, _n, min) => `Oyuncuların uyruğuna göre doğru cevap oranı. Şimdiye kadar oynanan oyun: ${g}. Bir ülke ${min} oyundan sonra sıralamaya girer. Her saat güncellenir.`,
+    rankingLead: (g, _n, min) => `Oyuncuların uyruğuna göre, kazanılabilecek puanlardan kazanılanların oranı. Şimdiye kadar oynanan oyun: ${g}. Bir ülke ${min} oyundan sonra sıralamaya girer. Her saat güncellenir.`,
     rankingEmpty: (min) => `Henüz sıralamaya giren ülke yok. ${min} oyuna ulaşan ilk ülke tabloyu açar.`,
     country: 'Ülke', correct: 'Doğru', games: 'Oyun',
     howTitle: 'Yarışma nasıl işler',
@@ -138,7 +138,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   de: {
     kicker: 'Quiz', description: 'Fünf Fragen zu Weltstatistiken und Flaggen. Jede Antwort zählt für dein Land.',
     rankingTitle: 'Welches Land kennt die Welt am besten?',
-    rankingLead: (g, n, min) => `Anteil richtiger Antworten nach Staatsangehörigkeit der Spieler. Bisher ${g} ${n === 1 ? 'Spiel' : 'Spiele'} gespielt. Ein Land wird ab ${min} Spielen gewertet. Stündlich aktualisiert.`,
+    rankingLead: (g, n, min) => `Anteil der erreichten an den möglichen Punkten, nach Staatsangehörigkeit der Spieler. Bisher ${g} ${n === 1 ? 'Spiel' : 'Spiele'} gespielt. Ein Land wird ab ${min} Spielen gewertet. Stündlich aktualisiert.`,
     rankingEmpty: (min) => `Noch ist kein Land gewertet. Das erste Land mit ${min} Spielen eröffnet die Tabelle.`,
     country: 'Land', correct: 'Richtig', games: 'Spiele',
     howTitle: 'So funktioniert das Quiz',
@@ -152,7 +152,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
   id: {
     kicker: 'Kuis', description: 'Lima pertanyaan tentang statistik dunia dan bendera. Setiap jawaban dihitung untuk negaramu.',
     rankingTitle: 'Negara mana yang paling mengenal dunia?',
-    rankingLead: (g, _n, min) => `Persentase jawaban benar menurut kewarganegaraan pemain. Sejauh ini ${g} permainan telah dimainkan. Sebuah negara masuk peringkat setelah ${min} permainan. Diperbarui setiap jam.`,
+    rankingLead: (g, _n, min) => `Persentase poin yang diraih dari poin yang mungkin, menurut kewarganegaraan pemain. Sejauh ini ${g} permainan telah dimainkan. Sebuah negara masuk peringkat setelah ${min} permainan. Diperbarui setiap jam.`,
     rankingEmpty: (min) => `Belum ada negara yang masuk peringkat. Negara pertama yang mencapai ${min} permainan akan membuka tabel.`,
     country: 'Negara', correct: 'Benar', games: 'Permainan',
     howTitle: 'Cara kerja kuis',

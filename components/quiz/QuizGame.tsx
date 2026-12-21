@@ -7,11 +7,13 @@ import { browserClient } from '@/lib/supabase-browser';
 import { ProfileForm, SignInPanel } from '@/components/polls/PollsBoard';
 import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
-import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal } from '@/lib/quiz';
+import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal, type QuizScore } from '@/lib/quiz';
 import { useQuizLang } from '@/lib/quiz-lang';
 import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, questionText, type QuizLang } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
+import { MyScore, ScoreCard } from '@/components/quiz/QuizScore';
+import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
 
 // Le jeu : cinq questions, quinze secondes chacune. Tout se joue dans le navigateur avec le compte lecteur ;
 // la base choisit les questions, garde la bonne réponse et ne l'envoie qu'après la réponse du joueur.
@@ -338,6 +340,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           )}
         </div>
       )}
+      {user && profile && phase === 'idle' && <MyScore sb={sbRef.current} lang={lang} refreshKey={duelsKey} />}
       {user && profile && !playing && <MyDuels sb={sbRef.current} lang={lang} myIso={myIso} refreshKey={duelsKey} onGames={setGames} />}
     </div>
   );
@@ -355,6 +358,16 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
   const [shareUrl, setShareUrl] = useState('');
   // Facebook ne reprend que l'adresse : le titre et l'image viennent de la page (app/quiz/opengraph-image.tsx).
   const [fbUrl, setFbUrl] = useState('');
+  // Points de la partie et bilan du joueur : une lecture, une fois la partie finie (migration 069).
+  const st = QUIZ_SCORE_UI[lang];
+  const [mine, setMine] = useState<QuizScore | null>(null);
+  useEffect(() => {
+    if (!sb) return;
+    let off = false;
+    sb.rpc('get_my_quiz_score', { p_game: game.game_id }).then(({ data }) => { if (!off && data) setMine(data as QuizScore); });
+    return () => { off = true; };
+  }, [sb, game.game_id]);
+  const pts = mine?.game && !mine.game.practice ? mine.game : null;
   useEffect(() => {
     const text = duel?.status === 'done' && duel.result === 'won' && !duel.bot && c
       ? dt.shareWon(duel.you, duel.them, cName, flagEmoji(c.iso), countryName(duel.opponent.iso, lang, duel.opponent.country), flagEmoji(duel.opponent.iso))
@@ -368,8 +381,13 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
     <div className={card}>
       <p className="text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">{t.yourGame(username)}</p>
       <p className="mt-1 font-serif text-[44px] font-semibold leading-none sm:text-[56px]">
-        {score}<span className="text-textMuted">/{QUIZ_QUESTIONS}</span>
+        {pts ? <><span data-testid="game-points">{pts.points}</span> <span className="text-[20px] font-medium text-textMuted sm:text-[24px]">{st.points(String(pts.points), String(pts.max))}</span></> : <>{score}<span className="text-textMuted">/{QUIZ_QUESTIONS}</span></>}
       </p>
+      {pts && <p className="mt-1.5 text-[15px] text-textSecondary">{st.correctOf(score, QUIZ_QUESTIONS)}</p>}
+      {pts && pts.bonus > 0 && mine?.me && (
+        <p className="mt-3 inline-flex rounded-lg border border-accent bg-panel2 px-3 py-1.5 text-[14.5px] font-semibold text-accent" data-testid="strike">{st.strike(mine.me.strike)}</p>
+      )}
+      {mine?.game?.practice && <p className="mt-2 text-[14.5px] text-textSecondary">{st.noPoints}</p>}
 
       {c && (
         <div className="mt-5 flex items-center gap-3.5 rounded-lg border border-border bg-panel2 px-4 py-3.5">
@@ -382,6 +400,7 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
       )}
 
       {duel && <DuelOutcome lang={lang} duel={duel} gameId={game.game_id} myIso={myIso} sb={sb} />}
+      {mine?.me && <ScoreCard lang={lang} score={mine} />}
 
       <div className="mt-5 flex flex-wrap gap-2.5">
         <button type="button" onClick={onAgain} className={primary}>{duel ? dt.nextGame : t.playAgain}</button>
@@ -399,7 +418,7 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
           return (
             <li key={i} className="flex gap-3 py-3 text-[15px]">
               <span aria-hidden="true" className={`mt-0.5 font-semibold ${r.is_correct ? 'text-green' : 'text-red'}`}>{r.is_correct ? '✓' : '✗'}</span>
-              <div className="min-w-0">
+              <div className="min-w-0 flex-1">
                 <p className="font-medium text-text">
                   <span className="sr-only">{r.is_correct ? t.rightLabel : t.wrongLabel}</span>
                   {questionText(lang, q?.kind ?? 'stat', q?.prompt ?? '', countries.find((x) => x.name === q?.prompt)?.iso, true, q?.i18n)}
@@ -424,6 +443,12 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
                   </p>
                 )}
               </div>
+              {pts && pts.levels[i] ? (
+                <span className="shrink-0 text-right text-[13.5px] text-textSecondary">
+                  {st.levels[pts.levels[i] - 1] ?? ''}
+                  <span className={`block text-[15px] font-semibold tabular-nums ${r.is_correct ? 'text-green' : 'text-textMuted'}`}>{r.is_correct ? `+${pts.levels[i]}` : '0'}</span>
+                </span>
+              ) : null}
             </li>
           );
         })}

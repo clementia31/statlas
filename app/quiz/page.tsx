@@ -2,7 +2,7 @@ import AppShell from '@/components/AppShell';
 import QuizGame from '@/components/quiz/QuizGame';
 import { QuizHow, QuizIntro, QuizRanking } from '@/components/quiz/QuizPageText';
 import { getCountries } from '@/lib/data';
-import { QUIZ_NAME, loadQuizRanking, loadQuizTotals } from '@/lib/quiz';
+import { QUIZ_NAME, loadQuizRankings, loadQuizTotals } from '@/lib/quiz';
 import { supabase } from '@/lib/supabase';
 
 // Page préparée à l'avance comme tout le site : le classement est gardé une heure, la partie se joue dans le navigateur.
@@ -17,12 +17,12 @@ export const metadata = {
 };
 
 export default async function QuizPage() {
-  const [ranking, totals, countries] = await Promise.all([loadQuizRanking(supabase), loadQuizTotals(supabase), getCountries()]);
+  const [rankings, totals, countries] = await Promise.all([loadQuizRankings(supabase), loadQuizTotals(supabase), getCountries()]);
   return (
     <AppShell active="Quiz">
       <QuizIntro />
       <QuizGame countries={countries.map((c) => ({ id: c.id, name: c.name, iso: c.iso }))} />
-      <QuizRanking ranking={ranking} games={totals.games} />
+      <QuizRanking rankings={rankings} games={totals.games} />
       <QuizHow />
     </AppShell>
   );
