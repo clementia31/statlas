@@ -622,7 +622,7 @@ function ConsentBox() {
   return (
     <label className="mt-4 flex items-start gap-2.5 text-[14px] text-textSecondary">
       <input type="checkbox" name="consent" required className="mt-1 h-4 w-4 shrink-0" />
-      <span>My votes may be used, anonymised and aggregated, in published analyses. My email is only used to sign me in.</span>
+      <span>My votes and quiz answers may be used, anonymised and aggregated, in published analyses. My email is only used to sign me in.</span>
     </label>
   );
 }
@@ -637,7 +637,7 @@ function profileValues(form: FormData): ProfileValues | string {
   return { username, nationality_id, residence_id: pickId('residence_id'), age_band: pickId('age_band') };
 }
 
-function ProfileForm({ countries, defaults, initialError, onSave, onSignOut }: { countries: Country[]; defaults: ProfileDefaults; initialError: string; onSave: (v: ProfileValues) => Promise<string>; onSignOut: () => void }) {
+export function ProfileForm({ countries, defaults, initialError, onSave, onSignOut, lead = 'You are signed in. One last step before your vote counts.' }: { countries: Country[]; defaults: ProfileDefaults; initialError: string; onSave: (v: ProfileValues) => Promise<string>; onSignOut: () => void; lead?: string }) {
   const [error, setError] = useState(initialError);
   const [busy, setBusy] = useState(false);
   useEffect(() => setError(initialError), [initialError]);
@@ -656,7 +656,7 @@ function ProfileForm({ countries, defaults, initialError, onSave, onSignOut }: {
       className="rounded-xl border border-border bg-panel p-4 sm:p-6"
     >
       <h2 className="font-serif text-[22px] font-semibold">Complete your reader profile</h2>
-      <p className="mt-1 text-[14.5px] text-textSecondary">You are signed in. One last step before your vote counts.</p>
+      <p className="mt-1 text-[14.5px] text-textSecondary">{lead}</p>
       <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><ProfileFields countries={countries} idPrefix="profile" defaults={defaults} /></div>
       <ConsentBox />
       {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
@@ -668,7 +668,8 @@ function ProfileForm({ countries, defaults, initialError, onSave, onSignOut }: {
   );
 }
 
-function SignInPanel({ countries, pendingLabel, sb }: { countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null }) {
+// redirectPath : page où le lien reçu par e-mail ramène le lecteur (/polls par défaut, /quiz pour le jeu).
+export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/polls' }: { countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null; redirectPath?: string }) {
   const [mode, setMode] = useState<'new' | 'returning'>('new');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
@@ -703,7 +704,7 @@ function SignInPanel({ countries, pendingLabel, sb }: { countries: Country[]; pe
         }
         setBusy(true);
         setError('');
-        const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/polls`, shouldCreateUser: mode === 'new', data } });
+        const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}${redirectPath}`, shouldCreateUser: mode === 'new', data } });
         setBusy(false);
         if (!error) return setSentTo(email);
         if (mode === 'returning' && /signups? not allowed/i.test(error.message)) return setError('No reader account uses this email yet. Choose “Create an account”.');

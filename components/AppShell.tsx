@@ -23,6 +23,7 @@ export default async function AppShell({ active, children, paper = false }: { ac
           <nav aria-label="Footer" className="flex flex-wrap gap-x-6">
             <Link href="/about" className="inline-flex h-11 items-center font-semibold text-text hover:text-accent">About &amp; methodology</Link>
             <Link href="/polls" className="inline-flex h-11 items-center hover:text-accent">Polls</Link>
+            <Link href="/quiz" className="inline-flex h-11 items-center hover:text-accent">Quiz</Link>
             <Link href="/bibliography" className="inline-flex h-11 items-center hover:text-accent">Bibliography</Link>
             <Link href="/api-export" className="inline-flex h-11 items-center hover:text-accent">Export &amp; API</Link>
             <a href={`mailto:${CONTACT_EMAIL}`} className="inline-flex h-11 items-center hover:text-accent">Contact</a>

@@ -1,0 +1,68 @@
+// Statlas Quiz (« Know the World ») : types partagés et lectures publiques.
+// Le classement et les totaux sont lus avec la page (gardés une heure) ; la partie elle-même se joue
+// depuis le navigateur, par les fonctions quiz_start et quiz_answer (la bonne réponse ne part qu'après la réponse).
+import type { SupabaseClient } from '@supabase/supabase-js';
+
+export const QUIZ_NAME = 'Know the World';
+export const QUIZ_QUESTIONS = 5;
+// Un pays entre au classement après 1 000 réponses, soit 200 parties (même seuil que dans la base, migration 054).
+export const QUIZ_MIN_GAMES = 200;
+
+// Thèmes proposés au joueur. « science » reste dans le mélange, sans bouton tant que sa banque est mince.
+export const QUIZ_THEMES: { id: string | null; label: string }[] = [
+  { id: null, label: 'All themes' },
+  { id: 'flags', label: 'Flags' },
+  { id: 'people', label: 'People' },
+  { id: 'economy', label: 'Economy' },
+  { id: 'sport', label: 'Sport' },
+  { id: 'planet', label: 'Planet' },
+];
+
+export const THEME_LABEL: Record<string, string> = { flags: 'Flags', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' };
+
+export type QuizRankRow = { rank: number; country: string; slug: string; iso: string; pct: number; games: number; answers: number };
+export type QuizTotals = { games: number; countries: number; questions: number };
+
+export type QuizOption = { label?: string; iso: string };
+export type QuizQuestion = { kind: 'stat' | 'flag'; theme: string; prompt: string; options: QuizOption[] };
+export type QuizGame = { game_id: string; seconds: number; questions: QuizQuestion[] };
+export type QuizCountry = { name: string; iso: string; games: number; pct: number | null; rank: number | null; of: number | null; games_needed: number };
+export type QuizReveal = {
+  step: number;
+  is_correct: boolean;
+  timed_out: boolean;
+  correct_idx: number;
+  options: { id: string; label: string; iso: string; value?: number }[];
+  unit: string | null;
+  source: string | null;
+  year: number | null;
+  indicator: string | null;
+  finished: boolean;
+  score?: number;
+  country?: QuizCountry | null;
+};
+
+export async function loadQuizRanking(db: SupabaseClient): Promise<QuizRankRow[]> {
+  const { data, error } = await db.rpc('get_quiz_ranking', { p_theme: 'all' }, { get: true });
+  if (error) {
+    console.error('loadQuizRanking:', error.message);
+    return [];
+  }
+  return ((data as any[]) ?? []).map((r) => ({ rank: Number(r.rank), country: r.country, slug: r.slug, iso: r.iso, pct: Number(r.pct), games: Number(r.games), answers: Number(r.answers) }));
+}
+
+export async function loadQuizTotals(db: SupabaseClient): Promise<QuizTotals> {
+  const { data, error } = await db.rpc('get_quiz_totals', undefined, { get: true });
+  const row = Array.isArray(data) ? data[0] : data;
+  if (error || !row) {
+    if (error) console.error('loadQuizTotals:', error.message);
+    return { games: 0, countries: 0, questions: 0 };
+  }
+  return { games: Number(row.games), countries: Number(row.countries), questions: Number(row.questions) };
+}
+
+// Drapeau en caractère (🇫🇷) à partir du code à deux lettres, pour le texte partagé sur X.
+export function flagEmoji(iso: string | null | undefined): string {
+  if (!iso || !/^[a-zA-Z]{2}$/.test(iso)) return '';
+  return String.fromCodePoint(...iso.toUpperCase().split('').map((c) => 0x1f1e6 + c.charCodeAt(0) - 65));
+}
