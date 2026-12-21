@@ -615,6 +615,15 @@ const P: Record<string, [string, string, string, string, string, string, string]
     "世界上经济规模最大的国家是哪个？",
     "世界最大の経済規模を持つ国はどこですか？",
   ],
+  "Which country has the largest economy in the world, by nominal GDP?": [
+    "Quel pays a la plus grande économie du monde (PIB nominal) ?",
+    "¿Qué país tiene la mayor economía del mundo (PIB nominal)?",
+    "Qual país tem a maior economia do mundo (PIB nominal)?",
+    "Quale paese ha la più grande economia del mondo (PIL nominale)?",
+    "У какой страны самая большая экономика в мире (номинальный ВВП)?",
+    "世界上经济规模最大的国家是哪个（名义GDP）？",
+    "世界最大の経済規模を持つ国はどこですか（名目GDP）？",
+  ],
   "Which country has the second largest economy in the world?": [
     "Quel pays a la deuxième économie du monde ?",
     "¿Qué país tiene la segunda mayor economía del mundo?",
@@ -623,6 +632,15 @@ const P: Record<string, [string, string, string, string, string, string, string]
     "У какой страны вторая по величине экономика в мире?",
     "世界上经济规模第二大的国家是哪个？",
     "世界で2番目に大きい経済規模を持つ国はどこですか？",
+  ],
+  "Which country has the second largest economy in the world, by nominal GDP?": [
+    "Quel pays a la deuxième économie du monde (PIB nominal) ?",
+    "¿Qué país tiene la segunda mayor economía del mundo (PIB nominal)?",
+    "Qual país tem a segunda maior economia do mundo (PIB nominal)?",
+    "Quale paese ha la seconda economia del mondo (PIL nominale)?",
+    "У какой страны вторая по величине экономика в мире (номинальный ВВП)?",
+    "世界上经济规模第二大的国家是哪个（名义GDP）？",
+    "世界で2番目に大きい経済規模を持つ国はどこですか（名目GDP）？",
   ],
   "Which country emits the most CO2 in the world?": [
     "Quel pays émet le plus de CO2 au monde ?",
@@ -812,6 +830,15 @@ const P: Record<string, [string, string, string, string, string, string, string]
     'У какой страны самая крупная экономика?',
     '哪个国家的经济规模最大？',
     '経済規模が最も大きい国はどれですか？',
+  ],
+  "Which country has the largest economy, by nominal GDP?": [
+    "Quel pays a la plus grande économie (PIB nominal) ?",
+    "¿Qué país tiene la economía más grande (PIB nominal)?",
+    "Qual país tem a maior economia (PIB nominal)?",
+    "Quale paese ha l’economia più grande (PIL nominale)?",
+    "У какой страны самая крупная экономика (номинальный ВВП)?",
+    "哪个国家的经济规模最大（名义GDP）？",
+    "経済規模が最も大きい国はどれですか（名目GDP）？",
   ],
   'Which country has the largest population?': [
     'Quel pays a la plus grande population ?',
