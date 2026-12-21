@@ -83,6 +83,34 @@ PLAIN={'gdp-nominal-per-capita-usd','gdp-nominal-usd','gdp-real-constant-prices'
  'football-copa-america-titles','football-euro-titles','golf-majors-men','handball-men-world-titles','handball-women-world-titles',
  'hosts-olympics-summer','olympics-winter-gold','ski-world-cup-men','ski-world-cup-women','tennis-grand-slam-women'}
 assert PLAIN <= set(L)
+# Sport (validé par Clem le 21 déc. 2026) : phrase directe « Quel est le troisième pays qui a remporté le plus de … ? ».
+# Ce que le pays a remporté, écrit pour suivre « le plus de » : en, fr, es, pt, it, ru (après « по числу »), de.
+# Chinois, japonais, turc et indonésien reprennent le nom de la statistique (L) dans une phrase plus courte.
+WON={
+'football-world-cup-titles':["men's football World Cups","Coupes du monde de football masculines","Copas Mundiales de fútbol masculino","Copas do Mundo de futebol masculino","Coppe del mondo di calcio maschile","побед на чемпионатах мира по футболу среди мужчин","Fußball-Weltmeisterschaften der Männer"],
+'formula1-drivers-titles':["Formula 1 drivers' world titles","titres mondiaux de pilotes de Formule 1","títulos mundiales de pilotos de Fórmula 1","títulos mundiais de pilotos de Fórmula 1","titoli mondiali piloti di Formula 1","чемпионских титулов пилотов «Формулы-1»","Fahrer-Weltmeistertitel in der Formel 1"],
+'olympics-summer-gold':["Summer Olympic gold medals","médailles d’or aux Jeux olympiques d’été","medallas de oro en los Juegos Olímpicos de verano","medalhas de ouro nos Jogos Olímpicos de Verão","medaglie d’oro ai Giochi olimpici estivi","золотых медалей летних Олимпийских игр","Goldmedaillen bei Olympischen Sommerspielen"],
+'olympics-summer-medals':["Summer Olympic medals","médailles aux Jeux olympiques d’été","medallas en los Juegos Olímpicos de verano","medalhas nos Jogos Olímpicos de Verão","medaglie ai Giochi olimpici estivi","медалей летних Олимпийских игр","Medaillen bei Olympischen Sommerspielen"],
+'olympics-winter-medals':["Winter Olympic medals","médailles aux Jeux olympiques d’hiver","medallas en los Juegos Olímpicos de invierno","medalhas nos Jogos Olímpicos de Inverno","medaglie ai Giochi olimpici invernali","медалей зимних Олимпийских игр","Medaillen bei Olympischen Winterspielen"],
+'olympics-winter-gold':["Winter Olympic gold medals","médailles d’or aux Jeux olympiques d’hiver","medallas de oro en los Juegos Olímpicos de invierno","medalhas de ouro nos Jogos Olímpicos de Inverno","medaglie d’oro ai Giochi olimpici invernali","золотых медалей зимних Олимпийских игр","Goldmedaillen bei Olympischen Winterspielen"],
+'rugby-world-cup-titles':["Rugby World Cups","Coupes du monde de rugby","Copas Mundiales de Rugby","Copas do Mundo de Rugby","Coppe del mondo di rugby","побед на чемпионатах мира по регби","Rugby-Weltmeisterschaften"],
+'tennis-grand-slam-men':["men's Grand Slam titles","titres du Grand Chelem masculin","títulos de Grand Slam masculinos","títulos de Grand Slam masculinos","titoli del Grande Slam maschile","титулов «Большого шлема» у мужчин","Grand-Slam-Titel der Herren"],
+'tennis-grand-slam-women':["women's Grand Slam singles titles","titres du Grand Chelem féminin","títulos de Grand Slam femeninos","títulos de Grand Slam femininos","titoli del Grande Slam femminile","титулов «Большого шлема» у женщин","Grand-Slam-Titel der Damen"],
+'tour-de-france-wins':["Tours de France","Tours de France","Tours de Francia","edições do Tour de France","edizioni del Tour de France","побед на «Тур де Франс»","Ausgaben der Tour de France"],
+'ballon-dor-wins':["Ballon d'Or awards","Ballons d’Or","Balones de Oro","Bolas de Ouro","Palloni d’Oro","«Золотых мячей»","Ballons d’Or"],
+'davis-cup-titles':["Davis Cups","Coupes Davis","Copas Davis","Copas Davis","Coppe Davis","побед в Кубке Дэвиса","Davis-Cup-Titel"],
+'football-champions-league-countries':["UEFA Champions League titles through its clubs","Ligues des champions avec ses clubs","Ligas de Campeones con sus clubes","Ligas dos Campeões com seus clubes","Champions League con i suoi club","побед своих клубов в Лиге чемпионов УЕФА","Champions-League-Titel mit seinen Vereinen"],
+'football-copa-america-titles':["Copa América titles","Copa América","Copas América","Copas América","edizioni della Copa América","побед в Кубке Америки","Copa-América-Titel"],
+'football-euro-titles':["UEFA European Championships","championnats d’Europe de football","Eurocopas","Eurocopas","campionati europei di calcio","побед на чемпионатах Европы по футболу","Fußball-Europameisterschaften"],
+'golf-majors-men':["men's golf majors","tournois majeurs de golf masculin","majors de golf masculino","majors de golfe masculino","major di golf maschile","побед на мужских мэйджорах по гольфу","Major-Turniere im Herrengolf"],
+'handball-men-world-titles':["men's handball world titles","titres mondiaux de handball masculin","títulos mundiales de balonmano masculino","títulos mundiais de handebol masculino","titoli mondiali di pallamano maschile","побед на чемпионатах мира по гандболу среди мужчин","Weltmeistertitel im Männerhandball"],
+'handball-women-world-titles':["women's handball world titles","titres mondiaux de handball féminin","títulos mundiales de balonmano femenino","títulos mundiais de handebol feminino","titoli mondiali di pallamano femminile","побед на чемпионатах мира по гандболу среди женщин","Weltmeistertitel im Frauenhandball"],
+'hosts-olympics-summer':["Summer Olympic Games","Jeux olympiques d’été","Juegos Olímpicos de verano","Jogos Olímpicos de Verão","Giochi olimpici estivi","проведённых летних Олимпийских игр","Olympischen Sommerspiele"],
+'ski-world-cup-men':["men's Alpine Ski World Cup overall titles","gros globes de ski alpin masculin","títulos generales de la Copa del Mundo de esquí alpino masculino","títulos gerais da Copa do Mundo de esqui alpino masculino","Coppe del Mondo generali di sci alpino maschile","побед в общем зачёте Кубка мира по горным лыжам среди мужчин","Gesamtweltcups im alpinen Skisport der Herren"],
+'ski-world-cup-women':["women's Alpine Ski World Cup overall titles","gros globes de ski alpin féminin","títulos generales de la Copa del Mundo de esquí alpino femenino","títulos gerais da Copa do Mundo de esqui alpino feminino","Coppe del Mondo generali di sci alpino femminile","побед в общем зачёте Кубка мира по горным лыжам среди женщин","Gesamtweltcups im alpinen Skisport der Damen"],
+}
+assert set(WON) <= set(L) and all(len(v)==7 and all(v) for v in WON.values())
+assert all(L[k][10].startswith('jumlah ') for k in WON)
 ts="""import type { QuizLang } from './quiz-i18n';
 
 // Questions de rang (migration 073, idée de Clem du 21 déc. 2026). La base garde une phrase anglaise technique, qui sert de clé
@@ -122,11 +150,36 @@ const LABELS: Record<string, string[]> = {
 const PLAIN = new Set<string>([
 """+"".join("  "+json.dumps(L[k][0])+",\n" for k in L if k in PLAIN)+"""]);
 
+// Sport : « Quel est le troisième pays qui a remporté le plus de … ? » (validé par Clem). Clé = le nom anglais de la statistique ;
+// valeur = ce que le pays a remporté, ordre en, fr, es, pt, it, ru, de. Les autres langues reprennent LABELS.
+const WON: Record<string, string[]> = {
+"""+"".join("  "+json.dumps(L[k][0])+": ["+", ".join(json.dumps(x,ensure_ascii=False) for x in v)+"],\n" for k,v in WON.items())+"""};
+const HOSTED = """+json.dumps(L['hosts-olympics-summer'][0])+""";
+const WON_ORDER = ['en', 'fr', 'es', 'pt', 'it', 'ru', 'de'];
+const ES3: Record<number, string> = { 2: 'segundo', 3: 'tercer', 5: 'quinto' };
+const DE3: Record<number, string> = { 2: 'zweit', 3: 'dritt', 5: 'fünft' };
+// o : ce qui est remporté ; l : nom de la statistique ; n : rang ; h : vrai pour « organisé » au lieu de « remporté ».
+const WON_FRAME: Record<QuizLang, (o: string, l: string, n: number, h: boolean) => string> = {
+  en: (o, _l, n, h) => `Which country has ${h ? 'hosted' : 'won'} the ${n === 1 ? '' : ORD.en![n] + '-'}most ${o}?`,
+  fr: (o, _l, n, h) => (n === 1 ? `Quel pays a ${h ? 'organisé' : 'remporté'} le plus de ${o} ?` : `Quel est le ${ORD.fr![n]} pays qui a ${h ? 'organisé' : 'remporté'} le plus de ${o} ?`),
+  es: (o, _l, n, h) => (n === 1 ? `¿Qué país ha ${h ? 'organizado' : 'ganado'} más ${o}?` : `¿Cuál es el ${ES3[n]} país que ha ${h ? 'organizado' : 'ganado'} más ${o}?`),
+  pt: (o, _l, n, h) => (n === 1 ? `Qual país ${h ? 'sediou' : 'ganhou'} mais ${o}?` : `Qual é o ${ORD.pt![n]} país que mais ${h ? 'sediou' : 'ganhou'} ${o}?`),
+  it: (o, _l, n, h) => (n === 1 ? `Quale paese ha ${h ? 'ospitato' : 'vinto'} più ${o}?` : `Qual è il ${ORD.it![n]} paese che ha ${h ? 'ospitato' : 'vinto'} più ${o}?`),
+  ru: (o, _l, n) => `Какая страна занимает ${ORD.ru![n]} место в мире по числу ${o}?`,
+  de: (o, _l, n, h) => `Welches Land hat die ${n === 1 ? '' : DE3[n]}meisten ${o} ${h ? 'ausgerichtet' : 'gewonnen'}?`,
+  zh: (_o, l, n) => (n === 1 ? `${l}最多的国家是哪个？` : `${l}排名世界第${n}的国家是哪个？`),
+  ja: (_o, l, n) => (n === 1 ? `${l}が世界で最も多い国はどこですか？` : `${l}が世界で${n}番目に多い国はどこですか？`),
+  tr: (_o, l, n) => (n === 1 ? `${l} en fazla olan ülke hangisidir?` : `${l} bakımından dünyada ${n}. sırada olan ülke hangisidir?`),
+  id: (_o, l, n) => `Negara mana yang berada di peringkat ${n} dunia untuk ${l}?`,
+};
+
 // Phrase d'une question de rang dans la langue du joueur ; null si la phrase n'en est pas une ou si la statistique n'a pas de nom.
 export function rankPrompt(lang: QuizLang, prompt: string): string | null {
   const m = prompt.match(RE);
   if (!m || !LABELS[m[1]]) return null;
   const label = lang === 'en' ? m[1] : LABELS[m[1]][ORDER.indexOf(lang as (typeof ORDER)[number])];
+  const won = WON[m[1]];
+  if (won && label) return WON_FRAME[lang](won[WON_ORDER.indexOf(lang)] ?? '', label, N[m[2]], m[1] === HOSTED);
   return label ? FRAME[lang](label, N[m[2]], !PLAIN.has(m[1])) : null;
 }
 """
