@@ -13,6 +13,7 @@ import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, ques
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
 import { MyScore, ScoreCard } from '@/components/quiz/QuizScore';
+import { RematchAfter, RematchInbox } from '@/components/quiz/QuizRematch';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
 
 // Le jeu : cinq questions, quinze secondes chacune. Tout se joue dans le navigateur avec le compte lecteur ;
@@ -101,12 +102,13 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [userId]);
 
-  const start = useCallback(async (bot?: unknown) => {
+  // allThemes : une revanche se joue toujours tous thèmes confondus, pour que les deux joueurs aient la même partie.
+  const start = useCallback(async (bot?: unknown, allThemes = false) => {
     const sb = sbRef.current;
     if (!sb) return;
     setError('');
     setPhase('starting');
-    const { data, error: err } = await sb.rpc('quiz_start', typeof bot === 'string' ? { p_theme: theme, p_bot: bot } : { p_theme: theme });
+    const { data, error: err } = await sb.rpc('quiz_start', typeof bot === 'string' ? { p_theme: theme, p_bot: bot } : { p_theme: allThemes ? null : theme });
     if (err || !data) {
       setPhase('idle');
       setError(err?.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_UI[lang].startFailed);
@@ -305,7 +307,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           <BrandFooter />
         </div>
       ) : final && game ? (
-        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={() => start()} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
+        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={() => start()} onRematch={() => start(undefined, true)} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
       ) : (
         <div className={card}>
           <h2 className="font-serif text-[24px] font-semibold">{t.ready(profile.username)}</h2>
@@ -340,13 +342,13 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           )}
         </div>
       )}
-      {user && profile && phase === 'idle' && <MyScore sb={sbRef.current} lang={lang} refreshKey={duelsKey} />}
+      {user && profile && phase === 'idle' && <MyScore sb={sbRef.current} lang={lang} refreshKey={duelsKey} onRematch={() => start(undefined, true)} />}
       {user && profile && !playing && <MyDuels sb={sbRef.current} lang={lang} myIso={myIso} refreshKey={duelsKey} onGames={setGames} />}
     </div>
   );
 }
 
-function Result({ game, reveals, final, username, onAgain, lang, countries, myIso, sb }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void; lang: QuizLang; countries: Country[]; myIso: string | null; sb: SupabaseClient | null }) {
+function Result({ game, reveals, final, username, onAgain, onRematch, lang, countries, myIso, sb }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void; onRematch: () => void; lang: QuizLang; countries: Country[]; myIso: string | null; sb: SupabaseClient | null }) {
   const dt = QUIZ_DUEL_UI[lang];
   const duel = final.duel ?? null;
   const opp = game.duel?.opponent ?? game.bot ?? null;
@@ -400,10 +402,13 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
       )}
 
       {duel && <DuelOutcome lang={lang} duel={duel} gameId={game.game_id} myIso={myIso} sb={sb} />}
+      <RematchAfter sb={sb} lang={lang} rematch={mine?.rematch} onPlay={onRematch} />
+      <RematchInbox sb={sb} lang={lang} rematch={mine?.rematch} onPlay={onRematch} />
       {mine?.me && <ScoreCard lang={lang} score={mine} />}
 
       <div className="mt-5 flex flex-wrap gap-2.5">
-        <button type="button" onClick={onAgain} className={primary}>{duel ? dt.nextGame : t.playAgain}</button>
+        {/* Quand la revanche est proposée, c'est elle le bouton principal : « partie suivante » devient « autre adversaire ». */}
+        <button type="button" onClick={onAgain} className={mine?.rematch?.after && !mine.rematch.after.pending ? secondary + ' h-12' : primary} data-testid="next-game">{duel ? dt.nextGame : t.playAgain}</button>
         {shareUrl && <a href={shareUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareX}</a>}
         {fbUrl && <a href={fbUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareFacebook}</a>}
         <a href="#my-duels" className={secondary + ' h-12'}>{dt.seeMap}</a>

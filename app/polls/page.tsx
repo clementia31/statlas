@@ -10,7 +10,7 @@ import { withShare } from '@/lib/share-meta';
 export const revalidate = 3600;
 
 export const metadata = withShare({
-  title: 'Polls | Statlas',
+  title: 'Polls — guess the numbers, weigh in on history | Statlas',
   description: 'Guess the numbers, weigh in on history, then see what the data says. One vote per reader, timestamped and auditable.',
   alternates: { canonical: '/polls' },
 });

@@ -5,6 +5,7 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import type { QuizScore } from '@/lib/quiz';
 import { QUIZ_UI, localeOf, type QuizLang } from '@/lib/quiz-i18n';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
+import { RematchInbox } from '@/components/quiz/QuizRematch';
 
 // Carte du joueur (migration 069) : total de points, meilleur strike, part des points possibles, comparaison avec les autres joueurs
 // quand elle a un sens (50 réponses, 100 joueurs), puis ses trois meilleurs thèmes et les trois à travailler.
@@ -61,14 +62,20 @@ export function ScoreCard({ lang, score }: { lang: QuizLang; score: QuizScore })
 }
 
 // La même carte hors partie : une seule lecture à l'ouverture de la page pour un joueur connecté.
-export function MyScore({ sb, lang, refreshKey }: { sb: SupabaseClient | null; lang: QuizLang; refreshKey: number }) {
+export function MyScore({ sb, lang, refreshKey, onRematch }: { sb: SupabaseClient | null; lang: QuizLang; refreshKey: number; onRematch: () => void }) {
   const [score, setScore] = useState<QuizScore | null>(null);
+  const [again, setAgain] = useState(0);
   useEffect(() => {
     if (!sb) return;
     let off = false;
     sb.rpc('get_my_quiz_score').then(({ data }) => { if (!off && data) setScore(data as QuizScore); });
     return () => { off = true; };
-  }, [sb, refreshKey]);
-  if (!score?.me) return null;
-  return <ScoreCard lang={lang} score={score} />;
+  }, [sb, refreshKey, again]);
+  if (!score) return null;
+  return (
+    <>
+      <RematchInbox sb={sb} lang={lang} rematch={score.rematch} onPlay={onRematch} onChange={() => setAgain((n) => n + 1)} />
+      {score.me && <ScoreCard lang={lang} score={score} />}
+    </>
+  );
 }

@@ -61,6 +61,16 @@ export type QuizScore = {
   game: { points: number; max: number; bonus: number; levels: number[]; correct: boolean[]; practice: boolean } | null;
   me: { points: number; bonus: number; answers: number; games: number; strike: number; best_strike: number; pct: number | null; players: number; answers_needed: number; better_than: number | null } | null;
   themes: { theme: string; answers: number; pct: number }[];
+  rematch?: QuizRematch | null;
+};
+
+// Revanches (migration 075) : `after` = la partie qui vient de finir permet-elle d'en demander une ; le reste = ce qui attend le joueur.
+export type QuizRematch = {
+  after: { duel: string; name: string; iso: string; online: boolean; pending: boolean } | null;
+  incoming: { duel: string; name: string; country: string; iso: string }[];
+  waiting: { duel: string; name: string; iso: string }[];
+  declined: { duel: string; name: string; iso: string }[];
+  played: { duel: string; name: string; iso: string; you: number; them: number; result: 'won' | 'lost' | 'tie' }[];
 };
 
 // Classement général et par thème, lus avec la page (gardés une heure) : le navigateur ne lit pas la base pour changer de thème.
