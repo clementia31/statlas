@@ -17,7 +17,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: 'Country', correct: 'Correct', games: 'Games',
     howTitle: 'How the quiz works',
     how: [
-      ['Five questions, 15 seconds each.', 'Each game goes from easy to hard: two easy questions, two medium, one hard, rated by how often players get them right. A game mixes flags, capitals, dates, places and statistics. A question left unanswered counts as wrong, and so do the remaining questions of a game you leave.'],
+      ['Five questions, 15 seconds each.', 'Each game goes from easy to hard: two easy questions, two medium, one hard, rated by how often players get them right. A game mixes flags, capitals, dates, places, mental arithmetic and statistics. A question left unanswered counts as wrong, and so do the remaining questions of a game you leave.'],
       ['Answers come from the data.', 'Each statistics answer is computed from the indicator’s latest observed year, never from a projection, and is shown with its value and source after you answer. Countries whose values are too close are never put in the same question.'],
       ['A game, not a survey.', 'The ranking describes the readers who played, not a country or its people. It is shown with the number of games behind each score.'],
     ],
@@ -31,7 +31,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: 'Pays', correct: 'Bonnes réponses', games: 'Parties',
     howTitle: 'Comment fonctionne le quiz',
     how: [
-      ['Cinq questions, 15 secondes chacune.', 'Chaque partie va du plus facile au plus difficile : deux questions faciles, deux moyennes, une difficile, classées selon la réussite des joueurs. Une partie mélange drapeaux, capitales, dates, lieux et statistiques. Une question sans réponse compte comme fausse, de même que les questions restantes d’une partie abandonnée.'],
+      ['Cinq questions, 15 secondes chacune.', 'Chaque partie va du plus facile au plus difficile : deux questions faciles, deux moyennes, une difficile, classées selon la réussite des joueurs. Une partie mélange drapeaux, capitales, dates, lieux, calcul mental et statistiques. Une question sans réponse compte comme fausse, de même que les questions restantes d’une partie abandonnée.'],
       ['Les réponses viennent des données.', 'Chaque réponse de statistique est calculée à partir de la dernière année observée de l’indicateur, jamais d’une projection, et s’affiche avec sa valeur et sa source après votre réponse. Des pays aux valeurs trop proches ne figurent jamais dans la même question.'],
       ['Un jeu, pas un sondage.', 'Le classement décrit les lecteurs qui ont joué, pas un pays ni ses habitants. Il est toujours accompagné du nombre de parties.'],
     ],
@@ -45,7 +45,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: 'País', correct: 'Aciertos', games: 'Partidas',
     howTitle: 'Cómo funciona el quiz',
     how: [
-      ['Cinco preguntas, 15 segundos cada una.', 'Cada partida va de fácil a difícil: dos preguntas fáciles, dos medias y una difícil, clasificadas según los aciertos de los jugadores. Una partida mezcla banderas, capitales, fechas, lugares y estadísticas. Una pregunta sin responder cuenta como fallo, igual que las preguntas restantes de una partida abandonada.'],
+      ['Cinco preguntas, 15 segundos cada una.', 'Cada partida va de fácil a difícil: dos preguntas fáciles, dos medias y una difícil, clasificadas según los aciertos de los jugadores. Una partida mezcla banderas, capitales, fechas, lugares, cálculo mental y estadísticas. Una pregunta sin responder cuenta como fallo, igual que las preguntas restantes de una partida abandonada.'],
       ['Las respuestas salen de los datos.', 'Cada respuesta de estadística se calcula con el último año observado del indicador, nunca con una proyección, y se muestra con su valor y su fuente después de responder. Los países con valores demasiado cercanos nunca aparecen en la misma pregunta.'],
       ['Un juego, no una encuesta.', 'La clasificación describe a los lectores que jugaron, no a un país ni a su gente. Siempre se muestra con el número de partidas.'],
     ],
@@ -59,7 +59,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: 'País', correct: 'Acertos', games: 'Partidas',
     howTitle: 'Como o quiz funciona',
     how: [
-      ['Cinco perguntas, 15 segundos cada.', 'Cada partida vai do fácil ao difícil: duas perguntas fáceis, duas médias e uma difícil, classificadas pelo índice de acerto dos jogadores. Uma partida mistura bandeiras, capitais, datas, lugares e estatísticas. Uma pergunta sem resposta conta como erro, assim como as perguntas restantes de uma partida abandonada.'],
+      ['Cinco perguntas, 15 segundos cada.', 'Cada partida vai do fácil ao difícil: duas perguntas fáceis, duas médias e uma difícil, classificadas pelo índice de acerto dos jogadores. Uma partida mistura bandeiras, capitais, datas, lugares, cálculo mental e estatísticas. Uma pergunta sem resposta conta como erro, assim como as perguntas restantes de uma partida abandonada.'],
       ['As respostas vêm dos dados.', 'Cada resposta de estatística é calculada com o último ano observado do indicador, nunca com uma projeção, e aparece com seu valor e sua fonte depois que você responde. Países com valores muito próximos nunca aparecem na mesma pergunta.'],
       ['Um jogo, não uma pesquisa.', 'O ranking descreve os leitores que jogaram, não um país nem seu povo. Ele sempre aparece com o número de partidas.'],
     ],
@@ -73,7 +73,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: 'Paese', correct: 'Risposte corrette', games: 'Partite',
     howTitle: 'Come funziona il quiz',
     how: [
-      ['Cinque domande, 15 secondi ciascuna.', 'Ogni partita va dal facile al difficile: due domande facili, due medie e una difficile, classificate in base alle risposte corrette dei giocatori. Una partita mescola bandiere, capitali, date, luoghi e statistiche. Una domanda senza risposta conta come sbagliata, così come le domande rimanenti di una partita abbandonata.'],
+      ['Cinque domande, 15 secondi ciascuna.', 'Ogni partita va dal facile al difficile: due domande facili, due medie e una difficile, classificate in base alle risposte corrette dei giocatori. Una partita mescola bandiere, capitali, date, luoghi, calcolo mentale e statistiche. Una domanda senza risposta conta come sbagliata, così come le domande rimanenti di una partita abbandonata.'],
       ['Le risposte vengono dai dati.', 'Ogni risposta statistica è calcolata sull’ultimo anno osservato dell’indicatore, mai su una proiezione, ed è mostrata con valore e fonte dopo la tua risposta. Paesi con valori troppo vicini non compaiono mai nella stessa domanda.'],
       ['Un gioco, non un sondaggio.', 'La classifica descrive i lettori che hanno giocato, non un paese né i suoi abitanti. È sempre accompagnata dal numero di partite.'],
     ],
@@ -87,7 +87,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: 'Страна', correct: 'Верно', games: 'Игры',
     howTitle: 'Как устроена викторина',
     how: [
-      ['Пять вопросов, по 15 секунд на каждый.', 'Каждая игра идёт от простого к сложному: два лёгких вопроса, два средних и один трудный; сложность определяется тем, как часто игроки отвечают верно. В одной игре встречаются флаги, столицы, даты, места и статистика. Вопрос без ответа считается ошибкой, как и оставшиеся вопросы брошенной игры.'],
+      ['Пять вопросов, по 15 секунд на каждый.', 'Каждая игра идёт от простого к сложному: два лёгких вопроса, два средних и один трудный; сложность определяется тем, как часто игроки отвечают верно. В одной игре встречаются флаги, столицы, даты, места, устный счёт и статистика. Вопрос без ответа считается ошибкой, как и оставшиеся вопросы брошенной игры.'],
       ['Ответы берутся из данных.', 'Каждый ответ по статистике рассчитан по последнему году наблюдений показателя, никогда по прогнозу, и показывается со значением и источником после вашего ответа. Страны со слишком близкими значениями не попадают в один вопрос.'],
       ['Это игра, а не опрос.', 'Рейтинг описывает читателей, которые играли, а не страну и не её жителей. Он всегда показывается вместе с числом игр.'],
     ],
@@ -101,7 +101,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: '国家', correct: '答对率', games: '局数',
     howTitle: '问答规则',
     how: [
-      ['五道题，每题 15 秒。', '每局由易到难：两道简单题、两道中等题、一道难题，难度根据玩家的答对率评定。一局中会混合国旗、首都、年份、地点和统计题。未作答的题目计为答错，中途退出的一局中剩余的题目也计为答错。'],
+      ['五道题，每题 15 秒。', '每局由易到难：两道简单题、两道中等题、一道难题，难度根据玩家的答对率评定。一局中会混合国旗、首都、年份、地点、心算和统计题。未作答的题目计为答错，中途退出的一局中剩余的题目也计为答错。'],
       ['答案来自数据。', '每道统计题的答案均根据该指标最近一年的观测值计算，绝不使用预测值，并在您作答后显示数值和来源。数值过于接近的国家不会出现在同一道题中。'],
       ['这是游戏，不是调查。', '排名反映的是参与游戏的读者，而不是某个国家或其人民。排名始终与局数一同显示。'],
     ],
@@ -115,7 +115,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: '国', correct: '正答率', games: 'ゲーム数',
     howTitle: 'クイズのしくみ',
     how: [
-      ['5問、1問につき15秒。', '各ゲームは易しい問題から難しい問題へ進みます。易しい問題が2問、普通が2問、難しい問題が1問で、難易度はプレイヤーの正答率によって決まります。1ゲームには国旗、首都、年代、場所、統計の問題が混ざります。無回答の問題は不正解となり、途中でやめたゲームの残りの問題も不正解になります。'],
+      ['5問、1問につき15秒。', '各ゲームは易しい問題から難しい問題へ進みます。易しい問題が2問、普通が2問、難しい問題が1問で、難易度はプレイヤーの正答率によって決まります。1ゲームには国旗、首都、年代、場所、暗算、統計の問題が混ざります。無回答の問題は不正解となり、途中でやめたゲームの残りの問題も不正解になります。'],
       ['答えはデータに基づきます。', '統計問題の答えは、その指標の最新の観測年から算出され、予測値は使いません。回答後に数値と出典が表示されます。数値が近すぎる国が同じ問題に並ぶことはありません。'],
       ['調査ではなく、ゲームです。', 'ランキングはプレイした読者を表すもので、国やその国民を表すものではありません。常にゲーム数とあわせて表示されます。'],
     ],
@@ -129,7 +129,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: 'Ülke', correct: 'Doğru', games: 'Oyun',
     howTitle: 'Yarışma nasıl işler',
     how: [
-      ['Beş soru, her biri 15 saniye.', 'Her oyun kolaydan zora gider: iki kolay, iki orta, bir zor soru. Zorluk, oyuncuların soruyu ne sıklıkla doğru bildiğine göre belirlenir. Bir oyunda bayraklar, başkentler, tarihler, yerler ve istatistikler karışık gelir. Cevapsız bırakılan soru yanlış sayılır; yarıda bırakılan oyunun kalan soruları da öyle.'],
+      ['Beş soru, her biri 15 saniye.', 'Her oyun kolaydan zora gider: iki kolay, iki orta, bir zor soru. Zorluk, oyuncuların soruyu ne sıklıkla doğru bildiğine göre belirlenir. Bir oyunda bayraklar, başkentler, tarihler, yerler, zihinden hesap ve istatistikler karışık gelir. Cevapsız bırakılan soru yanlış sayılır; yarıda bırakılan oyunun kalan soruları da öyle.'],
       ['Cevaplar verilerden gelir.', 'Her istatistik cevabı, göstergenin gözlemlenen son yılından hesaplanır, asla bir tahminden değil; sen cevap verdikten sonra değeri ve kaynağıyla birlikte gösterilir. Değerleri birbirine çok yakın olan ülkeler aynı soruda yer almaz.'],
       ['Bu bir oyun, anket değil.', 'Sıralama bir ülkeyi ya da halkını değil, oynayan okurları anlatır. Her zaman oyun sayısıyla birlikte gösterilir.'],
     ],
@@ -143,7 +143,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: 'Land', correct: 'Richtig', games: 'Spiele',
     howTitle: 'So funktioniert das Quiz',
     how: [
-      ['Fünf Fragen, je 15 Sekunden.', 'Jedes Spiel geht von leicht nach schwer: zwei leichte Fragen, zwei mittlere, eine schwere. Die Einstufung richtet sich danach, wie oft die Spieler richtig antworten. Ein Spiel mischt Flaggen, Hauptstädte, Jahreszahlen, Orte und Statistiken. Eine unbeantwortete Frage zählt als falsch, ebenso die restlichen Fragen eines abgebrochenen Spiels.'],
+      ['Fünf Fragen, je 15 Sekunden.', 'Jedes Spiel geht von leicht nach schwer: zwei leichte Fragen, zwei mittlere, eine schwere. Die Einstufung richtet sich danach, wie oft die Spieler richtig antworten. Ein Spiel mischt Flaggen, Hauptstädte, Jahreszahlen, Orte, Kopfrechnen und Statistiken. Eine unbeantwortete Frage zählt als falsch, ebenso die restlichen Fragen eines abgebrochenen Spiels.'],
       ['Die Antworten stammen aus den Daten.', 'Jede Statistik-Antwort wird aus dem letzten beobachteten Jahr des Indikators berechnet, nie aus einer Prognose, und nach deiner Antwort mit Wert und Quelle angezeigt. Länder mit zu ähnlichen Werten stehen nie in derselben Frage.'],
       ['Ein Spiel, keine Umfrage.', 'Die Rangliste beschreibt die Leser, die gespielt haben, nicht ein Land oder seine Bevölkerung. Sie wird immer mit der Zahl der Spiele angezeigt.'],
     ],
@@ -157,7 +157,7 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     country: 'Negara', correct: 'Benar', games: 'Permainan',
     howTitle: 'Cara kerja kuis',
     how: [
-      ['Lima pertanyaan, masing-masing 15 detik.', 'Setiap permainan berjalan dari mudah ke sulit: dua pertanyaan mudah, dua sedang, satu sulit, dinilai dari seberapa sering pemain menjawab benar. Satu permainan mencampur bendera, ibu kota, tahun, tempat, dan statistik. Pertanyaan yang tidak dijawab dihitung salah, begitu juga sisa pertanyaan dari permainan yang ditinggalkan.'],
+      ['Lima pertanyaan, masing-masing 15 detik.', 'Setiap permainan berjalan dari mudah ke sulit: dua pertanyaan mudah, dua sedang, satu sulit, dinilai dari seberapa sering pemain menjawab benar. Satu permainan mencampur bendera, ibu kota, tahun, tempat, hitung cepat, dan statistik. Pertanyaan yang tidak dijawab dihitung salah, begitu juga sisa pertanyaan dari permainan yang ditinggalkan.'],
       ['Jawaban berasal dari data.', 'Setiap jawaban statistik dihitung dari tahun pengamatan terakhir indikator, tidak pernah dari proyeksi, dan ditampilkan bersama nilai dan sumbernya setelah kamu menjawab. Negara dengan nilai yang terlalu berdekatan tidak pernah muncul dalam pertanyaan yang sama.'],
       ['Ini permainan, bukan survei.', 'Peringkat menggambarkan pembaca yang bermain, bukan sebuah negara atau rakyatnya. Peringkat selalu ditampilkan bersama jumlah permainan.'],
     ],

@@ -205,6 +205,8 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
         </label>
       </div>
       {error && <p role="alert" className="mb-4 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14.5px] text-red">{error}</p>}
+      {/* Les revanches qu'on demande au joueur s'affichent ici, au-dessus de la carte de départ (MyScore les y dépose). */}
+      <div id="quiz-rematch-slot" className="[&>div]:mb-4 [&>div]:mt-0" />
 
       {!ready || (user && profile === undefined) ? (
         <div className={`${card} text-[15px] text-textSecondary`} aria-busy="true">{t.loading}</div>

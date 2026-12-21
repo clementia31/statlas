@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { QuizScore } from '@/lib/quiz';
 import { QUIZ_UI, localeOf, type QuizLang } from '@/lib/quiz-i18n';
@@ -71,10 +72,14 @@ export function MyScore({ sb, lang, refreshKey, onRematch }: { sb: SupabaseClien
     sb.rpc('get_my_quiz_score').then(({ data }) => { if (!off && data) setScore(data as QuizScore); });
     return () => { off = true; };
   }, [sb, refreshKey, again]);
+  // Les revanches reçues montent en haut de l'écran (emplacement prévu par QuizGame), pour ne pas être ratées sur téléphone.
+  const [slot, setSlot] = useState<HTMLElement | null>(null);
+  useEffect(() => { setSlot(document.getElementById('quiz-rematch-slot')); }, [score]);
   if (!score) return null;
+  const inbox = <RematchInbox sb={sb} lang={lang} rematch={score.rematch} onPlay={onRematch} onChange={() => setAgain((n) => n + 1)} />;
   return (
     <>
-      <RematchInbox sb={sb} lang={lang} rematch={score.rematch} onPlay={onRematch} onChange={() => setAgain((n) => n + 1)} />
+      {slot ? createPortal(inbox, slot) : inbox}
       {score.me && <ScoreCard lang={lang} score={score} />}
     </>
   );
