@@ -2,14 +2,15 @@ import Link from 'next/link';
 import AppShell from '@/components/AppShell';
 import { getDossiers } from '@/lib/gazette';
 import { CompactMasthead, GazettePage } from '@/components/gazette/Gazette';
+import { withShare } from '@/lib/share-meta';
 
 export const revalidate = 3600;
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Dossiers — The Statlas Gazette',
   description: 'Series of articles of The Statlas Gazette gathered by theme.',
   alternates: { canonical: '/gazette/dossiers' },
-};
+});
 
 export default async function DossiersPage() {
   const dossiers = await getDossiers();

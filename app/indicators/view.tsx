@@ -13,12 +13,13 @@ import IndicatorSelect from '@/components/controls/IndicatorSelect';
 import YearSelect from '@/components/controls/YearSelect';
 import { DEFAULT_INDICATOR, getCatalog, getIndicatorYears, getWorldSeries, getYearValues, isCityIndicator, pickYear, rankValues } from '@/lib/data';
 import { formatValue, isAdditive, unitLabel } from '@/lib/format';
+import { withShare } from '@/lib/share-meta';
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Indicators — sourced world statistics | Statlas',
   description: 'Browse every indicator: world map, trend, ranking and metadata, with the source and licence of each dataset.',
   alternates: { canonical: '/indicators' },
-};
+});
 
 const TABS = [
   { key: 'overview', label: 'Overview' },

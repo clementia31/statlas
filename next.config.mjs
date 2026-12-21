@@ -28,7 +28,9 @@ const nextConfig = {
     ]);
     // Sur un domaine studio.* (ex. studio.finalea.fr), l'accueil mène directement au Studio
     const studio = [{ source: '/', has: [{ type: 'host', value: 'studio\\..*' }], destination: '/studio', permanent: false }];
-    return [...gazette, ...admin, ...english, ...studio];
+    // L'ancienne page « Analysis » est fusionnée dans The Gazette : vraie redirection définitive (la page de renvoi répondait « 200 » sans adresse de référence)
+    const merged = [{ source: '/analysis', destination: '/gazette', permanent: true }];
+    return [...gazette, ...admin, ...english, ...merged, ...studio];
   },
   // Les pages publiques sont préparées à l'avance (statiques, renouvelées chaque heure). Quand l'adresse porte un paramètre
   // (?year=, ?indicator=…), la demande est servie par la page jumelle sous /q, calculée à la demande. L'adresse visible ne change pas.

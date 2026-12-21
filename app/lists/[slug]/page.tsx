@@ -4,6 +4,7 @@ import AppShell from '@/components/AppShell';
 import PageHeader from '@/components/ui/PageHeader';
 import Flag from '@/components/ui/Flag';
 import { STATUS_LABEL, formatListValue, getList } from '@/lib/lists';
+import { withShare } from '@/lib/share-meta';
 
 export const revalidate = 3600;
 export function generateStaticParams() {
@@ -13,11 +14,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: { slug: string } }) {
   const data = await getList(params.slug);
   if (!data) return { title: 'List not found | Statlas' };
-  return {
+  return withShare({
     title: `${data.meta.title} — Statlas Lists`,
     description: data.meta.subtitle ?? undefined,
     alternates: { canonical: `/lists/${params.slug}` },
-  };
+  });
 }
 
 const STATUS_CLS = {

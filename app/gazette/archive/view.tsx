@@ -2,12 +2,13 @@ import Link from 'next/link';
 import AppShell from '@/components/AppShell';
 import { ArticleList, CompactMasthead, GazettePage, SectionLabel, typeLabel } from '@/components/gazette/Gazette';
 import { getArchiveArticles, getDomains } from '@/lib/gazette';
+import { withShare } from '@/lib/share-meta';
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Archive — The Statlas Gazette',
   description: 'Every article of The Statlas Gazette, by year, domain and type.',
   alternates: { canonical: '/gazette/archive' },
-};
+});
 
 const TYPES = ['analysis', 'data_story', 'brief', 'editorial', 'reference', 'methodology'];
 

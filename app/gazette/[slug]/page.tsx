@@ -6,6 +6,7 @@ import { ArticleList, CompactMasthead, GazettePage, Kicker, Ornament, SectionLab
 import { getArticleBySlug } from '@/lib/supabase';
 import { getDomainBySlug, getArticlesByDomain, getDisciplines, getRelatedForArticle } from '@/lib/gazette';
 import { notFound } from 'next/navigation';
+import { withShare } from '@/lib/share-meta';
 
 export const revalidate = 3600;
 export function generateStaticParams() {
@@ -14,7 +15,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const domain = await getDomainBySlug(params.slug);
-  if (domain) return { title: `${domain.name} — The Statlas Gazette`, alternates: { canonical: `/gazette/${domain.slug}` } };
+  if (domain) return withShare({ title: `${domain.name} — The Statlas Gazette`, alternates: { canonical: `/gazette/${domain.slug}` } });
   const article = await getArticleBySlug(params.slug);
   if (!article) return { title: 'Article not found — The Statlas Gazette' };
   const description = article.subtitle ?? undefined;
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     title: `${article.title} — The Statlas Gazette`,
     description,
     alternates: { canonical: `/gazette/${article.slug}` },
-    openGraph: { type: 'article', title: article.title, description, publishedTime: article.published_at ?? undefined, authors: article.author_name ? [article.author_name] : undefined },
+    openGraph: { type: 'article', title: article.title, description, url: `/gazette/${article.slug}`, siteName: 'Statlas', publishedTime: article.published_at ?? undefined, authors: article.author_name ? [article.author_name] : undefined },
   };
 }
 

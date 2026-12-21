@@ -8,12 +8,13 @@ import CountrySelector from '@/components/CountrySelector';
 import { SERIES_COLORS } from '@/lib/colors';
 import { getBenchmarkData, PRESETS, type BenchmarkMode } from '@/lib/benchmark';
 import { formatValue, shortSource } from '@/lib/format';
+import { withShare } from '@/lib/share-meta';
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Benchmark countries | Statlas',
   description: 'Compare up to six countries across development and economic indicators on a single radar chart.',
   alternates: { canonical: '/benchmark' },
-};
+});
 
 export default async function BenchmarkPage({
   searchParams,

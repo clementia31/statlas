@@ -12,6 +12,7 @@ import { getCountryExtras } from '@/lib/country-facts';
 import { getCountryForecasts, getCountryIndicators, getCountrySeries } from '@/lib/data';
 import { formatValue, shortSource } from '@/lib/format';
 import { regionOf, ISO } from '@/lib/iso';
+import { withShare } from '@/lib/share-meta';
 
 // Lectures gardées une heure (voir lib/supabase.ts) : un robot qui repasse sur la page ne sollicite plus la base.
 async function getEntity(slug: string) {
@@ -27,11 +28,11 @@ async function getEntity(slug: string) {
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const e = await getEntity(params.slug);
   if (!e) return { title: 'Country not found | Statlas' };
-  return {
+  return withShare({
     title: `${e.name_default} — key statistics | Statlas`,
     description: `GDP, population, human development, life expectancy and more for ${e.name_default}, with sources and world rankings.`,
     alternates: { canonical: `/countries/${e.slug}` },
-  };
+  });
 }
 
 const TREND_DEFAULT = 'gdp-ppp-per-capita-intl-dollar';

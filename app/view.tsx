@@ -17,10 +17,11 @@ import {
   rankValues,
 } from '@/lib/data';
 import { formatChange, formatValue } from '@/lib/format';
+import { withShare } from '@/lib/share-meta';
 
-export const metadata = {
+export const metadata = withShare({
   alternates: { canonical: '/' },
-};
+});
 
 export default async function OverviewPage({ searchParams }: { searchParams: { indicator?: string; year?: string } }) {
   const catalog = await getCountryCatalog();

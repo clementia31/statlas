@@ -1,11 +1,12 @@
 import AppShell from '@/components/AppShell';
 import { getAllSources } from '@/lib/supabase';
+import { withShare } from '@/lib/share-meta';
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Bibliography — every source and its licence | Statlas',
   description: 'Every source behind Statlas figures, with its publisher, its licence and the indicators it feeds.',
   alternates: { canonical: '/bibliography' },
-};
+});
 
 export default async function BibliographyPage({
   searchParams,

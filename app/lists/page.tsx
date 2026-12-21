@@ -5,14 +5,15 @@ import SectionTabs from '@/components/ui/SectionTabs';
 import Flag from '@/components/ui/Flag';
 import EmptyState from '@/components/ui/EmptyState';
 import { formatListValue, getLists } from '@/lib/lists';
+import { withShare } from '@/lib/share-meta';
 
 export const revalidate = 3600;
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Lists — sourced rankings beyond countries | Statlas',
   description: 'Sourced rankings beyond country statistics: the most expensive paintings, and more. Every entry carries its source and its status.',
   alternates: { canonical: '/lists' },
-};
+});
 
 export default async function ListsPage() {
   const lists = await getLists();

@@ -9,12 +9,13 @@ import CountrySelector from '@/components/CountrySelector';
 import LineChart from '@/components/LineChart';
 import IndicatorSelect from '@/components/controls/IndicatorSelect';
 import { getCountries, getCountryCatalog, getCountrySeries, getYearValues } from '@/lib/data';
+import { withShare } from '@/lib/share-meta';
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Compare countries | Statlas',
   description: 'Compare countries side by side on any indicator, with sources and long-run series.',
   alternates: { canonical: '/compare' },
-};
+});
 
 // Colonnes du tableau comparatif : chaque colonne utilise l'année de référence de son indicateur
 const TABLE_INDICATORS = [

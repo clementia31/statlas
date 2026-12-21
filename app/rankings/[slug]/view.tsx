@@ -10,17 +10,18 @@ import RankingTable from '@/components/RankingTable';
 import YearSelect from '@/components/controls/YearSelect';
 import { getAggregates, getIndicatorMeta, getSourceLicence, getIndicatorYears, getYearValues, isCityIndicator, pickYear, rankValues } from '@/lib/data';
 import { formatValue, shortSource } from '@/lib/format';
+import { withShare } from '@/lib/share-meta';
 
 // Lectures gardées une heure (voir lib/supabase.ts) : un robot qui repasse sur la page ne sollicite plus la base.
 export async function generateMetadata({ params }: { params: { slug: string } }) {
   const meta = await getIndicatorMeta(params.slug);
   if (!meta) return { title: 'Ranking not found | Statlas' };
-  return {
+  return withShare({
     title: `${meta.name} — world ranking ${meta.ref_year} | Statlas`,
     description: `${meta.ref_coverage} countries ranked by ${meta.name} in ${meta.ref_year}. Source: ${meta.source_name}.`,
     // Une seule adresse de référence par classement, quelle que soit l'année choisie dans la page
     alternates: { canonical: `/rankings/${meta.slug}` },
-  };
+  });
 }
 
 export default async function RankingPage({ params, searchParams }: { params: { slug: string }; searchParams: { year?: string } }) {

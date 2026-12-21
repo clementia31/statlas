@@ -6,12 +6,13 @@ import EmptyState from '@/components/ui/EmptyState';
 import AnimatedMap from '@/components/AnimatedMap';
 import IndicatorSelect from '@/components/controls/IndicatorSelect';
 import { DEFAULT_INDICATOR, getAllYearValues, getCountryCatalog } from '@/lib/data';
+import { withShare } from '@/lib/share-meta';
 
-export const metadata = {
+export const metadata = withShare({
   title: 'World map of statistics | Statlas',
   description: 'Explore any indicator on a world map, year by year, with its source.',
   alternates: { canonical: '/map' },
-};
+});
 
 export default async function MapPage({ searchParams }: { searchParams: { indicator?: string } }) {
   const catalog = await getCountryCatalog();

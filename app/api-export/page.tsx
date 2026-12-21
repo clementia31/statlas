@@ -3,14 +3,15 @@ import PageHeader from '@/components/ui/PageHeader';
 import Panel from '@/components/ui/Panel';
 import { getCatalog } from '@/lib/data';
 import { unitLabel } from '@/lib/format';
+import { withShare } from '@/lib/share-meta';
 
 export const revalidate = 3600;
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Export & API | Statlas',
   description: 'Download every Statlas indicator as CSV, with its source and unit.',
   alternates: { canonical: '/api-export' },
-};
+});
 
 export default async function ExportPage() {
   const catalog = await getCatalog();

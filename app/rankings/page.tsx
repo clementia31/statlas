@@ -5,14 +5,15 @@ import SectionTabs from '@/components/ui/SectionTabs';
 import Flag from '@/components/ui/Flag';
 import { getCountryCatalog, getPodiums } from '@/lib/data';
 import { formatValue } from '@/lib/format';
+import { withShare } from '@/lib/share-meta';
 
 export const revalidate = 3600;
 
-export const metadata = {
+export const metadata = withShare({
   title: 'World rankings — every indicator ranked | Statlas',
   description: 'Every Statlas indicator ranked across countries, with sources and the year of the data.',
   alternates: { canonical: '/rankings' },
-};
+});
 
 export default async function RankingsPage() {
   const [catalog, podiums] = await Promise.all([getCountryCatalog(), getPodiums()]);

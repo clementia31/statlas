@@ -5,14 +5,15 @@ import { getCountries } from '@/lib/data';
 import { loadPollLinks, loadPolls } from '@/lib/polls';
 import { CONTACT_EMAIL } from '@/lib/site';
 import { supabase } from '@/lib/supabase';
+import { withShare } from '@/lib/share-meta';
 
 export const revalidate = 3600;
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Polls | Statlas',
   description: 'Guess the numbers, weigh in on history, then see what the data says. One vote per reader, timestamped and auditable.',
   alternates: { canonical: '/polls' },
-};
+});
 
 export default async function PollsPage() {
   const [polls, countries] = await Promise.all([loadPolls(supabase), getCountries()]);

@@ -6,15 +6,16 @@ import Flag from '@/components/ui/Flag';
 import EmptyState from '@/components/ui/EmptyState';
 import { supabase } from '@/lib/supabase';
 import { getYearValues, type IndicatorMeta } from '@/lib/data';
+import { withShare } from '@/lib/share-meta';
 
 export const revalidate = 3600;
 
-export const metadata = {
+export const metadata = withShare({
   title: 'Sport & space — titles, medals and satellites by country | Statlas',
   description:
     'Which countries win the World Cups, Olympic medals, Grand Slams and Formula One titles — and who owns the satellites in orbit. Complete histories, by country.',
   alternates: { canonical: '/sport' },
-};
+});
 
 // Familles affichées, dans l'ordre ; un indicateur va dans la première famille dont le préfixe correspond
 const FAMILIES: { name: string; prefixes: string[] }[] = [

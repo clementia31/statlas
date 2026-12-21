@@ -1,13 +1,14 @@
 import Link from 'next/link';
 import AppShell from '@/components/AppShell';
 import { CONTACT_EMAIL, X_URL } from '@/lib/site';
+import { withShare } from '@/lib/share-meta';
 
-export const metadata = {
+export const metadata = withShare({
   title: 'About & methodology | Statlas',
   description:
     'The rules Statlas follows: one named source per indicator, nothing invented, projections flagged, licences checked, no country favoured.',
   alternates: { canonical: '/about' },
-};
+});
 
 const RULES: [string, string][] = [
   ['One source per indicator', 'Each indicator comes from a single, named organisation. We never blend two sources into one series, so a figure can always be traced back to where it was published.'],

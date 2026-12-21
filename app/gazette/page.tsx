@@ -3,14 +3,15 @@ import AppShell from '@/components/AppShell';
 import { leadText } from '@/components/gazette/ArticleBody';
 import { getDomains, getDisciplines, getFeaturedAndLatest, getActiveChartOfWeek } from '@/lib/gazette';
 import { ArticleList, DoubleRule, GazettePage, Kicker, Masthead, Ornament, SectionLabel, articleDate, typeLabel } from '@/components/gazette/Gazette';
+import { withShare } from '@/lib/share-meta';
 
 export const revalidate = 3600;
 
-export const metadata = {
+export const metadata = withShare({
   title: 'The Statlas Gazette — A quantitative journal of the world',
   description: 'Essays and references on the quantitative social sciences, backed by sourced data.',
   alternates: { canonical: '/gazette' },
-};
+});
 
 export default async function GazetteHome() {
   const [domains, disciplines, { featured, latest }, chartOfWeek] = await Promise.all([
