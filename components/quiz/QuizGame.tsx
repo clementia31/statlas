@@ -37,6 +37,8 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const [profile, setProfile] = useState<Me | null | undefined>(undefined);
   // Recharge « My duels » après chaque partie terminée.
   const [duelsKey, setDuelsKey] = useState(0);
+  // Parties déjà jouées : les trois premières sont des entraînements contre un bot ; ensuite le bot est proposé au choix.
+  const [games, setGames] = useState<number | null>(null);
   const [profileError, setProfileError] = useState('');
   const [signIn, setSignIn] = useState(false);
   // Langue du jeu : choisie par le joueur (gardée dans le navigateur), sinon celle du navigateur. La page reste en anglais.
@@ -102,12 +104,12 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [userId]);
 
-  const start = useCallback(async () => {
+  const start = useCallback(async (bot?: unknown) => {
     const sb = sbRef.current;
     if (!sb) return;
     setError('');
     setPhase('starting');
-    const { data, error: err } = await sb.rpc('quiz_start', { p_theme: theme });
+    const { data, error: err } = await sb.rpc('quiz_start', typeof bot === 'string' ? { p_theme: theme, p_bot: bot } : { p_theme: theme });
     if (err || !data) {
       setPhase('idle');
       setError(err?.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_UI[lang].startFailed);
@@ -184,7 +186,8 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const final = phase === 'done' ? reveals[reveals.length - 1] : null;
   const myIso = (profile?.nationality_id && countries.find((c) => c.id === profile.nationality_id)?.iso) || null;
   const dt = QUIZ_DUEL_UI[lang];
-  const opp = game?.duel?.opponent ?? null;
+  const bot = game?.bot ?? null;
+  const opp = game?.duel?.opponent ?? bot ?? null;
 
   return (
     <div ref={topRef} className="max-w-3xl scroll-mt-24" lang={localeOf(lang)}>
@@ -243,7 +246,8 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
         />
       ) : playing && game && q ? (
         <div className={card}>
-          {opp && <DuelBoard lang={lang} myIso={myIso} myScore={reveals.filter((r) => r.is_correct).length} opponent={opp} theirScore={reveals[reveals.length - 1]?.opponent_score ?? 0} />}
+          {game.practice && <p className="mb-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[13.5px] font-medium text-textSecondary">{dt.practiceBanner(game.practice.n, game.practice.of)}</p>}
+          {opp && <DuelBoard lang={lang} myIso={myIso} myScore={reveals.filter((r) => r.is_correct).length} opponent={opp} theirScore={reveals[reveals.length - 1]?.opponent_score ?? 0} botLevel={bot?.level} />}
           <div className="flex items-center justify-between gap-3 text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">
             <span>{t.questionOf(step + 1, game.questions.length)} · {t.themes[q.theme] ?? q.theme}</span>
             <span aria-hidden="true" className={`tabular-nums ${phase === 'question' && left <= 5 ? 'text-red' : ''}`}>{phase === 'question' ? t.seconds(Math.ceil(left)) : ''}</span>
@@ -273,7 +277,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
                 >
                   {/* Après la réponse : le drapeau de chaque joueur sur l'option qu'il a choisie */}
                   {reveal && isPicked && <AnswerChip iso={myIso} label={dt.you} side="left" good={isRight} />}
-                  {reveal && opp && reveal.opponent_choice === i && <AnswerChip iso={opp.iso} label={opp.name} side="right" good={isRight} />}
+                  {reveal && opp && reveal.opponent_choice === i && <AnswerChip iso={opp.iso} label={bot ? `${opp.name} · ${dt.botTag}` : opp.name} side="right" good={isRight} />}
                   {q.kind === 'flag' ? (
                     <>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -307,7 +311,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           <BrandFooter />
         </div>
       ) : final && game ? (
-        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={start} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
+        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={() => start()} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
       ) : (
         <div className={card}>
           <h2 className="font-serif text-[24px] font-semibold">{t.ready(profile.username)}</h2>
@@ -323,12 +327,26 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
             </div>
           </fieldset>
           <div className="mt-5 flex flex-wrap items-center gap-2.5">
-            <button type="button" onClick={start} disabled={phase === 'starting'} className={primary}>{phase === 'starting' ? t.starting : t.start}</button>
+            <button type="button" onClick={() => start()} disabled={phase === 'starting'} className={primary}>{phase === 'starting' ? t.starting : t.start}</button>
             <button type="button" onClick={() => sbRef.current?.auth.signOut()} className={secondary + ' h-12'}>{t.signOut}</button>
           </div>
+          {games !== null && games < 3 && <p className="mt-4 rounded-lg border border-border bg-panel2/60 px-3 py-2.5 text-[14px] text-textSecondary">{dt.practiceIntro}</p>}
+          {games !== null && games >= 3 && (
+            <div className="mt-5 border-t border-border pt-4">
+              <p className="text-[13.5px] text-textSecondary">{dt.playBot}</p>
+              <div className="mt-2 flex flex-wrap gap-2">
+                {(['easy', 'medium', 'expert'] as const).map((lv) => (
+                  <button key={lv} type="button" disabled={phase === 'starting'} onClick={() => start(lv)} className={secondary}>
+                    {dt.botTag} · {dt.levels[lv]}
+                  </button>
+                ))}
+              </div>
+              <p className="mt-2 text-[13px] text-textMuted">{dt.botNote}</p>
+            </div>
+          )}
         </div>
       )}
-      {user && profile && !playing && <MyDuels sb={sbRef.current} lang={lang} myIso={myIso} refreshKey={duelsKey} />}
+      {user && profile && !playing && <MyDuels sb={sbRef.current} lang={lang} myIso={myIso} refreshKey={duelsKey} onGames={setGames} />}
     </div>
   );
 }
@@ -336,7 +354,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
 function Result({ game, reveals, final, username, onAgain, lang, countries, myIso, sb }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void; lang: QuizLang; countries: Country[]; myIso: string | null; sb: SupabaseClient | null }) {
   const dt = QUIZ_DUEL_UI[lang];
   const duel = final.duel ?? null;
-  const opp = game.duel?.opponent ?? null;
+  const opp = game.duel?.opponent ?? game.bot ?? null;
   const t = QUIZ_UI[lang];
   const nf = new Intl.NumberFormat(localeOf(lang));
   const cName = final.country ? countryName(final.country.iso, lang, final.country.name) : '';
@@ -346,7 +364,7 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
   // Facebook ne reprend que l'adresse : le titre et l'image viennent de la page (app/quiz/opengraph-image.tsx).
   const [fbUrl, setFbUrl] = useState('');
   useEffect(() => {
-    const text = duel?.status === 'done' && duel.result === 'won' && c
+    const text = duel?.status === 'done' && duel.result === 'won' && !duel.bot && c
       ? dt.shareWon(duel.you, duel.them, cName, flagEmoji(c.iso), countryName(duel.opponent.iso, lang, duel.opponent.country), flagEmoji(duel.opponent.iso))
       : c ? t.share(score, QUIZ_QUESTIONS, cName, flagEmoji(c.iso)) : t.shareAlone(score, QUIZ_QUESTIONS);
     setShareUrl(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(`${window.location.origin}/quiz`)}`);
@@ -410,7 +428,7 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
                 {opp && typeof r.opponent_choice === 'number' && (
                   <p className="mt-0.5 text-[13.5px] text-textSecondary">
                     <span className={r.opponent_choice === r.correct_idx ? 'font-semibold text-green' : 'font-semibold text-red'}>{r.opponent_choice === r.correct_idx ? '✓' : '✗'}</span>{' '}
-                    {opp.name}: {r.opponent_choice >= 0 && r.options[r.opponent_choice] ? countryName(r.options[r.opponent_choice].iso, lang, r.options[r.opponent_choice].label) : dt.noAnswer}
+                    {opp.name}{game.bot ? ` · ${dt.botTag}` : ''}: {r.opponent_choice >= 0 && r.options[r.opponent_choice] ? countryName(r.options[r.opponent_choice].iso, lang, r.options[r.opponent_choice].label) : dt.noAnswer}
                   </p>
                 )}
               </div>

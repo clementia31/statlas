@@ -52,6 +52,17 @@ export type DuelUi = {
   tie: string;
   details: string;
   shareWon: (you: number, them: number, myCountry: string, myFlag: string, oppCountry: string, oppFlag: string) => string;
+  // Bots d'entraînement : toujours annoncés comme des bots, avec leur niveau.
+  botTag: string;
+  levels: Record<string, string>;
+  playBot: string;
+  botNote: string;
+  practiceBanner: (n: number, of: number) => string;
+  practiceIntro: string;
+  practiceNote: string;
+  botWon: (level: string) => string;
+  botLost: (level: string) => string;
+  botTie: (level: string) => string;
 };
 
 export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
@@ -105,6 +116,16 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     tie: 'Draw',
     details: 'Details',
     shareWon: (y, t, mc, mf, oc, of) => `I won my duel ${y}–${t} for ${mc} ${mf} against a player from ${oc} ${of} on Know the World, the Statlas quiz. Can your country do better?`,
+    botTag: "Bot",
+    levels: { easy: "Easy", medium: "Medium", expert: "Expert" },
+    playBot: "Or practise against a bot",
+    botNote: "Practice only: a game against a bot never counts for your country.",
+    practiceBanner: (n, of) => `Practice game ${n} of ${of}: it does not count.`,
+    practiceIntro: "Your first three games are practice games against a bot. They do not count for your country.",
+    practiceNote: "Practice game: it does not count for your country or your duel record.",
+    botWon: (l) => `You beat the bot (${l})`,
+    botLost: (l) => `The bot wins (${l})`,
+    botTie: (l) => `A draw with the bot (${l})`,
   },
   fr: {
     you: 'Vous',
@@ -156,6 +177,16 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     tie: 'Égalité',
     details: 'Détail',
     shareWon: (y, t, mc, mf, oc, of) => `J’ai gagné mon duel ${y}–${t} pour mon pays (${mc} ${mf}) contre un joueur de ce pays : ${oc} ${of}, sur Know the World, le quiz de Statlas. Votre pays fera-t-il mieux ?`,
+    botTag: "Bot",
+    levels: { easy: "Facile", medium: "Moyen", expert: "Expert" },
+    playBot: "Ou s’entraîner contre un bot",
+    botNote: "Entraînement seulement : une partie contre un bot ne compte jamais pour votre pays.",
+    practiceBanner: (n, of) => `Partie d’entraînement ${n} sur ${of} : elle ne compte pas.`,
+    practiceIntro: "Vos trois premières parties sont des parties d’entraînement contre un bot. Elles ne comptent pas pour votre pays.",
+    practiceNote: "Partie d’entraînement : elle ne compte ni pour votre pays ni dans votre bilan de duels.",
+    botWon: (l) => `Vous avez battu le bot (${l})`,
+    botLost: (l) => `Le bot l’emporte (${l})`,
+    botTie: (l) => `Égalité avec le bot (${l})`,
   },
   es: {
     you: 'Tú',
@@ -207,6 +238,16 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     tie: 'Empate',
     details: 'Detalle',
     shareWon: (y, t, mc, mf, oc, of) => `Gané mi duelo ${y}–${t} por mi país (${mc} ${mf}) contra un jugador de este país: ${oc} ${of}, en Know the World, el quiz de Statlas. ¿Tu país puede hacerlo mejor?`,
+    botTag: "Bot",
+    levels: { easy: "Fácil", medium: "Medio", expert: "Experto" },
+    playBot: "O practica contra un bot",
+    botNote: "Solo práctica: una partida contra un bot nunca cuenta para tu país.",
+    practiceBanner: (n, of) => `Partida de práctica ${n} de ${of}: no cuenta.`,
+    practiceIntro: "Tus tres primeras partidas son de práctica contra un bot. No cuentan para tu país.",
+    practiceNote: "Partida de práctica: no cuenta para tu país ni en tu balance de duelos.",
+    botWon: (l) => `Le ganaste al bot (${l})`,
+    botLost: (l) => `Gana el bot (${l})`,
+    botTie: (l) => `Empate con el bot (${l})`,
   },
   pt: {
     you: 'Você',
@@ -258,6 +299,16 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     tie: 'Empate',
     details: 'Detalhes',
     shareWon: (y, t, mc, mf, oc, of) => `Venci meu duelo por ${y}–${t} pelo meu país (${mc} ${mf}) contra um jogador deste país: ${oc} ${of}, no Know the World, o quiz da Statlas. O seu país faz melhor?`,
+    botTag: "Bot",
+    levels: { easy: "Fácil", medium: "Médio", expert: "Especialista" },
+    playBot: "Ou treine contra um bot",
+    botNote: "Apenas treino: uma partida contra um bot nunca conta para o seu país.",
+    practiceBanner: (n, of) => `Partida de treino ${n} de ${of}: não conta.`,
+    practiceIntro: "Suas três primeiras partidas são de treino contra um bot. Elas não contam para o seu país.",
+    practiceNote: "Partida de treino: não conta para o seu país nem no seu retrospecto de duelos.",
+    botWon: (l) => `Você venceu o bot (${l})`,
+    botLost: (l) => `O bot venceu (${l})`,
+    botTie: (l) => `Empate com o bot (${l})`,
   },
   it: {
     you: 'Tu',
@@ -309,6 +360,16 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     tie: 'Pareggio',
     details: 'Dettagli',
     shareWon: (y, t, mc, mf, oc, of) => `Ho vinto il mio duello ${y}–${t} per il mio paese (${mc} ${mf}) contro un giocatore di questo paese: ${oc} ${of}, a Know the World, il quiz di Statlas. Il tuo paese sa fare di meglio?`,
+    botTag: "Bot",
+    levels: { easy: "Facile", medium: "Medio", expert: "Esperto" },
+    playBot: "Oppure allenati contro un bot",
+    botNote: "Solo allenamento: una partita contro un bot non conta mai per il tuo paese.",
+    practiceBanner: (n, of) => `Partita di allenamento ${n} di ${of}: non conta.`,
+    practiceIntro: "Le tue prime tre partite sono di allenamento contro un bot. Non contano per il tuo paese.",
+    practiceNote: "Partita di allenamento: non conta né per il tuo paese né nel tuo bilancio dei duelli.",
+    botWon: (l) => `Hai battuto il bot (${l})`,
+    botLost: (l) => `Vince il bot (${l})`,
+    botTie: (l) => `Pareggio con il bot (${l})`,
   },
   ru: {
     you: 'Вы',
@@ -360,6 +421,16 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     tie: 'Ничья',
     details: 'Подробнее',
     shareWon: (y, t, mc, mf, oc, of) => `Я выиграл дуэль ${y}–${t} за свою страну (${mc} ${mf}) у игрока из этой страны: ${oc} ${of}, в Know the World, викторине Statlas. Ваша страна сможет лучше?`,
+    botTag: "Бот",
+    levels: { easy: "Лёгкий", medium: "Средний", expert: "Эксперт" },
+    playBot: "Или потренируйтесь с ботом",
+    botNote: "Только тренировка: игра с ботом никогда не идёт в счёт вашей страны.",
+    practiceBanner: (n, of) => `Тренировочная игра ${n} из ${of}: она не идёт в счёт.`,
+    practiceIntro: "Первые три игры проходят как тренировка с ботом. Они не идут в счёт вашей страны.",
+    practiceNote: "Тренировочная игра: она не идёт ни в счёт вашей страны, ни в счёт ваших дуэлей.",
+    botWon: (l) => `Вы обыграли бота (уровень: ${l})`,
+    botLost: (l) => `Бот победил (уровень: ${l})`,
+    botTie: (l) => `Ничья с ботом (уровень: ${l})`,
   },
   zh: {
     you: '你',
@@ -411,6 +482,16 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     tie: '平',
     details: '详情',
     shareWon: (y, t, mc, mf, oc, of) => `我在 Statlas 的问答游戏 Know the World 中代表${mc} ${mf}，以 ${y}–${t} 战胜了一位来自${oc} ${of} 的玩家。你的国家能做得更好吗？`,
+    botTag: "机器人",
+    levels: { easy: "简单", medium: "中等", expert: "专家" },
+    playBot: "或与机器人练习",
+    botNote: "仅供练习：与机器人的对局不计入你的国家成绩。",
+    practiceBanner: (n, of) => `练习局 ${n}/${of}：不计入成绩。`,
+    practiceIntro: "你的前三局是与机器人的练习局，不计入你的国家成绩。",
+    practiceNote: "练习局：不计入你的国家成绩，也不计入你的对决战绩。",
+    botWon: (l) => `你击败了机器人（${l}）`,
+    botLost: (l) => `机器人获胜（${l}）`,
+    botTie: (l) => `与机器人打平（${l}）`,
   },
   ja: {
     you: 'あなた',
@@ -462,5 +543,15 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     tie: '引き分け',
     details: '詳細',
     shareWon: (y, t, mc, mf, oc, of) => `Statlasのクイズ「Know the World」で、${mc} ${mf} の代表として${oc} ${of} のプレイヤーに${y}対${t}で勝ちました。あなたの国はもっとできますか？`,
+    botTag: "ボット",
+    levels: { easy: "やさしい", medium: "ふつう", expert: "エキスパート" },
+    playBot: "ボットと練習する",
+    botNote: "練習専用です。ボットとのゲームは国の成績に加算されません。",
+    practiceBanner: (n, of) => `練習ゲーム ${n}/${of}：成績には加算されません。`,
+    practiceIntro: "最初の3ゲームはボットとの練習ゲームです。国の成績には加算されません。",
+    practiceNote: "練習ゲームのため、国の成績にも対戦成績にも加算されません。",
+    botWon: (l) => `ボットに勝ちました（${l}）`,
+    botLost: (l) => `ボットの勝ちです（${l}）`,
+    botTie: (l) => `ボットと引き分けです（${l}）`,
   },
 };

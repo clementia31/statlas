@@ -27,7 +27,7 @@ function MiniFlag({ iso, className = 'h-[18px] w-[26px]' }: { iso: string | null
 }
 
 // Score du duel au-dessus de la question : le joueur et son pays à gauche, l'adversaire à droite.
-export function DuelBoard({ lang, myIso, myScore, opponent, theirScore }: { lang: QuizLang; myIso: string | null; myScore: number; opponent: QuizOpponent; theirScore: number }) {
+export function DuelBoard({ lang, myIso, myScore, opponent, theirScore, botLevel }: { lang: QuizLang; myIso: string | null; myScore: number; opponent: QuizOpponent; theirScore: number; botLevel?: string }) {
   const d = QUIZ_DUEL_UI[lang];
   return (
     <div className="mb-4 grid grid-cols-[1fr_auto_1fr] items-center gap-2 border-b border-border pb-3">
@@ -44,10 +44,19 @@ export function DuelBoard({ lang, myIso, myScore, opponent, theirScore }: { lang
           <span className="truncate">{countryName(opponent.iso, lang, opponent.country)}</span>
           <MiniFlag iso={opponent.iso} />
         </div>
-        <div className="font-serif text-[34px] font-semibold leading-none text-textMuted">{theirScore}</div>
+        <div className="flex items-center justify-end gap-2">
+          {botLevel && <BotBadge lang={lang} level={botLevel} />}
+          <span className="font-serif text-[34px] font-semibold leading-none text-textMuted">{theirScore}</span>
+        </div>
       </div>
     </div>
   );
+}
+
+// Étiquette d'un bot : toujours visible à côté de son nom ou de son score, avec son niveau.
+export function BotBadge({ lang, level }: { lang: QuizLang; level: string }) {
+  const d = QUIZ_DUEL_UI[lang];
+  return <span className="inline-block shrink-0 rounded-full border border-borderStrong bg-panel2 px-2 py-0.5 text-[11.5px] font-semibold uppercase tracking-wide text-textSecondary">{d.botTag} · {d.levels[level] ?? level}</span>;
 }
 
 // Pastille posée sur une réponse : le drapeau du joueur qui l'a choisie.
@@ -86,9 +95,10 @@ export function DuelOutcome({ lang, duel, gameId, myIso, sb }: { lang: QuizLang;
     const c = countryName(duel.opponent.iso, lang, duel.opponent.country);
     const won = duel.result === 'won';
     const tie = duel.result === 'tie';
+    const lv = duel.bot ? d.levels[duel.level ?? ''] ?? duel.level ?? '' : '';
     return (
       <div className="mt-5 rounded-lg border border-border bg-panel p-4">
-        <h3 className="font-serif text-[22px] font-semibold">{won ? d.duelWon(c) : tie ? d.duelTie(c) : d.duelLost(c)}</h3>
+        <h3 className="font-serif text-[22px] font-semibold">{duel.bot ? (won ? d.botWon(lv) : tie ? d.botTie(lv) : d.botLost(lv)) : won ? d.duelWon(c) : tie ? d.duelTie(c) : d.duelLost(c)}</h3>
         <div className="mt-3 grid grid-cols-[1fr_auto_1fr] items-center gap-2">
           <div className="text-center">
             <div className={`font-serif text-[42px] font-semibold leading-none ${won ? 'text-green' : 'text-textMuted'}`}>{duel.you}</div>
@@ -98,9 +108,11 @@ export function DuelOutcome({ lang, duel, gameId, myIso, sb }: { lang: QuizLang;
           <div className="text-center">
             <div className={`font-serif text-[42px] font-semibold leading-none ${!won && !tie ? 'text-red' : 'text-textMuted'}`}>{duel.them}</div>
             <div className="mt-1.5 flex items-center justify-center gap-2 text-[14px] font-semibold"><MiniFlag iso={duel.opponent.iso} /> <span className="truncate">{duel.opponent.name}</span></div>
+            {duel.bot && <div className="mt-1"><BotBadge lang={lang} level={duel.level ?? ''} /></div>}
           </div>
         </div>
-        {!tie && (
+        {duel.bot && <p className="mt-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[14px] text-textSecondary">{d.practiceNote}</p>}
+        {!tie && !duel.bot && (
           <p className="mt-3 rounded-lg border px-3 py-2 text-center text-[14.5px] font-semibold" style={{ borderColor: won ? GREEN : RED, color: won ? GREEN : RED, background: won ? '#E8F5EE' : '#FBE9E7' }}>
             {won ? d.plusWin(c) : d.plusLoss(c)}
           </p>
@@ -170,7 +182,7 @@ function Diff({ row }: { row: MapRow }) {
 }
 
 // « My duels » : bilan du joueur contre les joueurs de chaque pays, sur une carte et en liste, puis l'historique.
-export function MyDuels({ sb, lang, myIso, refreshKey }: { sb: SupabaseClient | null; lang: QuizLang; myIso: string | null; refreshKey: number }) {
+export function MyDuels({ sb, lang, myIso, refreshKey, onGames }: { sb: SupabaseClient | null; lang: QuizLang; myIso: string | null; refreshKey: number; onGames?: (n: number | null) => void }) {
   const d = QUIZ_DUEL_UI[lang];
   const nf = useMemo(() => new Intl.NumberFormat(localeOf(lang)), [lang]);
   const [tab, setTab] = useState<'map' | 'history'>('map');
@@ -187,11 +199,14 @@ export function MyDuels({ sb, lang, myIso, refreshKey }: { sb: SupabaseClient | 
       if (off) return;
       setRows(((m.data as any[]) ?? []).map((r) => ({ ...r, wins: Number(r.wins), losses: Number(r.losses), ties: Number(r.ties) })));
       const j = (l.data as any) ?? {};
+      // Nombre de parties jouées : absent tant que la base n'a pas la migration des bots (060).
+      onGames?.(typeof j.games === 'number' ? j.games : null);
       setList({ waiting: Number(j.waiting ?? 0), wins: Number(j.wins ?? 0), losses: Number(j.losses ?? 0), ties: Number(j.ties ?? 0), duels: (j.duels as DuelRow[]) ?? [] });
     });
     return () => {
       off = true;
     };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [sb, refreshKey]);
 
   // Contours des pays : chargés seulement quand le joueur a au moins un duel à montrer.
