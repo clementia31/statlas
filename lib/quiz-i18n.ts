@@ -1,3 +1,4 @@
+import { cityName } from './quiz-cities';
 // Statlas Quiz : traductions du jeu (carte de jeu, questions, noms de pays).
 // Les questions sortent de la base en anglais (une phrase modèle par indicateur, table quiz_indicators) :
 // on traduit ici ces phrases modèles, pas chaque question. Les noms de pays viennent du navigateur
@@ -1328,7 +1329,8 @@ export type QuizI18n = Record<string, { prompt?: string; options?: string[] }> |
 // Texte d'une réponse : traduction fournie avec la question (questions rédigées), sinon nom du pays, sinon le texte d'origine.
 export function optionText(lang: QuizLang, i18n: QuizI18n, idx: number, iso: string | null | undefined, label: string | null | undefined): string {
   const tr = lang !== 'en' ? i18n?.[lang]?.options?.[idx] : undefined;
-  return tr || countryName(iso, lang, label ?? '');
+  if (tr) return tr;
+  return iso ? countryName(iso, lang, label ?? '') : cityName(lang, label);
 }
 
 export function questionText(lang: QuizLang, kind: string, prompt: string, iso?: string | null, short = false, i18n?: QuizI18n): string {
@@ -1336,7 +1338,7 @@ export function questionText(lang: QuizLang, kind: string, prompt: string, iso?:
   if (kind === 'text') return (lang !== 'en' && i18n?.[lang]?.prompt) || prompt;
   if (kind === 'flag') return (short ? t.flagOf : t.flagQuestion)(countryName(iso, lang, prompt));
   if (kind === 'capital') return t.capitalQuestion(countryName(iso, lang, prompt));
-  if (kind === 'capital_of') return t.capitalOfQuestion(prompt);
+  if (kind === 'capital_of') return t.capitalOfQuestion(cityName(lang, prompt));
   return promptIn(lang, prompt);
 }
 
