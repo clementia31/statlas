@@ -1,0 +1,577 @@
+[
+ {
+  "question": "In which year did the Wright brothers make the first powered flight?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Wright bersaudara melakukan penerbangan bermesin pertama?"
+ },
+ {
+  "question": "In which year did the Australian colonies unite to form the Commonwealth of Australia?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa koloni-koloni Australia bersatu membentuk Persemakmuran Australia?"
+ },
+ {
+  "question": "In which year did the Titanic sink?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Titanic tenggelam?"
+ },
+ {
+  "question": "In which year did the First World War begin?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Perang Dunia I dimulai?"
+ },
+ {
+  "question": "In which year did the October Revolution take place in Russia?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Revolusi Oktober terjadi di Rusia?"
+ },
+ {
+  "question": "In which year did the attack on Pearl Harbor take place?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa serangan ke Pearl Harbor terjadi?"
+ },
+ {
+  "question": "In which year did the Second World War end?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Perang Dunia II berakhir?"
+ },
+ {
+  "question": "In which year did India become independent?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa India merdeka?"
+ },
+ {
+  "question": "In which year was the People’s Republic of China proclaimed?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Republik Rakyat Tiongkok diproklamasikan?"
+ },
+ {
+  "question": "In which year did the Korean War begin?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Perang Korea dimulai?"
+ },
+ {
+  "question": "In which year did Ghana become independent?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Ghana merdeka?"
+ },
+ {
+  "question": "In which year was Sputnik, the first artificial satellite, launched?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Sputnik, satelit buatan pertama, diluncurkan?"
+ },
+ {
+  "question": "In which year did the Cuban Revolution end with Fidel Castro taking power?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Revolusi Kuba berakhir dengan Fidel Castro mengambil alih kekuasaan?"
+ },
+ {
+  "question": "In which year did humans first walk on the Moon?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa manusia pertama kali berjalan di Bulan?"
+ },
+ {
+  "question": "In which year did the Iranian Revolution take place?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Revolusi Iran terjadi?"
+ },
+ {
+  "question": "In which year did the Chernobyl nuclear disaster occur?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa bencana nuklir Chernobyl terjadi?"
+ },
+ {
+  "question": "In which year did the Berlin Wall fall?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Tembok Berlin runtuh?"
+ },
+ {
+  "question": "In which year was the Soviet Union dissolved?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Uni Soviet dibubarkan?"
+ },
+ {
+  "question": "In which year was Nelson Mandela elected President of South Africa?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Nelson Mandela terpilih menjadi Presiden Afrika Selatan?"
+ },
+ {
+  "question": "On which continent are the Alps?",
+  "lang": "id",
+  "prompt": "Di benua mana Pegunungan Alpen berada?",
+  "options": [
+   "Afrika",
+   "Eropa",
+   "Amerika Utara",
+   "Oseania"
+  ]
+ },
+ {
+  "question": "On which continent are the Himalayas?",
+  "lang": "id",
+  "prompt": "Di benua mana Pegunungan Himalaya berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Amerika Selatan",
+   "Oseania"
+  ]
+ },
+ {
+  "question": "On which continent are the Andes?",
+  "lang": "id",
+  "prompt": "Di benua mana Pegunungan Andes berada?",
+  "options": [
+   "Asia",
+   "Eropa",
+   "Amerika Selatan",
+   "Oseania"
+  ]
+ },
+ {
+  "question": "On which continent are the Rocky Mountains?",
+  "lang": "id",
+  "prompt": "Di benua mana Pegunungan Rocky berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Amerika Utara",
+   "Amerika Selatan"
+  ]
+ },
+ {
+  "question": "On which continent are the Appalachian Mountains?",
+  "lang": "id",
+  "prompt": "Di benua mana Pegunungan Appalachia berada?",
+  "options": [
+   "Asia",
+   "Eropa",
+   "Amerika Utara",
+   "Oseania"
+  ]
+ },
+ {
+  "question": "On which continent are the Atlas Mountains?",
+  "lang": "id",
+  "prompt": "Di benua mana Pegunungan Atlas berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Eropa",
+   "Amerika Utara"
+  ]
+ },
+ {
+  "question": "On which continent are the Pyrenees?",
+  "lang": "id",
+  "prompt": "Di benua mana Pegunungan Pirenia berada?",
+  "options": [
+   "Afrika",
+   "Eropa",
+   "Amerika Utara",
+   "Amerika Selatan"
+  ]
+ },
+ {
+  "question": "On which continent is the Sahara?",
+  "lang": "id",
+  "prompt": "Di benua mana Gurun Sahara berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Amerika Utara",
+   "Amerika Selatan"
+  ]
+ },
+ {
+  "question": "On which continent is the Gobi Desert?",
+  "lang": "id",
+  "prompt": "Di benua mana Gurun Gobi berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Eropa",
+   "Amerika Selatan"
+  ]
+ },
+ {
+  "question": "On which continent is the Kalahari Desert?",
+  "lang": "id",
+  "prompt": "Di benua mana Gurun Kalahari berada?",
+  "options": [
+   "Afrika",
+   "Eropa",
+   "Amerika Utara",
+   "Amerika Selatan"
+  ]
+ },
+ {
+  "question": "On which continent is Patagonia?",
+  "lang": "id",
+  "prompt": "Di benua mana Patagonia berada?",
+  "options": [
+   "Asia",
+   "Eropa",
+   "Amerika Selatan",
+   "Oseania"
+  ]
+ },
+ {
+  "question": "On which continent are the Carpathian Mountains?",
+  "lang": "id",
+  "prompt": "Di benua mana Pegunungan Karpatia berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Eropa",
+   "Amerika Utara"
+  ]
+ },
+ {
+  "question": "On which continent is the island of Borneo?",
+  "lang": "id",
+  "prompt": "Di benua mana Pulau Kalimantan (Borneo) berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Amerika Utara",
+   "Amerika Selatan"
+  ]
+ },
+ {
+  "question": "On which continent are the Drakensberg mountains?",
+  "lang": "id",
+  "prompt": "Di benua mana Pegunungan Drakensberg berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Eropa",
+   "Amerika Utara"
+  ]
+ },
+ {
+  "question": "On which continent is Mont Blanc?",
+  "lang": "id",
+  "prompt": "Di benua mana Mont Blanc berada?",
+  "options": [
+   "Asia",
+   "Eropa",
+   "Amerika Utara",
+   "Amerika Selatan"
+  ]
+ },
+ {
+  "question": "On which continent is Mount Everest?",
+  "lang": "id",
+  "prompt": "Di benua mana Gunung Everest berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Eropa",
+   "Amerika Utara"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Victoria?",
+  "lang": "id",
+  "prompt": "Di benua mana Danau Victoria berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Eropa",
+   "Oseania"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Titicaca?",
+  "lang": "id",
+  "prompt": "Di benua mana Danau Titicaca berada?",
+  "options": [
+   "Asia",
+   "Eropa",
+   "Amerika Utara",
+   "Amerika Selatan"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Tanganyika?",
+  "lang": "id",
+  "prompt": "Di benua mana Danau Tanganyika berada?",
+  "options": [
+   "Afrika",
+   "Asia",
+   "Amerika Utara",
+   "Oseania"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Geneva?",
+  "lang": "id",
+  "prompt": "Di benua mana Danau Jenewa berada?",
+  "options": [
+   "Eropa",
+   "Amerika Utara",
+   "Amerika Selatan",
+   "Oseania"
+  ]
+ },
+ {
+  "question": "In which country is Mount Fuji?",
+  "lang": "id",
+  "prompt": "Di negara mana Gunung Fuji berada?",
+  "options": [
+   "Jepang",
+   "Korea Selatan",
+   "Tiongkok",
+   "Filipina"
+  ]
+ },
+ {
+  "question": "In which country is Mount Kilimanjaro?",
+  "lang": "id",
+  "prompt": "Di negara mana Gunung Kilimanjaro berada?",
+  "options": [
+   "Etiopia",
+   "Tanzania",
+   "Uganda",
+   "Kenya"
+  ]
+ },
+ {
+  "question": "In which country is Sicily?",
+  "lang": "id",
+  "prompt": "Di negara mana Sisilia berada?",
+  "options": [
+   "Spanyol",
+   "Italia",
+   "Yunani",
+   "Malta"
+  ]
+ },
+ {
+  "question": "In which country is Aconcagua?",
+  "lang": "id",
+  "prompt": "Di negara mana Gunung Aconcagua berada?",
+  "options": [
+   "Peru",
+   "Cile",
+   "Bolivia",
+   "Argentina"
+  ]
+ },
+ {
+  "question": "In which country is Denali?",
+  "lang": "id",
+  "prompt": "Di negara mana Gunung Denali berada?",
+  "options": [
+   "Kanada",
+   "Norwegia",
+   "Amerika Serikat",
+   "Rusia"
+  ]
+ },
+ {
+  "question": "In which country is Mount Kosciuszko?",
+  "lang": "id",
+  "prompt": "Di negara mana Gunung Kosciuszko berada?",
+  "options": [
+   "Selandia Baru",
+   "Australia",
+   "Polandia",
+   "Afrika Selatan"
+  ]
+ },
+ {
+  "question": "In which country is the Atacama Desert?",
+  "lang": "id",
+  "prompt": "Di negara mana Gurun Atacama berada?",
+  "options": [
+   "Peru",
+   "Argentina",
+   "Cile",
+   "Meksiko"
+  ]
+ },
+ {
+  "question": "In which country is the island of Sumatra?",
+  "lang": "id",
+  "prompt": "Di negara mana Pulau Sumatra berada?",
+  "options": [
+   "Filipina",
+   "Thailand",
+   "Malaysia",
+   "Indonesia"
+  ]
+ },
+ {
+  "question": "In which country is the Deccan Plateau?",
+  "lang": "id",
+  "prompt": "Di negara mana Dataran Tinggi Dekkan berada?",
+  "options": [
+   "Iran",
+   "Tiongkok",
+   "India",
+   "Pakistan"
+  ]
+ },
+ {
+  "question": "In which country is Lake Baikal?",
+  "lang": "id",
+  "prompt": "Di negara mana Danau Baikal berada?",
+  "options": [
+   "Rusia",
+   "Kazakhstan",
+   "Kanada",
+   "Mongolia"
+  ]
+ },
+ {
+  "question": "In which year was Saint Petersburg founded by Peter the Great?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Sankt Peterburg didirikan oleh Pyotr yang Agung?"
+ },
+ {
+  "question": "In which year did the Act of Union merge the Scottish and English Parliaments?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Undang-Undang Persatuan menggabungkan parlemen Skotlandia dan Inggris?"
+ },
+ {
+  "question": "In which year did the great Lisbon earthquake occur?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa gempa besar Lisbon terjadi?"
+ },
+ {
+  "question": "In which year was the Battle of Plassey fought in India?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Pertempuran Plassey terjadi di India?"
+ },
+ {
+  "question": "In which year did the Boston Tea Party take place?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa peristiwa Boston Tea Party terjadi?"
+ },
+ {
+  "question": "In which year was the United States Declaration of Independence adopted?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Deklarasi Kemerdekaan Amerika Serikat disahkan?"
+ },
+ {
+  "question": "In which year did the Montgolfier brothers invent the hot-air balloon?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Montgolfier bersaudara menciptakan balon udara panas?"
+ },
+ {
+  "question": "In which year did Britain establish the first permanent European settlement in Australia, at Sydney?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Britania mendirikan permukiman Eropa permanen pertama di Australia, di Sydney?"
+ },
+ {
+  "question": "In which year did the French Revolution begin?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Revolusi Prancis dimulai?"
+ },
+ {
+  "question": "In which year was George Washington elected the first President of the United States?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa George Washington terpilih menjadi Presiden pertama Amerika Serikat?"
+ },
+ {
+  "question": "In which year was King Louis XVI of France executed?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Raja Louis XVI dari Prancis dieksekusi?"
+ },
+ {
+  "question": "In which year did Edward Jenner administer the first smallpox vaccination?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Edward Jenner memberikan vaksinasi cacar pertama?"
+ },
+ {
+  "question": "In which year did Napoleon stage a coup and become First Consul of France?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Napoleon melakukan kudeta dan menjadi Konsul Pertama Prancis?"
+ },
+ {
+  "question": "In which year did James Cook claim the east coast of Australia for Britain?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa James Cook mengklaim pantai timur Australia untuk Britania?"
+ },
+ {
+  "question": "In which year did Haiti gain independence from France?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Haiti merdeka dari Prancis?"
+ },
+ {
+  "question": "In which year did Napoleon crown himself Emperor of the French?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Napoleon menobatkan dirinya sebagai Kaisar Prancis?"
+ },
+ {
+  "question": "In which year did Brazil declare its independence from Portugal?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Brasil menyatakan kemerdekaannya dari Portugal?"
+ },
+ {
+  "question": "In which year did Mexico’s war of independence end with independence from Spain?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa perang kemerdekaan Meksiko berakhir dengan kemerdekaan dari Spanyol?"
+ },
+ {
+  "question": "In which year did the Greek War of Independence against the Ottoman Empire begin?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Perang Kemerdekaan Yunani melawan Kesultanan Utsmaniyah dimulai?"
+ },
+ {
+  "question": "In which year did the First Opium War begin?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Perang Candu Pertama dimulai?"
+ },
+ {
+  "question": "In which year did the Indian Rebellion against the rule of the East India Company break out?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Pemberontakan India melawan kekuasaan Kongsi Dagang Hindia Timur Britania pecah?"
+ },
+ {
+  "question": "In which year did Charles Darwin publish On the Origin of Species?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Charles Darwin menerbitkan On the Origin of Species?"
+ },
+ {
+  "question": "In which year was serfdom abolished in Russia?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa perhambaan dihapuskan di Rusia?"
+ },
+ {
+  "question": "In which year did the American Civil War begin?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Perang Saudara Amerika dimulai?"
+ },
+ {
+  "question": "In which year was slavery officially abolished throughout the United States?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa perbudakan resmi dihapuskan di seluruh Amerika Serikat?"
+ },
+ {
+  "question": "In which year did Dmitri Mendeleev create the periodic table?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Dmitri Mendeleev menyusun tabel periodik?"
+ },
+ {
+  "question": "In which year was the first telephone call made?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa panggilan telepon pertama dilakukan?"
+ },
+ {
+  "question": "In which year did the Berlin Conference on colonial borders in Africa open?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Konferensi Berlin tentang perbatasan kolonial di Afrika dibuka?"
+ },
+ {
+  "question": "In which year did the Golden Law abolish slavery in Brazil?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Undang-Undang Emas menghapus perbudakan di Brasil?"
+ },
+ {
+  "question": "In which year were the Olympic Games revived in Athens?",
+  "lang": "id",
+  "prompt": "Pada tahun berapa Olimpiade dihidupkan kembali di Athena?"
+ }
+]

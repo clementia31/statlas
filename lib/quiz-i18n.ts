@@ -6,7 +6,7 @@ import { PROMPTS_MORE } from './quiz-prompts-more';
 // (Intl.DisplayNames, à partir du code à deux lettres), donc aucune table de traduction à tenir.
 // Toute nouvelle phrase ajoutée dans quiz_indicators doit recevoir ses traductions ici ; sans elles, elle reste en anglais.
 
-export type QuizLang = 'en' | 'fr' | 'es' | 'pt' | 'it' | 'ru' | 'zh' | 'ja' | 'tr' | 'de';
+export type QuizLang = 'en' | 'fr' | 'es' | 'pt' | 'it' | 'ru' | 'zh' | 'ja' | 'tr' | 'de' | 'id';
 
 export const QUIZ_LANGS: { id: QuizLang; label: string; locale: string }[] = [
   { id: 'en', label: 'English', locale: 'en' },
@@ -19,6 +19,7 @@ export const QUIZ_LANGS: { id: QuizLang; label: string; locale: string }[] = [
   { id: 'ja', label: '日本語', locale: 'ja' },
   { id: 'tr', label: 'Türkçe', locale: 'tr' },
   { id: 'de', label: 'Deutsch', locale: 'de' },
+  { id: 'id', label: 'Bahasa Indonesia', locale: 'id' },
 ];
 
 export function localeOf(lang: QuizLang): string {
@@ -28,7 +29,8 @@ export function localeOf(lang: QuizLang): string {
 // Langue de départ : celle du navigateur si elle est proposée, sinon l'anglais.
 export function guessLang(tags: readonly string[]): QuizLang {
   for (const t of tags) {
-    const two = t.toLowerCase().slice(0, 2);
+    const raw = t.toLowerCase().slice(0, 2);
+    const two = raw === 'in' ? 'id' : raw;
     const hit = QUIZ_LANGS.find((l) => l.id === two);
     if (hit) return hit.id;
   }
@@ -520,6 +522,49 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     answerFailed: 'Deine Antwort konnte nicht gesendet werden, daher wurde das Spiel beendet. Prüfe deine Verbindung und starte neu.',
     share: (s, t, c, f) => `Ich habe ${s}/${t} für ${c} ${f} geholt, bei Know the World, dem Quiz von Statlas. Schafft dein Land mehr?`,
     shareAlone: (s, t) => `Ich habe ${s}/${t} geholt, bei Know the World, dem Quiz von Statlas. Schaffst du mehr?`,
+  },
+  id: {
+    language: 'Bahasa',
+    loading: 'Memuat permainan…',
+    playTitle: 'Bermain untuk negaramu',
+    playText: 'Lima pertanyaan, masing-masing 15 detik. Jawabanmu ditambahkan ke skor negaramu. Akun pembaca gratis hanya butuh satu email, dan dari situ kami tahu kamu bermain untuk negara mana.',
+    play: 'Main',
+    seeRanking: 'Lihat peringkat',
+    profileLead: 'Kamu sudah masuk. Satu langkah lagi: beri tahu kami kamu bermain untuk negara mana.',
+    questionOf: (n, t) => `Pertanyaan ${n} dari ${t}`,
+    timeLeft: 'Sisa waktu',
+    seconds: (n) => `${n} dtk`,
+    flagQuestion: (c) => `Manakah bendera negara ini: ${c}?`,
+    flagChoice: (n) => `Bendera ${n}`,
+    correct: 'Benar.',
+    timeUp: 'Waktu habis.',
+    wrong: 'Bukan yang ini.',
+    answerWas: (n) => `Jawaban yang benar: ${n}.`,
+    source: 'Sumber',
+    ready: (u) => `Siap, ${u}?`,
+    readyText: 'Lima pertanyaan, masing-masing 15 detik. Setiap jawaban dihitung untuk negaramu.',
+    theme: 'Tema',
+    themes: { all: 'Semua tema', flags: 'Bendera', capitals: 'Ibu kota', people: 'Penduduk', economy: 'Ekonomi', sport: 'Olahraga', planet: 'Planet', science: 'Sains' },
+    start: 'Mulai permainan',
+    starting: 'Memulai…',
+    signOut: 'Keluar',
+    yourGame: (u) => `Permainanmu, ${u}`,
+    ranked: (name, rank, of, pct, games) => `${name}: peringkat ${rank} dari ${of} negara, dengan ${pct}% jawaban benar dalam ${games} permainan.`,
+    unranked: (name, games, needed) => `${name} · permainan yang sudah dimainkan: ${games}. Permainan yang masih dibutuhkan untuk masuk peringkat: ${needed}.`,
+    playAgain: 'Main lagi',
+    shareX: 'Bagikan di X',
+    shareFacebook: 'Bagikan di Facebook',
+    answers: 'Jawabannya',
+    flagOf: (c) => `Bendera: ${c}`,
+    capitalQuestion: (c) => `Apa ibu kota negara ini: ${c}?`,
+    capitalOfQuestion: (c) => `${c} adalah ibu kota negara mana?`,
+    rightLabel: 'Benar: ',
+    wrongLabel: 'Salah: ',
+    fullRanking: 'Lihat peringkat lengkap',
+    startFailed: 'Permainan tidak bisa dimulai. Periksa koneksimu lalu coba lagi.',
+    answerFailed: 'Jawabanmu tidak terkirim, jadi permainan ini dihentikan. Periksa koneksimu lalu mulai lagi.',
+    share: (s, t, c, f) => `Aku dapat ${s}/${t} untuk ${c} ${f} di Know the World, kuis dari Statlas. Bisakah negaramu lebih baik?`,
+    shareAlone: (s, t) => `Aku dapat ${s}/${t} di Know the World, kuis dari Statlas. Bisakah kamu lebih baik?`,
   },
 };
 

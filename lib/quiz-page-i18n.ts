@@ -149,4 +149,18 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     ],
     keepTitle: 'Was wir speichern.', keepBefore: 'Zum Spielen brauchst du ein kostenloses Leserkonto, dasselbe wie für die ', keepLink: 'Abstimmungen', keepAfter: '. Deine Antworten werden unter deiner Staatsangehörigkeit gezählt. Einzelne Spiele werden nie gezeigt.',
   },
+  id: {
+    kicker: 'Kuis', description: 'Lima pertanyaan tentang statistik dunia dan bendera. Setiap jawaban dihitung untuk negaramu.',
+    rankingTitle: 'Negara mana yang paling mengenal dunia?',
+    rankingLead: (g, _n, min) => `Persentase jawaban benar menurut kewarganegaraan pemain. Sejauh ini ${g} permainan telah dimainkan. Sebuah negara masuk peringkat setelah ${min} permainan. Diperbarui setiap jam.`,
+    rankingEmpty: (min) => `Belum ada negara yang masuk peringkat. Negara pertama yang mencapai ${min} permainan akan membuka tabel.`,
+    country: 'Negara', correct: 'Benar', games: 'Permainan',
+    howTitle: 'Cara kerja kuis',
+    how: [
+      ['Lima pertanyaan, masing-masing 15 detik.', 'Setiap permainan berjalan dari mudah ke sulit: dua pertanyaan mudah, dua sedang, satu sulit, dinilai dari seberapa sering pemain menjawab benar. Satu permainan mencampur bendera, ibu kota, tahun, tempat, dan statistik. Pertanyaan yang tidak dijawab dihitung salah, begitu juga sisa pertanyaan dari permainan yang ditinggalkan.'],
+      ['Jawaban berasal dari data.', 'Setiap jawaban statistik dihitung dari tahun pengamatan terakhir indikator, tidak pernah dari proyeksi, dan ditampilkan bersama nilai dan sumbernya setelah kamu menjawab. Negara dengan nilai yang terlalu berdekatan tidak pernah muncul dalam pertanyaan yang sama.'],
+      ['Ini permainan, bukan survei.', 'Peringkat menggambarkan pembaca yang bermain, bukan sebuah negara atau rakyatnya. Peringkat selalu ditampilkan bersama jumlah permainan.'],
+    ],
+    keepTitle: 'Apa yang kami simpan.', keepBefore: 'Untuk bermain dibutuhkan akun pembaca gratis, sama seperti untuk ', keepLink: 'jajak pendapat', keepAfter: '. Jawabanmu dihitung menurut kewarganegaraanmu. Permainan perorangan tidak pernah ditampilkan.',
+  },
 };
