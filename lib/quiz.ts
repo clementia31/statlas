@@ -15,13 +15,14 @@ export const QUIZ_THEMES: { id: string | null; label: string }[] = [
   { id: 'capitals', label: 'Capitals' },
   { id: 'history', label: 'History' },
   { id: 'geography', label: 'Geography' },
+  { id: 'math', label: 'Maths' },
   { id: 'people', label: 'People' },
   { id: 'economy', label: 'Economy' },
   { id: 'sport', label: 'Sport' },
   { id: 'planet', label: 'Planet' },
 ];
 
-export const THEME_LABEL: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', history: 'History', geography: 'Geography', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' };
+export const THEME_LABEL: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', history: 'History', geography: 'Geography', math: 'Maths', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' };
 
 export type QuizRankRow = { rank: number; country: string; slug: string; iso: string; pct: number; games: number; answers: number };
 export type QuizTotals = { games: number; countries: number; questions: number };
