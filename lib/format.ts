@@ -1,9 +1,11 @@
 // Formatage des valeurs selon leur unité — une seule règle pour tout le site.
 
-const nf = (digits: number) =>
-  new Intl.NumberFormat('en-US', { minimumFractionDigits: digits, maximumFractionDigits: digits });
+// Le site est en anglais ; seul le quiz passe la langue du joueur, pour écrire « 61,4 % » là où l'on emploie la virgule.
+const nfIn = (locale: string) => (digits: number) =>
+  new Intl.NumberFormat(locale, { minimumFractionDigits: digits, maximumFractionDigits: digits });
+const nf = nfIn('en-US');
 
-function abbreviateNumber(n: number): string {
+function abbreviateNumber(n: number, nf: (digits: number) => Intl.NumberFormat): string {
   const abs = Math.abs(n);
   if (abs >= 1e12) return nf(2).format(n / 1e12) + 'T';
   if (abs >= 1e9) return nf(2).format(n / 1e9) + 'B';
@@ -12,12 +14,13 @@ function abbreviateNumber(n: number): string {
   return nf(0).format(n);
 }
 
-export function formatValue(value: number | null | undefined, unit?: string | null): string {
+export function formatValue(value: number | null | undefined, unit?: string | null, locale = 'en-US'): string {
   if (value === undefined || value === null || Number.isNaN(value)) return '—';
+  const nf = nfIn(locale);
   const u = (unit ?? '').toLowerCase();
 
-  if (u.endsWith('million')) return '$' + abbreviateNumber(value * 1e6);
-  if (u === 'people') return abbreviateNumber(value);
+  if (u.endsWith('million')) return '$' + abbreviateNumber(value * 1e6, nf);
+  if (u === 'people') return abbreviateNumber(value, nf);
   if (u.startsWith('percent')) return nf(1).format(value) + '%';
   if (u === 'index (0-1)') return nf(3).format(value);
   if (u.startsWith('index')) return nf(1).format(value);
@@ -27,10 +30,10 @@ export function formatValue(value: number | null | undefined, unit?: string | nu
   if (u.startsWith('t co2')) return nf(2).format(value) + ' t';
   if (u === 'mt co2e') return nf(value < 10 ? 2 : value < 1000 ? 1 : 0).format(value) + ' Mt';
   if (u === 'people per km2') return nf(value < 10 ? 1 : 0).format(value) + ' /km²';
-  if (u === 'km2') return abbreviateNumber(value) + ' km²';
+  if (u === 'km2') return abbreviateNumber(value, nf) + ' km²';
   if (u.startsWith('per ')) return nf(value < 10 ? 2 : 1).format(value);
   if (u === 'µg/m3') return nf(1).format(value) + ' µg/m³';
-  if (u.includes('dollar') || u === 'usd') return '$' + abbreviateNumber(value);
+  if (u.includes('dollar') || u === 'usd') return '$' + abbreviateNumber(value, nf);
   // Comptages (titres, médailles, lauréats, satellites…) : toujours des entiers
   if (['titles', 'medals', 'awards', 'wins', 'laureates', 'satellites'].includes(u)) return nf(0).format(value);
   return nf(Math.abs(value) < 10 ? 2 : 0).format(value);

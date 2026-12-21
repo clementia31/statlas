@@ -281,7 +281,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       {o.iso && <img src={flagUrl(o.iso)} alt="" className="h-5 w-7 shrink-0 rounded-sm border border-border object-cover" />}
                       <span className="min-w-0 flex-1">{optionText(lang, q.i18n, i, o.iso, o.label)}</span>
-                      {shown && shown.value !== undefined && <span className="shrink-0 text-[14.5px] font-semibold tabular-nums text-textSecondary">{formatValue(shown.value, reveal?.unit)}</span>}
+                      {shown && shown.value !== undefined && <span className="shrink-0 text-[14.5px] font-semibold tabular-nums text-textSecondary">{formatValue(shown.value, reveal?.unit, localeOf(lang))}</span>}
                     </>
                   )}
                 </button>
@@ -407,7 +407,7 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
                 {q?.kind !== 'flag' && right && (
                   <p className="mt-0.5 text-[14px] text-textSecondary">
                     {optionText(lang, q?.i18n, r.correct_idx, right.iso, right.label)}
-                    {right.value !== undefined ? `: ${formatValue(right.value, r.unit)}` : ''}
+                    {right.value !== undefined ? `: ${formatValue(right.value, r.unit, localeOf(lang))}` : ''}
                     {r.year ? ` (${r.year})` : ''}
                     {r.source ? `. ${t.source}: ${r.source}` : ''}
                     {r.indicator && (
