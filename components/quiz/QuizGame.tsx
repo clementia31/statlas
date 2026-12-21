@@ -8,7 +8,7 @@ import { ProfileForm, SignInPanel } from '@/components/polls/PollsBoard';
 import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
 import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal } from '@/lib/quiz';
-import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, questionText, type QuizLang } from '@/lib/quiz-i18n';
+import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, questionText, type QuizLang } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
 
@@ -257,7 +257,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           </div>
 
           <h2 className="mt-5 font-serif text-[24px] font-semibold leading-snug sm:text-[28px]">
-            {questionText(lang, q.kind, q.prompt, countries.find((c) => c.name === q.prompt)?.iso)}
+            {questionText(lang, q.kind, q.prompt, countries.find((c) => c.name === q.prompt)?.iso, false, q.i18n)}
           </h2>
 
           <div className={`mt-6 grid gap-x-3 gap-y-5 ${q.kind === 'flag' ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
@@ -288,7 +288,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
                     <>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       {o.iso && <img src={flagUrl(o.iso)} alt="" className="h-5 w-7 shrink-0 rounded-sm border border-border object-cover" />}
-                      <span className="min-w-0 flex-1">{countryName(o.iso, lang, o.label ?? '')}</span>
+                      <span className="min-w-0 flex-1">{optionText(lang, q.i18n, i, o.iso, o.label)}</span>
                       {shown && shown.value !== undefined && <span className="shrink-0 text-[14.5px] font-semibold tabular-nums text-textSecondary">{formatValue(shown.value, reveal?.unit)}</span>}
                     </>
                   )}
@@ -303,7 +303,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
                 <strong className={`font-semibold ${reveal.is_correct ? 'text-green' : 'text-red'}`}>
                   {reveal.is_correct ? t.correct : reveal.timed_out || picked === null ? t.timeUp : t.wrong}
                 </strong>{' '}
-                {!reveal.is_correct && reveal.options[reveal.correct_idx] && <>{t.answerWas(countryName(reveal.options[reveal.correct_idx].iso, lang, reveal.options[reveal.correct_idx].label))} </>}
+                {!reveal.is_correct && reveal.options[reveal.correct_idx] && <>{t.answerWas(optionText(lang, q.i18n, reveal.correct_idx, reveal.options[reveal.correct_idx].iso, reveal.options[reveal.correct_idx].label))} </>}
                 {reveal.source && <>{t.source}: {reveal.source}{reveal.year ? `, ${reveal.year}` : ''}.</>}
               </>
             )}
@@ -410,11 +410,11 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
               <div className="min-w-0">
                 <p className="font-medium text-text">
                   <span className="sr-only">{r.is_correct ? t.rightLabel : t.wrongLabel}</span>
-                  {questionText(lang, q?.kind ?? 'stat', q?.prompt ?? '', countries.find((x) => x.name === q?.prompt)?.iso, true)}
+                  {questionText(lang, q?.kind ?? 'stat', q?.prompt ?? '', countries.find((x) => x.name === q?.prompt)?.iso, true, q?.i18n)}
                 </p>
                 {q?.kind !== 'flag' && right && (
                   <p className="mt-0.5 text-[14px] text-textSecondary">
-                    {countryName(right.iso, lang, right.label)}
+                    {optionText(lang, q?.i18n, r.correct_idx, right.iso, right.label)}
                     {right.value !== undefined ? `: ${formatValue(right.value, r.unit)}` : ''}
                     {r.year ? ` (${r.year})` : ''}
                     {r.source ? `. ${t.source}: ${r.source}` : ''}
@@ -428,7 +428,7 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
                 {opp && typeof r.opponent_choice === 'number' && (
                   <p className="mt-0.5 text-[13.5px] text-textSecondary">
                     <span className={r.opponent_choice === r.correct_idx ? 'font-semibold text-green' : 'font-semibold text-red'}>{r.opponent_choice === r.correct_idx ? '✓' : '✗'}</span>{' '}
-                    {opp.name}{game.bot ? ` · ${dt.botTag}` : ''}: {r.opponent_choice >= 0 && r.options[r.opponent_choice] ? countryName(r.options[r.opponent_choice].iso, lang, r.options[r.opponent_choice].label) : dt.noAnswer}
+                    {opp.name}{game.bot ? ` · ${dt.botTag}` : ''}: {r.opponent_choice >= 0 && r.options[r.opponent_choice] ? optionText(lang, q?.i18n, r.opponent_choice, r.options[r.opponent_choice].iso, r.options[r.opponent_choice].label) : dt.noAnswer}
                   </p>
                 )}
               </div>

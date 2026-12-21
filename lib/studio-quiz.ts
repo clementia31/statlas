@@ -1,0 +1,30 @@
+import 'server-only';
+import { adminClient } from './supabase-admin';
+import type { QuizI18n } from './quiz-i18n';
+
+// Lectures du Studio › Quiz (clé de service, toujours en direct). Tout passe par des fonctions de la base (migration 063).
+export type QOption = { label: string; iso?: string | null; value?: number };
+export type QSummary = { active: number; removed: number; to_approve: number; not_yet: number; easy: number; medium: number; hard: number; games: number; practice: number; players: number; watch: number; themes: string[]; isos: string[] };
+export type QProposal = { id: number; kind: string; theme: string; prompt: string; options: QOption[]; correct_idx: number; source: string | null; note: string | null; i18n: QuizI18n; level: number };
+export type QModel = { kind: string; prompt: string; theme: string; first_id: number; variants: number; shown: number; right_count: number; level_min: number; level_max: number; locked: boolean; iso: string | null; i18n: QuizI18n; source: string | null; data_year: number | null };
+export type QExample = { id: number; kind: string; prompt: string; options: QOption[]; correct_idx: number; shown: number; right_count: number; level: number; locked: boolean; active: boolean; unit: string | null; source: string | null; data_year: number | null; i18n: QuizI18n };
+export type QByNat = { question: { id: number; kind: string; prompt: string; options: QOption[]; correct_idx: number; i18n: QuizI18n; iso: string | null } | null; answers: number; right: number; rows: { country: string; iso: string; answers: number; right: number; wrong: number | null }[]; others: { nationalities: number; answers: number } };
+export type QWatch = { id: number; kind: string; theme: string; prompt: string; options: QOption[]; correct_idx: number; i18n: QuizI18n; shown: number; right_count: number; level: number; iso: string | null; rate: number };
+export type QPlayer = { username: string; country: string | null; iso: string | null; staff: boolean; games: number; answers: number; right_count: number; n1: number; r1: number; n2: number; r2: number; n3: number; r3: number };
+
+async function call<T>(fn: string, args: Record<string, unknown> = {}): Promise<{ data: T | null; error: string | null }> {
+  const db = adminClient();
+  if (!db) return { data: null, error: 'Service key missing: add SUPABASE_SERVICE_ROLE_KEY in Vercel.' };
+  const { data, error } = await db.rpc(fn, args);
+  return { data: (data as T) ?? null, error: error ? error.message : null };
+}
+
+export const getQuizSummary = () => call<QSummary>('studio_quiz_summary');
+export const getQuizProposals = (review: 'to_approve' | 'not_yet', limit = 20) => call<QProposal[]>('studio_quiz_proposals', { p_review: review, p_limit: limit });
+export const getQuizModels = (f: { theme: string | null; kind: string | null; level: number | null; search: string | null; active: boolean; limit: number; offset: number; prompts: string[]; isos: string[] }) =>
+  call<{ total: number; questions: number; rows: QModel[] }>('studio_quiz_models', { p_theme: f.theme, p_kind: f.kind, p_level: f.level, p_search: f.search, p_active: f.active, p_limit: f.limit, p_offset: f.offset, p_prompts: f.prompts, p_isos: f.isos });
+export const getQuizExamples = (firstId: number) => call<QExample[]>('studio_quiz_examples', { p_first_id: firstId, p_limit: 5 });
+export const getQuizByNationality = (id: number) => call<QByNat>('studio_quiz_by_nationality', { p_id: id });
+export const getQuizWatch = () => call<QWatch[]>('studio_quiz_watch', { p_limit: 40 });
+export const getQuizPlayers = (nationality: string | null, sort: string) =>
+  call<{ total: number; rows: QPlayer[]; nationalities: { id: string; name: string }[] }>('studio_quiz_players', { p_nationality: nationality, p_sort: sort, p_limit: 100 });

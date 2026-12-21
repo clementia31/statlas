@@ -25,7 +25,7 @@ export type QuizRankRow = { rank: number; country: string; slug: string; iso: st
 export type QuizTotals = { games: number; countries: number; questions: number };
 
 export type QuizOption = { label?: string; iso?: string | null };
-export type QuizQuestion = { kind: 'stat' | 'flag' | 'capital' | 'capital_of' | 'top'; theme: string; prompt: string; options: QuizOption[] };
+export type QuizQuestion = { kind: 'stat' | 'flag' | 'capital' | 'capital_of' | 'top' | 'text'; theme: string; prompt: string; options: QuizOption[]; i18n?: Record<string, { prompt?: string; options?: string[] }> | null };
 // Duel en différé : l'adversaire a déjà répondu aux mêmes cinq questions (second joueur), ou répondra plus tard (premier joueur).
 export type QuizOpponent = { name: string; country: string; iso: string };
 export type QuizDuelEnd =

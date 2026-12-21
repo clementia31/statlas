@@ -1323,10 +1323,32 @@ export function promptIn(lang: QuizLang, english: string): string {
 }
 
 // Texte d'une question selon son type. `iso` : code du pays quand la question porte sur un pays (drapeau, capitale).
-export function questionText(lang: QuizLang, kind: string, prompt: string, iso?: string | null, short = false): string {
+export type QuizI18n = Record<string, { prompt?: string; options?: string[] }> | null | undefined;
+
+// Texte d'une réponse : traduction fournie avec la question (questions rédigées), sinon nom du pays, sinon le texte d'origine.
+export function optionText(lang: QuizLang, i18n: QuizI18n, idx: number, iso: string | null | undefined, label: string | null | undefined): string {
+  const tr = lang !== 'en' ? i18n?.[lang]?.options?.[idx] : undefined;
+  return tr || countryName(iso, lang, label ?? '');
+}
+
+export function questionText(lang: QuizLang, kind: string, prompt: string, iso?: string | null, short = false, i18n?: QuizI18n): string {
   const t = QUIZ_UI[lang];
+  if (kind === 'text') return (lang !== 'en' && i18n?.[lang]?.prompt) || prompt;
   if (kind === 'flag') return (short ? t.flagOf : t.flagQuestion)(countryName(iso, lang, prompt));
   if (kind === 'capital') return t.capitalQuestion(countryName(iso, lang, prompt));
   if (kind === 'capital_of') return t.capitalOfQuestion(prompt);
   return promptIn(lang, prompt);
+}
+
+// Recherche du Studio : phrases anglaises dont la traduction contient le mot cherché, et pays dont le nom le contient.
+export function findPrompts(lang: QuizLang, needle: string): string[] {
+  const n = needle.trim().toLowerCase();
+  if (!n || lang === 'en') return [];
+  const i = ORDER.indexOf(lang);
+  return Object.keys(P).filter((k) => (P[k][i] ?? '').toLowerCase().includes(n));
+}
+export function findCountries(lang: QuizLang, needle: string, isos: readonly string[]): string[] {
+  const n = needle.trim().toLowerCase();
+  if (n.length < 3) return [];
+  return isos.filter((iso) => countryName(iso, lang, '').toLowerCase().includes(n));
 }
