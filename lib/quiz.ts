@@ -25,7 +25,12 @@ export type QuizTotals = { games: number; countries: number; questions: number }
 
 export type QuizOption = { label?: string; iso: string };
 export type QuizQuestion = { kind: 'stat' | 'flag'; theme: string; prompt: string; options: QuizOption[] };
-export type QuizGame = { game_id: string; seconds: number; questions: QuizQuestion[] };
+// Duel en différé : l'adversaire a déjà répondu aux mêmes cinq questions (second joueur), ou répondra plus tard (premier joueur).
+export type QuizOpponent = { name: string; country: string; iso: string };
+export type QuizDuelEnd =
+  | { status: 'waiting'; id: string }
+  | { status: 'done'; id: string; you: number; them: number; result: 'won' | 'lost' | 'tie'; by_time: boolean; opponent: QuizOpponent };
+export type QuizGame = { game_id: string; seconds: number; questions: QuizQuestion[]; duel?: { opponent: QuizOpponent } | null };
 export type QuizCountry = { name: string; iso: string; games: number; pct: number | null; rank: number | null; of: number | null; games_needed: number };
 export type QuizReveal = {
   step: number;
@@ -40,6 +45,10 @@ export type QuizReveal = {
   finished: boolean;
   score?: number;
   country?: QuizCountry | null;
+  // Second joueur d'un duel : ce que l'adversaire avait répondu à cette question (-1 : rien), et son score à ce stade.
+  opponent_choice?: number | null;
+  opponent_score?: number;
+  duel?: QuizDuelEnd;
 };
 
 export async function loadQuizRanking(db: SupabaseClient): Promise<QuizRankRow[]> {

@@ -9,11 +9,14 @@ import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
 import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal } from '@/lib/quiz';
 import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, promptIn, type QuizLang } from '@/lib/quiz-i18n';
+import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
+import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
 
 // Le jeu : cinq questions, quinze secondes chacune. Tout se joue dans le navigateur avec le compte lecteur ;
 // la base choisit les questions, garde la bonne réponse et ne l'envoie qu'après la réponse du joueur.
 
 type Country = { id: string; name: string; iso: string | null };
+type Me = { username: string; nationality_id?: string | null };
 const LANG_KEY = 'statlas-quiz-lang';
 type Phase = 'idle' | 'starting' | 'question' | 'sending' | 'reveal' | 'done';
 
@@ -31,7 +34,9 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const sbRef = useRef<SupabaseClient | null>(null);
   const [ready, setReady] = useState(false);
   const [user, setUser] = useState<User | null>(null);
-  const [profile, setProfile] = useState<{ username: string } | null | undefined>(undefined);
+  const [profile, setProfile] = useState<Me | null | undefined>(undefined);
+  // Recharge « My duels » après chaque partie terminée.
+  const [duelsKey, setDuelsKey] = useState(0);
   const [profileError, setProfileError] = useState('');
   const [signIn, setSignIn] = useState(false);
   // Langue du jeu : choisie par le joueur (gardée dans le navigateur), sinon celle du navigateur. La page reste en anglais.
@@ -76,19 +81,19 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     }
     let off = false;
     (async () => {
-      let { data: prof } = await sb.from('reader_profiles').select('username').eq('id', user.id).maybeSingle();
+      let { data: prof } = await sb.from('reader_profiles').select('username, nationality_id').eq('id', user.id).maybeSingle();
       const meta = (user.user_metadata ?? {}) as Record<string, any>;
       if (!prof && typeof meta.username === 'string' && USERNAME_RE.test(meta.username) && meta.nationality_id) {
         const { data: created, error: err } = await sb
           .from('reader_profiles')
           .insert({ id: user.id, username: meta.username, nationality_id: meta.nationality_id, residence_id: meta.residence_id || null, age_band: meta.age_band || null })
-          .select('username')
+          .select('username, nationality_id')
           .maybeSingle();
         if (created) prof = created;
         else if (err?.code === '23505') setProfileError(`The username ${meta.username} is already taken. Choose another one.`);
       }
       if (off) return;
-      setProfile((prof as { username: string }) ?? null);
+      setProfile((prof as Me) ?? null);
       setSignIn(false);
     })();
     return () => {
@@ -160,7 +165,10 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     if (phase !== 'reveal' || !game) return;
     const last = reveals[reveals.length - 1];
     const t = setTimeout(() => {
-      if (last?.finished) return setPhase('done');
+      if (last?.finished) {
+        setDuelsKey((k) => k + 1);
+        return setPhase('done');
+      }
       sending.current = false;
       setPicked(null);
       setLeft(game.seconds);
@@ -174,6 +182,9 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const q = game?.questions[step];
   const reveal = phase === 'reveal' ? reveals[reveals.length - 1] : null;
   const final = phase === 'done' ? reveals[reveals.length - 1] : null;
+  const myIso = (profile?.nationality_id && countries.find((c) => c.id === profile.nationality_id)?.iso) || null;
+  const dt = QUIZ_DUEL_UI[lang];
+  const opp = game?.duel?.opponent ?? null;
 
   return (
     <div ref={topRef} className="max-w-3xl scroll-mt-24" lang={localeOf(lang)}>
@@ -225,13 +236,14 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
             if (!sb) return 'Not connected.';
             const { error: err } = await sb.from('reader_profiles').insert({ id: user.id, ...values });
             if (err) return err.code === '23505' ? 'That username is already taken. Choose another one.' : 'Your profile could not be saved. Try again.';
-            setProfile({ username: values.username });
+            setProfile({ username: values.username, nationality_id: values.nationality_id });
             return '';
           }}
           onSignOut={() => sbRef.current?.auth.signOut()}
         />
       ) : playing && game && q ? (
         <div className={card}>
+          {opp && <DuelBoard lang={lang} myIso={myIso} myScore={reveals.filter((r) => r.is_correct).length} opponent={opp} theirScore={reveals[reveals.length - 1]?.opponent_score ?? 0} />}
           <div className="flex items-center justify-between gap-3 text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">
             <span>{t.questionOf(step + 1, game.questions.length)} · {t.themes[q.theme] ?? q.theme}</span>
             <span aria-hidden="true" className={`tabular-nums ${phase === 'question' && left <= 5 ? 'text-red' : ''}`}>{phase === 'question' ? t.seconds(Math.ceil(left)) : ''}</span>
@@ -244,7 +256,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
             {q.kind === 'flag' ? t.flagQuestion(countryName(countries.find((c) => c.name === q.prompt)?.iso, lang, q.prompt)) : promptIn(lang, q.prompt)}
           </h2>
 
-          <div className={`mt-5 grid gap-3 ${q.kind === 'flag' ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
+          <div className={`mt-6 grid gap-x-3 gap-y-5 ${q.kind === 'flag' ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
             {q.options.map((o, i) => {
               const shown = reveal?.options[i];
               const isRight = reveal ? i === reveal.correct_idx : false;
@@ -257,8 +269,11 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
                   disabled={phase !== 'question'}
                   onClick={() => answer(i)}
                   aria-label={q.kind === 'flag' ? `${t.flagChoice(i + 1)}${shown ? `: ${countryName(shown.iso, lang, shown.label)}` : ''}` : undefined}
-                  className={`flex min-h-[64px] w-full items-center gap-3 rounded-lg border-2 bg-panel px-4 py-3 text-left text-[16px] font-medium text-text disabled:cursor-default ${q.kind === 'flag' ? 'flex-col justify-center' : ''} ${state}`}
+                  className={`relative flex min-h-[64px] w-full items-center gap-3 rounded-lg border-2 bg-panel px-4 py-3 text-left text-[16px] font-medium text-text disabled:cursor-default ${q.kind === 'flag' ? 'flex-col justify-center' : ''} ${state}`}
                 >
+                  {/* Après la réponse : le drapeau de chaque joueur sur l'option qu'il a choisie */}
+                  {reveal && isPicked && <AnswerChip iso={myIso} label={dt.you} side="left" good={isRight} />}
+                  {reveal && opp && reveal.opponent_choice === i && <AnswerChip iso={opp.iso} label={opp.name} side="right" good={isRight} />}
                   {q.kind === 'flag' ? (
                     <>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -289,9 +304,10 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
               </>
             )}
           </div>
+          <BrandFooter />
         </div>
       ) : final && game ? (
-        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={start} lang={lang} countries={countries} />
+        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={start} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
       ) : (
         <div className={card}>
           <h2 className="font-serif text-[24px] font-semibold">{t.ready(profile.username)}</h2>
@@ -312,11 +328,15 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           </div>
         </div>
       )}
+      {user && profile && !playing && <MyDuels sb={sbRef.current} lang={lang} myIso={myIso} refreshKey={duelsKey} />}
     </div>
   );
 }
 
-function Result({ game, reveals, final, username, onAgain, lang, countries }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void; lang: QuizLang; countries: Country[] }) {
+function Result({ game, reveals, final, username, onAgain, lang, countries, myIso, sb }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void; lang: QuizLang; countries: Country[]; myIso: string | null; sb: SupabaseClient | null }) {
+  const dt = QUIZ_DUEL_UI[lang];
+  const duel = final.duel ?? null;
+  const opp = game.duel?.opponent ?? null;
   const t = QUIZ_UI[lang];
   const nf = new Intl.NumberFormat(localeOf(lang));
   const cName = final.country ? countryName(final.country.iso, lang, final.country.name) : '';
@@ -326,7 +346,9 @@ function Result({ game, reveals, final, username, onAgain, lang, countries }: { 
   // Facebook ne reprend que l'adresse : le titre et l'image viennent de la page (app/quiz/opengraph-image.tsx).
   const [fbUrl, setFbUrl] = useState('');
   useEffect(() => {
-    const text = c ? t.share(score, QUIZ_QUESTIONS, cName, flagEmoji(c.iso)) : t.shareAlone(score, QUIZ_QUESTIONS);
+    const text = duel?.status === 'done' && duel.result === 'won' && c
+      ? dt.shareWon(duel.you, duel.them, cName, flagEmoji(c.iso), countryName(duel.opponent.iso, lang, duel.opponent.country), flagEmoji(duel.opponent.iso))
+      : c ? t.share(score, QUIZ_QUESTIONS, cName, flagEmoji(c.iso)) : t.shareAlone(score, QUIZ_QUESTIONS);
     setShareUrl(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(`${window.location.origin}/quiz`)}`);
     setFbUrl(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${window.location.origin}/quiz`)}`);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -349,10 +371,13 @@ function Result({ game, reveals, final, username, onAgain, lang, countries }: { 
         </div>
       )}
 
+      {duel && <DuelOutcome lang={lang} duel={duel} gameId={game.game_id} myIso={myIso} sb={sb} />}
+
       <div className="mt-5 flex flex-wrap gap-2.5">
-        <button type="button" onClick={onAgain} className={primary}>{t.playAgain}</button>
+        <button type="button" onClick={onAgain} className={primary}>{duel ? dt.nextGame : t.playAgain}</button>
         {shareUrl && <a href={shareUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareX}</a>}
         {fbUrl && <a href={fbUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareFacebook}</a>}
+        <a href="#my-duels" className={secondary + ' h-12'}>{dt.seeMap}</a>
         <a href="#ranking" className={secondary + ' h-12'}>{t.seeRanking}</a>
       </div>
 
@@ -380,6 +405,12 @@ function Result({ game, reveals, final, username, onAgain, lang, countries }: { 
                         . <Link href={`/rankings/${r.indicator}`} className="font-semibold text-accent hover:underline">{t.fullRanking}</Link>
                       </>
                     )}
+                  </p>
+                )}
+                {opp && typeof r.opponent_choice === 'number' && (
+                  <p className="mt-0.5 text-[13.5px] text-textSecondary">
+                    <span className={r.opponent_choice === r.correct_idx ? 'font-semibold text-green' : 'font-semibold text-red'}>{r.opponent_choice === r.correct_idx ? '✓' : '✗'}</span>{' '}
+                    {opp.name}: {r.opponent_choice >= 0 && r.options[r.opponent_choice] ? countryName(r.options[r.opponent_choice].iso, lang, r.options[r.opponent_choice].label) : dt.noAnswer}
                   </p>
                 )}
               </div>
