@@ -1,0 +1,1082 @@
+[
+ {
+  "theme": "history",
+  "question": "In which year was Saint Petersburg founded by Peter the Great?",
+  "options": [
+   "1653",
+   "1703",
+   "1753",
+   "1803"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Saint-Pétersbourg a-t-elle été fondée par Pierre le Grand ?"
+   },
+   "es": {
+    "question": "¿En qué año fundó Pedro el Grande la ciudad de San Petersburgo?"
+   },
+   "pt": {
+    "question": "Em que ano São Petersburgo foi fundada por Pedro, o Grande?"
+   },
+   "it": {
+    "question": "In che anno San Pietroburgo fu fondata da Pietro il Grande?"
+   },
+   "ru": {
+    "question": "В каком году Пётр I основал Санкт-Петербург?"
+   },
+   "zh": {
+    "question": "彼得大帝在哪一年建立了圣彼得堡？"
+   },
+   "ja": {
+    "question": "ピョートル大帝がサンクトペテルブルクを建設したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Act of Union merge the Scottish and English Parliaments?",
+  "options": [
+   "1607",
+   "1657",
+   "1707",
+   "1757"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’Acte d’Union a-t-il réuni les parlements d’Écosse et d’Angleterre ?"
+   },
+   "es": {
+    "question": "¿En qué año unió el Acta de Unión los parlamentos de Escocia e Inglaterra?"
+   },
+   "pt": {
+    "question": "Em que ano o Ato de União uniu os parlamentos da Escócia e da Inglaterra?"
+   },
+   "it": {
+    "question": "In che anno l’Atto di Unione unì i parlamenti di Scozia e Inghilterra?"
+   },
+   "ru": {
+    "question": "В каком году Акт об унии объединил парламенты Шотландии и Англии?"
+   },
+   "zh": {
+    "question": "《联合法案》在哪一年合并了苏格兰和英格兰的议会？"
+   },
+   "ja": {
+    "question": "合同法によってスコットランドとイングランドの議会が統合されたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the great Lisbon earthquake occur?",
+  "options": [
+   "1705",
+   "1730",
+   "1755",
+   "1780"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année le grand tremblement de terre de Lisbonne a-t-il eu lieu ?"
+   },
+   "es": {
+    "question": "¿En qué año ocurrió el gran terremoto de Lisboa?"
+   },
+   "pt": {
+    "question": "Em que ano ocorreu o grande terremoto de Lisboa?"
+   },
+   "it": {
+    "question": "In che anno avvenne il grande terremoto di Lisbona?"
+   },
+   "ru": {
+    "question": "В каком году произошло великое Лиссабонское землетрясение?"
+   },
+   "zh": {
+    "question": "里斯本大地震发生在哪一年？"
+   },
+   "ja": {
+    "question": "リスボン大地震が起きたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was the Battle of Plassey fought in India?",
+  "options": [
+   "1707",
+   "1757",
+   "1807",
+   "1857"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la bataille de Plassey a-t-elle eu lieu en Inde ?"
+   },
+   "es": {
+    "question": "¿En qué año tuvo lugar la batalla de Plassey, en la India?"
+   },
+   "pt": {
+    "question": "Em que ano ocorreu a Batalha de Plassey, na Índia?"
+   },
+   "it": {
+    "question": "In che anno si combatté la battaglia di Plassey, in India?"
+   },
+   "ru": {
+    "question": "В каком году в Индии произошла битва при Плесси?"
+   },
+   "zh": {
+    "question": "印度的普拉西战役发生在哪一年？"
+   },
+   "ja": {
+    "question": "インドでプラッシーの戦いが起きたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Boston Tea Party take place?",
+  "options": [
+   "1753",
+   "1763",
+   "1773",
+   "1783"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Boston Tea Party a-t-elle eu lieu ?"
+   },
+   "es": {
+    "question": "¿En qué año tuvo lugar el Motín del té de Boston?"
+   },
+   "pt": {
+    "question": "Em que ano ocorreu a Festa do Chá de Boston?"
+   },
+   "it": {
+    "question": "In che anno avvenne il Boston Tea Party?"
+   },
+   "ru": {
+    "question": "В каком году произошло Бостонское чаепитие?"
+   },
+   "zh": {
+    "question": "波士顿倾茶事件发生在哪一年？"
+   },
+   "ja": {
+    "question": "ボストン茶会事件が起きたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was the United States Declaration of Independence adopted?",
+  "options": [
+   "1766",
+   "1776",
+   "1786",
+   "1796"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Déclaration d’indépendance des États-Unis a-t-elle été adoptée ?"
+   },
+   "es": {
+    "question": "¿En qué año se aprobó la Declaración de Independencia de los Estados Unidos?"
+   },
+   "pt": {
+    "question": "Em que ano foi adotada a Declaração de Independência dos Estados Unidos?"
+   },
+   "it": {
+    "question": "In che anno fu adottata la Dichiarazione d’indipendenza degli Stati Uniti?"
+   },
+   "ru": {
+    "question": "В каком году была принята Декларация независимости США?"
+   },
+   "zh": {
+    "question": "美国《独立宣言》在哪一年通过？"
+   },
+   "ja": {
+    "question": "アメリカ独立宣言が採択されたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Montgolfier brothers invent the hot-air balloon?",
+  "options": [
+   "1743",
+   "1763",
+   "1783",
+   "1803"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année les frères Montgolfier ont-ils inventé la montgolfière ?"
+   },
+   "es": {
+    "question": "¿En qué año inventaron los hermanos Montgolfier el globo aerostático?"
+   },
+   "pt": {
+    "question": "Em que ano os irmãos Montgolfier inventaram o balão de ar quente?"
+   },
+   "it": {
+    "question": "In che anno i fratelli Montgolfier inventarono la mongolfiera?"
+   },
+   "ru": {
+    "question": "В каком году братья Монгольфье изобрели воздушный шар?"
+   },
+   "zh": {
+    "question": "孟格菲兄弟在哪一年发明了热气球？"
+   },
+   "ja": {
+    "question": "モンゴルフィエ兄弟が熱気球を発明したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Britain establish the first permanent European settlement in Australia, at Sydney?",
+  "options": [
+   "1738",
+   "1788",
+   "1818",
+   "1838"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Grande-Bretagne a-t-elle fondé à Sydney la première colonie européenne permanente d’Australie ?"
+   },
+   "es": {
+    "question": "¿En qué año fundó Gran Bretaña en Sídney el primer asentamiento europeo permanente de Australia?"
+   },
+   "pt": {
+    "question": "Em que ano a Grã-Bretanha fundou em Sydney o primeiro assentamento europeu permanente da Austrália?"
+   },
+   "it": {
+    "question": "In che anno la Gran Bretagna fondò a Sydney il primo insediamento europeo permanente in Australia?"
+   },
+   "ru": {
+    "question": "В каком году Великобритания основала в Сиднее первое постоянное европейское поселение в Австралии?"
+   },
+   "zh": {
+    "question": "英国在哪一年于悉尼建立了澳大利亚第一个永久性欧洲人定居点？"
+   },
+   "ja": {
+    "question": "イギリスがシドニーにオーストラリア初のヨーロッパ人の恒久的な入植地を築いたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the French Revolution begin?",
+  "options": [
+   "1769",
+   "1779",
+   "1789",
+   "1799"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Révolution française a-t-elle commencé ?"
+   },
+   "es": {
+    "question": "¿En qué año comenzó la Revolución francesa?"
+   },
+   "pt": {
+    "question": "Em que ano começou a Revolução Francesa?"
+   },
+   "it": {
+    "question": "In che anno iniziò la Rivoluzione francese?"
+   },
+   "ru": {
+    "question": "В каком году началась Великая французская революция?"
+   },
+   "zh": {
+    "question": "法国大革命在哪一年爆发？"
+   },
+   "ja": {
+    "question": "フランス革命が始まったのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was George Washington elected the first President of the United States?",
+  "options": [
+   "1776",
+   "1783",
+   "1789",
+   "1799"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année George Washington a-t-il été élu premier président des États-Unis ?"
+   },
+   "es": {
+    "question": "¿En qué año fue elegido George Washington primer presidente de los Estados Unidos?"
+   },
+   "pt": {
+    "question": "Em que ano George Washington foi eleito o primeiro presidente dos Estados Unidos?"
+   },
+   "it": {
+    "question": "In che anno George Washington fu eletto primo presidente degli Stati Uniti?"
+   },
+   "ru": {
+    "question": "В каком году Джордж Вашингтон был избран первым президентом США?"
+   },
+   "zh": {
+    "question": "乔治·华盛顿在哪一年当选美国第一任总统？"
+   },
+   "ja": {
+    "question": "ジョージ・ワシントンがアメリカ合衆国の初代大統領に選出されたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was King Louis XVI of France executed?",
+  "options": [
+   "1783",
+   "1789",
+   "1793",
+   "1804"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année le roi Louis XVI a-t-il été exécuté ?"
+   },
+   "es": {
+    "question": "¿En qué año fue ejecutado el rey Luis XVI de Francia?"
+   },
+   "pt": {
+    "question": "Em que ano o rei Luís XVI da França foi executado?"
+   },
+   "it": {
+    "question": "In che anno fu giustiziato il re Luigi XVI di Francia?"
+   },
+   "ru": {
+    "question": "В каком году был казнён король Франции Людовик XVI?"
+   },
+   "zh": {
+    "question": "法国国王路易十六在哪一年被处决？"
+   },
+   "ja": {
+    "question": "フランス国王ルイ16世が処刑されたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Edward Jenner administer the first smallpox vaccination?",
+  "options": [
+   "1746",
+   "1796",
+   "1846",
+   "1896"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Edward Jenner a-t-il réalisé la première vaccination contre la variole ?"
+   },
+   "es": {
+    "question": "¿En qué año realizó Edward Jenner la primera vacunación contra la viruela?"
+   },
+   "pt": {
+    "question": "Em que ano Edward Jenner realizou a primeira vacinação contra a varíola?"
+   },
+   "it": {
+    "question": "In che anno Edward Jenner eseguì la prima vaccinazione contro il vaiolo?"
+   },
+   "ru": {
+    "question": "В каком году Эдвард Дженнер сделал первую прививку от оспы?"
+   },
+   "zh": {
+    "question": "爱德华·詹纳在哪一年进行了第一次天花疫苗接种？"
+   },
+   "ja": {
+    "question": "エドワード・ジェンナーが初めて天然痘の予防接種を行ったのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Napoleon stage a coup and become First Consul of France?",
+  "options": [
+   "1789",
+   "1794",
+   "1799",
+   "1809"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Napoléon a-t-il pris le pouvoir par un coup d’État et est-il devenu Premier consul ?"
+   },
+   "es": {
+    "question": "¿En qué año dio Napoleón un golpe de Estado y se convirtió en primer cónsul de Francia?"
+   },
+   "pt": {
+    "question": "Em que ano Napoleão deu um golpe de Estado e se tornou primeiro-cônsul da França?"
+   },
+   "it": {
+    "question": "In che anno Napoleone prese il potere con un colpo di Stato e divenne Primo console di Francia?"
+   },
+   "ru": {
+    "question": "В каком году Наполеон совершил государственный переворот и стал первым консулом Франции?"
+   },
+   "zh": {
+    "question": "拿破仑在哪一年发动政变并成为法国第一执政？"
+   },
+   "ja": {
+    "question": "ナポレオンがクーデターを起こしてフランスの第一統領になったのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did James Cook claim the east coast of Australia for Britain?",
+  "options": [
+   "1670",
+   "1720",
+   "1770",
+   "1820"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, Timeline of the 18th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année James Cook a-t-il pris possession de la côte est de l’Australie au nom de la Grande-Bretagne ?"
+   },
+   "es": {
+    "question": "¿En qué año reclamó James Cook la costa este de Australia para Gran Bretaña?"
+   },
+   "pt": {
+    "question": "Em que ano James Cook reivindicou a costa leste da Austrália para a Grã-Bretanha?"
+   },
+   "it": {
+    "question": "In che anno James Cook rivendicò la costa orientale dell’Australia per la Gran Bretagna?"
+   },
+   "ru": {
+    "question": "В каком году Джеймс Кук объявил восточное побережье Австралии владением Великобритании?"
+   },
+   "zh": {
+    "question": "詹姆斯·库克在哪一年宣布澳大利亚东海岸归英国所有？"
+   },
+   "ja": {
+    "question": "ジェームズ・クックがオーストラリア東海岸のイギリス領有を宣言したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Haiti gain independence from France?",
+  "options": [
+   "1784",
+   "1804",
+   "1824",
+   "1844"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Haïti a-t-elle obtenu son indépendance de la France ?"
+   },
+   "es": {
+    "question": "¿En qué año se independizó Haití de Francia?"
+   },
+   "pt": {
+    "question": "Em que ano o Haiti conquistou a independência da França?"
+   },
+   "it": {
+    "question": "In che anno Haiti ottenne l’indipendenza dalla Francia?"
+   },
+   "ru": {
+    "question": "В каком году Гаити получила независимость от Франции?"
+   },
+   "zh": {
+    "question": "海地在哪一年脱离法国独立？"
+   },
+   "ja": {
+    "question": "ハイチがフランスから独立したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Napoleon crown himself Emperor of the French?",
+  "options": [
+   "1794",
+   "1799",
+   "1804",
+   "1814"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Napoléon s’est-il couronné empereur des Français ?"
+   },
+   "es": {
+    "question": "¿En qué año se coronó Napoleón emperador de los franceses?"
+   },
+   "pt": {
+    "question": "Em que ano Napoleão se coroou imperador dos franceses?"
+   },
+   "it": {
+    "question": "In che anno Napoleone si incoronò imperatore dei francesi?"
+   },
+   "ru": {
+    "question": "В каком году Наполеон короновал себя императором французов?"
+   },
+   "zh": {
+    "question": "拿破仑在哪一年加冕为法兰西人的皇帝？"
+   },
+   "ja": {
+    "question": "ナポレオンがフランス人の皇帝として戴冠したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Brazil declare its independence from Portugal?",
+  "options": [
+   "1802",
+   "1822",
+   "1842",
+   "1889"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année le Brésil a-t-il proclamé son indépendance du Portugal ?"
+   },
+   "es": {
+    "question": "¿En qué año declaró Brasil su independencia de Portugal?"
+   },
+   "pt": {
+    "question": "Em que ano o Brasil declarou sua independência de Portugal?"
+   },
+   "it": {
+    "question": "In che anno il Brasile dichiarò l’indipendenza dal Portogallo?"
+   },
+   "ru": {
+    "question": "В каком году Бразилия провозгласила независимость от Португалии?"
+   },
+   "zh": {
+    "question": "巴西在哪一年宣布脱离葡萄牙独立？"
+   },
+   "ja": {
+    "question": "ブラジルがポルトガルからの独立を宣言したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Mexico’s war of independence end with independence from Spain?",
+  "options": [
+   "1801",
+   "1821",
+   "1841",
+   "1861"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la guerre d’indépendance du Mexique s’est-elle achevée par l’indépendance vis-à-vis de l’Espagne ?"
+   },
+   "es": {
+    "question": "¿En qué año terminó la guerra de Independencia de México con la independencia de España?"
+   },
+   "pt": {
+    "question": "Em que ano a guerra de independência do México terminou com a independência da Espanha?"
+   },
+   "it": {
+    "question": "In che anno la guerra d’indipendenza del Messico si concluse con l’indipendenza dalla Spagna?"
+   },
+   "ru": {
+    "question": "В каком году война за независимость Мексики завершилась обретением независимости от Испании?"
+   },
+   "zh": {
+    "question": "墨西哥独立战争在哪一年以脱离西班牙独立告终？"
+   },
+   "ja": {
+    "question": "メキシコ独立戦争がスペインからの独立によって終結したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Greek War of Independence against the Ottoman Empire begin?",
+  "options": [
+   "1791",
+   "1821",
+   "1851",
+   "1881"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la guerre d’indépendance grecque contre l’Empire ottoman a-t-elle commencé ?"
+   },
+   "es": {
+    "question": "¿En qué año comenzó la guerra de independencia de Grecia contra el Imperio otomano?"
+   },
+   "pt": {
+    "question": "Em que ano começou a Guerra de Independência da Grécia contra o Império Otomano?"
+   },
+   "it": {
+    "question": "In che anno iniziò la guerra d’indipendenza greca contro l’Impero ottomano?"
+   },
+   "ru": {
+    "question": "В каком году началась Греческая война за независимость от Османской империи?"
+   },
+   "zh": {
+    "question": "希腊反抗奥斯曼帝国的独立战争在哪一年爆发？"
+   },
+   "ja": {
+    "question": "オスマン帝国に対するギリシャ独立戦争が始まったのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the First Opium War begin?",
+  "options": [
+   "1809",
+   "1839",
+   "1869",
+   "1899"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la première guerre de l’Opium a-t-elle commencé ?"
+   },
+   "es": {
+    "question": "¿En qué año comenzó la primera guerra del Opio?"
+   },
+   "pt": {
+    "question": "Em que ano começou a Primeira Guerra do Ópio?"
+   },
+   "it": {
+    "question": "In che anno iniziò la prima guerra dell’oppio?"
+   },
+   "ru": {
+    "question": "В каком году началась Первая опиумная война?"
+   },
+   "zh": {
+    "question": "第一次鸦片战争在哪一年爆发？"
+   },
+   "ja": {
+    "question": "第一次アヘン戦争が始まったのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Indian Rebellion against the rule of the East India Company break out?",
+  "options": [
+   "1837",
+   "1847",
+   "1857",
+   "1877"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la révolte indienne contre la Compagnie des Indes orientales a-t-elle éclaté ?"
+   },
+   "es": {
+    "question": "¿En qué año estalló la rebelión india contra la Compañía de las Indias Orientales?"
+   },
+   "pt": {
+    "question": "Em que ano eclodiu a rebelião indiana contra a Companhia das Índias Orientais?"
+   },
+   "it": {
+    "question": "In che anno scoppiò la rivolta indiana contro la Compagnia delle Indie Orientali?"
+   },
+   "ru": {
+    "question": "В каком году вспыхнуло индийское восстание против Ост-Индской компании?"
+   },
+   "zh": {
+    "question": "印度反抗东印度公司统治的起义在哪一年爆发？"
+   },
+   "ja": {
+    "question": "東インド会社の支配に対するインド大反乱が起きたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Charles Darwin publish On the Origin of Species?",
+  "options": [
+   "1839",
+   "1859",
+   "1879",
+   "1899"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Charles Darwin a-t-il publié L’Origine des espèces ?"
+   },
+   "es": {
+    "question": "¿En qué año publicó Charles Darwin El origen de las especies?"
+   },
+   "pt": {
+    "question": "Em que ano Charles Darwin publicou A Origem das Espécies?"
+   },
+   "it": {
+    "question": "In che anno Charles Darwin pubblicò L’origine delle specie?"
+   },
+   "ru": {
+    "question": "В каком году Чарльз Дарвин опубликовал «Происхождение видов»?"
+   },
+   "zh": {
+    "question": "查尔斯·达尔文在哪一年出版了《物种起源》？"
+   },
+   "ja": {
+    "question": "チャールズ・ダーウィンが『種の起源』を出版したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was serfdom abolished in Russia?",
+  "options": [
+   "1821",
+   "1841",
+   "1861",
+   "1881"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année le servage a-t-il été aboli en Russie ?"
+   },
+   "es": {
+    "question": "¿En qué año se abolió la servidumbre en Rusia?"
+   },
+   "pt": {
+    "question": "Em que ano a servidão foi abolida na Rússia?"
+   },
+   "it": {
+    "question": "In che anno fu abolita la servitù della gleba in Russia?"
+   },
+   "ru": {
+    "question": "В каком году в России было отменено крепостное право?"
+   },
+   "zh": {
+    "question": "俄国在哪一年废除了农奴制？"
+   },
+   "ja": {
+    "question": "ロシアで農奴制が廃止されたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the American Civil War begin?",
+  "options": [
+   "1841",
+   "1851",
+   "1861",
+   "1871"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la guerre de Sécession a-t-elle commencé ?"
+   },
+   "es": {
+    "question": "¿En qué año comenzó la guerra de Secesión de los Estados Unidos?"
+   },
+   "pt": {
+    "question": "Em que ano começou a Guerra Civil Americana?"
+   },
+   "it": {
+    "question": "In che anno iniziò la guerra di secessione americana?"
+   },
+   "ru": {
+    "question": "В каком году началась Гражданская война в США?"
+   },
+   "zh": {
+    "question": "美国南北战争在哪一年爆发？"
+   },
+   "ja": {
+    "question": "アメリカ南北戦争が始まったのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was slavery officially abolished throughout the United States?",
+  "options": [
+   "1845",
+   "1855",
+   "1865",
+   "1875"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’esclavage a-t-il été officiellement aboli dans l’ensemble des États-Unis ?"
+   },
+   "es": {
+    "question": "¿En qué año se abolió oficialmente la esclavitud en todo Estados Unidos?"
+   },
+   "pt": {
+    "question": "Em que ano a escravidão foi oficialmente abolida em todos os Estados Unidos?"
+   },
+   "it": {
+    "question": "In che anno la schiavitù fu ufficialmente abolita in tutti gli Stati Uniti?"
+   },
+   "ru": {
+    "question": "В каком году рабство было официально отменено на всей территории США?"
+   },
+   "zh": {
+    "question": "美国在哪一年在全国范围内正式废除了奴隶制？"
+   },
+   "ja": {
+    "question": "アメリカ合衆国全土で奴隷制が正式に廃止されたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Dmitri Mendeleev create the periodic table?",
+  "options": [
+   "1829",
+   "1849",
+   "1869",
+   "1889"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Dmitri Mendeleïev a-t-il créé le tableau périodique des éléments ?"
+   },
+   "es": {
+    "question": "¿En qué año creó Dmitri Mendeléyev la tabla periódica?"
+   },
+   "pt": {
+    "question": "Em que ano Dmitri Mendeleev criou a tabela periódica?"
+   },
+   "it": {
+    "question": "In che anno Dmitrij Mendeleev creò la tavola periodica?"
+   },
+   "ru": {
+    "question": "В каком году Дмитрий Менделеев создал периодическую таблицу?"
+   },
+   "zh": {
+    "question": "德米特里·门捷列夫在哪一年创立了元素周期表？"
+   },
+   "ja": {
+    "question": "ドミトリ・メンデレーエフが周期表を作成したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was the first telephone call made?",
+  "options": [
+   "1856",
+   "1866",
+   "1876",
+   "1886"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année le premier appel téléphonique a-t-il été passé ?"
+   },
+   "es": {
+    "question": "¿En qué año se realizó la primera llamada telefónica?"
+   },
+   "pt": {
+    "question": "Em que ano foi feita a primeira chamada telefônica?"
+   },
+   "it": {
+    "question": "In che anno fu effettuata la prima telefonata?"
+   },
+   "ru": {
+    "question": "В каком году состоялся первый телефонный разговор?"
+   },
+   "zh": {
+    "question": "第一通电话是在哪一年拨出的？"
+   },
+   "ja": {
+    "question": "世界初の電話通話が行われたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Berlin Conference on colonial borders in Africa open?",
+  "options": [
+   "1864",
+   "1874",
+   "1884",
+   "1894"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la conférence de Berlin sur le partage colonial de l’Afrique s’est-elle ouverte ?"
+   },
+   "es": {
+    "question": "¿En qué año se inauguró la Conferencia de Berlín sobre las fronteras coloniales en África?"
+   },
+   "pt": {
+    "question": "Em que ano foi aberta a Conferência de Berlim sobre as fronteiras coloniais na África?"
+   },
+   "it": {
+    "question": "In che anno si aprì la Conferenza di Berlino sui confini coloniali in Africa?"
+   },
+   "ru": {
+    "question": "В каком году открылась Берлинская конференция о колониальных границах в Африке?"
+   },
+   "zh": {
+    "question": "关于非洲殖民边界的柏林会议在哪一年开幕？"
+   },
+   "ja": {
+    "question": "アフリカの植民地境界に関するベルリン会議が開幕したのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Golden Law abolish slavery in Brazil?",
+  "options": [
+   "1848",
+   "1868",
+   "1888",
+   "1908"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Loi d’or a-t-elle aboli l’esclavage au Brésil ?"
+   },
+   "es": {
+    "question": "¿En qué año abolió la Ley Áurea la esclavitud en Brasil?"
+   },
+   "pt": {
+    "question": "Em que ano a Lei Áurea aboliu a escravidão no Brasil?"
+   },
+   "it": {
+    "question": "In che anno la Legge Aurea abolì la schiavitù in Brasile?"
+   },
+   "ru": {
+    "question": "В каком году «Золотой закон» отменил рабство в Бразилии?"
+   },
+   "zh": {
+    "question": "《黄金法》在哪一年废除了巴西的奴隶制？"
+   },
+   "ja": {
+    "question": "黄金法によってブラジルの奴隷制が廃止されたのは何年ですか？"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year were the Olympic Games revived in Athens?",
+  "options": [
+   "1876",
+   "1886",
+   "1896",
+   "1906"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, 19th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année les Jeux olympiques ont-ils été rétablis à Athènes ?"
+   },
+   "es": {
+    "question": "¿En qué año se restablecieron los Juegos Olímpicos en Atenas?"
+   },
+   "pt": {
+    "question": "Em que ano os Jogos Olímpicos foram retomados em Atenas?"
+   },
+   "it": {
+    "question": "In che anno i Giochi olimpici furono ripristinati ad Atene?"
+   },
+   "ru": {
+    "question": "В каком году в Афинах были возрождены Олимпийские игры?"
+   },
+   "zh": {
+    "question": "奥林匹克运动会在哪一年于雅典复兴？"
+   },
+   "ja": {
+    "question": "オリンピックがアテネで復活したのは何年ですか？"
+   }
+  }
+ }
+]
