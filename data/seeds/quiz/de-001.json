@@ -1,0 +1,577 @@
+[
+ {
+  "question": "In which year did the Wright brothers make the first powered flight?",
+  "lang": "de",
+  "prompt": "In welchem Jahr gelang den Brüdern Wright der erste Motorflug?"
+ },
+ {
+  "question": "In which year did the Australian colonies unite to form the Commonwealth of Australia?",
+  "lang": "de",
+  "prompt": "In welchem Jahr schlossen sich die australischen Kolonien zum Commonwealth of Australia zusammen?"
+ },
+ {
+  "question": "In which year did the Titanic sink?",
+  "lang": "de",
+  "prompt": "In welchem Jahr sank die Titanic?"
+ },
+ {
+  "question": "In which year did the First World War begin?",
+  "lang": "de",
+  "prompt": "In welchem Jahr begann der Erste Weltkrieg?"
+ },
+ {
+  "question": "In which year did the October Revolution take place in Russia?",
+  "lang": "de",
+  "prompt": "In welchem Jahr fand in Russland die Oktoberrevolution statt?"
+ },
+ {
+  "question": "In which year did the attack on Pearl Harbor take place?",
+  "lang": "de",
+  "prompt": "In welchem Jahr fand der Angriff auf Pearl Harbor statt?"
+ },
+ {
+  "question": "In which year did the Second World War end?",
+  "lang": "de",
+  "prompt": "In welchem Jahr endete der Zweite Weltkrieg?"
+ },
+ {
+  "question": "In which year did India become independent?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde Indien unabhängig?"
+ },
+ {
+  "question": "In which year was the People’s Republic of China proclaimed?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde die Volksrepublik China ausgerufen?"
+ },
+ {
+  "question": "In which year did the Korean War begin?",
+  "lang": "de",
+  "prompt": "In welchem Jahr begann der Koreakrieg?"
+ },
+ {
+  "question": "In which year did Ghana become independent?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde Ghana unabhängig?"
+ },
+ {
+  "question": "In which year was Sputnik, the first artificial satellite, launched?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde Sputnik, der erste künstliche Satellit, gestartet?"
+ },
+ {
+  "question": "In which year did the Cuban Revolution end with Fidel Castro taking power?",
+  "lang": "de",
+  "prompt": "In welchem Jahr endete die Kubanische Revolution mit der Machtübernahme Fidel Castros?"
+ },
+ {
+  "question": "In which year did humans first walk on the Moon?",
+  "lang": "de",
+  "prompt": "In welchem Jahr betrat der Mensch zum ersten Mal den Mond?"
+ },
+ {
+  "question": "In which year did the Iranian Revolution take place?",
+  "lang": "de",
+  "prompt": "In welchem Jahr fand die Iranische Revolution statt?"
+ },
+ {
+  "question": "In which year did the Chernobyl nuclear disaster occur?",
+  "lang": "de",
+  "prompt": "In welchem Jahr ereignete sich die Nuklearkatastrophe von Tschernobyl?"
+ },
+ {
+  "question": "In which year did the Berlin Wall fall?",
+  "lang": "de",
+  "prompt": "In welchem Jahr fiel die Berliner Mauer?"
+ },
+ {
+  "question": "In which year was the Soviet Union dissolved?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde die Sowjetunion aufgelöst?"
+ },
+ {
+  "question": "In which year was Nelson Mandela elected President of South Africa?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde Nelson Mandela zum Präsidenten Südafrikas gewählt?"
+ },
+ {
+  "question": "On which continent are the Alps?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegen die Alpen?",
+  "options": [
+   "Afrika",
+   "Europa",
+   "Nordamerika",
+   "Ozeanien"
+  ]
+ },
+ {
+  "question": "On which continent are the Himalayas?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt der Himalaya?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Südamerika",
+   "Ozeanien"
+  ]
+ },
+ {
+  "question": "On which continent are the Andes?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegen die Anden?",
+  "options": [
+   "Asien",
+   "Europa",
+   "Südamerika",
+   "Ozeanien"
+  ]
+ },
+ {
+  "question": "On which continent are the Rocky Mountains?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegen die Rocky Mountains?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Nordamerika",
+   "Südamerika"
+  ]
+ },
+ {
+  "question": "On which continent are the Appalachian Mountains?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegen die Appalachen?",
+  "options": [
+   "Asien",
+   "Europa",
+   "Nordamerika",
+   "Ozeanien"
+  ]
+ },
+ {
+  "question": "On which continent are the Atlas Mountains?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt das Atlasgebirge?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Europa",
+   "Nordamerika"
+  ]
+ },
+ {
+  "question": "On which continent are the Pyrenees?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegen die Pyrenäen?",
+  "options": [
+   "Afrika",
+   "Europa",
+   "Nordamerika",
+   "Südamerika"
+  ]
+ },
+ {
+  "question": "On which continent is the Sahara?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt die Sahara?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Nordamerika",
+   "Südamerika"
+  ]
+ },
+ {
+  "question": "On which continent is the Gobi Desert?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt die Wüste Gobi?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Europa",
+   "Südamerika"
+  ]
+ },
+ {
+  "question": "On which continent is the Kalahari Desert?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt die Kalahari?",
+  "options": [
+   "Afrika",
+   "Europa",
+   "Nordamerika",
+   "Südamerika"
+  ]
+ },
+ {
+  "question": "On which continent is Patagonia?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt Patagonien?",
+  "options": [
+   "Asien",
+   "Europa",
+   "Südamerika",
+   "Ozeanien"
+  ]
+ },
+ {
+  "question": "On which continent are the Carpathian Mountains?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegen die Karpaten?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Europa",
+   "Nordamerika"
+  ]
+ },
+ {
+  "question": "On which continent is the island of Borneo?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt die Insel Borneo?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Nordamerika",
+   "Südamerika"
+  ]
+ },
+ {
+  "question": "On which continent are the Drakensberg mountains?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegen die Drakensberge?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Europa",
+   "Nordamerika"
+  ]
+ },
+ {
+  "question": "On which continent is Mont Blanc?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt der Mont Blanc?",
+  "options": [
+   "Asien",
+   "Europa",
+   "Nordamerika",
+   "Südamerika"
+  ]
+ },
+ {
+  "question": "On which continent is Mount Everest?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt der Mount Everest?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Europa",
+   "Nordamerika"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Victoria?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt der Victoriasee?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Europa",
+   "Ozeanien"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Titicaca?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt der Titicacasee?",
+  "options": [
+   "Asien",
+   "Europa",
+   "Nordamerika",
+   "Südamerika"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Tanganyika?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt der Tanganjikasee?",
+  "options": [
+   "Afrika",
+   "Asien",
+   "Nordamerika",
+   "Ozeanien"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Geneva?",
+  "lang": "de",
+  "prompt": "Auf welchem Kontinent liegt der Genfersee?",
+  "options": [
+   "Europa",
+   "Nordamerika",
+   "Südamerika",
+   "Ozeanien"
+  ]
+ },
+ {
+  "question": "In which country is Mount Fuji?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt der Fuji?",
+  "options": [
+   "Japan",
+   "Südkorea",
+   "China",
+   "Philippinen"
+  ]
+ },
+ {
+  "question": "In which country is Mount Kilimanjaro?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt der Kilimandscharo?",
+  "options": [
+   "Äthiopien",
+   "Tansania",
+   "Uganda",
+   "Kenia"
+  ]
+ },
+ {
+  "question": "In which country is Sicily?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt Sizilien?",
+  "options": [
+   "Spanien",
+   "Italien",
+   "Griechenland",
+   "Malta"
+  ]
+ },
+ {
+  "question": "In which country is Aconcagua?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt der Aconcagua?",
+  "options": [
+   "Peru",
+   "Chile",
+   "Bolivien",
+   "Argentinien"
+  ]
+ },
+ {
+  "question": "In which country is Denali?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt der Denali?",
+  "options": [
+   "Kanada",
+   "Norwegen",
+   "Vereinigte Staaten",
+   "Russland"
+  ]
+ },
+ {
+  "question": "In which country is Mount Kosciuszko?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt der Mount Kosciuszko?",
+  "options": [
+   "Neuseeland",
+   "Australien",
+   "Polen",
+   "Südafrika"
+  ]
+ },
+ {
+  "question": "In which country is the Atacama Desert?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt die Atacama-Wüste?",
+  "options": [
+   "Peru",
+   "Argentinien",
+   "Chile",
+   "Mexiko"
+  ]
+ },
+ {
+  "question": "In which country is the island of Sumatra?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt die Insel Sumatra?",
+  "options": [
+   "Philippinen",
+   "Thailand",
+   "Malaysia",
+   "Indonesien"
+  ]
+ },
+ {
+  "question": "In which country is the Deccan Plateau?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt das Dekkan-Plateau?",
+  "options": [
+   "Iran",
+   "China",
+   "Indien",
+   "Pakistan"
+  ]
+ },
+ {
+  "question": "In which country is Lake Baikal?",
+  "lang": "de",
+  "prompt": "In welchem Land liegt der Baikalsee?",
+  "options": [
+   "Russland",
+   "Kasachstan",
+   "Kanada",
+   "Mongolei"
+  ]
+ },
+ {
+  "question": "In which year was Saint Petersburg founded by Peter the Great?",
+  "lang": "de",
+  "prompt": "In welchem Jahr gründete Peter der Große Sankt Petersburg?"
+ },
+ {
+  "question": "In which year did the Act of Union merge the Scottish and English Parliaments?",
+  "lang": "de",
+  "prompt": "In welchem Jahr vereinigte der Act of Union das schottische und das englische Parlament?"
+ },
+ {
+  "question": "In which year did the great Lisbon earthquake occur?",
+  "lang": "de",
+  "prompt": "In welchem Jahr ereignete sich das große Erdbeben von Lissabon?"
+ },
+ {
+  "question": "In which year was the Battle of Plassey fought in India?",
+  "lang": "de",
+  "prompt": "In welchem Jahr fand in Indien die Schlacht bei Plassey statt?"
+ },
+ {
+  "question": "In which year did the Boston Tea Party take place?",
+  "lang": "de",
+  "prompt": "In welchem Jahr fand die Boston Tea Party statt?"
+ },
+ {
+  "question": "In which year was the United States Declaration of Independence adopted?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde die Unabhängigkeitserklärung der Vereinigten Staaten verabschiedet?"
+ },
+ {
+  "question": "In which year did the Montgolfier brothers invent the hot-air balloon?",
+  "lang": "de",
+  "prompt": "In welchem Jahr erfanden die Brüder Montgolfier den Heißluftballon?"
+ },
+ {
+  "question": "In which year did Britain establish the first permanent European settlement in Australia, at Sydney?",
+  "lang": "de",
+  "prompt": "In welchem Jahr gründete Großbritannien in Sydney die erste dauerhafte europäische Siedlung in Australien?"
+ },
+ {
+  "question": "In which year did the French Revolution begin?",
+  "lang": "de",
+  "prompt": "In welchem Jahr begann die Französische Revolution?"
+ },
+ {
+  "question": "In which year was George Washington elected the first President of the United States?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde George Washington zum ersten Präsidenten der Vereinigten Staaten gewählt?"
+ },
+ {
+  "question": "In which year was King Louis XVI of France executed?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde König Ludwig XVI. von Frankreich hingerichtet?"
+ },
+ {
+  "question": "In which year did Edward Jenner administer the first smallpox vaccination?",
+  "lang": "de",
+  "prompt": "In welchem Jahr führte Edward Jenner die erste Pockenimpfung durch?"
+ },
+ {
+  "question": "In which year did Napoleon stage a coup and become First Consul of France?",
+  "lang": "de",
+  "prompt": "In welchem Jahr putschte Napoleon und wurde Erster Konsul Frankreichs?"
+ },
+ {
+  "question": "In which year did James Cook claim the east coast of Australia for Britain?",
+  "lang": "de",
+  "prompt": "In welchem Jahr nahm James Cook die Ostküste Australiens für Großbritannien in Besitz?"
+ },
+ {
+  "question": "In which year did Haiti gain independence from France?",
+  "lang": "de",
+  "prompt": "In welchem Jahr erlangte Haiti die Unabhängigkeit von Frankreich?"
+ },
+ {
+  "question": "In which year did Napoleon crown himself Emperor of the French?",
+  "lang": "de",
+  "prompt": "In welchem Jahr krönte sich Napoleon zum Kaiser der Franzosen?"
+ },
+ {
+  "question": "In which year did Brazil declare its independence from Portugal?",
+  "lang": "de",
+  "prompt": "In welchem Jahr erklärte Brasilien seine Unabhängigkeit von Portugal?"
+ },
+ {
+  "question": "In which year did Mexico’s war of independence end with independence from Spain?",
+  "lang": "de",
+  "prompt": "In welchem Jahr endete der Mexikanische Unabhängigkeitskrieg mit der Unabhängigkeit von Spanien?"
+ },
+ {
+  "question": "In which year did the Greek War of Independence against the Ottoman Empire begin?",
+  "lang": "de",
+  "prompt": "In welchem Jahr begann der Griechische Unabhängigkeitskrieg gegen das Osmanische Reich?"
+ },
+ {
+  "question": "In which year did the First Opium War begin?",
+  "lang": "de",
+  "prompt": "In welchem Jahr begann der Erste Opiumkrieg?"
+ },
+ {
+  "question": "In which year did the Indian Rebellion against the rule of the East India Company break out?",
+  "lang": "de",
+  "prompt": "In welchem Jahr brach der Indische Aufstand gegen die Herrschaft der Ostindien-Kompanie aus?"
+ },
+ {
+  "question": "In which year did Charles Darwin publish On the Origin of Species?",
+  "lang": "de",
+  "prompt": "In welchem Jahr veröffentlichte Charles Darwin „Über die Entstehung der Arten“?"
+ },
+ {
+  "question": "In which year was serfdom abolished in Russia?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde in Russland die Leibeigenschaft abgeschafft?"
+ },
+ {
+  "question": "In which year did the American Civil War begin?",
+  "lang": "de",
+  "prompt": "In welchem Jahr begann der Amerikanische Bürgerkrieg?"
+ },
+ {
+  "question": "In which year was slavery officially abolished throughout the United States?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde die Sklaverei in den gesamten Vereinigten Staaten offiziell abgeschafft?"
+ },
+ {
+  "question": "In which year did Dmitri Mendeleev create the periodic table?",
+  "lang": "de",
+  "prompt": "In welchem Jahr stellte Dmitri Mendelejew das Periodensystem auf?"
+ },
+ {
+  "question": "In which year was the first telephone call made?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde das erste Telefongespräch geführt?"
+ },
+ {
+  "question": "In which year did the Berlin Conference on colonial borders in Africa open?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurde die Berliner Konferenz über die kolonialen Grenzen in Afrika eröffnet?"
+ },
+ {
+  "question": "In which year did the Golden Law abolish slavery in Brazil?",
+  "lang": "de",
+  "prompt": "In welchem Jahr schaffte das Goldene Gesetz die Sklaverei in Brasilien ab?"
+ },
+ {
+  "question": "In which year were the Olympic Games revived in Athens?",
+  "lang": "de",
+  "prompt": "In welchem Jahr wurden die Olympischen Spiele in Athen wiederbelebt?"
+ }
+]

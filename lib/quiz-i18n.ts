@@ -6,7 +6,7 @@ import { PROMPTS_MORE } from './quiz-prompts-more';
 // (Intl.DisplayNames, à partir du code à deux lettres), donc aucune table de traduction à tenir.
 // Toute nouvelle phrase ajoutée dans quiz_indicators doit recevoir ses traductions ici ; sans elles, elle reste en anglais.
 
-export type QuizLang = 'en' | 'fr' | 'es' | 'pt' | 'it' | 'ru' | 'zh' | 'ja' | 'tr';
+export type QuizLang = 'en' | 'fr' | 'es' | 'pt' | 'it' | 'ru' | 'zh' | 'ja' | 'tr' | 'de';
 
 export const QUIZ_LANGS: { id: QuizLang; label: string; locale: string }[] = [
   { id: 'en', label: 'English', locale: 'en' },
@@ -18,6 +18,7 @@ export const QUIZ_LANGS: { id: QuizLang; label: string; locale: string }[] = [
   { id: 'zh', label: '中文', locale: 'zh-Hans' },
   { id: 'ja', label: '日本語', locale: 'ja' },
   { id: 'tr', label: 'Türkçe', locale: 'tr' },
+  { id: 'de', label: 'Deutsch', locale: 'de' },
 ];
 
 export function localeOf(lang: QuizLang): string {
@@ -476,6 +477,49 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     answerFailed: 'Cevabın gönderilemedi, bu yüzden oyun durduruldu. Bağlantını kontrol edip yeniden başla.',
     share: (s, t, c, f) => `Statlas’ın bilgi yarışması Know the World’de ${c} ${f} için ${s}/${t} yaptım. Senin ülken daha iyisini yapabilir mi?`,
     shareAlone: (s, t) => `Statlas’ın bilgi yarışması Know the World’de ${s}/${t} yaptım. Sen daha iyisini yapabilir misin?`,
+  },
+  de: {
+    language: 'Sprache',
+    loading: 'Spiel wird geladen…',
+    playTitle: 'Spiele für dein Land',
+    playText: 'Fünf Fragen, je 15 Sekunden. Deine Antworten zählen für die Wertung deines Landes. Für das kostenlose Leserkonto genügt eine E-Mail-Adresse; so wissen wir, für welches Land du spielst.',
+    play: 'Spielen',
+    seeRanking: 'Zur Rangliste',
+    profileLead: 'Du bist angemeldet. Ein letzter Schritt: Sag uns, für welches Land du spielst.',
+    questionOf: (n, t) => `Frage ${n} von ${t}`,
+    timeLeft: 'Verbleibende Zeit',
+    seconds: (n) => `${n} s`,
+    flagQuestion: (c) => `Welche Flagge gehört zu diesem Land: ${c}?`,
+    flagChoice: (n) => `Flagge ${n}`,
+    correct: 'Richtig.',
+    timeUp: 'Die Zeit ist um.',
+    wrong: 'Leider falsch.',
+    answerWas: (n) => `Die richtige Antwort: ${n}.`,
+    source: 'Quelle',
+    ready: (u) => `Bereit, ${u}?`,
+    readyText: 'Fünf Fragen, je 15 Sekunden. Jede Antwort zählt für dein Land.',
+    theme: 'Thema',
+    themes: { all: 'Alle Themen', flags: 'Flaggen', capitals: 'Hauptstädte', people: 'Bevölkerung', economy: 'Wirtschaft', sport: 'Sport', planet: 'Planet', science: 'Wissenschaft' },
+    start: 'Spiel starten',
+    starting: 'Wird gestartet…',
+    signOut: 'Abmelden',
+    yourGame: (u) => `Dein Spiel, ${u}`,
+    ranked: (name, rank, of, pct, games) => `${name}: Platz ${rank} von ${of} gewerteten Ländern, mit ${pct} % richtigen Antworten in ${games} Spielen.`,
+    unranked: (name, games, needed) => `${name} · gespielte Spiele: ${games}. Noch nötige Spiele für die Rangliste: ${needed}.`,
+    playAgain: 'Noch einmal spielen',
+    shareX: 'Auf X teilen',
+    shareFacebook: 'Auf Facebook teilen',
+    answers: 'Die Antworten',
+    flagOf: (c) => `Flagge: ${c}`,
+    capitalQuestion: (c) => `Wie heißt die Hauptstadt dieses Landes: ${c}?`,
+    capitalOfQuestion: (c) => `${c} ist die Hauptstadt welches Landes?`,
+    rightLabel: 'Richtig: ',
+    wrongLabel: 'Falsch: ',
+    fullRanking: 'Zur vollständigen Rangliste',
+    startFailed: 'Das Spiel konnte nicht gestartet werden. Prüfe deine Verbindung und versuche es erneut.',
+    answerFailed: 'Deine Antwort konnte nicht gesendet werden, daher wurde das Spiel beendet. Prüfe deine Verbindung und starte neu.',
+    share: (s, t, c, f) => `Ich habe ${s}/${t} für ${c} ${f} geholt, bei Know the World, dem Quiz von Statlas. Schafft dein Land mehr?`,
+    shareAlone: (s, t) => `Ich habe ${s}/${t} geholt, bei Know the World, dem Quiz von Statlas. Schaffst du mehr?`,
   },
 };
 

@@ -135,4 +135,18 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     ],
     keepTitle: 'Neleri saklıyoruz.', keepBefore: 'Oynamak için ücretsiz bir okur hesabı gerekir; ', keepLink: 'anketlerde', keepAfter: ' kullanılanla aynı hesap. Cevapların uyruğuna göre sayılır. Tek tek oyunlar asla gösterilmez.',
   },
+  de: {
+    kicker: 'Quiz', description: 'Fünf Fragen zu Weltstatistiken und Flaggen. Jede Antwort zählt für dein Land.',
+    rankingTitle: 'Welches Land kennt die Welt am besten?',
+    rankingLead: (g, n, min) => `Anteil richtiger Antworten nach Staatsangehörigkeit der Spieler. Bisher ${g} ${n === 1 ? 'Spiel' : 'Spiele'} gespielt. Ein Land wird ab ${min} Spielen gewertet. Stündlich aktualisiert.`,
+    rankingEmpty: (min) => `Noch ist kein Land gewertet. Das erste Land mit ${min} Spielen eröffnet die Tabelle.`,
+    country: 'Land', correct: 'Richtig', games: 'Spiele',
+    howTitle: 'So funktioniert das Quiz',
+    how: [
+      ['Fünf Fragen, je 15 Sekunden.', 'Jedes Spiel geht von leicht nach schwer: zwei leichte Fragen, zwei mittlere, eine schwere. Die Einstufung richtet sich danach, wie oft die Spieler richtig antworten. Ein Spiel mischt Flaggen, Hauptstädte, Jahreszahlen, Orte und Statistiken. Eine unbeantwortete Frage zählt als falsch, ebenso die restlichen Fragen eines abgebrochenen Spiels.'],
+      ['Die Antworten stammen aus den Daten.', 'Jede Statistik-Antwort wird aus dem letzten beobachteten Jahr des Indikators berechnet, nie aus einer Prognose, und nach deiner Antwort mit Wert und Quelle angezeigt. Länder mit zu ähnlichen Werten stehen nie in derselben Frage.'],
+      ['Ein Spiel, keine Umfrage.', 'Die Rangliste beschreibt die Leser, die gespielt haben, nicht ein Land oder seine Bevölkerung. Sie wird immer mit der Zahl der Spiele angezeigt.'],
+    ],
+    keepTitle: 'Was wir speichern.', keepBefore: 'Zum Spielen brauchst du ein kostenloses Leserkonto, dasselbe wie für die ', keepLink: 'Abstimmungen', keepAfter: '. Deine Antworten werden unter deiner Staatsangehörigkeit gezählt. Einzelne Spiele werden nie gezeigt.',
+  },
 };
