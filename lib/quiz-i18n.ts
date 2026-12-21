@@ -1505,6 +1505,18 @@ export function questionText(lang: QuizLang, kind: string, prompt: string, iso?:
   return promptIn(lang, prompt);
 }
 
+// Année de la donnée, dite dans la question elle-même (demande de Clem, 21 déc. 2026 : une inflation ou un PIB sans année prête à confusion).
+// « … inflation ? » devient « … inflation (2024) ? » ; en chinois et en japonais, « （2024年）？ ».
+export function withYear(lang: QuizLang, text: string, year?: number | null): string {
+  if (!year) return text;
+  const m = text.match(/^([\s\S]*?)\s*([?？])$/);
+  const body = m ? m[1] : text;
+  const end = m ? (lang === 'zh' || lang === 'ja' ? '？' : lang === 'fr' ? ' ?' : '?') : '';
+  // Une précision déjà entre parenthèses (« PIB nominal ») reçoit l'année dans la même parenthèse.
+  if (lang === 'zh' || lang === 'ja') return (body.endsWith('）') ? `${body.slice(0, -1)}，${year}年）` : `${body}（${year}年）`) + end;
+  return (body.endsWith(')') ? `${body.slice(0, -1)}, ${year})` : `${body} (${year})`) + end;
+}
+
 // Recherche du Studio : phrases anglaises dont la traduction contient le mot cherché, et pays dont le nom le contient.
 export function findPrompts(lang: QuizLang, needle: string): string[] {
   const n = needle.trim().toLowerCase();

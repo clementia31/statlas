@@ -9,7 +9,7 @@ import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
 import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal, type QuizScore } from '@/lib/quiz';
 import { useQuizLang } from '@/lib/quiz-lang';
-import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, questionText, type QuizLang } from '@/lib/quiz-i18n';
+import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, questionText, type QuizLang, withYear } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
 import { MyScore, ScoreCard } from '@/components/quiz/QuizScore';
@@ -251,7 +251,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           </div>
 
           <h2 className="mt-5 font-serif text-[24px] font-semibold leading-snug sm:text-[28px]">
-            {questionText(lang, q.kind, q.prompt, countries.find((c) => c.name === q.prompt)?.iso, false, q.i18n)}
+            {withYear(lang, questionText(lang, q.kind, q.prompt, countries.find((c) => c.name === q.prompt)?.iso, false, q.i18n), q.year)}
           </h2>
 
           <div className={`mt-6 grid gap-x-3 gap-y-5 ${q.kind === 'flag' ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
