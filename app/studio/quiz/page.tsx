@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import StudioShell, { Eyebrow, Notice } from '@/components/studio/Shell';
 import SubmitButton from '@/components/studio/SubmitButton';
-import { findCountries, findPrompts, optionText, questionText, type QuizI18n } from '@/lib/quiz-i18n';
+import { QUIZ_LANGS, findCountries, findPrompts, optionText, questionText, type QuizI18n } from '@/lib/quiz-i18n';
 import { getQuizByNationality, getQuizExamples, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
 import { approveQuestion, deleteProposal, postponeQuestion, removeModel, removeQuestion, restoreModel, restoreQuestion, setModelLevel } from './actions';
 
@@ -10,7 +10,7 @@ export const metadata = { title: 'Quiz · Studio', robots: { index: false, follo
 
 // Les questions sont affichées en français (demande de Clem) ; le reste du Studio est en anglais.
 const LANG = 'fr' as const;
-const ALL_LANGS = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja'];
+const ALL_LANGS = QUIZ_LANGS.filter((l) => l.id !== 'en').map((l) => l.id as string);
 const LEVEL = ['', 'Easy', 'Medium', 'Hard'];
 const LEVEL_TONE = ['', 'bg-[#E3F3EA] text-green', 'bg-[#FDF6DC] text-[#5C4300]', 'bg-[#FBE9E7] text-red'];
 const FAMILY: Record<string, string> = { stat: 'Statistics', top: 'World number one', flag: 'Flags', capital: 'Capitals', capital_of: 'Capitals', text: 'Written question' };
@@ -82,7 +82,7 @@ export default async function StudioQuizPage({ searchParams }: { searchParams: S
     <StudioShell active="Quiz">
       <Eyebrow>Know the World</Eyebrow>
       <h1 className="mt-1 font-serif text-[30px] font-bold leading-tight">Quiz</h1>
-      <p className="mt-1 max-w-[760px] text-[14.5px] text-textSecondary">Every question has a number. Questions are shown here in French; each one exists in the eight languages of the game.</p>
+      <p className="mt-1 max-w-[760px] text-[14.5px] text-textSecondary">Every question has a number. Questions are shown here in French; each one exists in every language of the game.</p>
       {sumError && <Notice>The quiz data could not be read: {sumError}</Notice>}
       {sp.e && <Notice>{sp.e}</Notice>}
       {sp.m && <p role="status" className="mt-5 rounded-lg border border-[#BFE0CC] bg-[#E3F3EA] px-4 py-3 text-[13.5px] text-green">{sp.m}</p>}
@@ -131,7 +131,7 @@ async function Approve({ sp, here, notYet }: { sp: SP; here: string; notYet: num
             <li key={q.id} className="rounded-xl border border-border bg-panel px-5 py-4">
               <div className="flex flex-wrap items-start gap-4">
                 <div className="min-w-0 flex-1">
-                  <div className="flex flex-wrap items-center gap-1.5"><Num id={q.id} /><Pill>{THEME[q.theme] ?? q.theme}</Pill><Pill tone={LEVEL_TONE[q.level]}>{LEVEL[q.level]} · estimate</Pill><Pill tone={ready === 8 ? undefined : 'bg-[#FBE9E7] text-red'}>{ready} of 8 languages</Pill></div>
+                  <div className="flex flex-wrap items-center gap-1.5"><Num id={q.id} /><Pill>{THEME[q.theme] ?? q.theme}</Pill><Pill tone={LEVEL_TONE[q.level]}>{LEVEL[q.level]} · estimate</Pill><Pill tone={ready === ALL_LANGS.length + 1 ? undefined : 'bg-[#FBE9E7] text-red'}>{ready} of {ALL_LANGS.length + 1} languages</Pill></div>
                   <p className="mt-2 text-[17px] font-semibold">{questionText(LANG, q.kind, q.prompt, null, false, q.i18n)}</p>
                   <Answers options={q.options} correct={q.correct_idx} i18n={q.i18n} />
                   <p className="mt-2 text-[13px] text-textSecondary">English: {q.prompt}</p>

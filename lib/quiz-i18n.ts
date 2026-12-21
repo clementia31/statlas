@@ -1,11 +1,12 @@
 import { cityName } from './quiz-cities';
+import { PROMPTS_MORE } from './quiz-prompts-more';
 // Statlas Quiz : traductions du jeu (carte de jeu, questions, noms de pays).
 // Les questions sortent de la base en anglais (une phrase modèle par indicateur, table quiz_indicators) :
 // on traduit ici ces phrases modèles, pas chaque question. Les noms de pays viennent du navigateur
 // (Intl.DisplayNames, à partir du code à deux lettres), donc aucune table de traduction à tenir.
 // Toute nouvelle phrase ajoutée dans quiz_indicators doit recevoir ses traductions ici ; sans elles, elle reste en anglais.
 
-export type QuizLang = 'en' | 'fr' | 'es' | 'pt' | 'it' | 'ru' | 'zh' | 'ja';
+export type QuizLang = 'en' | 'fr' | 'es' | 'pt' | 'it' | 'ru' | 'zh' | 'ja' | 'tr';
 
 export const QUIZ_LANGS: { id: QuizLang; label: string; locale: string }[] = [
   { id: 'en', label: 'English', locale: 'en' },
@@ -16,6 +17,7 @@ export const QUIZ_LANGS: { id: QuizLang; label: string; locale: string }[] = [
   { id: 'ru', label: 'Русский', locale: 'ru' },
   { id: 'zh', label: '中文', locale: 'zh-Hans' },
   { id: 'ja', label: '日本語', locale: 'ja' },
+  { id: 'tr', label: 'Türkçe', locale: 'tr' },
 ];
 
 export function localeOf(lang: QuizLang): string {
@@ -431,6 +433,49 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     answerFailed: '答えを送信できなかったため、このゲームは中止されました。接続を確認して、最初からやり直してください。',
     share: (s, t, c, f) => `Statlasのクイズ「Know the World」で、${c} ${f} の代表として${t}問中${s}問正解しました。あなたの国はもっとできますか？`,
     shareAlone: (s, t) => `Statlasのクイズ「Know the World」で${t}問中${s}問正解しました。あなたはもっとできますか？`,
+  },
+  tr: {
+    language: 'Dil',
+    loading: 'Oyun yükleniyor…',
+    playTitle: 'Ülken için oyna',
+    playText: 'Beş soru, her biri 15 saniye. Cevapların ülkenin puanına eklenir. Ücretsiz okur hesabı için bir e-posta yeterli; hangi ülke için oynadığını da böylece öğreniriz.',
+    play: 'Oyna',
+    seeRanking: 'Sıralamayı gör',
+    profileLead: 'Giriş yaptın. Son bir adım: hangi ülke için oynadığını söyle.',
+    questionOf: (n, t) => `Soru ${n} / ${t}`,
+    timeLeft: 'Kalan süre',
+    seconds: (n) => `${n} sn`,
+    flagQuestion: (c) => `Hangisi şu ülkenin bayrağı: ${c}?`,
+    flagChoice: (n) => `Bayrak ${n}`,
+    correct: 'Doğru.',
+    timeUp: 'Süre doldu.',
+    wrong: 'Bu değil.',
+    answerWas: (n) => `Doğru cevap: ${n}.`,
+    source: 'Kaynak',
+    ready: (u) => `Hazır mısın, ${u}?`,
+    readyText: 'Beş soru, her biri 15 saniye. Her cevap ülken için sayılır.',
+    theme: 'Tema',
+    themes: { all: 'Tüm temalar', flags: 'Bayraklar', capitals: 'Başkentler', people: 'Nüfus', economy: 'Ekonomi', sport: 'Spor', planet: 'Gezegen', science: 'Bilim' },
+    start: 'Oyunu başlat',
+    starting: 'Başlatılıyor…',
+    signOut: 'Çıkış yap',
+    yourGame: (u) => `Oyunun, ${u}`,
+    ranked: (name, rank, of, pct, games) => `${name}, sıralamadaki ${of} ülke arasında ${rank}. sırada: ${games} oyunda %${pct} doğru.`,
+    unranked: (name, games, needed) => `${name} · oynanan oyun: ${games}. Sıralamaya girmek için gereken oyun: ${needed}.`,
+    playAgain: 'Tekrar oyna',
+    shareX: 'X’te paylaş',
+    shareFacebook: 'Facebook’ta paylaş',
+    answers: 'Cevaplar',
+    flagOf: (c) => `Bayrak: ${c}`,
+    capitalQuestion: (c) => `Şu ülkenin başkenti neresidir: ${c}?`,
+    capitalOfQuestion: (c) => `${c} hangi ülkenin başkentidir?`,
+    rightLabel: 'Doğru: ',
+    wrongLabel: 'Yanlış: ',
+    fullRanking: 'Tüm sıralamayı gör',
+    startFailed: 'Oyun başlatılamadı. Bağlantını kontrol edip tekrar dene.',
+    answerFailed: 'Cevabın gönderilemedi, bu yüzden oyun durduruldu. Bağlantını kontrol edip yeniden başla.',
+    share: (s, t, c, f) => `Statlas’ın bilgi yarışması Know the World’de ${c} ${f} için ${s}/${t} yaptım. Senin ülken daha iyisini yapabilir mi?`,
+    shareAlone: (s, t) => `Statlas’ın bilgi yarışması Know the World’de ${s}/${t} yaptım. Sen daha iyisini yapabilir misin?`,
   },
 };
 
@@ -1319,6 +1364,8 @@ export const QUIZ_PROMPT_COUNT = Object.keys(P).length;
 // Question dans la langue du joueur ; une phrase sans traduction reste en anglais.
 export function promptIn(lang: QuizLang, english: string): string {
   if (lang === 'en') return english;
+  const more = PROMPTS_MORE[lang];
+  if (more) return more[english] ?? english;
   const row = P[english];
   return row ? row[ORDER.indexOf(lang)] ?? english : english;
 }
@@ -1346,6 +1393,8 @@ export function questionText(lang: QuizLang, kind: string, prompt: string, iso?:
 export function findPrompts(lang: QuizLang, needle: string): string[] {
   const n = needle.trim().toLowerCase();
   if (!n || lang === 'en') return [];
+  const more = PROMPTS_MORE[lang];
+  if (more) return Object.keys(more).filter((k) => more[k].toLowerCase().includes(n));
   const i = ORDER.indexOf(lang);
   return Object.keys(P).filter((k) => (P[k][i] ?? '').toLowerCase().includes(n));
 }

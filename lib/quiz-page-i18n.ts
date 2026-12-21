@@ -121,4 +121,18 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     ],
     keepTitle: '保存する情報。', keepBefore: 'プレイには無料の読者アカウントが必要です。', keepLink: '投票', keepAfter: 'と同じアカウントです。回答はあなたの国籍で集計されます。個々のゲームが公開されることはありません。',
   },
+  tr: {
+    kicker: 'Yarışma', description: 'Dünya istatistikleri ve bayraklar üzerine beş soru. Her cevap ülken için sayılır.',
+    rankingTitle: 'Dünyayı en iyi hangi ülke tanıyor?',
+    rankingLead: (g, _n, min) => `Oyuncuların uyruğuna göre doğru cevap oranı. Şimdiye kadar oynanan oyun: ${g}. Bir ülke ${min} oyundan sonra sıralamaya girer. Her saat güncellenir.`,
+    rankingEmpty: (min) => `Henüz sıralamaya giren ülke yok. ${min} oyuna ulaşan ilk ülke tabloyu açar.`,
+    country: 'Ülke', correct: 'Doğru', games: 'Oyun',
+    howTitle: 'Yarışma nasıl işler',
+    how: [
+      ['Beş soru, her biri 15 saniye.', 'Her oyun kolaydan zora gider: iki kolay, iki orta, bir zor soru. Zorluk, oyuncuların soruyu ne sıklıkla doğru bildiğine göre belirlenir. Bir oyunda bayraklar, başkentler, tarihler, yerler ve istatistikler karışık gelir. Cevapsız bırakılan soru yanlış sayılır; yarıda bırakılan oyunun kalan soruları da öyle.'],
+      ['Cevaplar verilerden gelir.', 'Her istatistik cevabı, göstergenin gözlemlenen son yılından hesaplanır, asla bir tahminden değil; sen cevap verdikten sonra değeri ve kaynağıyla birlikte gösterilir. Değerleri birbirine çok yakın olan ülkeler aynı soruda yer almaz.'],
+      ['Bu bir oyun, anket değil.', 'Sıralama bir ülkeyi ya da halkını değil, oynayan okurları anlatır. Her zaman oyun sayısıyla birlikte gösterilir.'],
+    ],
+    keepTitle: 'Neleri saklıyoruz.', keepBefore: 'Oynamak için ücretsiz bir okur hesabı gerekir; ', keepLink: 'anketlerde', keepAfter: ' kullanılanla aynı hesap. Cevapların uyruğuna göre sayılır. Tek tek oyunlar asla gösterilmez.',
+  },
 };

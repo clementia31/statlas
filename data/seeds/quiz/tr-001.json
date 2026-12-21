@@ -1,0 +1,577 @@
+[
+ {
+  "question": "In which year did the Wright brothers make the first powered flight?",
+  "lang": "tr",
+  "prompt": "Wright kardeşler motorlu ilk uçuşu hangi yıl gerçekleştirdi?"
+ },
+ {
+  "question": "In which year did the Australian colonies unite to form the Commonwealth of Australia?",
+  "lang": "tr",
+  "prompt": "Avustralya kolonileri hangi yıl birleşerek Avustralya Milletler Topluluğu'nu kurdu?"
+ },
+ {
+  "question": "In which year did the Titanic sink?",
+  "lang": "tr",
+  "prompt": "Titanik hangi yıl battı?"
+ },
+ {
+  "question": "In which year did the First World War begin?",
+  "lang": "tr",
+  "prompt": "Birinci Dünya Savaşı hangi yıl başladı?"
+ },
+ {
+  "question": "In which year did the October Revolution take place in Russia?",
+  "lang": "tr",
+  "prompt": "Rusya'da Ekim Devrimi hangi yıl gerçekleşti?"
+ },
+ {
+  "question": "In which year did the attack on Pearl Harbor take place?",
+  "lang": "tr",
+  "prompt": "Pearl Harbor saldırısı hangi yıl gerçekleşti?"
+ },
+ {
+  "question": "In which year did the Second World War end?",
+  "lang": "tr",
+  "prompt": "İkinci Dünya Savaşı hangi yıl sona erdi?"
+ },
+ {
+  "question": "In which year did India become independent?",
+  "lang": "tr",
+  "prompt": "Hindistan hangi yıl bağımsız oldu?"
+ },
+ {
+  "question": "In which year was the People’s Republic of China proclaimed?",
+  "lang": "tr",
+  "prompt": "Çin Halk Cumhuriyeti hangi yıl ilan edildi?"
+ },
+ {
+  "question": "In which year did the Korean War begin?",
+  "lang": "tr",
+  "prompt": "Kore Savaşı hangi yıl başladı?"
+ },
+ {
+  "question": "In which year did Ghana become independent?",
+  "lang": "tr",
+  "prompt": "Gana hangi yıl bağımsız oldu?"
+ },
+ {
+  "question": "In which year was Sputnik, the first artificial satellite, launched?",
+  "lang": "tr",
+  "prompt": "İlk yapay uydu olan Sputnik hangi yıl fırlatıldı?"
+ },
+ {
+  "question": "In which year did the Cuban Revolution end with Fidel Castro taking power?",
+  "lang": "tr",
+  "prompt": "Küba Devrimi hangi yıl Fidel Castro'nun iktidara gelmesiyle sona erdi?"
+ },
+ {
+  "question": "In which year did humans first walk on the Moon?",
+  "lang": "tr",
+  "prompt": "İnsan Ay'a ilk kez hangi yıl ayak bastı?"
+ },
+ {
+  "question": "In which year did the Iranian Revolution take place?",
+  "lang": "tr",
+  "prompt": "İran Devrimi hangi yıl gerçekleşti?"
+ },
+ {
+  "question": "In which year did the Chernobyl nuclear disaster occur?",
+  "lang": "tr",
+  "prompt": "Çernobil nükleer felaketi hangi yıl meydana geldi?"
+ },
+ {
+  "question": "In which year did the Berlin Wall fall?",
+  "lang": "tr",
+  "prompt": "Berlin Duvarı hangi yıl yıkıldı?"
+ },
+ {
+  "question": "In which year was the Soviet Union dissolved?",
+  "lang": "tr",
+  "prompt": "Sovyetler Birliği hangi yıl dağıldı?"
+ },
+ {
+  "question": "In which year was Nelson Mandela elected President of South Africa?",
+  "lang": "tr",
+  "prompt": "Nelson Mandela hangi yıl Güney Afrika devlet başkanı seçildi?"
+ },
+ {
+  "question": "On which continent are the Alps?",
+  "lang": "tr",
+  "prompt": "Alpler hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Avrupa",
+   "Kuzey Amerika",
+   "Okyanusya"
+  ]
+ },
+ {
+  "question": "On which continent are the Himalayas?",
+  "lang": "tr",
+  "prompt": "Himalayalar hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Güney Amerika",
+   "Okyanusya"
+  ]
+ },
+ {
+  "question": "On which continent are the Andes?",
+  "lang": "tr",
+  "prompt": "And Dağları hangi kıtadadır?",
+  "options": [
+   "Asya",
+   "Avrupa",
+   "Güney Amerika",
+   "Okyanusya"
+  ]
+ },
+ {
+  "question": "On which continent are the Rocky Mountains?",
+  "lang": "tr",
+  "prompt": "Kayalık Dağlar hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Kuzey Amerika",
+   "Güney Amerika"
+  ]
+ },
+ {
+  "question": "On which continent are the Appalachian Mountains?",
+  "lang": "tr",
+  "prompt": "Appalaş Dağları hangi kıtadadır?",
+  "options": [
+   "Asya",
+   "Avrupa",
+   "Kuzey Amerika",
+   "Okyanusya"
+  ]
+ },
+ {
+  "question": "On which continent are the Atlas Mountains?",
+  "lang": "tr",
+  "prompt": "Atlas Dağları hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Avrupa",
+   "Kuzey Amerika"
+  ]
+ },
+ {
+  "question": "On which continent are the Pyrenees?",
+  "lang": "tr",
+  "prompt": "Pireneler hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Avrupa",
+   "Kuzey Amerika",
+   "Güney Amerika"
+  ]
+ },
+ {
+  "question": "On which continent is the Sahara?",
+  "lang": "tr",
+  "prompt": "Sahra Çölü hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Kuzey Amerika",
+   "Güney Amerika"
+  ]
+ },
+ {
+  "question": "On which continent is the Gobi Desert?",
+  "lang": "tr",
+  "prompt": "Gobi Çölü hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Avrupa",
+   "Güney Amerika"
+  ]
+ },
+ {
+  "question": "On which continent is the Kalahari Desert?",
+  "lang": "tr",
+  "prompt": "Kalahari Çölü hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Avrupa",
+   "Kuzey Amerika",
+   "Güney Amerika"
+  ]
+ },
+ {
+  "question": "On which continent is Patagonia?",
+  "lang": "tr",
+  "prompt": "Patagonya hangi kıtadadır?",
+  "options": [
+   "Asya",
+   "Avrupa",
+   "Güney Amerika",
+   "Okyanusya"
+  ]
+ },
+ {
+  "question": "On which continent are the Carpathian Mountains?",
+  "lang": "tr",
+  "prompt": "Karpat Dağları hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Avrupa",
+   "Kuzey Amerika"
+  ]
+ },
+ {
+  "question": "On which continent is the island of Borneo?",
+  "lang": "tr",
+  "prompt": "Borneo Adası hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Kuzey Amerika",
+   "Güney Amerika"
+  ]
+ },
+ {
+  "question": "On which continent are the Drakensberg mountains?",
+  "lang": "tr",
+  "prompt": "Drakensberg Dağları hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Avrupa",
+   "Kuzey Amerika"
+  ]
+ },
+ {
+  "question": "On which continent is Mont Blanc?",
+  "lang": "tr",
+  "prompt": "Mont Blanc hangi kıtadadır?",
+  "options": [
+   "Asya",
+   "Avrupa",
+   "Kuzey Amerika",
+   "Güney Amerika"
+  ]
+ },
+ {
+  "question": "On which continent is Mount Everest?",
+  "lang": "tr",
+  "prompt": "Everest Dağı hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Avrupa",
+   "Kuzey Amerika"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Victoria?",
+  "lang": "tr",
+  "prompt": "Victoria Gölü hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Avrupa",
+   "Okyanusya"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Titicaca?",
+  "lang": "tr",
+  "prompt": "Titikaka Gölü hangi kıtadadır?",
+  "options": [
+   "Asya",
+   "Avrupa",
+   "Kuzey Amerika",
+   "Güney Amerika"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Tanganyika?",
+  "lang": "tr",
+  "prompt": "Tanganika Gölü hangi kıtadadır?",
+  "options": [
+   "Afrika",
+   "Asya",
+   "Kuzey Amerika",
+   "Okyanusya"
+  ]
+ },
+ {
+  "question": "On which continent is Lake Geneva?",
+  "lang": "tr",
+  "prompt": "Cenevre Gölü hangi kıtadadır?",
+  "options": [
+   "Avrupa",
+   "Kuzey Amerika",
+   "Güney Amerika",
+   "Okyanusya"
+  ]
+ },
+ {
+  "question": "In which country is Mount Fuji?",
+  "lang": "tr",
+  "prompt": "Fuji Dağı hangi ülkededir?",
+  "options": [
+   "Japonya",
+   "Güney Kore",
+   "Çin",
+   "Filipinler"
+  ]
+ },
+ {
+  "question": "In which country is Mount Kilimanjaro?",
+  "lang": "tr",
+  "prompt": "Kilimanjaro Dağı hangi ülkededir?",
+  "options": [
+   "Etiyopya",
+   "Tanzanya",
+   "Uganda",
+   "Kenya"
+  ]
+ },
+ {
+  "question": "In which country is Sicily?",
+  "lang": "tr",
+  "prompt": "Sicilya hangi ülkededir?",
+  "options": [
+   "İspanya",
+   "İtalya",
+   "Yunanistan",
+   "Malta"
+  ]
+ },
+ {
+  "question": "In which country is Aconcagua?",
+  "lang": "tr",
+  "prompt": "Aconcagua Dağı hangi ülkededir?",
+  "options": [
+   "Peru",
+   "Şili",
+   "Bolivya",
+   "Arjantin"
+  ]
+ },
+ {
+  "question": "In which country is Denali?",
+  "lang": "tr",
+  "prompt": "Denali Dağı hangi ülkededir?",
+  "options": [
+   "Kanada",
+   "Norveç",
+   "Amerika Birleşik Devletleri",
+   "Rusya"
+  ]
+ },
+ {
+  "question": "In which country is Mount Kosciuszko?",
+  "lang": "tr",
+  "prompt": "Kosciuszko Dağı hangi ülkededir?",
+  "options": [
+   "Yeni Zelanda",
+   "Avustralya",
+   "Polonya",
+   "Güney Afrika"
+  ]
+ },
+ {
+  "question": "In which country is the Atacama Desert?",
+  "lang": "tr",
+  "prompt": "Atacama Çölü hangi ülkededir?",
+  "options": [
+   "Peru",
+   "Arjantin",
+   "Şili",
+   "Meksika"
+  ]
+ },
+ {
+  "question": "In which country is the island of Sumatra?",
+  "lang": "tr",
+  "prompt": "Sumatra Adası hangi ülkededir?",
+  "options": [
+   "Filipinler",
+   "Tayland",
+   "Malezya",
+   "Endonezya"
+  ]
+ },
+ {
+  "question": "In which country is the Deccan Plateau?",
+  "lang": "tr",
+  "prompt": "Dekkan Platosu hangi ülkededir?",
+  "options": [
+   "İran",
+   "Çin",
+   "Hindistan",
+   "Pakistan"
+  ]
+ },
+ {
+  "question": "In which country is Lake Baikal?",
+  "lang": "tr",
+  "prompt": "Baykal Gölü hangi ülkededir?",
+  "options": [
+   "Rusya",
+   "Kazakistan",
+   "Kanada",
+   "Moğolistan"
+  ]
+ },
+ {
+  "question": "In which year was Saint Petersburg founded by Peter the Great?",
+  "lang": "tr",
+  "prompt": "Büyük Petro, Sankt-Peterburg'u hangi yıl kurdu?"
+ },
+ {
+  "question": "In which year did the Act of Union merge the Scottish and English Parliaments?",
+  "lang": "tr",
+  "prompt": "Birlik Yasası, İskoçya ve İngiltere parlamentolarını hangi yıl birleştirdi?"
+ },
+ {
+  "question": "In which year did the great Lisbon earthquake occur?",
+  "lang": "tr",
+  "prompt": "Büyük Lizbon depremi hangi yıl meydana geldi?"
+ },
+ {
+  "question": "In which year was the Battle of Plassey fought in India?",
+  "lang": "tr",
+  "prompt": "Hindistan'daki Plassey Muharebesi hangi yıl yapıldı?"
+ },
+ {
+  "question": "In which year did the Boston Tea Party take place?",
+  "lang": "tr",
+  "prompt": "Boston Çay Partisi hangi yıl gerçekleşti?"
+ },
+ {
+  "question": "In which year was the United States Declaration of Independence adopted?",
+  "lang": "tr",
+  "prompt": "Amerika Birleşik Devletleri Bağımsızlık Bildirgesi hangi yıl kabul edildi?"
+ },
+ {
+  "question": "In which year did the Montgolfier brothers invent the hot-air balloon?",
+  "lang": "tr",
+  "prompt": "Montgolfier kardeşler sıcak hava balonunu hangi yıl icat etti?"
+ },
+ {
+  "question": "In which year did Britain establish the first permanent European settlement in Australia, at Sydney?",
+  "lang": "tr",
+  "prompt": "Britanya, Avustralya'daki ilk kalıcı Avrupalı yerleşimini Sidney'de hangi yıl kurdu?"
+ },
+ {
+  "question": "In which year did the French Revolution begin?",
+  "lang": "tr",
+  "prompt": "Fransız Devrimi hangi yıl başladı?"
+ },
+ {
+  "question": "In which year was George Washington elected the first President of the United States?",
+  "lang": "tr",
+  "prompt": "George Washington hangi yıl Amerika Birleşik Devletleri'nin ilk başkanı seçildi?"
+ },
+ {
+  "question": "In which year was King Louis XVI of France executed?",
+  "lang": "tr",
+  "prompt": "Fransa Kralı XVI. Louis hangi yıl idam edildi?"
+ },
+ {
+  "question": "In which year did Edward Jenner administer the first smallpox vaccination?",
+  "lang": "tr",
+  "prompt": "Edward Jenner ilk çiçek aşısını hangi yıl uyguladı?"
+ },
+ {
+  "question": "In which year did Napoleon stage a coup and become First Consul of France?",
+  "lang": "tr",
+  "prompt": "Napolyon hangi yıl darbe yaparak Fransa'nın Birinci Konsülü oldu?"
+ },
+ {
+  "question": "In which year did James Cook claim the east coast of Australia for Britain?",
+  "lang": "tr",
+  "prompt": "James Cook, Avustralya'nın doğu kıyısını hangi yıl Britanya adına sahiplendi?"
+ },
+ {
+  "question": "In which year did Haiti gain independence from France?",
+  "lang": "tr",
+  "prompt": "Haiti, Fransa'dan bağımsızlığını hangi yıl kazandı?"
+ },
+ {
+  "question": "In which year did Napoleon crown himself Emperor of the French?",
+  "lang": "tr",
+  "prompt": "Napolyon hangi yıl kendini Fransızların imparatoru olarak taçlandırdı?"
+ },
+ {
+  "question": "In which year did Brazil declare its independence from Portugal?",
+  "lang": "tr",
+  "prompt": "Brezilya, Portekiz'den bağımsızlığını hangi yıl ilan etti?"
+ },
+ {
+  "question": "In which year did Mexico’s war of independence end with independence from Spain?",
+  "lang": "tr",
+  "prompt": "Meksika Bağımsızlık Savaşı hangi yıl İspanya'dan bağımsızlıkla sonuçlandı?"
+ },
+ {
+  "question": "In which year did the Greek War of Independence against the Ottoman Empire begin?",
+  "lang": "tr",
+  "prompt": "Osmanlı İmparatorluğu'na karşı Yunan Bağımsızlık Savaşı hangi yıl başladı?"
+ },
+ {
+  "question": "In which year did the First Opium War begin?",
+  "lang": "tr",
+  "prompt": "Birinci Afyon Savaşı hangi yıl başladı?"
+ },
+ {
+  "question": "In which year did the Indian Rebellion against the rule of the East India Company break out?",
+  "lang": "tr",
+  "prompt": "Doğu Hindistan Şirketi yönetimine karşı Hint Ayaklanması hangi yıl patlak verdi?"
+ },
+ {
+  "question": "In which year did Charles Darwin publish On the Origin of Species?",
+  "lang": "tr",
+  "prompt": "Charles Darwin, Türlerin Kökeni'ni hangi yıl yayımladı?"
+ },
+ {
+  "question": "In which year was serfdom abolished in Russia?",
+  "lang": "tr",
+  "prompt": "Rusya'da serflik hangi yıl kaldırıldı?"
+ },
+ {
+  "question": "In which year did the American Civil War begin?",
+  "lang": "tr",
+  "prompt": "Amerikan İç Savaşı hangi yıl başladı?"
+ },
+ {
+  "question": "In which year was slavery officially abolished throughout the United States?",
+  "lang": "tr",
+  "prompt": "Kölelik, Amerika Birleşik Devletleri'nin tamamında resmen hangi yıl kaldırıldı?"
+ },
+ {
+  "question": "In which year did Dmitri Mendeleev create the periodic table?",
+  "lang": "tr",
+  "prompt": "Dmitri Mendeleyev periyodik tabloyu hangi yıl oluşturdu?"
+ },
+ {
+  "question": "In which year was the first telephone call made?",
+  "lang": "tr",
+  "prompt": "İlk telefon görüşmesi hangi yıl yapıldı?"
+ },
+ {
+  "question": "In which year did the Berlin Conference on colonial borders in Africa open?",
+  "lang": "tr",
+  "prompt": "Afrika'daki sömürge sınırlarına ilişkin Berlin Konferansı hangi yıl açıldı?"
+ },
+ {
+  "question": "In which year did the Golden Law abolish slavery in Brazil?",
+  "lang": "tr",
+  "prompt": "Altın Yasa, Brezilya'da köleliği hangi yıl kaldırdı?"
+ },
+ {
+  "question": "In which year were the Olympic Games revived in Athens?",
+  "lang": "tr",
+  "prompt": "Olimpiyat Oyunları Atina'da hangi yıl yeniden başlatıldı?"
+ }
+]
