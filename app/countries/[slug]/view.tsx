@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     title: `${e.name_default} — key statistics | Statlas`,
     description: `GDP, population, human development, life expectancy and more for ${e.name_default}, with sources and world rankings.`,
     alternates: { canonical: `/countries/${e.slug}` },
-  });
+  }, { ownImage: true });
 }
 
 const TREND_DEFAULT = 'gdp-ppp-per-capita-intl-dollar';

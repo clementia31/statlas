@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: { params: { slug: string } })
     description: `${meta.ref_coverage} countries ranked by ${meta.name} in ${meta.ref_year}. Source: ${meta.source_name}.`,
     // Une seule adresse de référence par classement, quelle que soit l'année choisie dans la page
     alternates: { canonical: `/rankings/${meta.slug}` },
-  });
+  }, { ownImage: true });
 }
 
 export default async function RankingPage({ params, searchParams }: { params: { slug: string }; searchParams: { year?: string } }) {

@@ -15,7 +15,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
   const domain = await getDomainBySlug(params.slug);
-  if (domain) return withShare({ title: `${domain.name} — The Statlas Gazette`, alternates: { canonical: `/gazette/${domain.slug}` } });
+  if (domain) return withShare({ title: `${domain.name} — The Statlas Gazette`, alternates: { canonical: `/gazette/${domain.slug}` } }, { ownImage: true });
   const article = await getArticleBySlug(params.slug);
   if (!article) return { title: 'Article not found — The Statlas Gazette' };
   const description = article.subtitle ?? undefined;

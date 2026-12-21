@@ -7,7 +7,12 @@ import type { Metadata } from 'next';
 const SITE_TITLE = 'Statlas — Sourced world statistics';
 const SITE_DESCRIPTION = 'Free, sourced statistics on every country, harmonised from the IMF, UNDP, OECD and UN.';
 
-export function withShare(meta: { title?: string; description?: string; alternates: { canonical: string } }): Metadata {
+// ownImage : à mettre pour une page dont le dossier contient un fichier opengraph-image.tsx (fiche pays, classement, Gazette).
+// Constaté en ligne le 21 déc. 2026 : sans cela, l'image générale écrite ici remplace celle du fichier.
+export function withShare(
+  meta: { title?: string; description?: string; alternates: { canonical: string } },
+  opts: { ownImage?: boolean } = {},
+): Metadata {
   return {
     ...meta,
     openGraph: {
@@ -16,9 +21,8 @@ export function withShare(meta: { title?: string; description?: string; alternat
       url: meta.alternates.canonical,
       type: 'website',
       siteName: 'Statlas',
-      // Écrire `openGraph` dans une page fait perdre l'image générale du site : on la redonne ici. Une page qui a sa propre
-      // image (fichier opengraph-image.tsx dans son dossier : fiche pays, classement, article) garde la sienne, le fichier passe avant.
-      images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Statlas — Sourced world statistics' }],
+      // Écrire `openGraph` dans une page fait perdre l'image générale du site : on la redonne ici, sauf si la page a la sienne.
+      ...(opts.ownImage ? {} : { images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: SITE_TITLE }] }),
     },
   };
 }
