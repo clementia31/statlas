@@ -201,7 +201,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
         <div className={`${card} text-[15px] text-textSecondary`} aria-busy="true">{t.loading}</div>
       ) : !user ? (
         signIn ? (
-          <SignInPanel countries={countries} sb={sbRef.current} redirectPath="/quiz" />
+          <SignInPanel countries={countries} sb={sbRef.current} redirectPath="/quiz" allowPassword />
         ) : (
           <div className={card}>
             <h2 className="font-serif text-[24px] font-semibold">{t.playTitle}</h2>

@@ -74,6 +74,7 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [signIn, setSignIn] = useState(false);
   const [notice, setNotice] = useState('');
+  const [needConfirm, setNeedConfirm] = useState(false);
   const accountRef = useRef<HTMLDivElement>(null);
 
   const setErr = (id: string, msg: string) => setErrors((e) => ({ ...e, [id]: msg }));
@@ -166,6 +167,13 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
       const { data, error } = await sb.rpc('cast_vote', { p_poll_id: poll.id, p_option_id: optionId });
       setBusy((b) => ({ ...b, [poll.id]: false }));
       const row = Array.isArray(data) ? data[0] : data;
+      if (error && /confirm your email/i.test(error.message)) {
+        // Compte créé par mot de passe (jeu) : l'adresse n'est pas encore prouvée. Le vote attend dans le navigateur.
+        writePending({ pollId: poll.id, optionId });
+        setNeedConfirm(true);
+        accountRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        return setErr(poll.id, 'Confirm your email to vote. Your choice is kept.');
+      }
       if (error || !row) return setErr(poll.id, error?.message ?? 'Your vote could not be recorded. Try again.');
       setMyVotes((v) => ({ ...v, [poll.id]: { option_id: optionId, voted_at: row.voted_at, receipt_hash: row.receipt_hash } }));
       setPolls((ps) => ps.map((p) => (p.id === poll.id ? { ...p, votes: p.votes + 1 } : p)));
@@ -249,6 +257,7 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
     <div>
       <div ref={accountRef} className="scroll-mt-24">
         {notice && <p role="status" className="mb-4 rounded-lg border border-border bg-panel px-4 py-3 text-[14.5px] text-text">{notice}</p>}
+        {needConfirm && user?.email && <ConfirmEmailPanel email={user.email} sb={sbRef.current} />}
         {!ready ? null : user ? (
           profile === undefined ? null : profile ? (
             <AccountBar
@@ -668,12 +677,83 @@ export function ProfileForm({ countries, defaults, initialError, onSave, onSignO
   );
 }
 
-// redirectPath : page où le lien reçu par e-mail ramène le lecteur (/polls par défaut, /quiz pour le jeu).
-export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/polls' }: { countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null; redirectPath?: string }) {
+// Un vote demande une adresse prouvée : le lecteur inscrit par mot de passe reçoit un lien, une seule fois.
+function ConfirmEmailPanel({ email, sb }: { email: string; sb: SupabaseClient | null }) {
+  const [state, setState] = useState<'idle' | 'busy' | 'sent'>('idle');
+  const [error, setError] = useState('');
+  return (
+    <div role="status" className="mb-4 rounded-xl border border-borderStrong bg-panel p-4 sm:p-5">
+      <h2 className="font-serif text-[20px] font-semibold">Confirm your email to vote</h2>
+      {state === 'sent' ? (
+        <p className="mt-1.5 text-[14.5px] text-textSecondary">We sent a link to <strong className="font-semibold text-text">{email}</strong>. Open it on this device and your vote will be confirmed.</p>
+      ) : (
+        <>
+          <p className="mt-1.5 text-[14.5px] text-textSecondary">Playing the quiz needs no confirmation, but a vote does: one reader, one vote. We email a link to <strong className="font-semibold text-text">{email}</strong>, once. Your choice is kept in the meantime.</p>
+          {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
+          <button
+            type="button"
+            disabled={state === 'busy'}
+            className={`mt-3 ${primary}`}
+            onClick={async () => {
+              if (!sb) return;
+              setState('busy');
+              setError('');
+              const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/polls`, shouldCreateUser: false } });
+              if (error) {
+                setState('idle');
+                return setError(error.status === 429 || /rate limit|security purposes/i.test(error.message) ? 'Too many emails were requested. Wait a few minutes, then try again.' : 'The email could not be sent. Try again in a moment.');
+              }
+              setState('sent');
+            }}
+          >
+            {state === 'busy' ? 'Sending…' : 'Email me the link'}
+          </button>
+        </>
+      )}
+    </div>
+  );
+}
+
+type AuthSettings = { google: boolean; apple: boolean; password: boolean };
+
+// Ce que le projet Supabase accepte aujourd'hui (réglage public) : les boutons Google et Apple et l'inscription par mot de passe
+// n'apparaissent que s'ils sont activés dans Supabase › Authentication. Aucun bouton mort, aucune variable à tenir à la main.
+function useAuthSettings(): AuthSettings {
+  const [settings, setSettings] = useState<AuthSettings>({ google: false, apple: false, password: false });
+  useEffect(() => {
+    let off = false;
+    fetch(`${process.env.NEXT_PUBLIC_SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY! } })
+      .then((r) => (r.ok ? r.json() : null))
+      .then((j) => {
+        if (off || !j) return;
+        setSettings({ google: !!j.external?.google, apple: !!j.external?.apple, password: !!j.mailer_autoconfirm && j.external?.email !== false });
+      })
+      .catch(() => {});
+    return () => {
+      off = true;
+    };
+  }, []);
+  return settings;
+}
+
+// redirectPath : page où le lecteur revient après le lien reçu par e-mail, Google ou Apple (/polls par défaut, /quiz pour le jeu).
+// allowPassword : le jeu accepte e-mail + mot de passe, sans e-mail de vérification (décision de Clem) ; les Polls non.
+export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/polls', allowPassword = false }: { countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null; redirectPath?: string; allowPassword?: boolean }) {
   const [mode, setMode] = useState<'new' | 'returning'>('new');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [sentTo, setSentTo] = useState('');
+  const [useLink, setUseLink] = useState(false);
+  const settings = useAuthSettings();
+  const canPassword = allowPassword && settings.password;
+  const withPassword = canPassword && !useLink;
+
+  const oauth = async (provider: 'google' | 'apple') => {
+    if (!sb) return;
+    setError('');
+    const { error } = await sb.auth.signInWithOAuth({ provider, options: { redirectTo: `${window.location.origin}${redirectPath}` } });
+    if (error) setError('This sign-in is not available right now. Use your email instead.');
+  };
 
   if (sentTo) {
     return (
@@ -696,6 +776,8 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
         const form = new FormData(e.currentTarget);
         const email = String(form.get('email') ?? '').trim().toLowerCase();
         if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return setError('Enter a valid email address.');
+        const password = String(form.get('password') ?? '');
+        if (withPassword && password.length < 8) return setError(mode === 'new' ? 'Choose a password of at least 8 characters.' : 'Enter your password.');
         let data: Record<string, unknown> | undefined;
         if (mode === 'new') {
           const values = profileValues(form);
@@ -704,6 +786,23 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
         }
         setBusy(true);
         setError('');
+        if (withPassword) {
+          const res = mode === 'new'
+            ? await sb.auth.signUp({ email, password, options: { data, emailRedirectTo: `${window.location.origin}${redirectPath}` } })
+            : await sb.auth.signInWithPassword({ email, password });
+          setBusy(false);
+          if (!res.error) {
+            // Compte créé sans session : Supabase attend encore une confirmation par e-mail.
+            if (!res.data.session) setSentTo(email);
+            return;
+          }
+          const msg = res.error.message;
+          if (/already registered/i.test(msg)) return setError('An account already uses this email. Choose “I have an account”.');
+          if (/invalid login credentials/i.test(msg)) return setError('Wrong email or password. If you signed up with an emailed link, Google or Apple, use that instead.');
+          if (res.error.status === 429 || /rate limit|security purposes/i.test(msg)) return setError('Too many attempts. Wait a few minutes, then try again.');
+          if (/password/i.test(msg)) return setError('This password is not accepted. Choose a longer one.');
+          return setError(mode === 'new' ? 'Your account could not be created. Try again in a moment.' : 'You could not be signed in. Try again in a moment.');
+        }
         const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}${redirectPath}`, shouldCreateUser: mode === 'new', data } });
         setBusy(false);
         if (!error) return setSentTo(email);
@@ -716,8 +815,21 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
       <h2 className="font-serif text-[22px] font-semibold">{mode === 'new' ? 'Create a free reader account' : 'Sign in'}</h2>
       <p className="mt-1 text-[14.5px] text-textSecondary">
         {pendingLabel ? <>Your vote for <strong className="font-semibold text-text">{pendingLabel}</strong> is on hold. </> : null}
-        No password: we email you a link that signs you in.
+        {withPassword ? 'Choose a password and play straight away: no confirmation email.' : 'No password: we email you a link that signs you in.'}
       </p>
+
+      {(settings.google || settings.apple) && (
+        <>
+          <div className="mt-4 flex flex-wrap gap-2.5">
+            {settings.google && <button type="button" onClick={() => oauth('google')} className={`${secondary} h-12 px-5 text-[15px] font-semibold`}>Continue with Google</button>}
+            {settings.apple && <button type="button" onClick={() => oauth('apple')} className="inline-flex h-12 items-center justify-center rounded-lg bg-text px-5 text-[15px] font-semibold text-white hover:opacity-90">Continue with Apple</button>}
+          </div>
+          <p className="mt-4 flex items-center gap-3 text-[13px] uppercase tracking-wide text-textMuted">
+            <span className="h-px flex-1 bg-border" />or with your email<span className="h-px flex-1 bg-border" />
+          </p>
+        </>
+      )}
+
       <div role="tablist" aria-label="Account" className="mt-4 inline-flex rounded-lg border border-borderStrong p-0.5">
         {(['new', 'returning'] as const).map((m) => (
           <button key={m} type="button" role="tab" aria-selected={mode === m} onClick={() => { setMode(m); setError(''); }} className={`h-10 rounded-md px-4 text-[14px] ${mode === m ? 'bg-text font-semibold text-white' : 'text-textSecondary hover:text-text'}`}>
@@ -730,11 +842,25 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
           Email
           <input name="email" type="email" required autoComplete="email" placeholder="name@example.com" className={`mt-1 ${field}`} />
         </label>
+        {withPassword && (
+          <label className={lab}>
+            Password{mode === 'new' ? ' (8 characters or more)' : ''}
+            <input name="password" type="password" required minLength={8} autoComplete={mode === 'new' ? 'new-password' : 'current-password'} className={`mt-1 ${field}`} />
+          </label>
+        )}
         {mode === 'new' && <ProfileFields countries={countries} idPrefix="signup" />}
       </div>
       {mode === 'new' && <ConsentBox />}
       {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
-      <button disabled={busy} className={`mt-4 ${primary}`}>{busy ? 'Sending…' : 'Email me the link'}</button>
+      <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+        <button disabled={busy} className={primary}>{busy ? (withPassword ? 'One moment…' : 'Sending…') : withPassword ? (mode === 'new' ? 'Create my account' : 'Sign in') : 'Email me the link'}</button>
+        {canPassword && (
+          <button type="button" onClick={() => { setUseLink((v) => !v); setError(''); }} className="inline-flex h-11 items-center text-[14px] font-medium text-accent hover:underline">
+            {useLink ? 'Use a password instead' : 'Use an emailed link instead'}
+          </button>
+        )}
+      </div>
+      {withPassword && <p className="mt-3 text-[13px] text-textMuted">Voting in polls will ask you to confirm this email once.</p>}
     </form>
   );
 }
