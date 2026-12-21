@@ -29,10 +29,10 @@ export type QuizQuestion = { kind: 'stat' | 'flag'; theme: string; prompt: strin
 export type QuizOpponent = { name: string; country: string; iso: string };
 export type QuizDuelEnd =
   | { status: 'waiting'; id: string }
-  | { status: 'done'; id?: string; you: number; them: number; result: 'won' | 'lost' | 'tie'; by_time: boolean; opponent: QuizOpponent; bot?: boolean; level?: string };
+  | { status: 'done'; id?: string; you: number; them: number; result: 'won' | 'lost' | 'tie'; by_time: boolean; opponent: QuizOpponent; bot?: boolean; level?: string; replay?: boolean };
 // bot : adversaire d'entraînement (annoncé comme tel, avec son niveau) ; practice : rang parmi les trois premières parties du joueur.
 export type QuizBot = QuizOpponent & { level: string };
-export type QuizGame = { game_id: string; seconds: number; questions: QuizQuestion[]; duel?: { opponent: QuizOpponent } | null; bot?: QuizBot | null; practice?: { n: number; of: number } | null };
+export type QuizGame = { game_id: string; seconds: number; questions: QuizQuestion[]; duel?: { opponent: QuizOpponent; replay?: boolean } | null; bot?: QuizBot | null; practice?: { n: number; of: number } | null };
 export type QuizCountry = { name: string; iso: string; games: number; pct: number | null; rank: number | null; of: number | null; games_needed: number };
 export type QuizReveal = {
   step: number;

@@ -247,7 +247,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
       ) : playing && game && q ? (
         <div className={card}>
           {game.practice && <p className="mb-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[13.5px] font-medium text-textSecondary">{dt.practiceBanner(game.practice.n, game.practice.of)}</p>}
-          {opp && <DuelBoard lang={lang} myIso={myIso} myScore={reveals.filter((r) => r.is_correct).length} opponent={opp} theirScore={reveals[reveals.length - 1]?.opponent_score ?? 0} botLevel={bot?.level} />}
+          {opp && <DuelBoard lang={lang} myIso={myIso} myScore={reveals.filter((r) => r.is_correct).length} opponent={opp} theirScore={reveals[reveals.length - 1]?.opponent_score ?? 0} botLevel={bot?.level} replay={!!game.duel?.replay} />}
           <div className="flex items-center justify-between gap-3 text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">
             <span>{t.questionOf(step + 1, game.questions.length)} · {t.themes[q.theme] ?? q.theme}</span>
             <span aria-hidden="true" className={`tabular-nums ${phase === 'question' && left <= 5 ? 'text-red' : ''}`}>{phase === 'question' ? t.seconds(Math.ceil(left)) : ''}</span>

@@ -63,6 +63,9 @@ export type DuelUi = {
   botWon: (level: string) => string;
   botLost: (level: string) => string;
   botTie: (level: string) => string;
+  // Rediffusion : le joueur affronte une vraie partie déjà jouée par quelqu'un d'autre, et l'écran le dit.
+  replayTag: string;
+  replayNote: (name: string) => string;
 };
 
 export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
@@ -126,6 +129,8 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     botWon: (l) => `You beat the bot (${l})`,
     botLost: (l) => `The bot wins (${l})`,
     botTie: (l) => `A draw with the bot (${l})`,
+    replayTag: "Replay",
+    replayNote: (n) => `Replay: ${n} played these five questions earlier. The answers are real.`,
   },
   fr: {
     you: 'Vous',
@@ -187,6 +192,8 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     botWon: (l) => `Vous avez battu le bot (${l})`,
     botLost: (l) => `Le bot l’emporte (${l})`,
     botTie: (l) => `Égalité avec le bot (${l})`,
+    replayTag: "Rediffusion",
+    replayNote: (n) => `Rediffusion : ${n} a joué ces cinq questions plus tôt. Ses réponses sont réelles.`,
   },
   es: {
     you: 'Tú',
@@ -248,6 +255,8 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     botWon: (l) => `Le ganaste al bot (${l})`,
     botLost: (l) => `Gana el bot (${l})`,
     botTie: (l) => `Empate con el bot (${l})`,
+    replayTag: "Repetición",
+    replayNote: (n) => `Repetición: ${n} jugó estas cinco preguntas antes. Sus respuestas son reales.`,
   },
   pt: {
     you: 'Você',
@@ -309,6 +318,8 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     botWon: (l) => `Você venceu o bot (${l})`,
     botLost: (l) => `O bot venceu (${l})`,
     botTie: (l) => `Empate com o bot (${l})`,
+    replayTag: "Reprise",
+    replayNote: (n) => `Reprise: ${n} jogou estas cinco perguntas antes. As respostas são reais.`,
   },
   it: {
     you: 'Tu',
@@ -370,6 +381,8 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     botWon: (l) => `Hai battuto il bot (${l})`,
     botLost: (l) => `Vince il bot (${l})`,
     botTie: (l) => `Pareggio con il bot (${l})`,
+    replayTag: "Replica",
+    replayNote: (n) => `Replica: ${n} ha giocato queste cinque domande in precedenza. Le risposte sono reali.`,
   },
   ru: {
     you: 'Вы',
@@ -431,6 +444,8 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     botWon: (l) => `Вы обыграли бота (уровень: ${l})`,
     botLost: (l) => `Бот победил (уровень: ${l})`,
     botTie: (l) => `Ничья с ботом (уровень: ${l})`,
+    replayTag: "Повтор",
+    replayNote: (n) => `Повтор: ${n} отвечал на эти пять вопросов раньше. Ответы настоящие.`,
   },
   zh: {
     you: '你',
@@ -492,6 +507,8 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     botWon: (l) => `你击败了机器人（${l}）`,
     botLost: (l) => `机器人获胜（${l}）`,
     botTie: (l) => `与机器人打平（${l}）`,
+    replayTag: "回放",
+    replayNote: (n) => `回放：${n} 此前已答过这五道题，答案均为真实作答。`,
   },
   ja: {
     you: 'あなた',
@@ -553,5 +570,7 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     botWon: (l) => `ボットに勝ちました（${l}）`,
     botLost: (l) => `ボットの勝ちです（${l}）`,
     botTie: (l) => `ボットと引き分けです（${l}）`,
+    replayTag: "リプレイ",
+    replayNote: (n) => `リプレイ：${n}さんが以前この5問に答えました。答えは実際のものです。`,
   },
 };

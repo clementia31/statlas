@@ -27,7 +27,7 @@ function MiniFlag({ iso, className = 'h-[18px] w-[26px]' }: { iso: string | null
 }
 
 // Score du duel au-dessus de la question : le joueur et son pays à gauche, l'adversaire à droite.
-export function DuelBoard({ lang, myIso, myScore, opponent, theirScore, botLevel }: { lang: QuizLang; myIso: string | null; myScore: number; opponent: QuizOpponent; theirScore: number; botLevel?: string }) {
+export function DuelBoard({ lang, myIso, myScore, opponent, theirScore, botLevel, replay }: { lang: QuizLang; myIso: string | null; myScore: number; opponent: QuizOpponent; theirScore: number; botLevel?: string; replay?: boolean }) {
   const d = QUIZ_DUEL_UI[lang];
   return (
     <div className="mb-4 grid grid-cols-[1fr_auto_1fr] items-center gap-2 border-b border-border pb-3">
@@ -46,11 +46,16 @@ export function DuelBoard({ lang, myIso, myScore, opponent, theirScore, botLevel
         </div>
         <div className="flex items-center justify-end gap-2">
           {botLevel && <BotBadge lang={lang} level={botLevel} />}
+          {replay && <Tag>{d.replayTag}</Tag>}
           <span className="font-serif text-[34px] font-semibold leading-none text-textMuted">{theirScore}</span>
         </div>
       </div>
     </div>
   );
+}
+
+function Tag({ children }: { children: React.ReactNode }) {
+  return <span className="inline-block shrink-0 rounded-full border border-borderStrong bg-panel2 px-2 py-0.5 text-[11.5px] font-semibold uppercase tracking-wide text-textSecondary">{children}</span>;
 }
 
 // Étiquette d'un bot : toujours visible à côté de son nom ou de son score, avec son niveau.
@@ -112,6 +117,7 @@ export function DuelOutcome({ lang, duel, gameId, myIso, sb }: { lang: QuizLang;
           </div>
         </div>
         {duel.bot && <p className="mt-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[14px] text-textSecondary">{d.practiceNote}</p>}
+        {duel.replay && <p className="mt-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[14px] text-textSecondary">{d.replayNote(duel.opponent.name)}</p>}
         {!tie && !duel.bot && (
           <p className="mt-3 rounded-lg border px-3 py-2 text-center text-[14.5px] font-semibold" style={{ borderColor: won ? GREEN : RED, color: won ? GREEN : RED, background: won ? '#E8F5EE' : '#FBE9E7' }}>
             {won ? d.plusWin(c) : d.plusLoss(c)}
@@ -163,7 +169,7 @@ export function DuelOutcome({ lang, duel, gameId, myIso, sb }: { lang: QuizLang;
 
 type MapRow = { iso: string; country: string; slug: string; wins: number; losses: number; ties: number };
 type DuelQuestion = { kind: 'stat' | 'flag'; theme: string; prompt: string; correct_idx: number; options: { label: string; iso: string }[]; you: number | null; them: number | null };
-type DuelRow = { id: string; at: string; result: 'won' | 'lost' | 'tie'; by_time: boolean; you: number; them: number; opponent: QuizOpponent; questions: DuelQuestion[] };
+type DuelRow = { id: string; at: string; replay?: boolean; result: 'won' | 'lost' | 'tie'; by_time: boolean; you: number; them: number; opponent: QuizOpponent; questions: DuelQuestion[] };
 type DuelList = { waiting: number; wins: number; losses: number; ties: number; duels: DuelRow[] };
 
 let worldCache: any[] | null = null;
@@ -348,7 +354,7 @@ export function MyDuels({ sb, lang, myIso, refreshKey, onGames }: { sb: Supabase
                       {x.result === 'won' ? d.won : x.result === 'lost' ? d.lost : d.tie}
                     </span>
                     <MiniFlag iso={x.opponent.iso} />
-                    <span className="min-w-0 flex-1 truncate"><strong className="font-semibold">{x.opponent.name}</strong> <span className="text-textMuted">· {name(x.opponent)}</span></span>
+                    <span className="min-w-0 flex-1 truncate"><strong className="font-semibold">{x.opponent.name}</strong> <span className="text-textMuted">· {name(x.opponent)}{x.replay ? ` · ${d.replayTag}` : ''}</span></span>
                     <span className="shrink-0 font-serif text-[18px] font-semibold tabular-nums">{x.you}–{x.them}</span>
                   </div>
                   <details className="mt-1.5">
