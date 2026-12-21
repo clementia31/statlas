@@ -8,6 +8,7 @@ import { ProfileForm, SignInPanel } from '@/components/polls/PollsBoard';
 import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
 import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal } from '@/lib/quiz';
+import { useQuizLang } from '@/lib/quiz-lang';
 import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, questionText, type QuizLang } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
@@ -42,7 +43,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const [profileError, setProfileError] = useState('');
   const [signIn, setSignIn] = useState(false);
   // Langue du jeu : choisie par le joueur (gardée dans le navigateur), sinon celle du navigateur. La page reste en anglais.
-  const [lang, setLang] = useState<QuizLang>('en');
+  const [lang, setLang] = useQuizLang();
   const t = QUIZ_UI[lang];
 
   const [theme, setTheme] = useState<string | null>(null);
@@ -59,12 +60,6 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   useEffect(() => {
     const sb = browserClient();
     sbRef.current = sb;
-    try {
-      const saved = localStorage.getItem(LANG_KEY);
-      setLang(QUIZ_LANGS.some((l) => l.id === saved) ? (saved as QuizLang) : guessLang(navigator.languages ?? [navigator.language]));
-    } catch {
-      setLang(guessLang(navigator.languages ?? [navigator.language]));
-    }
     sb.auth.getSession().then(({ data }) => {
       setUser(data.session?.user ?? null);
       setReady(true);
@@ -197,11 +192,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           <select
             value={lang}
             onChange={(e) => {
-              const v = e.target.value as QuizLang;
-              setLang(v);
-              try {
-                localStorage.setItem(LANG_KEY, v);
-              } catch {}
+              setLang(e.target.value as QuizLang);
             }}
             className="h-11 rounded-lg border border-borderStrong bg-panel px-2.5 text-[15px] text-text outline-none focus:border-accent"
           >
@@ -215,7 +206,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
         <div className={`${card} text-[15px] text-textSecondary`} aria-busy="true">{t.loading}</div>
       ) : !user ? (
         signIn ? (
-          <SignInPanel countries={countries} sb={sbRef.current} redirectPath="/quiz" allowPassword />
+          <SignInPanel countries={countries} sb={sbRef.current} redirectPath="/quiz" allowPassword lang={lang} />
         ) : (
           <div className={card}>
             <h2 className="font-serif text-[24px] font-semibold">{t.playTitle}</h2>
@@ -231,6 +222,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
       ) : !profile ? (
         <ProfileForm
           countries={countries}
+          lang={lang}
           lead={t.profileLead}
           defaults={{ nationality_id: user.user_metadata?.nationality_id || undefined, residence_id: user.user_metadata?.residence_id || undefined, age_band: user.user_metadata?.age_band || undefined }}
           initialError={profileError}

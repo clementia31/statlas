@@ -11,7 +11,21 @@ import { X_URL } from '@/lib/site';
 // Page /polls : voter, s'inscrire par lien reçu par e-mail, puis voir la réponse et les résultats.
 // La page est préparée à l'avance (comme tout le site) ; tout ce qui dépend du lecteur se passe ici, dans le navigateur.
 
-type Country = { id: string; name: string };
+import { READER_UI, type ReaderUi } from '@/lib/reader-i18n';
+import { countryName, type QuizLang } from '@/lib/quiz-i18n';
+
+type Country = { id: string; name: string; iso?: string | null };
+
+// Texte avec une partie en gras : « {email} » ou « {label} » dans la phrase traduite.
+function Rich({ text, token, value }: { text: string; token: string; value: string }) {
+  const [a, b = ''] = text.split(token);
+  return <>{a}<strong className="font-semibold text-text">{value}</strong>{b}</>;
+}
+// Pays du formulaire dans la langue du lecteur, triés dans cette langue.
+function localCountries(countries: Country[], lang: QuizLang): Country[] {
+  if (lang === 'en') return countries;
+  return countries.map((c) => ({ ...c, name: c.iso ? countryName(c.iso, lang, c.name) : c.name })).sort((x, y) => x.name.localeCompare(y.name, lang));
+}
 type Profile = { username: string };
 type MyVote = { option_id: string; voted_at: string; receipt_hash: string };
 type ResultRow = { option_id: string; label: string; entity_id: string | null; votes: number; pct: number | null; is_correct: boolean };
@@ -595,58 +609,61 @@ type ProfileValues = { username: string; nationality_id: string; residence_id: s
 
 type ProfileDefaults = { nationality_id?: string; residence_id?: string; age_band?: string };
 
-function ProfileFields({ countries, idPrefix, defaults = {} }: { countries: Country[]; idPrefix: string; defaults?: ProfileDefaults }) {
+function ProfileFields({ countries: all, idPrefix, defaults = {}, lang = 'en' }: { countries: Country[]; idPrefix: string; defaults?: ProfileDefaults; lang?: QuizLang }) {
+  const r = READER_UI[lang];
+  const countries = localCountries(all, lang);
   return (
     <>
       <label className={lab}>
-        Username (public, 3 to 30 letters or digits)
+        {r.username}
         <input name="username" required minLength={3} maxLength={30} pattern="[A-Za-z0-9_.\-]{3,30}" autoComplete="username" placeholder="datafan42" className={`mt-1 ${field}`} id={`${idPrefix}-username`} />
       </label>
       <label className={lab}>
-        Nationality
+        {r.nationality}
         <select name="nationality_id" required defaultValue={defaults.nationality_id ?? ''} className={`mt-1 ${field}`}>
-          <option value="" disabled>Choose your nationality</option>
+          <option value="" disabled>{r.chooseNationality}</option>
           {countries.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
         </select>
       </label>
       <label className={lab}>
-        Country of residence (optional)
+        {r.residence}
         <select name="residence_id" defaultValue={defaults.residence_id ?? ''} className={`mt-1 ${field}`}>
-          <option value="">Prefer not to say</option>
+          <option value="">{r.preferNot}</option>
           {countries.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
         </select>
       </label>
       <label className={lab}>
-        Age (optional)
+        {r.age}
         <select name="age_band" defaultValue={defaults.age_band ?? ''} className={`mt-1 ${field}`}>
-          <option value="">Prefer not to say</option>
-          {AGE_BANDS.map(([v, l]) => <option key={v} value={v}>{l}</option>)}
+          <option value="">{r.preferNot}</option>
+          {AGE_BANDS.map(([v, l], i) => <option key={v} value={v}>{r.ages[i] ?? l}</option>)}
         </select>
       </label>
     </>
   );
 }
 
-function ConsentBox() {
+function ConsentBox({ lang = 'en' }: { lang?: QuizLang }) {
   return (
     <label className="mt-4 flex items-start gap-2.5 text-[14px] text-textSecondary">
       <input type="checkbox" name="consent" required className="mt-1 h-4 w-4 shrink-0" />
-      <span>My votes and quiz answers may be used, anonymised and aggregated, in published analyses. My email is only used to sign me in.</span>
+      <span>{READER_UI[lang].consent}</span>
     </label>
   );
 }
 
-function profileValues(form: FormData): ProfileValues | string {
+function profileValues(form: FormData, r: ReaderUi = READER_UI.en): ProfileValues | string {
   const username = String(form.get('username') ?? '').trim();
-  if (!USERNAME_RE.test(username)) return 'Choose a username of 3 to 30 letters, digits, dots, dashes or underscores.';
+  if (!USERNAME_RE.test(username)) return r.eUsername;
   const pickId = (k: string) => String(form.get(k) ?? '') || null;
   const nationality_id = pickId('nationality_id');
-  if (!nationality_id) return 'Choose your nationality. Results are compared by nationality.';
-  if (!form.get('consent')) return 'Tick the box to accept how your votes are used.';
+  if (!nationality_id) return r.eNationality;
+  if (!form.get('consent')) return r.eConsent;
   return { username, nationality_id, residence_id: pickId('residence_id'), age_band: pickId('age_band') };
 }
 
-export function ProfileForm({ countries, defaults, initialError, onSave, onSignOut, lead = 'You are signed in. One last step before your vote counts.' }: { countries: Country[]; defaults: ProfileDefaults; initialError: string; onSave: (v: ProfileValues) => Promise<string>; onSignOut: () => void; lead?: string }) {
+export function ProfileForm({ countries, defaults, initialError, onSave, onSignOut, lead, lang = 'en' }: { countries: Country[]; defaults: ProfileDefaults; initialError: string; onSave: (v: ProfileValues) => Promise<string>; onSignOut: () => void; lead?: string; lang?: QuizLang }) {
+  const r = READER_UI[lang];
   const [error, setError] = useState(initialError);
   const [busy, setBusy] = useState(false);
   useEffect(() => setError(initialError), [initialError]);
@@ -655,7 +672,7 @@ export function ProfileForm({ countries, defaults, initialError, onSave, onSignO
       noValidate
       onSubmit={async (e) => {
         e.preventDefault();
-        const values = profileValues(new FormData(e.currentTarget));
+        const values = profileValues(new FormData(e.currentTarget), r);
         if (typeof values === 'string') return setError(values);
         setBusy(true);
         const err = await onSave(values);
@@ -664,14 +681,14 @@ export function ProfileForm({ countries, defaults, initialError, onSave, onSignO
       }}
       className="rounded-xl border border-border bg-panel p-4 sm:p-6"
     >
-      <h2 className="font-serif text-[22px] font-semibold">Complete your reader profile</h2>
-      <p className="mt-1 text-[14.5px] text-textSecondary">{lead}</p>
-      <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><ProfileFields countries={countries} idPrefix="profile" defaults={defaults} /></div>
-      <ConsentBox />
+      <h2 className="font-serif text-[22px] font-semibold">{r.profileTitle}</h2>
+      <p className="mt-1 text-[14.5px] text-textSecondary">{lead ?? r.profileLead}</p>
+      <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2"><ProfileFields countries={countries} idPrefix="profile" defaults={defaults} lang={lang} /></div>
+      <ConsentBox lang={lang} />
       {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
       <div className="mt-4 flex flex-wrap gap-2.5">
-        <button disabled={busy} className={primary}>{busy ? 'Saving…' : 'Save my profile'}</button>
-        <button type="button" onClick={onSignOut} className={secondary}>Sign out</button>
+        <button disabled={busy} className={primary}>{busy ? r.saving : r.save}</button>
+        <button type="button" onClick={onSignOut} className={secondary}>{r.signOut}</button>
       </div>
     </form>
   );
@@ -738,7 +755,8 @@ function useAuthSettings(): AuthSettings {
 
 // redirectPath : page où le lecteur revient après le lien reçu par e-mail, Google ou Apple (/polls par défaut, /quiz pour le jeu).
 // allowPassword : le jeu accepte e-mail + mot de passe, sans e-mail de vérification (décision de Clem) ; les Polls non.
-export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/polls', allowPassword = false }: { countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null; redirectPath?: string; allowPassword?: boolean }) {
+export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/polls', allowPassword = false, lang = 'en' }: { countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null; redirectPath?: string; allowPassword?: boolean; lang?: QuizLang }) {
+  const r = READER_UI[lang];
   const [mode, setMode] = useState<'new' | 'returning'>('new');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
@@ -753,17 +771,17 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
     if (!sb) return;
     setError('');
     const { error } = await sb.auth.signInWithOAuth({ provider, options: { redirectTo: `${window.location.origin}${redirectPath}` } });
-    if (error) setError('This sign-in is not available right now. Use your email instead.');
+    if (error) setError(r.eOauth);
   };
 
   if (sentTo) {
     return (
       <div role="status" className="rounded-xl border border-border bg-panel p-4 sm:p-6">
-        <h2 className="font-serif text-[22px] font-semibold">Check your inbox</h2>
+        <h2 className="font-serif text-[22px] font-semibold">{r.inboxTitle}</h2>
         <p className="mt-1.5 text-[15px] text-textSecondary">
-          We sent a sign-in link to <strong className="font-semibold text-text">{sentTo}</strong>. Open it on this device{pendingLabel ? ' and your vote will be confirmed' : ''}. The link works once and expires after an hour.
+          <Rich text={pendingLabel ? r.inboxVote : r.inbox} token="{email}" value={sentTo} />
         </p>
-        <button type="button" onClick={() => setSentTo('')} className={`mt-4 ${secondary}`}>Use another email</button>
+        <button type="button" onClick={() => setSentTo('')} className={`mt-4 ${secondary}`}>{r.anotherEmail}</button>
       </div>
     );
   }
@@ -776,12 +794,12 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
         if (!sb) return;
         const form = new FormData(e.currentTarget);
         const email = String(form.get('email') ?? '').trim().toLowerCase();
-        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return setError('Enter a valid email address.');
+        if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return setError(r.eEmail);
         const password = String(form.get('password') ?? '');
-        if (withPassword && password.length < 8) return setError(mode === 'new' ? 'Choose a password of at least 8 characters.' : 'Enter your password.');
+        if (withPassword && password.length < 8) return setError(mode === 'new' ? r.ePwNew : r.ePwEnter);
         let data: Record<string, unknown> | undefined;
         if (mode === 'new') {
-          const values = profileValues(form);
+          const values = profileValues(form, r);
           if (typeof values === 'string') return setError(values);
           data = { ...values, consent: true };
         }
@@ -798,35 +816,35 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
             return;
           }
           const msg = res.error.message;
-          if (/already registered/i.test(msg)) return setError('An account already uses this email. Choose “I have an account”.');
-          if (/invalid login credentials/i.test(msg)) return setError('Wrong email or password. If you signed up with an emailed link, Google or Apple, use that instead.');
-          if (res.error.status === 429 || /rate limit|security purposes/i.test(msg)) return setError('Too many attempts. Wait a few minutes, then try again.');
-          if (/password/i.test(msg)) return setError('This password is not accepted. Choose a longer one.');
-          return setError(mode === 'new' ? 'Your account could not be created. Try again in a moment.' : 'You could not be signed in. Try again in a moment.');
+          if (/already registered/i.test(msg)) return setError(r.eExists);
+          if (/invalid login credentials/i.test(msg)) return setError(r.eWrong);
+          if (res.error.status === 429 || /rate limit|security purposes/i.test(msg)) return setError(r.eTooMany);
+          if (/password/i.test(msg)) return setError(r.ePwRejected);
+          return setError(mode === 'new' ? r.eCreate : r.eSignIn);
         }
         const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}${redirectPath}`, shouldCreateUser: mode === 'new', data } });
         setBusy(false);
         if (!error) return setSentTo(email);
-        if (mode === 'returning' && /signups? not allowed/i.test(error.message)) return setError('No reader account uses this email yet. Choose “Create an account”.');
-        if (error.status === 429 || /rate limit|security purposes/i.test(error.message)) return setError('Too many emails were requested. Wait a few minutes, then try again.');
-        setError('The sign-in email could not be sent. Try again in a moment.');
+        if (mode === 'returning' && /signups? not allowed/i.test(error.message)) return setError(r.eNoAccount);
+        if (error.status === 429 || /rate limit|security purposes/i.test(error.message)) return setError(r.eTooManyEmails);
+        setError(r.eSend);
       }}
       className="rounded-xl border border-border bg-panel p-4 sm:p-6"
     >
-      <h2 className="font-serif text-[22px] font-semibold">{mode === 'new' ? 'Create a free reader account' : 'Sign in'}</h2>
+      <h2 className="font-serif text-[22px] font-semibold">{mode === 'new' ? r.titleNew : r.titleReturning}</h2>
       <p className="mt-1 text-[14.5px] text-textSecondary">
-        {pendingLabel ? <>Your vote for <strong className="font-semibold text-text">{pendingLabel}</strong> is on hold. </> : null}
-        {withPassword ? 'Choose a password and play straight away: no confirmation email.' : 'No password: we email you a link that signs you in.'}
+        {pendingLabel ? <Rich text={r.pending} token="{label}" value={pendingLabel} /> : null}
+        {withPassword ? r.leadPassword : r.leadLink}
       </p>
 
       {(settings.google || settings.apple) && (
         <>
           <div className="mt-4 flex flex-wrap gap-2.5">
-            {settings.google && <button type="button" onClick={() => oauth('google')} className={`${secondary} h-12 px-5 text-[15px] font-semibold`}>Continue with Google</button>}
-            {settings.apple && <button type="button" onClick={() => oauth('apple')} className="inline-flex h-12 items-center justify-center rounded-lg bg-text px-5 text-[15px] font-semibold text-white hover:opacity-90">Continue with Apple</button>}
+            {settings.google && <button type="button" onClick={() => oauth('google')} className={`${secondary} h-12 px-5 text-[15px] font-semibold`}>{r.google}</button>}
+            {settings.apple && <button type="button" onClick={() => oauth('apple')} className="inline-flex h-12 items-center justify-center rounded-lg bg-text px-5 text-[15px] font-semibold text-white hover:opacity-90">{r.apple}</button>}
           </div>
           <p className="mt-4 flex items-center gap-3 text-[13px] uppercase tracking-wide text-textMuted">
-            <span className="h-px flex-1 bg-border" />or with your email<span className="h-px flex-1 bg-border" />
+            <span className="h-px flex-1 bg-border" />{r.orEmail}<span className="h-px flex-1 bg-border" />
           </p>
         </>
       )}
@@ -834,26 +852,26 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
       <div role="tablist" aria-label="Account" className="mt-4 inline-flex rounded-lg border border-borderStrong p-0.5">
         {(['new', 'returning'] as const).map((m) => (
           <button key={m} type="button" role="tab" aria-selected={mode === m} onClick={() => { setMode(m); setError(''); }} className={`h-10 rounded-md px-4 text-[14px] ${mode === m ? 'bg-text font-semibold text-white' : 'text-textSecondary hover:text-text'}`}>
-            {m === 'new' ? 'Create an account' : 'I have an account'}
+            {m === 'new' ? r.tabNew : r.tabReturning}
           </button>
         ))}
       </div>
       <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
         <label className={lab}>
-          Email
+          {r.email}
           <input name="email" type="email" required autoComplete="email" placeholder="name@example.com" className={`mt-1 ${field}`} />
         </label>
         {withPassword && (
           <label className={lab}>
-            Password{mode === 'new' ? ' (8 characters or more)' : ''}
+            {r.password}{mode === 'new' ? r.passwordHint : ''}
             <span className="relative mt-1 block">
               <input name="password" type={showPassword ? 'text' : 'password'} required minLength={8} autoComplete={mode === 'new' ? 'new-password' : 'current-password'} className={`${field} pr-11`} />
               <button
                 type="button"
                 onClick={() => setShowPassword((v) => !v)}
-                aria-label={showPassword ? 'Hide password' : 'Show password'}
+                aria-label={showPassword ? r.hidePassword : r.showPassword}
                 aria-pressed={showPassword}
-                title={showPassword ? 'Hide password' : 'Show password'}
+                title={showPassword ? r.hidePassword : r.showPassword}
                 className="absolute inset-y-0 right-0 flex w-11 items-center justify-center text-textSecondary hover:text-text"
               >
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -865,19 +883,19 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
             </span>
           </label>
         )}
-        {mode === 'new' && <ProfileFields countries={countries} idPrefix="signup" />}
+        {mode === 'new' && <ProfileFields countries={countries} idPrefix="signup" lang={lang} />}
       </div>
-      {mode === 'new' && <ConsentBox />}
+      {mode === 'new' && <ConsentBox lang={lang} />}
       {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
       <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-        <button disabled={busy} className={primary}>{busy ? (withPassword ? 'One moment…' : 'Sending…') : withPassword ? (mode === 'new' ? 'Create my account' : 'Sign in') : 'Email me the link'}</button>
+        <button disabled={busy} className={primary}>{busy ? (withPassword ? r.moment : r.sending) : withPassword ? (mode === 'new' ? r.create : r.signIn) : r.emailLink}</button>
         {canPassword && (
           <button type="button" onClick={() => { setUseLink((v) => !v); setError(''); }} className="inline-flex h-11 items-center text-[14px] font-medium text-accent hover:underline">
-            {useLink ? 'Use a password instead' : 'Use an emailed link instead'}
+            {useLink ? r.usePassword : r.useLink}
           </button>
         )}
       </div>
-      {withPassword && <p className="mt-3 text-[13px] text-textMuted">Voting in polls will ask you to confirm this email once.</p>}
+      {withPassword && <p className="mt-3 text-[13px] text-textMuted">{r.voteNote}</p>}
     </form>
   );
 }

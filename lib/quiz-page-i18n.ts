@@ -1,0 +1,124 @@
+// Textes de la page du jeu hors de la carte de jeu : en-tête, classement des pays, règles.
+import type { QuizLang } from './quiz-i18n';
+
+export type QuizPageUi = {
+  kicker: string; description: string;
+  rankingTitle: string; rankingLead: (games: string, n: number, min: number) => string; rankingEmpty: (min: number) => string;
+  country: string; correct: string; games: string;
+  howTitle: string; how: [string, string][]; keepTitle: string; keepBefore: string; keepLink: string; keepAfter: string;
+};
+
+export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
+  en: {
+    kicker: 'Quiz', description: 'Five questions on world statistics and flags. Every answer counts for your country.',
+    rankingTitle: 'Which country knows the world best?',
+    rankingLead: (g, n, min) => `Share of correct answers by players’ nationality. ${g} ${n === 1 ? 'game' : 'games'} played so far. A country is ranked from ${min} games. Updated every hour.`,
+    rankingEmpty: (min) => `No country is ranked yet. The first one to reach ${min} games opens the table.`,
+    country: 'Country', correct: 'Correct', games: 'Games',
+    howTitle: 'How the quiz works',
+    how: [
+      ['Five questions, 15 seconds each.', 'Each game goes from easy to hard: two easy questions, two medium, one hard, rated by how often players get them right. A game mixes flags, capitals, dates, places and statistics. A question left unanswered counts as wrong, and so do the remaining questions of a game you leave.'],
+      ['Answers come from the data.', 'Each statistics answer is computed from the indicator’s latest observed year, never from a projection, and is shown with its value and source after you answer. Countries whose values are too close are never put in the same question.'],
+      ['A game, not a survey.', 'The ranking describes the readers who played, not a country or its people. It is shown with the number of games behind each score.'],
+    ],
+    keepTitle: 'What we keep.', keepBefore: 'Playing needs a free reader account, the same as for ', keepLink: 'polls', keepAfter: '. Your answers are counted under your nationality. Individual games are never shown.',
+  },
+  fr: {
+    kicker: 'Quiz', description: 'Cinq questions sur les statistiques mondiales et les drapeaux. Chaque réponse compte pour votre pays.',
+    rankingTitle: 'Quel pays connaît le mieux le monde ?',
+    rankingLead: (g, n, min) => `Part de bonnes réponses selon la nationalité des joueurs. ${g} ${n === 1 ? 'partie jouée' : 'parties jouées'} à ce jour. Un pays entre au classement à partir de ${min} parties. Mis à jour toutes les heures.`,
+    rankingEmpty: (min) => `Aucun pays n’est encore classé. Le premier à atteindre ${min} parties ouvre le tableau.`,
+    country: 'Pays', correct: 'Bonnes réponses', games: 'Parties',
+    howTitle: 'Comment fonctionne le quiz',
+    how: [
+      ['Cinq questions, 15 secondes chacune.', 'Chaque partie va du plus facile au plus difficile : deux questions faciles, deux moyennes, une difficile, classées selon la réussite des joueurs. Une partie mélange drapeaux, capitales, dates, lieux et statistiques. Une question sans réponse compte comme fausse, de même que les questions restantes d’une partie abandonnée.'],
+      ['Les réponses viennent des données.', 'Chaque réponse de statistique est calculée à partir de la dernière année observée de l’indicateur, jamais d’une projection, et s’affiche avec sa valeur et sa source après votre réponse. Des pays aux valeurs trop proches ne figurent jamais dans la même question.'],
+      ['Un jeu, pas un sondage.', 'Le classement décrit les lecteurs qui ont joué, pas un pays ni ses habitants. Il est toujours accompagné du nombre de parties.'],
+    ],
+    keepTitle: 'Ce que nous conservons.', keepBefore: 'Pour jouer, il faut un compte lecteur gratuit, le même que pour les ', keepLink: 'sondages', keepAfter: '. Vos réponses sont comptées sous votre nationalité. Les parties individuelles ne sont jamais montrées.',
+  },
+  es: {
+    kicker: 'Quiz', description: 'Cinco preguntas sobre estadísticas mundiales y banderas. Cada respuesta cuenta para tu país.',
+    rankingTitle: '¿Qué país conoce mejor el mundo?',
+    rankingLead: (g, n, min) => `Porcentaje de respuestas correctas según la nacionalidad de los jugadores. ${g} ${n === 1 ? 'partida jugada' : 'partidas jugadas'} hasta ahora. Un país entra en la clasificación a partir de ${min} partidas. Se actualiza cada hora.`,
+    rankingEmpty: (min) => `Ningún país está clasificado todavía. El primero en llegar a ${min} partidas abre la tabla.`,
+    country: 'País', correct: 'Aciertos', games: 'Partidas',
+    howTitle: 'Cómo funciona el quiz',
+    how: [
+      ['Cinco preguntas, 15 segundos cada una.', 'Cada partida va de fácil a difícil: dos preguntas fáciles, dos medias y una difícil, clasificadas según los aciertos de los jugadores. Una partida mezcla banderas, capitales, fechas, lugares y estadísticas. Una pregunta sin responder cuenta como fallo, igual que las preguntas restantes de una partida abandonada.'],
+      ['Las respuestas salen de los datos.', 'Cada respuesta de estadística se calcula con el último año observado del indicador, nunca con una proyección, y se muestra con su valor y su fuente después de responder. Los países con valores demasiado cercanos nunca aparecen en la misma pregunta.'],
+      ['Un juego, no una encuesta.', 'La clasificación describe a los lectores que jugaron, no a un país ni a su gente. Siempre se muestra con el número de partidas.'],
+    ],
+    keepTitle: 'Qué guardamos.', keepBefore: 'Para jugar hace falta una cuenta de lector gratuita, la misma que para las ', keepLink: 'encuestas', keepAfter: '. Tus respuestas se cuentan bajo tu nacionalidad. Las partidas individuales nunca se muestran.',
+  },
+  pt: {
+    kicker: 'Quiz', description: 'Cinco perguntas sobre estatísticas mundiais e bandeiras. Cada resposta conta para o seu país.',
+    rankingTitle: 'Qual país conhece melhor o mundo?',
+    rankingLead: (g, n, min) => `Percentual de respostas certas por nacionalidade dos jogadores. ${g} ${n === 1 ? 'partida jogada' : 'partidas jogadas'} até agora. Um país entra no ranking a partir de ${min} partidas. Atualizado a cada hora.`,
+    rankingEmpty: (min) => `Nenhum país está no ranking ainda. O primeiro a chegar a ${min} partidas abre a tabela.`,
+    country: 'País', correct: 'Acertos', games: 'Partidas',
+    howTitle: 'Como o quiz funciona',
+    how: [
+      ['Cinco perguntas, 15 segundos cada.', 'Cada partida vai do fácil ao difícil: duas perguntas fáceis, duas médias e uma difícil, classificadas pelo índice de acerto dos jogadores. Uma partida mistura bandeiras, capitais, datas, lugares e estatísticas. Uma pergunta sem resposta conta como erro, assim como as perguntas restantes de uma partida abandonada.'],
+      ['As respostas vêm dos dados.', 'Cada resposta de estatística é calculada com o último ano observado do indicador, nunca com uma projeção, e aparece com seu valor e sua fonte depois que você responde. Países com valores muito próximos nunca aparecem na mesma pergunta.'],
+      ['Um jogo, não uma pesquisa.', 'O ranking descreve os leitores que jogaram, não um país nem seu povo. Ele sempre aparece com o número de partidas.'],
+    ],
+    keepTitle: 'O que guardamos.', keepBefore: 'Para jogar é preciso uma conta de leitor gratuita, a mesma das ', keepLink: 'enquetes', keepAfter: '. Suas respostas são contadas sob a sua nacionalidade. As partidas individuais nunca são mostradas.',
+  },
+  it: {
+    kicker: 'Quiz', description: 'Cinque domande su statistiche mondiali e bandiere. Ogni risposta conta per il tuo paese.',
+    rankingTitle: 'Quale paese conosce meglio il mondo?',
+    rankingLead: (g, n, min) => `Percentuale di risposte corrette per nazionalità dei giocatori. ${g} ${n === 1 ? 'partita giocata' : 'partite giocate'} finora. Un paese entra in classifica a partire da ${min} partite. Aggiornata ogni ora.`,
+    rankingEmpty: (min) => `Nessun paese è ancora in classifica. Il primo a raggiungere ${min} partite apre la tabella.`,
+    country: 'Paese', correct: 'Risposte corrette', games: 'Partite',
+    howTitle: 'Come funziona il quiz',
+    how: [
+      ['Cinque domande, 15 secondi ciascuna.', 'Ogni partita va dal facile al difficile: due domande facili, due medie e una difficile, classificate in base alle risposte corrette dei giocatori. Una partita mescola bandiere, capitali, date, luoghi e statistiche. Una domanda senza risposta conta come sbagliata, così come le domande rimanenti di una partita abbandonata.'],
+      ['Le risposte vengono dai dati.', 'Ogni risposta statistica è calcolata sull’ultimo anno osservato dell’indicatore, mai su una proiezione, ed è mostrata con valore e fonte dopo la tua risposta. Paesi con valori troppo vicini non compaiono mai nella stessa domanda.'],
+      ['Un gioco, non un sondaggio.', 'La classifica descrive i lettori che hanno giocato, non un paese né i suoi abitanti. È sempre accompagnata dal numero di partite.'],
+    ],
+    keepTitle: 'Che cosa conserviamo.', keepBefore: 'Per giocare serve un account lettore gratuito, lo stesso dei ', keepLink: 'sondaggi', keepAfter: '. Le tue risposte sono conteggiate sotto la tua nazionalità. Le singole partite non vengono mai mostrate.',
+  },
+  ru: {
+    kicker: 'Викторина', description: 'Пять вопросов о мировой статистике и флагах. Каждый ответ идёт в зачёт вашей страны.',
+    rankingTitle: 'Какая страна лучше всех знает мир?',
+    rankingLead: (g, _n, min) => `Доля правильных ответов по гражданству игроков. Сыграно игр: ${g}. Страна попадает в рейтинг после ${min} игр. Обновляется каждый час.`,
+    rankingEmpty: (min) => `В рейтинге пока нет ни одной страны. Таблицу откроет первая страна, набравшая ${min} игр.`,
+    country: 'Страна', correct: 'Верно', games: 'Игры',
+    howTitle: 'Как устроена викторина',
+    how: [
+      ['Пять вопросов, по 15 секунд на каждый.', 'Каждая игра идёт от простого к сложному: два лёгких вопроса, два средних и один трудный; сложность определяется тем, как часто игроки отвечают верно. В одной игре встречаются флаги, столицы, даты, места и статистика. Вопрос без ответа считается ошибкой, как и оставшиеся вопросы брошенной игры.'],
+      ['Ответы берутся из данных.', 'Каждый ответ по статистике рассчитан по последнему году наблюдений показателя, никогда по прогнозу, и показывается со значением и источником после вашего ответа. Страны со слишком близкими значениями не попадают в один вопрос.'],
+      ['Это игра, а не опрос.', 'Рейтинг описывает читателей, которые играли, а не страну и не её жителей. Он всегда показывается вместе с числом игр.'],
+    ],
+    keepTitle: 'Что мы храним.', keepBefore: 'Для игры нужен бесплатный аккаунт читателя, тот же, что и для ', keepLink: 'опросов', keepAfter: '. Ваши ответы учитываются по вашему гражданству. Отдельные игры никогда не показываются.',
+  },
+  zh: {
+    kicker: '问答', description: '五道关于世界统计数据和国旗的题目。每个答案都计入您的国家。',
+    rankingTitle: '哪个国家最了解世界？',
+    rankingLead: (g, _n, min) => `按玩家国籍统计的答对比例。目前已进行 ${g} 局。一个国家满 ${min} 局后进入排名。每小时更新。`,
+    rankingEmpty: (min) => `目前还没有国家进入排名。第一个达到 ${min} 局的国家将开启榜单。`,
+    country: '国家', correct: '答对率', games: '局数',
+    howTitle: '问答规则',
+    how: [
+      ['五道题，每题 15 秒。', '每局由易到难：两道简单题、两道中等题、一道难题，难度根据玩家的答对率评定。一局中会混合国旗、首都、年份、地点和统计题。未作答的题目计为答错，中途退出的一局中剩余的题目也计为答错。'],
+      ['答案来自数据。', '每道统计题的答案均根据该指标最近一年的观测值计算，绝不使用预测值，并在您作答后显示数值和来源。数值过于接近的国家不会出现在同一道题中。'],
+      ['这是游戏，不是调查。', '排名反映的是参与游戏的读者，而不是某个国家或其人民。排名始终与局数一同显示。'],
+    ],
+    keepTitle: '我们保存的内容。', keepBefore: '参与游戏需要免费的读者账号，与', keepLink: '投票', keepAfter: '使用的账号相同。您的答案计入您的国籍。单局记录绝不公开。',
+  },
+  ja: {
+    kicker: 'クイズ', description: '世界の統計と国旗に関する5問。すべての回答があなたの国の成績になります。',
+    rankingTitle: '世界を最もよく知っている国は？',
+    rankingLead: (g, _n, min) => `プレイヤーの国籍別の正答率です。これまでに ${g} ゲームがプレイされました。${min} ゲームに達した国がランキングに入ります。1時間ごとに更新。`,
+    rankingEmpty: (min) => `まだランキングに入った国はありません。最初に ${min} ゲームに達した国がランキングを開きます。`,
+    country: '国', correct: '正答率', games: 'ゲーム数',
+    howTitle: 'クイズのしくみ',
+    how: [
+      ['5問、1問につき15秒。', '各ゲームは易しい問題から難しい問題へ進みます。易しい問題が2問、普通が2問、難しい問題が1問で、難易度はプレイヤーの正答率によって決まります。1ゲームには国旗、首都、年代、場所、統計の問題が混ざります。無回答の問題は不正解となり、途中でやめたゲームの残りの問題も不正解になります。'],
+      ['答えはデータに基づきます。', '統計問題の答えは、その指標の最新の観測年から算出され、予測値は使いません。回答後に数値と出典が表示されます。数値が近すぎる国が同じ問題に並ぶことはありません。'],
+      ['調査ではなく、ゲームです。', 'ランキングはプレイした読者を表すもので、国やその国民を表すものではありません。常にゲーム数とあわせて表示されます。'],
+    ],
+    keepTitle: '保存する情報。', keepBefore: 'プレイには無料の読者アカウントが必要です。', keepLink: '投票', keepAfter: 'と同じアカウントです。回答はあなたの国籍で集計されます。個々のゲームが公開されることはありません。',
+  },
+};
