@@ -7,12 +7,14 @@ import { browserClient } from '@/lib/supabase-browser';
 import { ProfileForm, SignInPanel } from '@/components/polls/PollsBoard';
 import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
-import { QUIZ_NAME, QUIZ_QUESTIONS, QUIZ_THEMES, THEME_LABEL, flagEmoji, type QuizGame as Game, type QuizReveal } from '@/lib/quiz';
+import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal } from '@/lib/quiz';
+import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, promptIn, type QuizLang } from '@/lib/quiz-i18n';
 
 // Le jeu : cinq questions, quinze secondes chacune. Tout se joue dans le navigateur avec le compte lecteur ;
 // la base choisit les questions, garde la bonne réponse et ne l'envoie qu'après la réponse du joueur.
 
-type Country = { id: string; name: string };
+type Country = { id: string; name: string; iso: string | null };
+const LANG_KEY = 'statlas-quiz-lang';
 type Phase = 'idle' | 'starting' | 'question' | 'sending' | 'reveal' | 'done';
 
 // Durée de l'écran de réponse. La base laisse 4 secondes avant de faire courir le temps de la question suivante.
@@ -20,7 +22,6 @@ const REVEAL_MS = 3500;
 const primary = 'inline-flex h-12 items-center justify-center rounded-lg bg-accent px-6 text-[15.5px] font-semibold text-white hover:opacity-90 disabled:opacity-60';
 const secondary = 'inline-flex h-11 items-center justify-center rounded-lg border border-borderStrong bg-panel px-4 text-[14px] font-medium text-text hover:border-text disabled:opacity-60';
 const card = 'rounded-xl border border-border bg-panel p-4 sm:p-6';
-const nf = new Intl.NumberFormat('en-US');
 
 function flagUrl(iso: string) {
   return `https://flagcdn.com/w320/${iso.toLowerCase()}.png`;
@@ -33,6 +34,9 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const [profile, setProfile] = useState<{ username: string } | null | undefined>(undefined);
   const [profileError, setProfileError] = useState('');
   const [signIn, setSignIn] = useState(false);
+  // Langue du jeu : choisie par le joueur (gardée dans le navigateur), sinon celle du navigateur. La page reste en anglais.
+  const [lang, setLang] = useState<QuizLang>('en');
+  const t = QUIZ_UI[lang];
 
   const [theme, setTheme] = useState<string | null>(null);
   const [phase, setPhase] = useState<Phase>('idle');
@@ -48,6 +52,12 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   useEffect(() => {
     const sb = browserClient();
     sbRef.current = sb;
+    try {
+      const saved = localStorage.getItem(LANG_KEY);
+      setLang(QUIZ_LANGS.some((l) => l.id === saved) ? (saved as QuizLang) : guessLang(navigator.languages ?? [navigator.language]));
+    } catch {
+      setLang(guessLang(navigator.languages ?? [navigator.language]));
+    }
     sb.auth.getSession().then(({ data }) => {
       setUser(data.session?.user ?? null);
       setReady(true);
@@ -95,7 +105,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     const { data, error: err } = await sb.rpc('quiz_start', { p_theme: theme });
     if (err || !data) {
       setPhase('idle');
-      setError(err?.message && !/fetch|network/i.test(err.message) ? err.message : 'The game could not start. Check your connection and try again.');
+      setError(err?.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_UI[lang].startFailed);
       return;
     }
     const g = data as Game;
@@ -107,7 +117,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     setLeft(g.seconds);
     setPhase('question');
     topRef.current?.scrollIntoView({ block: 'start', behavior: 'smooth' });
-  }, [theme]);
+  }, [theme, lang]);
 
   const answer = useCallback(
     async (choice: number | null) => {
@@ -121,13 +131,13 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
         // Partie interrompue : la base la soldera au prochain départ (les questions restantes comptent comme fausses).
         setPhase('idle');
         setGame(null);
-        setError(err?.message && !/fetch|network/i.test(err.message) ? err.message : 'Your answer could not be sent, so this game was stopped. Check your connection and start again.');
+        setError(err?.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_UI[lang].answerFailed);
         return;
       }
       setReveals((r) => [...r, data as QuizReveal]);
       setPhase('reveal');
     },
-    [game],
+    [game, lang],
   );
 
   // Compte à rebours de la question en cours ; à zéro, la question part sans réponse.
@@ -166,30 +176,48 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const final = phase === 'done' ? reveals[reveals.length - 1] : null;
 
   return (
-    <div ref={topRef} className="max-w-3xl scroll-mt-24">
+    <div ref={topRef} className="max-w-3xl scroll-mt-24" lang={localeOf(lang)}>
+      <div className="mb-3 flex justify-end">
+        <label className="inline-flex items-center gap-2 text-[13.5px] text-textSecondary">
+          {t.language}
+          <select
+            value={lang}
+            onChange={(e) => {
+              const v = e.target.value as QuizLang;
+              setLang(v);
+              try {
+                localStorage.setItem(LANG_KEY, v);
+              } catch {}
+            }}
+            className="h-11 rounded-lg border border-borderStrong bg-panel px-2.5 text-[15px] text-text outline-none focus:border-accent"
+          >
+            {QUIZ_LANGS.map((l) => <option key={l.id} value={l.id} lang={l.locale}>{l.label}</option>)}
+          </select>
+        </label>
+      </div>
       {error && <p role="alert" className="mb-4 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14.5px] text-red">{error}</p>}
 
       {!ready || (user && profile === undefined) ? (
-        <div className={`${card} text-[15px] text-textSecondary`} aria-busy="true">Loading the game…</div>
+        <div className={`${card} text-[15px] text-textSecondary`} aria-busy="true">{t.loading}</div>
       ) : !user ? (
         signIn ? (
           <SignInPanel countries={countries} sb={sbRef.current} redirectPath="/quiz" />
         ) : (
           <div className={card}>
-            <h2 className="font-serif text-[24px] font-semibold">Play for your country</h2>
+            <h2 className="font-serif text-[24px] font-semibold">{t.playTitle}</h2>
             <p className="mt-1.5 text-[15px] leading-relaxed text-textSecondary">
-              Five questions, 15 seconds each. Your answers are added to your country&rsquo;s score. A free reader account takes one email and tells us which country you play for.
+              {t.playText}
             </p>
             <div className="mt-4 flex flex-wrap gap-2.5">
-              <button type="button" onClick={() => setSignIn(true)} className={primary}>Play</button>
-              <a href="#ranking" className={secondary + ' h-12'}>See the ranking</a>
+              <button type="button" onClick={() => setSignIn(true)} className={primary}>{t.play}</button>
+              <a href="#ranking" className={secondary + ' h-12'}>{t.seeRanking}</a>
             </div>
           </div>
         )
       ) : !profile ? (
         <ProfileForm
           countries={countries}
-          lead="You are signed in. One last step: tell us which country you play for."
+          lead={t.profileLead}
           defaults={{ nationality_id: user.user_metadata?.nationality_id || undefined, residence_id: user.user_metadata?.residence_id || undefined, age_band: user.user_metadata?.age_band || undefined }}
           initialError={profileError}
           onSave={async (values) => {
@@ -205,15 +233,15 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
       ) : playing && game && q ? (
         <div className={card}>
           <div className="flex items-center justify-between gap-3 text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">
-            <span>Question {step + 1} of {game.questions.length} · {THEME_LABEL[q.theme] ?? q.theme}</span>
-            <span aria-hidden="true" className={`tabular-nums ${phase === 'question' && left <= 5 ? 'text-red' : ''}`}>{phase === 'question' ? `${Math.ceil(left)} s` : ''}</span>
+            <span>{t.questionOf(step + 1, game.questions.length)} · {t.themes[q.theme] ?? q.theme}</span>
+            <span aria-hidden="true" className={`tabular-nums ${phase === 'question' && left <= 5 ? 'text-red' : ''}`}>{phase === 'question' ? t.seconds(Math.ceil(left)) : ''}</span>
           </div>
-          <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-panel2" role="progressbar" aria-label="Time left" aria-valuemin={0} aria-valuemax={game.seconds} aria-valuenow={Math.ceil(phase === 'question' ? left : 0)}>
+          <div className="mt-2 h-1.5 overflow-hidden rounded-full bg-panel2" role="progressbar" aria-label={t.timeLeft} aria-valuemin={0} aria-valuemax={game.seconds} aria-valuenow={Math.ceil(phase === 'question' ? left : 0)}>
             <div className={`h-full rounded-full ${left <= 5 ? 'bg-red' : 'bg-accent'}`} style={{ width: `${phase === 'question' ? (left / game.seconds) * 100 : 0}%` }} />
           </div>
 
           <h2 className="mt-5 font-serif text-[24px] font-semibold leading-snug sm:text-[28px]">
-            {q.kind === 'flag' ? <>Which one is the flag of {q.prompt}?</> : q.prompt}
+            {q.kind === 'flag' ? t.flagQuestion(countryName(countries.find((c) => c.name === q.prompt)?.iso, lang, q.prompt)) : promptIn(lang, q.prompt)}
           </h2>
 
           <div className={`mt-5 grid gap-3 ${q.kind === 'flag' ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
@@ -228,20 +256,20 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
                   type="button"
                   disabled={phase !== 'question'}
                   onClick={() => answer(i)}
-                  aria-label={q.kind === 'flag' ? `Flag ${i + 1}${shown ? `: ${shown.label}` : ''}` : undefined}
+                  aria-label={q.kind === 'flag' ? `${t.flagChoice(i + 1)}${shown ? `: ${countryName(shown.iso, lang, shown.label)}` : ''}` : undefined}
                   className={`flex min-h-[64px] w-full items-center gap-3 rounded-lg border-2 bg-panel px-4 py-3 text-left text-[16px] font-medium text-text disabled:cursor-default ${q.kind === 'flag' ? 'flex-col justify-center' : ''} ${state}`}
                 >
                   {q.kind === 'flag' ? (
                     <>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src={flagUrl(o.iso)} alt="" className="h-[84px] w-auto max-w-full rounded-sm border border-border object-contain sm:h-[104px]" />
-                      <span className="min-h-[20px] text-center text-[14px] text-textSecondary">{shown?.label ?? ''}</span>
+                      <span className="min-h-[20px] text-center text-[14px] text-textSecondary">{shown ? countryName(shown.iso, lang, shown.label) : ''}</span>
                     </>
                   ) : (
                     <>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img src={flagUrl(o.iso)} alt="" className="h-5 w-7 shrink-0 rounded-sm border border-border object-cover" />
-                      <span className="min-w-0 flex-1">{o.label}</span>
+                      <span className="min-w-0 flex-1">{countryName(o.iso, lang, o.label ?? '')}</span>
                       {shown && shown.value !== undefined && <span className="shrink-0 text-[14.5px] font-semibold tabular-nums text-textSecondary">{formatValue(shown.value, reveal?.unit)}</span>}
                     </>
                   )}
@@ -254,33 +282,33 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
             {reveal && (
               <>
                 <strong className={`font-semibold ${reveal.is_correct ? 'text-green' : 'text-red'}`}>
-                  {reveal.is_correct ? 'Correct.' : reveal.timed_out || picked === null ? 'Time is up.' : 'Not this one.'}
+                  {reveal.is_correct ? t.correct : reveal.timed_out || picked === null ? t.timeUp : t.wrong}
                 </strong>{' '}
-                {!reveal.is_correct && <>The answer was {reveal.options[reveal.correct_idx]?.label}. </>}
-                {reveal.source && <>Source: {reveal.source}{reveal.year ? `, ${reveal.year}` : ''}.</>}
+                {!reveal.is_correct && reveal.options[reveal.correct_idx] && <>{t.answerWas(countryName(reveal.options[reveal.correct_idx].iso, lang, reveal.options[reveal.correct_idx].label))} </>}
+                {reveal.source && <>{t.source}: {reveal.source}{reveal.year ? `, ${reveal.year}` : ''}.</>}
               </>
             )}
           </div>
         </div>
       ) : final && game ? (
-        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={start} />
+        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={start} lang={lang} countries={countries} />
       ) : (
         <div className={card}>
-          <h2 className="font-serif text-[24px] font-semibold">Ready, {profile.username}?</h2>
-          <p className="mt-1.5 text-[15px] text-textSecondary">Five questions, 15 seconds each. Every answer counts for your country.</p>
+          <h2 className="font-serif text-[24px] font-semibold">{t.ready(profile.username)}</h2>
+          <p className="mt-1.5 text-[15px] text-textSecondary">{t.readyText}</p>
           <fieldset className="mt-4">
-            <legend className="text-[13.5px] text-textSecondary">Theme</legend>
+            <legend className="text-[13.5px] text-textSecondary">{t.theme}</legend>
             <div className="mt-1.5 flex flex-wrap gap-2">
-              {QUIZ_THEMES.map((t) => (
-                <button key={t.label} type="button" aria-pressed={theme === t.id} onClick={() => setTheme(t.id)} className={`h-11 rounded-full border px-4 text-[14.5px] ${theme === t.id ? 'border-text bg-text font-semibold text-white' : 'border-borderStrong bg-panel text-text hover:border-text'}`}>
-                  {t.label}
+              {QUIZ_THEMES.map((th) => (
+                <button key={th.label} type="button" aria-pressed={theme === th.id} onClick={() => setTheme(th.id)} className={`h-11 rounded-full border px-4 text-[14.5px] ${theme === th.id ? 'border-text bg-text font-semibold text-white' : 'border-borderStrong bg-panel text-text hover:border-text'}`}>
+                  {t.themes[th.id ?? 'all'] ?? th.label}
                 </button>
               ))}
             </div>
           </fieldset>
           <div className="mt-5 flex flex-wrap items-center gap-2.5">
-            <button type="button" onClick={start} disabled={phase === 'starting'} className={primary}>{phase === 'starting' ? 'Starting…' : 'Start a game'}</button>
-            <button type="button" onClick={() => sbRef.current?.auth.signOut()} className={secondary + ' h-12'}>Sign out</button>
+            <button type="button" onClick={start} disabled={phase === 'starting'} className={primary}>{phase === 'starting' ? t.starting : t.start}</button>
+            <button type="button" onClick={() => sbRef.current?.auth.signOut()} className={secondary + ' h-12'}>{t.signOut}</button>
           </div>
         </div>
       )}
@@ -288,20 +316,22 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   );
 }
 
-function Result({ game, reveals, final, username, onAgain }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void }) {
+function Result({ game, reveals, final, username, onAgain, lang, countries }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void; lang: QuizLang; countries: Country[] }) {
+  const t = QUIZ_UI[lang];
+  const nf = new Intl.NumberFormat(localeOf(lang));
+  const cName = final.country ? countryName(final.country.iso, lang, final.country.name) : '';
   const score = final.score ?? reveals.filter((r) => r.is_correct).length;
   const c = final.country ?? null;
   const [shareUrl, setShareUrl] = useState('');
   useEffect(() => {
-    const text = c
-      ? `I scored ${score}/${QUIZ_QUESTIONS} for ${c.name} ${flagEmoji(c.iso)} on ${QUIZ_NAME}, the Statlas quiz. Can your country do better?`
-      : `I scored ${score}/${QUIZ_QUESTIONS} on ${QUIZ_NAME}, the Statlas quiz. Can you do better?`;
+    const text = c ? t.share(score, QUIZ_QUESTIONS, cName, flagEmoji(c.iso)) : t.shareAlone(score, QUIZ_QUESTIONS);
     setShareUrl(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(`${window.location.origin}/quiz`)}`);
-  }, [c, score]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [c, score, lang]);
 
   return (
     <div className={card}>
-      <p className="text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">Your game, {username}</p>
+      <p className="text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">{t.yourGame(username)}</p>
       <p className="mt-1 font-serif text-[44px] font-semibold leading-none sm:text-[56px]">
         {score}<span className="text-textMuted">/{QUIZ_QUESTIONS}</span>
       </p>
@@ -311,26 +341,18 @@ function Result({ game, reveals, final, username, onAgain }: { game: Game; revea
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={flagUrl(c.iso)} alt="" className="h-9 w-[54px] shrink-0 rounded-sm border border-border object-cover" />
           <p className="text-[15px] leading-snug text-textSecondary">
-            {c.rank ? (
-              <>
-                <strong className="font-semibold text-text">{c.name} is #{c.rank}</strong> of {c.of} ranked {c.of === 1 ? 'country' : 'countries'}, with {c.pct}% correct over {nf.format(c.games)} games.
-              </>
-            ) : (
-              <>
-                <strong className="font-semibold text-text">{c.name}</strong> has {nf.format(c.games)} {c.games === 1 ? 'game' : 'games'} so far. It needs {nf.format(c.games_needed)} more to enter the ranking.
-              </>
-            )}
+            {c.rank ? t.ranked(cName, c.rank, c.of ?? 0, nf.format(c.pct ?? 0), nf.format(c.games)) : t.unranked(cName, nf.format(c.games), nf.format(c.games_needed))}
           </p>
         </div>
       )}
 
       <div className="mt-5 flex flex-wrap gap-2.5">
-        <button type="button" onClick={onAgain} className={primary}>Play again</button>
-        {shareUrl && <a href={shareUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>Share on X</a>}
-        <a href="#ranking" className={secondary + ' h-12'}>See the ranking</a>
+        <button type="button" onClick={onAgain} className={primary}>{t.playAgain}</button>
+        {shareUrl && <a href={shareUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareX}</a>}
+        <a href="#ranking" className={secondary + ' h-12'}>{t.seeRanking}</a>
       </div>
 
-      <h3 className="mt-7 border-b border-border pb-1.5 text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">The answers</h3>
+      <h3 className="mt-7 border-b border-border pb-1.5 text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">{t.answers}</h3>
       <ol className="mt-1 divide-y divide-border">
         {reveals.map((r, i) => {
           const q = game.questions[i];
@@ -340,18 +362,18 @@ function Result({ game, reveals, final, username, onAgain }: { game: Game; revea
               <span aria-hidden="true" className={`mt-0.5 font-semibold ${r.is_correct ? 'text-green' : 'text-red'}`}>{r.is_correct ? '✓' : '✗'}</span>
               <div className="min-w-0">
                 <p className="font-medium text-text">
-                  <span className="sr-only">{r.is_correct ? 'Correct: ' : 'Wrong: '}</span>
-                  {q?.kind === 'flag' ? `The flag of ${q.prompt}` : q?.prompt}
+                  <span className="sr-only">{r.is_correct ? t.rightLabel : t.wrongLabel}</span>
+                  {q?.kind === 'flag' ? t.flagOf(countryName(countries.find((x) => x.name === q.prompt)?.iso, lang, q.prompt)) : promptIn(lang, q?.prompt ?? '')}
                 </p>
                 {q?.kind !== 'flag' && right && (
                   <p className="mt-0.5 text-[14px] text-textSecondary">
-                    {right.label}
+                    {countryName(right.iso, lang, right.label)}
                     {right.value !== undefined ? `: ${formatValue(right.value, r.unit)}` : ''}
                     {r.year ? ` (${r.year})` : ''}
-                    {r.source ? `. Source: ${r.source}` : ''}
+                    {r.source ? `. ${t.source}: ${r.source}` : ''}
                     {r.indicator && (
                       <>
-                        . <Link href={`/rankings/${r.indicator}`} className="font-semibold text-accent hover:underline">See the full ranking</Link>
+                        . <Link href={`/rankings/${r.indicator}`} className="font-semibold text-accent hover:underline">{t.fullRanking}</Link>
                       </>
                     )}
                   </p>

@@ -23,7 +23,7 @@ export default async function QuizPage() {
   return (
     <AppShell active="Quiz">
       <PageHeader kicker="Quiz" title={QUIZ_NAME} description="Five questions on world statistics and flags. Every answer counts for your country." />
-      <QuizGame countries={countries.map((c) => ({ id: c.id, name: c.name }))} />
+      <QuizGame countries={countries.map((c) => ({ id: c.id, name: c.name, iso: c.iso }))} />
 
       <section id="ranking" aria-labelledby="ranking-title" className="mt-14 max-w-3xl scroll-mt-24">
         <h2 id="ranking-title" className="border-b-2 border-text pb-1.5 font-serif text-[24px] font-semibold">Which country knows the world best?</h2>
