@@ -1,0 +1,632 @@
+[
+ {
+  "theme": "history",
+  "question": "In which year did the First World War end?",
+  "options": [
+   "1905",
+   "1912",
+   "1914",
+   "1918"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Wikipedia, Key events of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Première Guerre mondiale s’est-elle terminée ?"
+   },
+   "es": {
+    "question": "¿En qué año terminó la Primera Guerra Mundial?"
+   },
+   "pt": {
+    "question": "Em que ano terminou a Primeira Guerra Mundial?"
+   },
+   "it": {
+    "question": "In che anno finì la Prima guerra mondiale?"
+   },
+   "ru": {
+    "question": "В каком году закончилась Первая мировая война?"
+   },
+   "zh": {
+    "question": "第一次世界大战在哪一年结束？"
+   },
+   "ja": {
+    "question": "第一次世界大戦が終結したのは何年ですか？"
+   },
+   "tr": {
+    "question": "Birinci Dünya Savaşı hangi yıl sona erdi?"
+   },
+   "de": {
+    "question": "In welchem Jahr endete der Erste Weltkrieg?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Perang Dunia I berakhir?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did China’s last imperial dynasty come to an end?",
+  "options": [
+   "1912",
+   "1927",
+   "1937",
+   "1949"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Wikipedia, 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la dernière dynastie impériale de Chine a-t-elle pris fin ?"
+   },
+   "es": {
+    "question": "¿En qué año llegó a su fin la última dinastía imperial de China?"
+   },
+   "pt": {
+    "question": "Em que ano chegou ao fim a última dinastia imperial da China?"
+   },
+   "it": {
+    "question": "In che anno ebbe fine l’ultima dinastia imperiale della Cina?"
+   },
+   "ru": {
+    "question": "В каком году прекратила существование последняя императорская династия Китая?"
+   },
+   "zh": {
+    "question": "中国最后一个封建王朝在哪一年终结？"
+   },
+   "ja": {
+    "question": "中国最後の王朝が終わったのは何年ですか？"
+   },
+   "tr": {
+    "question": "Çin’in son imparatorluk hanedanı hangi yıl sona erdi?"
+   },
+   "de": {
+    "question": "In welchem Jahr endete Chinas letzte Kaiserdynastie?"
+   },
+   "id": {
+    "question": "Pada tahun berapa dinasti kekaisaran terakhir Tiongkok berakhir?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the world economy crash, starting the Great Depression?",
+  "options": [
+   "1919",
+   "1929",
+   "1939",
+   "1973"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Wikipedia, Key events of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’économie mondiale s’est-elle effondrée, ouvrant la Grande Dépression ?"
+   },
+   "es": {
+    "question": "¿En qué año se hundió la economía mundial, dando inicio a la Gran Depresión?"
+   },
+   "pt": {
+    "question": "Em que ano a economia mundial entrou em colapso, dando início à Grande Depressão?"
+   },
+   "it": {
+    "question": "In che anno crollò l’economia mondiale, dando inizio alla Grande depressione?"
+   },
+   "ru": {
+    "question": "В каком году рухнула мировая экономика и началась Великая депрессия?"
+   },
+   "zh": {
+    "question": "世界经济在哪一年崩溃，大萧条由此开始？"
+   },
+   "ja": {
+    "question": "世界経済が崩壊し、世界恐慌が始まったのは何年ですか？"
+   },
+   "tr": {
+    "question": "Dünya ekonomisi hangi yıl çöktü ve Büyük Buhran başladı?"
+   },
+   "de": {
+    "question": "In welchem Jahr brach die Weltwirtschaft zusammen, womit die Weltwirtschaftskrise begann?"
+   },
+   "id": {
+    "question": "Pada tahun berapa ekonomi dunia runtuh dan Depresi Besar dimulai?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did Adolf Hitler come to power in Germany?",
+  "options": [
+   "1919",
+   "1925",
+   "1933",
+   "1939"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, Key events of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Adolf Hitler est-il arrivé au pouvoir en Allemagne ?"
+   },
+   "es": {
+    "question": "¿En qué año llegó Adolf Hitler al poder en Alemania?"
+   },
+   "pt": {
+    "question": "Em que ano Adolf Hitler chegou ao poder na Alemanha?"
+   },
+   "it": {
+    "question": "In che anno Adolf Hitler salì al potere in Germania?"
+   },
+   "ru": {
+    "question": "В каком году Адольф Гитлер пришёл к власти в Германии?"
+   },
+   "zh": {
+    "question": "阿道夫·希特勒在哪一年在德国上台？"
+   },
+   "ja": {
+    "question": "アドルフ・ヒトラーがドイツで政権を握ったのは何年ですか？"
+   },
+   "tr": {
+    "question": "Adolf Hitler Almanya’da hangi yıl iktidara geldi?"
+   },
+   "de": {
+    "question": "In welchem Jahr kam Adolf Hitler in Deutschland an die Macht?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Adolf Hitler berkuasa di Jerman?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Spanish Civil War break out?",
+  "options": [
+   "1936",
+   "1939",
+   "1945",
+   "1975"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Wikipedia, 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la guerre civile espagnole a-t-elle éclaté ?"
+   },
+   "es": {
+    "question": "¿En qué año estalló la guerra civil española?"
+   },
+   "pt": {
+    "question": "Em que ano eclodiu a Guerra Civil Espanhola?"
+   },
+   "it": {
+    "question": "In che anno scoppiò la guerra civile spagnola?"
+   },
+   "ru": {
+    "question": "В каком году началась гражданская война в Испании?"
+   },
+   "zh": {
+    "question": "西班牙内战在哪一年爆发？"
+   },
+   "ja": {
+    "question": "スペイン内戦が勃発したのは何年ですか？"
+   },
+   "tr": {
+    "question": "İspanya İç Savaşı hangi yıl başladı?"
+   },
+   "de": {
+    "question": "In welchem Jahr brach der Spanische Bürgerkrieg aus?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Perang Saudara Spanyol pecah?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the Second World War begin?",
+  "options": [
+   "1914",
+   "1933",
+   "1936",
+   "1939"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Wikipedia, Key events of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la Seconde Guerre mondiale a-t-elle commencé ?"
+   },
+   "es": {
+    "question": "¿En qué año comenzó la Segunda Guerra Mundial?"
+   },
+   "pt": {
+    "question": "Em que ano começou a Segunda Guerra Mundial?"
+   },
+   "it": {
+    "question": "In che anno iniziò la Seconda guerra mondiale?"
+   },
+   "ru": {
+    "question": "В каком году началась Вторая мировая война?"
+   },
+   "zh": {
+    "question": "第二次世界大战在哪一年爆发？"
+   },
+   "ja": {
+    "question": "第二次世界大戦が始まったのは何年ですか？"
+   },
+   "tr": {
+    "question": "İkinci Dünya Savaşı hangi yıl başladı?"
+   },
+   "de": {
+    "question": "In welchem Jahr begann der Zweite Weltkrieg?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Perang Dunia II dimulai?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was the United Nations founded?",
+  "options": [
+   "1919",
+   "1945",
+   "1957",
+   "1961"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Wikipedia, Key events of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’Organisation des Nations unies a-t-elle été fondée ?"
+   },
+   "es": {
+    "question": "¿En qué año se fundó la Organización de las Naciones Unidas?"
+   },
+   "pt": {
+    "question": "Em que ano foi fundada a Organização das Nações Unidas?"
+   },
+   "it": {
+    "question": "In che anno fu fondata l’Organizzazione delle Nazioni Unite?"
+   },
+   "ru": {
+    "question": "В каком году была основана Организация Объединённых Наций?"
+   },
+   "zh": {
+    "question": "联合国成立于哪一年？"
+   },
+   "ja": {
+    "question": "国際連合が設立されたのは何年ですか？"
+   },
+   "tr": {
+    "question": "Birleşmiş Milletler hangi yıl kuruldu?"
+   },
+   "de": {
+    "question": "In welchem Jahr wurden die Vereinten Nationen gegründet?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Perserikatan Bangsa-Bangsa didirikan?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year were atomic bombs dropped on Hiroshima and Nagasaki?",
+  "options": [
+   "1939",
+   "1941",
+   "1945",
+   "1950"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Wikipedia, Key events of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année les bombes atomiques ont-elles été larguées sur Hiroshima et Nagasaki ?"
+   },
+   "es": {
+    "question": "¿En qué año se lanzaron las bombas atómicas sobre Hiroshima y Nagasaki?"
+   },
+   "pt": {
+    "question": "Em que ano foram lançadas as bombas atômicas sobre Hiroshima e Nagasaki?"
+   },
+   "it": {
+    "question": "In che anno furono sganciate le bombe atomiche su Hiroshima e Nagasaki?"
+   },
+   "ru": {
+    "question": "В каком году были сброшены атомные бомбы на Хиросиму и Нагасаки?"
+   },
+   "zh": {
+    "question": "原子弹在哪一年被投向广岛和长崎？"
+   },
+   "ja": {
+    "question": "広島と長崎に原子爆弾が投下されたのは何年ですか？"
+   },
+   "tr": {
+    "question": "Hiroşima ve Nagazaki’ye atom bombaları hangi yıl atıldı?"
+   },
+   "de": {
+    "question": "In welchem Jahr wurden die Atombomben auf Hiroshima und Nagasaki abgeworfen?"
+   },
+   "id": {
+    "question": "Pada tahun berapa bom atom dijatuhkan di Hiroshima dan Nagasaki?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was the State of Israel created?",
+  "options": [
+   "1917",
+   "1948",
+   "1956",
+   "1967"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Wikipedia, 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’État d’Israël a-t-il été créé ?"
+   },
+   "es": {
+    "question": "¿En qué año se creó el Estado de Israel?"
+   },
+   "pt": {
+    "question": "Em que ano foi criado o Estado de Israel?"
+   },
+   "it": {
+    "question": "In che anno fu creato lo Stato di Israele?"
+   },
+   "ru": {
+    "question": "В каком году было создано Государство Израиль?"
+   },
+   "zh": {
+    "question": "以色列国成立于哪一年？"
+   },
+   "ja": {
+    "question": "イスラエル国が建国されたのは何年ですか？"
+   },
+   "tr": {
+    "question": "İsrail Devleti hangi yıl kuruldu?"
+   },
+   "de": {
+    "question": "In welchem Jahr wurde der Staat Israel gegründet?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Negara Israel didirikan?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was NATO formed?",
+  "options": [
+   "1949",
+   "1955",
+   "1961",
+   "1973"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Wikipedia, Key events of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’OTAN a-t-elle été créée ?"
+   },
+   "es": {
+    "question": "¿En qué año se creó la OTAN?"
+   },
+   "pt": {
+    "question": "Em que ano foi criada a OTAN?"
+   },
+   "it": {
+    "question": "In che anno fu fondata la NATO?"
+   },
+   "ru": {
+    "question": "В каком году была создана НАТО?"
+   },
+   "zh": {
+    "question": "北大西洋公约组织（北约）成立于哪一年？"
+   },
+   "ja": {
+    "question": "北大西洋条約機構（NATO）が設立されたのは何年ですか？"
+   },
+   "tr": {
+    "question": "NATO hangi yıl kuruldu?"
+   },
+   "de": {
+    "question": "In welchem Jahr wurde die NATO gegründet?"
+   },
+   "id": {
+    "question": "Pada tahun berapa NATO dibentuk?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was the structure of DNA determined?",
+  "options": [
+   "1905",
+   "1928",
+   "1944",
+   "1953"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Wikipedia, 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année la structure de l’ADN a-t-elle été établie ?"
+   },
+   "es": {
+    "question": "¿En qué año se determinó la estructura del ADN?"
+   },
+   "pt": {
+    "question": "Em que ano foi determinada a estrutura do DNA?"
+   },
+   "it": {
+    "question": "In che anno fu determinata la struttura del DNA?"
+   },
+   "ru": {
+    "question": "В каком году была установлена структура ДНК?"
+   },
+   "zh": {
+    "question": "DNA的结构在哪一年被确定？"
+   },
+   "ja": {
+    "question": "DNAの構造が解明されたのは何年ですか？"
+   },
+   "tr": {
+    "question": "DNA’nın yapısı hangi yıl belirlendi?"
+   },
+   "de": {
+    "question": "In welchem Jahr wurde die Struktur der DNA aufgeklärt?"
+   },
+   "id": {
+    "question": "Pada tahun berapa struktur DNA ditemukan?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year did the first human spaceflight take place?",
+  "options": [
+   "1949",
+   "1957",
+   "1961",
+   "1969"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Wikipedia, 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année le premier vol spatial habité a-t-il eu lieu ?"
+   },
+   "es": {
+    "question": "¿En qué año tuvo lugar el primer vuelo espacial tripulado?"
+   },
+   "pt": {
+    "question": "Em que ano ocorreu o primeiro voo espacial tripulado?"
+   },
+   "it": {
+    "question": "In che anno avvenne il primo volo spaziale umano?"
+   },
+   "ru": {
+    "question": "В каком году состоялся первый полёт человека в космос?"
+   },
+   "zh": {
+    "question": "人类首次载人航天飞行发生在哪一年？"
+   },
+   "ja": {
+    "question": "人類初の有人宇宙飛行が行われたのは何年ですか？"
+   },
+   "tr": {
+    "question": "İlk insanlı uzay uçuşu hangi yıl gerçekleşti?"
+   },
+   "de": {
+    "question": "In welchem Jahr fand der erste bemannte Raumflug statt?"
+   },
+   "id": {
+    "question": "Pada tahun berapa penerbangan antariksa berawak pertama berlangsung?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year was Saigon captured, ending the Vietnam War?",
+  "options": [
+   "1954",
+   "1964",
+   "1968",
+   "1975"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Wikipedia, Key events of the 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année Saïgon a-t-elle été prise, mettant fin à la guerre du Viêt Nam ?"
+   },
+   "es": {
+    "question": "¿En qué año fue tomada Saigón, lo que puso fin a la guerra de Vietnam?"
+   },
+   "pt": {
+    "question": "Em que ano Saigon foi tomada, pondo fim à Guerra do Vietnã?"
+   },
+   "it": {
+    "question": "In che anno fu presa Saigon, ponendo fine alla guerra del Vietnam?"
+   },
+   "ru": {
+    "question": "В каком году был взят Сайгон и закончилась война во Вьетнаме?"
+   },
+   "zh": {
+    "question": "西贡在哪一年被攻占，越南战争就此结束？"
+   },
+   "ja": {
+    "question": "サイゴンが陥落し、ベトナム戦争が終結したのは何年ですか？"
+   },
+   "tr": {
+    "question": "Saygon hangi yıl ele geçirildi ve Vietnam Savaşı sona erdi?"
+   },
+   "de": {
+    "question": "In welchem Jahr wurde Saigon eingenommen, womit der Vietnamkrieg endete?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Saigon direbut sehingga Perang Vietnam berakhir?"
+   }
+  }
+ },
+ {
+  "theme": "history",
+  "question": "In which year were East and West Germany reunified?",
+  "options": [
+   "1985",
+   "1990",
+   "1993",
+   "1999"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Wikipedia, 20th century",
+  "i18n": {
+   "fr": {
+    "question": "En quelle année l’Allemagne de l’Est et l’Allemagne de l’Ouest ont-elles été réunifiées ?"
+   },
+   "es": {
+    "question": "¿En qué año se reunificaron Alemania Oriental y Alemania Occidental?"
+   },
+   "pt": {
+    "question": "Em que ano a Alemanha Oriental e a Alemanha Ocidental foram reunificadas?"
+   },
+   "it": {
+    "question": "In che anno furono riunificate la Germania Est e la Germania Ovest?"
+   },
+   "ru": {
+    "question": "В каком году объединились Восточная и Западная Германия?"
+   },
+   "zh": {
+    "question": "东德和西德在哪一年统一？"
+   },
+   "ja": {
+    "question": "東西ドイツが統一されたのは何年ですか？"
+   },
+   "tr": {
+    "question": "Doğu ve Batı Almanya hangi yıl yeniden birleşti?"
+   },
+   "de": {
+    "question": "In welchem Jahr wurden Ost- und Westdeutschland wiedervereinigt?"
+   },
+   "id": {
+    "question": "Pada tahun berapa Jerman Timur dan Jerman Barat bersatu kembali?"
+   }
+  }
+ }
+]
