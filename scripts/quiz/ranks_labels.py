@@ -74,45 +74,60 @@ assert not set(L) & set(L2)
 open('/tmp/rank_values_2.sql','w').write(",\n".join("  ('%s', '%s')" % (k, v[0].replace("'","''")) for k,v in L2.items()))
 L.update(L2)
 assert all(len(v)==11 and all(v) for v in L.values()) and len({v[0] for v in L.values()})==len(L)
+# Statistiques où « troisième au monde » se comprend seul (tailles, totaux, titres). Pour les autres (taux, parts),
+# la phrase précise que l'on compte à partir du plus élevé.
+PLAIN={'gdp-nominal-per-capita-usd','gdp-nominal-usd','gdp-real-constant-prices','tourist-arrivals','population-total','co2-emissions-total',
+ 'land-area','nobel-laureates','fields-medalists','satellites-active','health-expenditure-per-capita','football-world-cup-titles',
+ 'formula1-drivers-titles','olympics-summer-gold','olympics-summer-medals','olympics-winter-medals','rugby-world-cup-titles',
+ 'tennis-grand-slam-men','tour-de-france-wins','ballon-dor-wins','davis-cup-titles','football-champions-league-countries',
+ 'football-copa-america-titles','football-euro-titles','golf-majors-men','handball-men-world-titles','handball-women-world-titles',
+ 'hosts-olympics-summer','olympics-winter-gold','ski-world-cup-men','ski-world-cup-women','tennis-grand-slam-women'}
+assert PLAIN <= set(L)
 ts="""import type { QuizLang } from './quiz-i18n';
 
-// Questions de rang (migration 073, idée de Clem du 21 déc. 2026) : « lequel de ces pays est deuxième, troisième, cinquième au monde »
-// pour une statistique. La base garde la phrase anglaise ; ici, son modèle dans les onze langues et le nom de chaque statistique.
-// Le classement va toujours du plus élevé au plus bas, et la phrase le dit. « Lequel de ces pays » reste exact en cas d'égalité :
-// un seul des pays à égalité est proposé. Aucune de ces traductions n'a été relue par un locuteur natif.
+// Questions de rang (migration 073, idée de Clem du 21 déc. 2026). La base garde une phrase anglaise technique, qui sert de clé
+// (« World ranking by <nom>, from highest to lowest: which of these countries is third? ») ; le joueur lit ici une phrase directe,
+// dans les onze langues, anglais compris (demande de Clem : « Quel pays est troisième au monde pour … ? »).
+// Pour un taux ou une part, la phrase ajoute que l'on compte à partir du plus élevé ; pour une taille, un total ou des titres
+// (liste PLAIN), « troisième au monde » suffit. Aucune de ces traductions n'a été relue par un locuteur natif.
 const RE = /^World ranking by (.+), from highest to lowest: which of these countries is (first|second|third|fifth)\\?$/;
 const N: Record<string, number> = { first: 1, second: 2, third: 3, fifth: 5 };
 const ORD: Partial<Record<QuizLang, Record<number, string>>> = {
+  en: { 1: 'first', 2: 'second', 3: 'third', 5: 'fifth' },
   fr: { 1: 'premier', 2: 'deuxième', 3: 'troisième', 5: 'cinquième' },
   es: { 1: 'primero', 2: 'segundo', 3: 'tercero', 5: 'quinto' },
   pt: { 1: 'primeiro', 2: 'segundo', 3: 'terceiro', 5: 'quinto' },
   it: { 1: 'primo', 2: 'secondo', 3: 'terzo', 5: 'quinto' },
-  ru: { 1: 'первом', 2: 'втором', 3: 'третьем', 5: 'пятом' },
+  ru: { 1: 'первое', 2: 'второе', 3: 'третье', 5: 'пятое' },
 };
-const FRAME: Record<Exclude<QuizLang, 'en'>, (label: string, n: number) => string> = {
-  fr: (l, n) => `Classement mondial selon ${l}, du plus élevé au plus bas : lequel de ces pays est ${ORD.fr![n]} ?`,
-  es: (l, n) => `Clasificación mundial por ${l}, de mayor a menor: ¿cuál de estos países es el ${ORD.es![n]}?`,
-  pt: (l, n) => `Ranking mundial por ${l}, do maior para o menor: qual destes países é o ${ORD.pt![n]}?`,
-  it: (l, n) => `Classifica mondiale per ${l}, dal più alto al più basso: quale di questi paesi è ${ORD.it![n]}?`,
-  ru: (l, n) => `Мировой рейтинг по показателю «${l}», от большего к меньшему: какая из этих стран на ${ORD.ru![n]} месте?`,
-  zh: (l, n) => `按“${l}”从高到低的世界排名中，下列哪个国家排在第${n}位？`,
-  ja: (l, n) => `「${l}」の高い順の世界ランキングで、次のうち第${n}位の国はどれですか？`,
-  tr: (l, n) => `“${l}” için büyükten küçüğe dünya sıralamasında bu ülkelerden hangisi ${n}. sıradadır?`,
-  de: (l, n) => `Weltrangliste nach „${l}“, vom höchsten zum niedrigsten Wert: Welches dieser Länder liegt auf Platz ${n}?`,
-  id: (l, n) => `Peringkat dunia menurut ${l}, dari yang tertinggi: manakah dari negara-negara ini yang berada di peringkat ${n}?`,
+// l : nom de la statistique ; n : rang ; hi : vrai quand il faut dire « à partir du plus élevé ».
+const FRAME: Record<QuizLang, (l: string, n: number, hi: boolean) => string> = {
+  en: (l, n, hi) => `Which country ranks ${ORD.en![n]} in the world for ${l}${hi ? ', counting from the highest' : ''}?`,
+  fr: (l, n, hi) => `Quel pays est ${ORD.fr![n]} au monde pour ${l}${hi ? ', en partant du plus élevé' : ''} ?`,
+  es: (l, n, hi) => `¿Qué país es el ${ORD.es![n]} del mundo en ${l}${hi ? ', de mayor a menor' : ''}?`,
+  pt: (l, n, hi) => `Qual país é o ${ORD.pt![n]} do mundo em ${l}${hi ? ', do maior para o menor' : ''}?`,
+  it: (l, n, hi) => `Quale paese è ${ORD.it![n]} al mondo per ${l}${hi ? ', dal più alto al più basso' : ''}?`,
+  ru: (l, n, hi) => `Какая страна занимает ${ORD.ru![n]} место в мире по показателю «${l}»${hi ? ' (от большего к меньшему)' : ''}?`,
+  zh: (l, n, hi) => `按“${l}”${hi ? '从高到低' : ''}排名，哪个国家位居世界第${n}？`,
+  ja: (l, n, hi) => `「${l}」${hi ? 'が高い順' : ''}で世界第${n}位の国はどこですか？`,
+  tr: (l, n, hi) => `“${l}” ${hi ? 'için büyükten küçüğe sıralamada' : 'sıralamasında'} dünyada ${n}. olan ülke hangisidir?`,
+  de: (l, n, hi) => `Welches Land liegt bei „${l}“ weltweit auf Platz ${n}${hi ? ', vom höchsten Wert aus gezählt' : ''}?`,
+  id: (l, n, hi) => `Negara mana yang berada di peringkat ${n} dunia untuk ${l}${hi ? ', dihitung dari yang tertinggi' : ''}?`,
 };
 // Nom de la statistique : clé = le nom anglais écrit dans la question ; ordre fr, es, pt, it, ru, zh, ja, tr, de, id.
 const ORDER = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id'] as const;
 const LABELS: Record<string, string[]> = {
 """+"".join("  "+json.dumps(v[0])+": ["+", ".join(json.dumps(x,ensure_ascii=False) for x in v[1:])+"],\n" for v in L.values())+"""};
+// Statistiques où le rang se comprend seul (voir plus haut).
+const PLAIN = new Set<string>([
+"""+"".join("  "+json.dumps(L[k][0])+",\n" for k in L if k in PLAIN)+"""]);
 
-// Traduction d'une question de rang ; null si la phrase n'en est pas une ou si la statistique n'a pas encore de nom traduit.
+// Phrase d'une question de rang dans la langue du joueur ; null si la phrase n'en est pas une ou si la statistique n'a pas de nom.
 export function rankPrompt(lang: QuizLang, prompt: string): string | null {
-  if (lang === 'en') return null;
   const m = prompt.match(RE);
-  if (!m) return null;
-  const label = LABELS[m[1]]?.[ORDER.indexOf(lang as (typeof ORDER)[number])];
-  return label ? FRAME[lang](label, N[m[2]]) : null;
+  if (!m || !LABELS[m[1]]) return null;
+  const label = lang === 'en' ? m[1] : LABELS[m[1]][ORDER.indexOf(lang as (typeof ORDER)[number])];
+  return label ? FRAME[lang](label, N[m[2]], !PLAIN.has(m[1])) : null;
 }
 """
 open('lib/quiz-ranks-i18n.ts','w').write(ts)
