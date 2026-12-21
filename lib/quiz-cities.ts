@@ -1,6 +1,6 @@
 // Noms des capitales dans les langues du jeu. Source : Natural Earth (populated places, domaine public),
 // rapprochés des capitales de la base par le code du pays. Quelques retouches à la main : Pékin et Tokyo en japonais
-// (la source donnait le nom administratif), Moscou en portugais du Brésil, Kiev en japonais, Oulan-Bator (absente de la source).
+// (la source donnait le nom administratif), Moscou en portugais du Brésil, Kiev en japonais, Oulan-Bator, Malabo et Ngerulmud (absentes de la source).
 // Clé : le nom anglais tel qu'il est dans la base. Ordre : fr, es, pt, it, ru, zh, ja.
 import type { QuizLang } from './quiz-i18n';
 
@@ -104,6 +104,7 @@ const CITY: Record<string, string[]> = {
   "Luxembourg": ["Luxembourg", "Luxemburgo", "Luxemburgo", "Lussemburgo", "Люксембург", "卢森堡", "ルクセンブルク市"],
   "Madrid": ["Madrid", "Madrid", "Madrid", "Madrid", "Мадрид", "马德里", "マドリード"],
   "Majuro": ["Majuro", "Majuro", "Majuro", "Majuro", "Маджуро", "马朱罗", "マジュロ"],
+  "Malabo": ["Malabo", "Malabo", "Malabo", "Malabo", "Малабо", "马拉博", "マラボ"],
   "Malé": ["Malé", "Malé", "Malé", "Male", "Мале", "马累", "マレ"],
   "Managua": ["Managua", "Managua", "Manágua", "Managua", "Манагуа", "馬拿瓜", "マナグア"],
   "Manama": ["Manama", "Manama", "Manama", "Manama", "Манама", "麦纳麦", "マナーマ"],
@@ -124,6 +125,7 @@ const CITY: Record<string, string[]> = {
   "Nassau": ["Nassau", "Nasáu", "Nassau", "Nassau", "Нассау", "拿骚", "ナッソー"],
   "Naypyidaw": ["Naypyidaw", "Naipyidó", "Naypyidaw", "Naypyidaw", "Нейпьидо", "奈比多", "ネピドー"],
   "New Delhi": ["New Delhi", "Nueva Delhi", "Nova Deli", "Nuova Delhi", "Нью-Дели", "新德里", "ニューデリー"],
+  "Ngerulmud": ["Ngerulmud", "Ngerulmud", "Ngerulmud", "Ngerulmud", "Нгерулмуд", "恩吉鲁穆德", "ンゲルルムッド"],
   "Niamey": ["Niamey", "Niamey", "Niamey", "Niamey", "Ниамей", "尼亚美", "ニアメ"],
   "Nicosia": ["Nicosie", "Nicosia", "Nicósia", "Nicosia", "Никосия", "尼科西亚", "ニコシア"],
   "Nouakchott": ["Nouakchott", "Nuakchot", "Nouakchott", "Nouakchott", "Нуакшот", "努瓦克肖特", "ヌアクショット"],
