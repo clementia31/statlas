@@ -12,19 +12,20 @@ export const QUIZ_MIN_GAMES = 200;
 export const QUIZ_THEMES: { id: string | null; label: string }[] = [
   { id: null, label: 'All themes' },
   { id: 'flags', label: 'Flags' },
+  { id: 'capitals', label: 'Capitals' },
   { id: 'people', label: 'People' },
   { id: 'economy', label: 'Economy' },
   { id: 'sport', label: 'Sport' },
   { id: 'planet', label: 'Planet' },
 ];
 
-export const THEME_LABEL: Record<string, string> = { flags: 'Flags', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' };
+export const THEME_LABEL: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' };
 
 export type QuizRankRow = { rank: number; country: string; slug: string; iso: string; pct: number; games: number; answers: number };
 export type QuizTotals = { games: number; countries: number; questions: number };
 
-export type QuizOption = { label?: string; iso: string };
-export type QuizQuestion = { kind: 'stat' | 'flag'; theme: string; prompt: string; options: QuizOption[] };
+export type QuizOption = { label?: string; iso?: string | null };
+export type QuizQuestion = { kind: 'stat' | 'flag' | 'capital' | 'capital_of' | 'top'; theme: string; prompt: string; options: QuizOption[] };
 // Duel en différé : l'adversaire a déjà répondu aux mêmes cinq questions (second joueur), ou répondra plus tard (premier joueur).
 export type QuizOpponent = { name: string; country: string; iso: string };
 export type QuizDuelEnd =
@@ -39,7 +40,7 @@ export type QuizReveal = {
   is_correct: boolean;
   timed_out: boolean;
   correct_idx: number;
-  options: { id: string; label: string; iso: string; value?: number }[];
+  options: { id: string; label: string; iso?: string | null; value?: number }[];
   unit: string | null;
   source: string | null;
   year: number | null;

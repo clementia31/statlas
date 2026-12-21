@@ -8,7 +8,7 @@ import { ProfileForm, SignInPanel } from '@/components/polls/PollsBoard';
 import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
 import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal } from '@/lib/quiz';
-import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, promptIn, type QuizLang } from '@/lib/quiz-i18n';
+import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, questionText, type QuizLang } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
 
@@ -257,7 +257,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           </div>
 
           <h2 className="mt-5 font-serif text-[24px] font-semibold leading-snug sm:text-[28px]">
-            {q.kind === 'flag' ? t.flagQuestion(countryName(countries.find((c) => c.name === q.prompt)?.iso, lang, q.prompt)) : promptIn(lang, q.prompt)}
+            {questionText(lang, q.kind, q.prompt, countries.find((c) => c.name === q.prompt)?.iso)}
           </h2>
 
           <div className={`mt-6 grid gap-x-3 gap-y-5 ${q.kind === 'flag' ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
@@ -281,13 +281,13 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
                   {q.kind === 'flag' ? (
                     <>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={flagUrl(o.iso)} alt="" className="h-[84px] w-auto max-w-full rounded-sm border border-border object-contain sm:h-[104px]" />
+                      <img src={flagUrl(o.iso ?? "")} alt="" className="h-[84px] w-auto max-w-full rounded-sm border border-border object-contain sm:h-[104px]" />
                       <span className="min-h-[20px] text-center text-[14px] text-textSecondary">{shown ? countryName(shown.iso, lang, shown.label) : ''}</span>
                     </>
                   ) : (
                     <>
                       {/* eslint-disable-next-line @next/next/no-img-element */}
-                      <img src={flagUrl(o.iso)} alt="" className="h-5 w-7 shrink-0 rounded-sm border border-border object-cover" />
+                      {o.iso && <img src={flagUrl(o.iso)} alt="" className="h-5 w-7 shrink-0 rounded-sm border border-border object-cover" />}
                       <span className="min-w-0 flex-1">{countryName(o.iso, lang, o.label ?? '')}</span>
                       {shown && shown.value !== undefined && <span className="shrink-0 text-[14.5px] font-semibold tabular-nums text-textSecondary">{formatValue(shown.value, reveal?.unit)}</span>}
                     </>
@@ -410,7 +410,7 @@ function Result({ game, reveals, final, username, onAgain, lang, countries, myIs
               <div className="min-w-0">
                 <p className="font-medium text-text">
                   <span className="sr-only">{r.is_correct ? t.rightLabel : t.wrongLabel}</span>
-                  {q?.kind === 'flag' ? t.flagOf(countryName(countries.find((x) => x.name === q.prompt)?.iso, lang, q.prompt)) : promptIn(lang, q?.prompt ?? '')}
+                  {questionText(lang, q?.kind ?? 'stat', q?.prompt ?? '', countries.find((x) => x.name === q?.prompt)?.iso, true)}
                 </p>
                 {q?.kind !== 'flag' && right && (
                   <p className="mt-0.5 text-[14px] text-textSecondary">

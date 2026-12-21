@@ -5,7 +5,7 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 import { geoCentroid, geoNaturalEarth1, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
 import { isoNumeric } from '@/lib/iso';
-import { QUIZ_UI, countryName, localeOf, promptIn, type QuizLang } from '@/lib/quiz-i18n';
+import { QUIZ_UI, countryName, localeOf, questionText, type QuizLang } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import type { QuizDuelEnd, QuizOpponent } from '@/lib/quiz';
 
@@ -168,7 +168,7 @@ export function DuelOutcome({ lang, duel, gameId, myIso, sb }: { lang: QuizLang;
 }
 
 type MapRow = { iso: string; country: string; slug: string; wins: number; losses: number; ties: number };
-type DuelQuestion = { kind: 'stat' | 'flag'; theme: string; prompt: string; correct_idx: number; options: { label: string; iso: string }[]; you: number | null; them: number | null };
+type DuelQuestion = { kind: string; theme: string; prompt: string; correct_idx: number; options: { label: string; iso: string }[]; you: number | null; them: number | null };
 type DuelRow = { id: string; at: string; replay?: boolean; result: 'won' | 'lost' | 'tie'; by_time: boolean; you: number; them: number; opponent: QuizOpponent; questions: DuelQuestion[] };
 type DuelList = { waiting: number; wins: number; losses: number; ties: number; duels: DuelRow[] };
 
@@ -363,7 +363,7 @@ export function MyDuels({ sb, lang, myIso, refreshKey, onGames }: { sb: Supabase
                     <ol className="mt-1 space-y-2 text-[14px]">
                       {x.questions.map((q, i) => (
                         <li key={i}>
-                          <p className="font-medium text-text">{q.kind === 'flag' ? QUIZ_UI[lang].flagOf(countryName(q.options[q.correct_idx]?.iso, lang, q.prompt)) : promptIn(lang, q.prompt)}</p>
+                          <p className="font-medium text-text">{questionText(lang, q.kind, q.prompt, q.kind === 'flag' ? q.options[q.correct_idx]?.iso : null, true)}</p>
                           <p className="text-textSecondary">
                             <span className={q.you === q.correct_idx ? 'font-semibold text-green' : 'font-semibold text-red'}>{q.you === q.correct_idx ? '✓' : '✗'}</span> {d.you}: {pick(q, q.you)}
                             <span className="mx-2 text-textMuted">·</span>

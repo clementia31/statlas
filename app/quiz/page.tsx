@@ -70,7 +70,7 @@ export default async function QuizPage() {
         <h2 id="how-title" className="border-b-2 border-text pb-1.5 font-serif text-[24px] font-semibold">How the quiz works</h2>
         <div className="mt-4 space-y-3 text-[15.5px] leading-relaxed text-textSecondary">
           <p>
-            <strong className="font-semibold text-text">Five questions, 15 seconds each.</strong> Statistics questions compare four countries on one indicator. Flag questions show four flags. A question left unanswered counts as wrong, and so do the remaining questions of a game you leave.
+            <strong className="font-semibold text-text">Five questions, 15 seconds each.</strong> Each game goes from easy to hard: two easy questions, two medium, one hard, rated by how often players get them right. Flag questions show four flags, capital questions four cities or four countries, and statistics questions compare four countries on one indicator. A question left unanswered counts as wrong, and so do the remaining questions of a game you leave.
           </p>
           <p>
             <strong className="font-semibold text-text">Answers come from the data.</strong> Each statistics answer is computed from the indicator&rsquo;s latest observed year, never from a projection, and is shown with its value and source after you answer. Countries whose values are too close are never put in the same question.
