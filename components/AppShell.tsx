@@ -26,6 +26,7 @@ export default async function AppShell({ active, children, paper = false }: { ac
             <Link href="/quiz" className="inline-flex h-11 items-center hover:text-accent">Quiz</Link>
             <Link href="/bibliography" className="inline-flex h-11 items-center hover:text-accent">Bibliography</Link>
             <Link href="/api-export" className="inline-flex h-11 items-center hover:text-accent">Export &amp; API</Link>
+            <Link href="/privacy" className="inline-flex h-11 items-center hover:text-accent">Privacy</Link>
             <a href={`mailto:${CONTACT_EMAIL}`} className="inline-flex h-11 items-center hover:text-accent">Contact</a>
             <a href={X_URL} target="_blank" rel="noopener noreferrer" className="inline-flex h-11 items-center hover:text-accent">X</a>
           </nav>

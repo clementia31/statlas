@@ -100,7 +100,10 @@ export default function AboutPage() {
           </section>
           <section className={card}>
             <h2 className={cardTitle}>Your privacy</h2>
-            <p className={cardText}>No cookies and no accounts. We count visits as daily totals by page, origin and country. Nothing that identifies a reader is kept beyond the day.</p>
+            <p className={cardText}>Reading needs no account, and we set no advertising or tracking cookies. An account is only needed for the quiz and the polls.</p>
+            <Link href="/privacy" className="mt-1.5 inline-flex h-11 items-center text-[14px] font-semibold text-accent hover:underline">
+              What we keep, and how to delete it →
+            </Link>
           </section>
           <section className={card}>
             <h2 className={cardTitle}>Sources and licences</h2>
