@@ -752,6 +752,10 @@ function ConfirmEmailPanel({ email, sb }: { email: string; sb: SupabaseClient | 
   );
 }
 
+// Google refuse la connexion dans le navigateur interne de ces applications (erreur « disallowed_useragent ») : on n'y montre pas son bouton,
+// le formulaire e-mail + mot de passe reste seul. C'est le navigateur de quiconque clique sur une publicité Facebook ou Instagram.
+const NO_GOOGLE = /FBAN|FBAV|FB_IAB|FBIOS|Instagram|LinkedInApp|BytedanceWebview|musical_ly|TikTok/i;
+
 type AuthSettings = { google: boolean; apple: boolean; password: boolean };
 
 // Ce que le projet Supabase accepte aujourd'hui (réglage public) : les boutons Google et Apple et l'inscription par mot de passe
@@ -764,7 +768,7 @@ function useAuthSettings(): AuthSettings {
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => {
         if (off || !j) return;
-        setSettings({ google: !!j.external?.google, apple: !!j.external?.apple, password: !!j.mailer_autoconfirm && j.external?.email !== false });
+        setSettings({ google: !!j.external?.google && !NO_GOOGLE.test(navigator.userAgent), apple: !!j.external?.apple, password: !!j.mailer_autoconfirm && j.external?.email !== false });
       })
       .catch(() => {});
     return () => {
