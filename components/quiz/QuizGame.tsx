@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
 import { browserClient } from '@/lib/supabase-browser';
 import { ProfileForm, SignInPanel } from '@/components/polls/PollsBoard';
@@ -31,6 +31,8 @@ type Phase = 'idle' | 'starting' | 'question' | 'sending' | 'reveal' | 'done';
 
 // Durée de l'écran de réponse. La base laisse 4 secondes avant de faire courir le temps de la question suivante.
 const REVEAL_MS = 3500;
+// Même limite que la règle « quiz-play » de app/globals.css.
+const PHONE = '(max-width: 639px), (max-height: 500px)';
 const primary = 'inline-flex h-12 items-center justify-center rounded-lg bg-accent px-6 text-[15.5px] font-semibold text-white hover:opacity-90 disabled:opacity-60';
 const secondary = 'inline-flex h-11 items-center justify-center rounded-lg border border-borderStrong bg-panel px-4 text-[14px] font-medium text-text hover:border-text disabled:opacity-60';
 const card = 'rounded-xl border border-border bg-panel p-4 sm:p-6';
@@ -72,6 +74,9 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const [inviteBusy, setInviteBusy] = useState(false);
   const [inviteError, setInviteError] = useState('');
   const topRef = useRef<HTMLDivElement>(null);
+  // Un formulaire (inscription ou profil) a été affiché : une fois rempli, on ramène le joueur sur « Start a game ».
+  const formSeen = useRef(false);
+  const landed = useRef(false);
 
   useEffect(() => {
     const sb = browserClient();
@@ -137,7 +142,6 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     setReveals([]);
     setLeft(g.seconds);
     setPhase('question');
-    topRef.current?.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }, [theme, lang]);
 
   const forgetInvite = () => {
@@ -263,6 +267,36 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
 
   const playing = phase === 'question' || phase === 'sending' || phase === 'reveal';
   const q = game?.questions[step];
+
+  // Téléphone : pendant la partie, la carte occupe tout l'écran et la page derrière ne défile plus (app/globals.css, « quiz-play »).
+  useLayoutEffect(() => {
+    const root = document.documentElement;
+    root.classList.toggle('quiz-playing', playing);
+    return () => root.classList.remove('quiz-playing');
+  }, [playing]);
+  const goToGame = useCallback(() => topRef.current?.scrollIntoView({ block: 'start', behavior: 'instant' as ScrollBehavior }), []);
+  // Début et fin de partie : la carte du jeu revient en haut de l'écran.
+  const started = useRef(false);
+  useEffect(() => {
+    if (playing) started.current = true;
+    if (started.current) goToGame();
+  }, [playing, goToGame]);
+  // Compte créé, ou retour de Google : on arrive sur le bouton de départ, pas en bas de l'ancien formulaire.
+  if (signIn || (user && profile === null)) formSeen.current = true;
+  useEffect(() => {
+    if (signIn && window.matchMedia(PHONE).matches) goToGame();
+  }, [signIn, goToGame]);
+  useEffect(() => {
+    if (!profile || landed.current) return;
+    landed.current = true;
+    const anchor = /^#[a-z][a-z-]*$/.test(window.location.hash);
+    if (!formSeen.current && (anchor || window.scrollY > 120 || !window.matchMedia(PHONE).matches)) return;
+    goToGame();
+    // Le clavier du téléphone se referme après l'envoi du formulaire et déplace la page : on recale une fois.
+    const t2 = setTimeout(goToGame, 400);
+    return () => clearTimeout(t2);
+  }, [profile, goToGame]);
+
   const reveal = phase === 'reveal' ? reveals[reveals.length - 1] : null;
   const final = phase === 'done' ? reveals[reveals.length - 1] : null;
   const myIso = (profile?.nationality_id && countries.find((c) => c.id === profile.nationality_id)?.iso) || null;
@@ -271,7 +305,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const opp = game?.duel?.opponent ?? bot ?? null;
 
   return (
-    <div ref={topRef} className="max-w-3xl scroll-mt-24" lang={localeOf(lang)}>
+    <div className="max-w-3xl" lang={localeOf(lang)}>
       <div className="mb-3 flex justify-end">
         <label className="inline-flex items-center gap-2 text-[13.5px] text-textSecondary">
           {t.language}
@@ -286,6 +320,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           </select>
         </label>
       </div>
+      <div ref={topRef} className="scroll-mt-20">
       {error && <p role="alert" className="mb-4 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14.5px] text-red">{error}</p>}
       {/* Les revanches qu'on demande au joueur s'affichent ici, au-dessus de la carte de départ (MyScore les y dépose). */}
       <div id="quiz-rematch-slot" className="[&>div]:mb-4 [&>div]:mt-0" />
@@ -328,8 +363,8 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           onSignOut={() => sbRef.current?.auth.signOut()}
         />
       ) : playing && game && q ? (
-        <div className={card}>
-          {game.practice && <p className="mb-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[13.5px] font-medium text-textSecondary">{dt.practiceBanner(game.practice.n, game.practice.of)}</p>}
+        <div className={`${card} quiz-play`} data-testid="play">
+          {game.practice && <p className="quiz-play-note mb-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[13.5px] font-medium text-textSecondary">{dt.practiceBanner(game.practice.n, game.practice.of)}</p>}
           {opp && <DuelBoard lang={lang} myIso={myIso} myScore={reveals.filter((r) => r.is_correct).length} opponent={opp} theirScore={reveals[reveals.length - 1]?.opponent_score ?? 0} botLevel={bot?.level} replay={!!game.duel?.replay} />}
           <div className="flex items-center justify-between gap-3 text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">
             <span>{t.questionOf(step + 1, game.questions.length)} · {t.themes[q.theme] ?? q.theme}</span>
@@ -339,6 +374,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
             <div className={`h-full rounded-full ${left <= 5 ? 'bg-red' : 'bg-accent'}`} style={{ width: `${phase === 'question' ? (left / game.seconds) * 100 : 0}%` }} />
           </div>
 
+          <div className={`quiz-play-question ${q.kind === 'shape' ? 'quiz-play-shape' : ''}`}>
           <h2 className="mt-5 font-serif text-[24px] font-semibold leading-snug sm:text-[28px]">
             {withYear(lang, questionText(lang, q.kind, q.prompt, countries.find((c) => c.name === q.prompt)?.iso, false, q.i18n), q.year)}
           </h2>
@@ -348,8 +384,9 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
               <path d={q.prompt} fill="currentColor" fillRule="evenodd" />
             </svg>
           )}
+          </div>
 
-          <div className={`mt-6 grid gap-x-3 gap-y-5 ${q.kind === 'flag' ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
+          <div className={`quiz-play-answers mt-6 grid gap-x-3 gap-y-5 ${q.kind === 'flag' ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
             {q.options.map((o, i) => {
               const shown = reveal?.options[i];
               const isRight = reveal ? i === reveal.correct_idx : false;
@@ -386,7 +423,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
             })}
           </div>
 
-          <div role="status" aria-live="polite" className="mt-4 min-h-[48px] text-[14.5px] text-textSecondary">
+          <div role="status" aria-live="polite" className="quiz-play-status mt-4 min-h-[48px] text-[14.5px] text-textSecondary">
             {reveal && (
               <>
                 <strong className={`font-semibold ${reveal.is_correct ? 'text-green' : 'text-red'}`}>
@@ -405,7 +442,11 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
         <div className={card}>
           <h2 className="font-serif text-[24px] font-semibold">{t.ready(profile.username)}</h2>
           <p className="mt-1.5 text-[15px] text-textSecondary">{t.readyText}</p>
-          <fieldset className="mt-4">
+          <div className="mt-4 flex flex-wrap items-center gap-2.5">
+            <button type="button" onClick={() => start()} disabled={phase === 'starting'} className={primary + ' w-full sm:w-auto'} data-testid="start-game">{phase === 'starting' ? t.starting : t.start}</button>
+            {games !== null && games >= 3 && <button type="button" onClick={challenge} disabled={phase === 'starting'} className={secondary + ' h-12 w-full sm:w-auto'} data-testid="challenge-new">{QUIZ_FRIEND_UI[lang].btn}</button>}
+          </div>
+          <fieldset className="mt-5">
             <legend className="text-[13.5px] text-textSecondary">{t.theme}</legend>
             <div className="mt-1.5 flex flex-wrap gap-2">
               {QUIZ_THEMES.map((th) => (
@@ -415,11 +456,6 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
               ))}
             </div>
           </fieldset>
-          <div className="mt-5 flex flex-wrap items-center gap-2.5">
-            <button type="button" onClick={() => start()} disabled={phase === 'starting'} className={primary}>{phase === 'starting' ? t.starting : t.start}</button>
-            {games !== null && games >= 3 && <button type="button" onClick={challenge} disabled={phase === 'starting'} className={secondary + ' h-12'} data-testid="challenge-new">{QUIZ_FRIEND_UI[lang].btn}</button>}
-            <button type="button" onClick={() => sbRef.current?.auth.signOut()} className={secondary + ' h-12'}>{t.signOut}</button>
-          </div>
           <p className="mt-3 text-[13px] text-textMuted" data-testid="fair-play">{QUIZ_FAIR_UI[lang].short}</p>
           {games !== null && games < 3 && <p className="mt-4 rounded-lg border border-border bg-panel2/60 px-3 py-2.5 text-[14px] text-textSecondary">{dt.practiceIntro}</p>}
           {games !== null && games >= 3 && (
@@ -435,8 +471,10 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
               <p className="mt-2 text-[13px] text-textMuted">{dt.botNote}</p>
             </div>
           )}
+          <button type="button" onClick={() => sbRef.current?.auth.signOut()} className={secondary + ' mt-5'}>{t.signOut}</button>
         </div>
       )}
+      </div>
       {user && profile && phase === 'idle' && <MyScore sb={sbRef.current} lang={lang} refreshKey={duelsKey} onRematch={() => start(undefined, true)} />}
       {user && profile && !playing && <MyDuels sb={sbRef.current} lang={lang} myIso={myIso} refreshKey={duelsKey} onGames={setGames} />}
     </div>

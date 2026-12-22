@@ -69,7 +69,7 @@ export function BotBadge({ lang, level }: { lang: QuizLang; level: string }) {
 export function AnswerChip({ iso, label, side, good }: { iso: string | null; label: string; side: 'left' | 'right'; good: boolean }) {
   return (
     <span
-      className={`absolute -top-3.5 z-10 inline-flex max-w-[70%] items-center gap-1.5 rounded-full border-[1.5px] bg-panel py-0.5 pl-1 pr-2.5 text-[12px] font-semibold ${side === 'left' ? 'left-2' : 'right-2'}`}
+      className={`absolute -top-3.5 z-10 inline-flex items-center gap-1.5 rounded-full border-[1.5px] bg-panel py-0.5 pl-1 pr-2.5 text-[12px] font-semibold ${side === 'left' ? 'left-2 max-w-[44%]' : 'right-2 max-w-[48%]'}`}
       style={{ borderColor: good ? GREEN : RED, color: good ? GREEN : RED }}
     >
       <MiniFlag iso={iso} className="h-[16px] w-[23px] rounded-full" />
@@ -106,7 +106,7 @@ export function DuelOutcome({ lang, duel, gameId, myIso, sb, friendly = false }:
     return (
       <div className="mt-5 rounded-lg border border-border bg-panel p-4">
         <h3 className="font-serif text-[22px] font-semibold">{duel.bot ? (won ? d.botWon(lv) : tie ? d.botTie(lv) : d.botLost(lv)) : friendly ? (won ? ft.fWon : tie ? ft.fTie : ft.fLost)(duel.opponent.name) : won ? d.duelWon(c) : tie ? d.duelTie(c) : d.duelLost(c)}</h3>
-        <div className="mt-3 grid grid-cols-[1fr_auto_1fr] items-center gap-2">
+        <div className="mt-3 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center gap-2">
           <div className="text-center">
             <div className={`font-serif text-[42px] font-semibold leading-none ${won ? 'text-green' : 'text-textMuted'}`}>{duel.you}</div>
             <div className="mt-1.5 flex items-center justify-center gap-2 text-[14px] font-semibold"><MiniFlag iso={myIso} /> {d.you}</div>

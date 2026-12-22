@@ -46,3 +46,45 @@ body {
   .poll-ticker-track { animation: none; }
   .poll-ticker-track [aria-hidden='true'] { display: none; }
 }
+
+/* Le jeu sur téléphone : pendant une partie, la question, les quatre réponses et le résultat tiennent sur un seul écran.
+   La carte couvre toute la page, qui ne défile plus derrière ; les réponses restent en bas, sous le pouce. */
+@media (max-width: 639px), (max-height: 500px) {
+  html.quiz-playing, html.quiz-playing body { overflow: hidden; }
+  .quiz-play {
+    position: fixed; inset: 0; z-index: 70; display: flex; flex-direction: column;
+    overflow-y: auto; overscroll-behavior: contain; border: 0; border-radius: 0;
+    padding: max(12px, env(safe-area-inset-top)) 16px max(10px, env(safe-area-inset-bottom));
+  }
+  .quiz-play > * { flex-shrink: 0; }
+  .quiz-play > .quiz-play-question { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 10px 0; }
+  .quiz-play-question h2 { margin-top: 0; font-size: clamp(18px, 3.2vh, 22px); line-height: 1.26; }
+  /* Silhouette : elle rétrécit pour laisser la place aux quatre réponses. */
+  .quiz-play > .quiz-play-shape { flex: 1 1 0; min-height: 130px; }
+  .quiz-play-shape h2 { flex-shrink: 0; }
+  .quiz-play-shape svg { width: 100%; height: auto; flex: 0 1 220px; min-height: 0; margin-top: 8px; }
+  .quiz-play-note { margin-bottom: 8px; padding-top: 4px; padding-bottom: 4px; }
+  .quiz-play-answers { margin-top: 8px; row-gap: 16px; }
+  .quiz-play-answers > button { min-height: clamp(48px, 9vh, 64px); padding-top: 8px; padding-bottom: 8px; }
+  .quiz-play-answers > button > img.h-\[84px\] { height: clamp(52px, 13vh, 96px); }
+  .quiz-play-status { margin-top: 8px; min-height: 44px; }
+  .quiz-play-status + div { margin-top: 4px; padding-top: 8px; }
+}
+/* Petits écrans (iPhone SE, barres du navigateur affichées) : tout se resserre, le nom du site laisse sa place au résultat. */
+@media (max-width: 639px) and (max-height: 600px), (max-height: 500px) {
+  .quiz-play > .grid:first-of-type { margin-bottom: 8px; padding-bottom: 6px; }
+  .quiz-play > .quiz-play-question { padding: 6px 0 4px; }
+  .quiz-play > .quiz-play-shape { min-height: 104px; }
+  .quiz-play-answers { row-gap: 14px; }
+  .quiz-play-answers > button { min-height: 44px; padding-top: 5px; padding-bottom: 5px; }
+  .quiz-play-status { margin-top: 6px; min-height: 40px; font-size: 13.5px; line-height: 1.4; }
+  .quiz-play-status + div { display: none; }
+}
+/* Téléphone couché : les drapeaux sur une ligne, le rappel « partie d'entraînement » reste sur l'écran de départ et au résultat. */
+@media (max-height: 500px) {
+  .quiz-play-note { display: none; }
+  .quiz-play > .quiz-play-question h2 { font-size: 18px; }
+  .quiz-play > .quiz-play-shape { min-height: 96px; }
+  .quiz-play-answers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quiz-play-answers:has(> button > img.h-\[84px\]) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
