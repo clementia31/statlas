@@ -2,7 +2,7 @@ import Link from 'next/link';
 import StudioShell, { Eyebrow, Notice } from '@/components/studio/Shell';
 import SubmitButton from '@/components/studio/SubmitButton';
 import { QUIZ_LANGS, findCountries, findPrompts, optionText, questionText, type QuizI18n } from '@/lib/quiz-i18n';
-import { getQuizByNationality, getQuizExamples, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
+import { getQuizByNationality, getQuizExamples, getQuizMetrics, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
 import { approveQuestion, deleteProposal, postponeQuestion, removeModel, removeQuestion, restoreModel, restoreQuestion, setModelLevel } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -14,7 +14,7 @@ const ALL_LANGS = QUIZ_LANGS.filter((l) => l.id !== 'en').map((l) => l.id as str
 const LEVEL = ['', 'Easy', 'Medium', 'Hard'];
 const LEVEL_TONE = ['', 'bg-[#E3F3EA] text-green', 'bg-[#FDF6DC] text-[#5C4300]', 'bg-[#FBE9E7] text-red'];
 const FAMILY: Record<string, string> = { stat: 'Statistics', top: 'World number one', flag: 'Flags', capital: 'Capitals', capital_of: 'Capitals', text: 'Written question' };
-const THEME: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science', history: 'History', geography: 'Geography', culture: 'Culture' };
+const THEME: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science', history: 'History', geography: 'Geography', culture: 'Culture', math: 'Maths', shapes: 'Country shapes' };
 const PAGE = 40;
 const small = 'h-10 rounded-lg border border-borderStrong bg-panel px-3 text-[13.5px] font-medium hover:border-text';
 const field = 'h-10 rounded-lg border border-borderStrong bg-panel px-2.5 text-[14px]';
@@ -62,7 +62,7 @@ function Answers({ options, correct, i18n, unit }: { options: QOption[]; correct
 
 export default async function StudioQuizPage({ searchParams }: { searchParams: SP }) {
   const sp = searchParams;
-  const view = ['approve', 'bank', 'watch', 'players'].includes(sp.view ?? '') ? (sp.view as string) : 'approve';
+  const view = ['approve', 'bank', 'watch', 'players', 'metrics'].includes(sp.view ?? '') ? (sp.view as string) : 'approve';
   const here = href(sp, {});
   const { data: sum, error: sumError } = await getQuizSummary();
 
@@ -101,12 +101,14 @@ export default async function StudioQuizPage({ searchParams }: { searchParams: S
         {tab('bank', 'Question bank')}
         {tab('watch', `Watch list · ${sum ? nf(sum.watch) : '…'}`)}
         {tab('players', `Players · ${sum ? nf(sum.players) : '…'}`)}
+        {tab('metrics', 'Metrics')}
       </nav>
 
       {view === 'approve' && <Approve sp={sp} here={here} notYet={sum?.not_yet ?? 0} />}
       {view === 'bank' && <Bank sp={sp} here={here} themes={sum?.themes ?? []} isos={sum?.isos ?? []} removed={sum?.removed ?? 0} />}
       {view === 'watch' && <Watch sp={sp} here={here} />}
       {view === 'players' && <Players sp={sp} />}
+      {view === 'metrics' && <Metrics sp={sp} />}
     </StudioShell>
   );
 }
@@ -348,6 +350,129 @@ async function Players({ sp }: { sp: SP }) {
         </div>
       )}
       {data && data.total > rows.length && <p className="mt-2 text-[13px] text-textSecondary">Showing the first {rows.length} of {nf(data.total)} players.</p>}
+    </section>
+  );
+}
+
+// Chiffres du jeu, pour Clem et ses documents investisseurs (maquette validée le 22 déc. 2026). Rien de tout cela n'est public.
+const PERIODS: [string, string, number | null][] = [['7', '7 days', 7], ['30', '30 days', 30], ['all', 'Since launch', null]];
+
+async function Metrics({ sp }: { sp: SP }) {
+  const period = PERIODS.find((p) => p[0] === sp.period) ?? PERIODS[1];
+  const { data: m, error } = await getQuizMetrics(period[2]);
+  const span = period[2] === null ? 'since launch' : `in the last ${period[2]} days`;
+  const tile = (label: string, value: string, sub?: string) => (
+    <div className="rounded-xl bg-panel2 px-4 py-3">
+      <div className="text-[13px] text-textSecondary">{label}</div>
+      <div className="mt-0.5 text-[24px] font-semibold tabular-nums">{value}</div>
+      {sub && <div className="text-[12.5px] text-textSecondary">{sub}</div>}
+    </div>
+  );
+  const top = m ? Math.max(1, ...m.daily.map((d) => d.games), ...m.daily.map((d) => d.new)) : 1;
+  const themeGames = m ? m.themes.reduce((a, t) => a + t.games, 0) : 0;
+  const ageGiven = m ? m.ages.reduce((a, t) => a + t.players, 0) : 0;
+  const shown = m ? m.by_country.slice(0, 25) : [];
+  const rest = m ? m.by_country.slice(25) : [];
+  const sumRest = (k: 'players' | 'active7' | 'games' | 'new' | 'answers' | 'correct') => rest.reduce((a, r) => a + r[k], 0);
+  return (
+    <section className="mt-6">
+      <h2 className="font-serif text-[21px] font-semibold">Metrics</h2>
+      <p className="mt-1 max-w-[760px] text-[13.5px] text-textSecondary">Confidential: these figures stay in the Studio. Team accounts are left out everywhere. Days are Paris days. Totals of players are all-time; games, duels, challenges and new players follow the period.</p>
+      <div className="mt-4 flex flex-wrap items-center gap-2">
+        {PERIODS.map(([id, label]) => (
+          <Link key={id} href={href({}, { view: 'metrics', period: id })} aria-current={period[0] === id ? 'true' : undefined} className={`flex h-10 items-center rounded-lg border px-3 text-[13.5px] ${period[0] === id ? 'border-text bg-panel font-semibold' : 'border-borderStrong bg-panel hover:border-text'}`}>{label}</Link>
+        ))}
+        <a href={`/studio/quiz/metrics-export?period=${period[0]}`} className={`${small} ml-auto flex items-center`}>Export CSV</a>
+        <a href={`/studio/quiz/metrics-export?period=${period[0]}&group=50`} className={`${small} flex items-center`}>Export CSV, small countries grouped</a>
+      </div>
+      {error && <Notice>{error}</Notice>}
+      {m && (
+        <>
+          <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4" data-testid="metrics-tiles">
+            {tile('Registered players', nf(m.registered), `+${nf(m.registered_new)} ${span}`)}
+            {tile('Played at least once', nf(m.played), `${pct(m.played, m.registered)} of registered`)}
+            {tile('Active, last 7 days', nf(m.active7), `${nf(m.active_yesterday)} yesterday`)}
+            {tile('Came back another day', pct(m.returned, m.played), `${nf(m.returned)} of ${nf(m.played)} players`)}
+            {tile('Games played', nf(m.games), `${m.game_players > 0 ? (m.games / m.game_players).toFixed(1) : '0'} per player · + ${nf(m.practice_games)} practice`)}
+            {tile('Duels finished', nf(m.duels), `${nf(m.ties)} ties · ${nf(m.replays)} replays`)}
+            {tile('Friend challenges', nf(m.challenge_links), `${m.challenge_links > 0 ? (m.challenge_friends / m.challenge_links).toFixed(1) : '0'} friends per link`)}
+            {tile('Countries with players', nf(m.countries), `${nf(m.countries_ranked)} in the public ranking`)}
+          </div>
+
+          <div className="mt-5 rounded-xl border border-border bg-panel px-4 py-4">
+            <h3 className="text-[14.5px] font-semibold">New players and games per day, last 14 days</h3>
+            <div className="mt-3 overflow-x-auto">
+              <table className="w-full min-w-[640px] text-[13px]" data-testid="metrics-daily">
+                <thead><tr className="text-left text-[12.5px] text-textSecondary"><th className="py-1.5 font-normal">Day</th><th className="py-1.5 font-normal">Games</th><th className="w-[70px] py-1.5 text-right font-normal" /><th className="py-1.5 pl-4 font-normal">New players</th><th className="w-[70px] py-1.5 text-right font-normal" /></tr></thead>
+                <tbody>
+                  {m.daily.map((d) => (
+                    <tr key={d.day} className="border-t border-border">
+                      <td className="whitespace-nowrap py-1.5 pr-3 tabular-nums text-textSecondary">{d.day}</td>
+                      <td className="py-1.5"><div className="h-3 rounded-sm bg-accent" style={{ width: `${Math.max(d.games > 0 ? 1 : 0, (100 * d.games) / top)}%` }} /></td>
+                      <td className="py-1.5 text-right tabular-nums">{nf(d.games)}</td>
+                      <td className="py-1.5 pl-4"><div className="h-3 rounded-sm bg-[#B5651D]" style={{ width: `${Math.max(d.new > 0 ? 1 : 0, (100 * d.new) / top)}%` }} /></td>
+                      <td className="py-1.5 text-right tabular-nums">{nf(d.new)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div className="mt-5 overflow-x-auto rounded-xl border border-border bg-panel px-4 py-3">
+            <h3 className="text-[14.5px] font-semibold">By country of the player</h3>
+            {m.by_country.length === 0 ? <p className="py-4 text-[14px] text-textSecondary">No player yet.</p> : (
+              <table className="mt-2 w-full min-w-[640px] text-[14px]" data-testid="metrics-countries">
+                <thead><tr className="text-left text-[12.5px] text-textSecondary"><th className="py-2 font-normal">Country</th><th className="py-2 text-right font-normal">Players</th><th className="py-2 text-right font-normal">Active 7 d</th><th className="py-2 text-right font-normal">Games</th><th className="py-2 text-right font-normal">Right answers</th><th className="py-2 text-right font-normal">New</th></tr></thead>
+                <tbody>
+                  {shown.map((r) => (
+                    <tr key={r.country} className="border-t border-border">
+                      <td className="py-2">{r.country}</td>
+                      <td className="py-2 text-right font-semibold tabular-nums">{nf(r.players)}</td>
+                      <td className="py-2 text-right tabular-nums">{nf(r.active7)}</td>
+                      <td className="py-2 text-right tabular-nums">{nf(r.games)}</td>
+                      <td className="py-2 text-right tabular-nums">{pct(r.correct, r.answers)}</td>
+                      <td className="py-2 text-right tabular-nums">+{nf(r.new)}</td>
+                    </tr>
+                  ))}
+                  {rest.length > 0 && (
+                    <tr className="border-t border-border text-textSecondary">
+                      <td className="py-2">{nf(rest.length)} other countries</td>
+                      <td className="py-2 text-right tabular-nums">{nf(sumRest('players'))}</td>
+                      <td className="py-2 text-right tabular-nums">{nf(sumRest('active7'))}</td>
+                      <td className="py-2 text-right tabular-nums">{nf(sumRest('games'))}</td>
+                      <td className="py-2 text-right tabular-nums">{pct(sumRest('correct'), sumRest('answers'))}</td>
+                      <td className="py-2 text-right tabular-nums">+{nf(sumRest('new'))}</td>
+                    </tr>
+                  )}
+                </tbody>
+              </table>
+            )}
+            <p className="mt-2 text-[12.5px] text-textSecondary">Games and new players follow the period; right answers are all-time and leave out practice games. The export holds every country.</p>
+          </div>
+
+          <div className="mt-5 grid gap-3 lg:grid-cols-2">
+            <div className="rounded-xl border border-border bg-panel px-4 py-3" data-testid="metrics-themes">
+              <h3 className="text-[14.5px] font-semibold">Themes played</h3>
+              {themeGames === 0 ? <p className="mt-2 text-[14px] text-textSecondary">No game in this period.</p> : (
+                <ul className="mt-2 space-y-1 text-[14px]">
+                  {m.themes.map((t) => <li key={t.theme} className="flex justify-between"><span>{t.theme === 'all' ? 'All themes' : THEME[t.theme] ?? t.theme}</span><span className="tabular-nums text-textSecondary">{pct(t.games, themeGames)} · {nf(t.games)}</span></li>)}
+                </ul>
+              )}
+            </div>
+            <div className="rounded-xl border border-border bg-panel px-4 py-3" data-testid="metrics-ages">
+              <h3 className="text-[14.5px] font-semibold">Age, when given</h3>
+              {ageGiven === 0 ? <p className="mt-2 text-[14px] text-textSecondary">No player has given an age yet.</p> : (
+                <ul className="mt-2 space-y-1 text-[14px]">
+                  {m.ages.map((a) => <li key={a.band} className="flex justify-between"><span>{a.band}</span><span className="tabular-nums text-textSecondary">{pct(a.players, ageGiven)} · {nf(a.players)}</span></li>)}
+                </ul>
+              )}
+              <p className="mt-2 text-[12.5px] text-textSecondary">Not given: {pct(m.age_missing, m.registered)} of players.</p>
+            </div>
+          </div>
+          <p className="mt-4 text-[12.5px] text-textSecondary">Not counted here: the language of the game (not recorded) and how players sign in (see Supabase › Authentication › Users).</p>
+        </>
+      )}
     </section>
   );
 }

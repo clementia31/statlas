@@ -28,3 +28,15 @@ export const getQuizByNationality = (id: number) => call<QByNat>('studio_quiz_by
 export const getQuizWatch = () => call<QWatch[]>('studio_quiz_watch', { p_limit: 40 });
 export const getQuizPlayers = (nationality: string | null, sort: string) =>
   call<{ total: number; rows: QPlayer[]; nationalities: { id: string; name: string }[] }>('studio_quiz_players', { p_nationality: nationality, p_sort: sort, p_limit: 100 });
+
+// Chiffres du jeu (migration 082). Confidentiel : Studio seulement. p_days vide = depuis le lancement.
+export type QMetrics = {
+  days: number | null; registered: number; registered_new: number; played: number; active7: number; active_yesterday: number; returned: number;
+  games: number; practice_games: number; game_players: number; duels: number; ties: number; replays: number;
+  challenge_links: number; challenge_friends: number; countries: number; countries_ranked: number;
+  daily: { day: string; games: number; new: number }[];
+  by_country: { country: string; iso: string | null; players: number; active7: number; games: number; new: number; answers: number; correct: number }[];
+  themes: { theme: string; games: number }[];
+  ages: { band: string; players: number }[]; age_missing: number;
+};
+export const getQuizMetrics = (days: number | null) => call<QMetrics>('studio_quiz_metrics', { p_days: days });
