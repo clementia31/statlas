@@ -84,7 +84,22 @@ body {
 @media (max-height: 500px) {
   .quiz-play-note { display: none; }
   .quiz-play > .quiz-play-question h2 { font-size: 18px; }
-  .quiz-play > .quiz-play-shape { min-height: 96px; }
+  .quiz-play > .quiz-play-shape { min-height: 74px; }
   .quiz-play-answers { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .quiz-play-answers:has(> button > img.h-\[84px\]) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+/* Ordinateur portable et iPad couché : la carte reste dans la page, mais drapeaux et silhouettes rétrécissent pour que
+   la question, les réponses et le résultat tiennent sous le menu sans défiler (vérifié à partir de 600 px de haut). */
+@media (min-width: 640px) and (min-height: 501px) and (max-height: 860px) {
+  .quiz-play-note { margin-bottom: 8px; padding-top: 4px; padding-bottom: 4px; }
+  .quiz-play-question h2 { margin-top: 12px; font-size: 24px; }
+  .quiz-play-shape svg { height: clamp(96px, calc(100vh - 500px), 224px); margin-top: 8px; }
+  .quiz-play-answers { margin-top: 16px; row-gap: 14px; }
+  .quiz-play-answers > button { min-height: 52px; padding-top: 8px; padding-bottom: 8px; }
+  .quiz-play-answers:has(> button > img.h-\[84px\]) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .quiz-play-answers > button > img.h-\[84px\] { height: 88px; }
+  .quiz-play-answers > button > img.h-\[84px\] + span { min-height: 42px; }
+  .quiz-play-answers:has(> button > img.h-\[84px\]) .left-2 { left: 4px; max-width: 54%; }
+  .quiz-play-answers:has(> button > img.h-\[84px\]) .right-2 { right: 4px; max-width: 42%; }
+  .quiz-play-status { margin-top: 10px; min-height: 44px; }
 }
