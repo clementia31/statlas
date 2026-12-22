@@ -14,7 +14,7 @@ const ALL_LANGS = QUIZ_LANGS.filter((l) => l.id !== 'en').map((l) => l.id as str
 const LEVEL = ['', 'Easy', 'Medium', 'Hard'];
 const LEVEL_TONE = ['', 'bg-[#E3F3EA] text-green', 'bg-[#FDF6DC] text-[#5C4300]', 'bg-[#FBE9E7] text-red'];
 const FAMILY: Record<string, string> = { stat: 'Statistics', top: 'World number one', flag: 'Flags', capital: 'Capitals', capital_of: 'Capitals', text: 'Written question' };
-const THEME: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science', history: 'History', geography: 'Geography', culture: 'Culture', cinema: 'Movies', math: 'Maths', shapes: 'Country shapes' };
+const THEME: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science', history: 'History', geography: 'Geography', culture: 'Culture', cinema: 'Movies', food: 'Food', math: 'Maths', shapes: 'Country shapes' };
 const PAGE = 40;
 const small = 'h-10 rounded-lg border border-borderStrong bg-panel px-3 text-[13.5px] font-medium hover:border-text';
 const field = 'h-10 rounded-lg border border-borderStrong bg-panel px-2.5 text-[14px]';

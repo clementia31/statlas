@@ -1,0 +1,4517 @@
+[
+ {
+  "theme": "food",
+  "question": "The croissant was inspired by the kipferl, a crescent-shaped pastry from which country?",
+  "options": [
+   "Belgium",
+   "Austria",
+   "Switzerland",
+   "Hungary"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Europeana, The history of the croissant",
+  "i18n": {
+   "fr": {
+    "question": "Le croissant s’inspire du kipferl, une viennoiserie en forme de croissant de lune venue de quel pays ?",
+    "options": [
+     "Belgique",
+     "Autriche",
+     "Suisse",
+     "Hongrie"
+    ]
+   },
+   "es": {
+    "question": "El cruasán se inspiró en el kipferl, un bollo con forma de media luna. ¿De qué país es?",
+    "options": [
+     "Bélgica",
+     "Austria",
+     "Suiza",
+     "Hungría"
+    ]
+   },
+   "pt": {
+    "question": "O croissant foi inspirado no kipferl, um pão em forma de meia-lua de que país?",
+    "options": [
+     "Bélgica",
+     "Áustria",
+     "Suíça",
+     "Hungria"
+    ]
+   },
+   "it": {
+    "question": "Il croissant si ispira al kipferl, un dolce a mezzaluna originario di quale paese?",
+    "options": [
+     "Belgio",
+     "Austria",
+     "Svizzera",
+     "Ungheria"
+    ]
+   },
+   "ru": {
+    "question": "Круассан появился по образцу кипферля — выпечки в форме полумесяца. Из какой он страны?",
+    "options": [
+     "Бельгия",
+     "Австрия",
+     "Швейцария",
+     "Венгрия"
+    ]
+   },
+   "zh": {
+    "question": "牛角包的灵感来自新月形糕点“kipferl”，它来自哪个国家？",
+    "options": [
+     "比利时",
+     "奥地利",
+     "瑞士",
+     "匈牙利"
+    ]
+   },
+   "ja": {
+    "question": "クロワッサンのもとになった三日月形のパン「キプフェル」はどの国のもの？",
+    "options": [
+     "ベルギー",
+     "オーストリア",
+     "スイス",
+     "ハンガリー"
+    ]
+   },
+   "tr": {
+    "question": "Kruvasana, hilal biçimli kipferl çöreği ilham verdi. Kipferl hangi ülkeden?",
+    "options": [
+     "Belçika",
+     "Avusturya",
+     "İsviçre",
+     "Macaristan"
+    ]
+   },
+   "de": {
+    "question": "Das Croissant geht auf das Kipferl zurück, ein halbmondförmiges Gebäck. Aus welchem Land stammt es?",
+    "options": [
+     "Belgien",
+     "Österreich",
+     "Schweiz",
+     "Ungarn"
+    ]
+   },
+   "id": {
+    "question": "Croissant terinspirasi dari kipferl, kue berbentuk bulan sabit. Dari negara mana asalnya?",
+    "options": [
+     "Belgia",
+     "Austria",
+     "Swiss",
+     "Hungaria"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put couscous on UNESCO’s list together with Algeria, Mauritania and Tunisia?",
+  "options": [
+   "Egypt",
+   "Libya",
+   "Senegal",
+   "Morocco"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire le couscous à l’UNESCO avec l’Algérie, la Mauritanie et la Tunisie ?",
+    "options": [
+     "Égypte",
+     "Libye",
+     "Sénégal",
+     "Maroc"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el cuscús en la UNESCO junto con Argelia, Mauritania y Túnez?",
+    "options": [
+     "Egipto",
+     "Libia",
+     "Senegal",
+     "Marruecos"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o cuscuz na UNESCO junto com Argélia, Mauritânia e Tunísia?",
+    "options": [
+     "Egito",
+     "Líbia",
+     "Senegal",
+     "Marrocos"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto il cuscus all’UNESCO insieme ad Algeria, Mauritania e Tunisia?",
+    "options": [
+     "Egitto",
+     "Libia",
+     "Senegal",
+     "Marocco"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла кускус в список ЮНЕСКО вместе с Алжиром, Мавританией и Тунисом?",
+    "options": [
+     "Египет",
+     "Ливия",
+     "Сенегал",
+     "Марокко"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家与阿尔及利亚、毛里塔尼亚和突尼斯共同将古斯米列入联合国教科文组织名录？",
+    "options": [
+     "埃及",
+     "利比亚",
+     "塞内加尔",
+     "摩洛哥"
+    ]
+   },
+   "ja": {
+    "question": "アルジェリア、モーリタニア、チュニジアと共同でクスクスをユネスコに登録した国はどこ？",
+    "options": [
+     "エジプト",
+     "リビア",
+     "セネガル",
+     "モロッコ"
+    ]
+   },
+   "tr": {
+    "question": "Cezayir, Moritanya ve Tunus ile birlikte kuskusu UNESCO listesine hangi ülke yazdırdı?",
+    "options": [
+     "Mısır",
+     "Libya",
+     "Senegal",
+     "Fas"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Couscous gemeinsam mit Algerien, Mauretanien und Tunesien in die UNESCO-Liste aufnehmen?",
+    "options": [
+     "Ägypten",
+     "Libyen",
+     "Senegal",
+     "Marokko"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan kuskus ke UNESCO bersama Aljazair, Mauritania, dan Tunisia?",
+    "options": [
+     "Mesir",
+     "Libya",
+     "Senegal",
+     "Maroko"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put the art of the Neapolitan pizza maker on UNESCO’s intangible heritage list?",
+  "options": [
+   "Italy",
+   "Greece",
+   "France",
+   "Spain"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire l’art du pizzaïolo napolitain au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Italie",
+     "Grèce",
+     "France",
+     "Espagne"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el arte del pizzero napolitano en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Italia",
+     "Grecia",
+     "Francia",
+     "España"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu a arte do pizzaiolo napolitano no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Itália",
+     "Grécia",
+     "França",
+     "Espanha"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto l’arte del pizzaiuolo napoletano nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Italia",
+     "Grecia",
+     "Francia",
+     "Spagna"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла искусство неаполитанских пиццайоло в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Италия",
+     "Греция",
+     "Франция",
+     "Испания"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将那不勒斯披萨师傅的技艺列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "意大利",
+     "希腊",
+     "法国",
+     "西班牙"
+    ]
+   },
+   "ja": {
+    "question": "ナポリのピザ職人の技をユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "イタリア",
+     "ギリシャ",
+     "フランス",
+     "スペイン"
+    ]
+   },
+   "tr": {
+    "question": "Napoli pizza ustalığını UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "İtalya",
+     "Yunanistan",
+     "Fransa",
+     "İspanya"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ die Kunst der neapolitanischen Pizzabäcker in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Italien",
+     "Griechenland",
+     "Frankreich",
+     "Spanien"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan seni pembuat pizza Napoli ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Italia",
+     "Yunani",
+     "Prancis",
+     "Spanyol"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put baguette bread on UNESCO’s intangible heritage list?",
+  "options": [
+   "Belgium",
+   "Italy",
+   "France",
+   "Switzerland"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire la baguette de pain au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Belgique",
+     "Italie",
+     "France",
+     "Suisse"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió la baguette en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Bélgica",
+     "Italia",
+     "Francia",
+     "Suiza"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu a baguete no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Bélgica",
+     "Itália",
+     "França",
+     "Suíça"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto la baguette nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Belgio",
+     "Italia",
+     "Francia",
+     "Svizzera"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла хлеб багет в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Бельгия",
+     "Италия",
+     "Франция",
+     "Швейцария"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将法棍面包列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "比利时",
+     "意大利",
+     "法国",
+     "瑞士"
+    ]
+   },
+   "ja": {
+    "question": "バゲットのパン文化をユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "ベルギー",
+     "イタリア",
+     "フランス",
+     "スイス"
+    ]
+   },
+   "tr": {
+    "question": "Baget ekmeğini UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Belçika",
+     "İtalya",
+     "Fransa",
+     "İsviçre"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ das Baguettebrot in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Belgien",
+     "Italien",
+     "Frankreich",
+     "Schweiz"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan roti baguette ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Belgia",
+     "Italia",
+     "Prancis",
+     "Swiss"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put tom yum kung prawn soup on UNESCO’s intangible heritage list?",
+  "options": [
+   "Vietnam",
+   "Thailand",
+   "Malaysia",
+   "Indonesia"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire la soupe de crevettes tom yam kung au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Viêt Nam",
+     "Thaïlande",
+     "Malaisie",
+     "Indonésie"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió la sopa de gambas tom yum kung en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Vietnam",
+     "Tailandia",
+     "Malasia",
+     "Indonesia"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu a sopa de camarão tom yum kung no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Vietnã",
+     "Tailândia",
+     "Malásia",
+     "Indonésia"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto la zuppa di gamberi tom yum kung nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Vietnam",
+     "Thailandia",
+     "Malaysia",
+     "Indonesia"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла суп с креветками том-ям-кунг в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Вьетнам",
+     "Таиланд",
+     "Малайзия",
+     "Индонезия"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将冬阴功汤列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "越南",
+     "泰国",
+     "马来西亚",
+     "印度尼西亚"
+    ]
+   },
+   "ja": {
+    "question": "トムヤムクンをユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "ベトナム",
+     "タイ",
+     "マレーシア",
+     "インドネシア"
+    ]
+   },
+   "tr": {
+    "question": "Tom yum kung karides çorbasını UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Vietnam",
+     "Tayland",
+     "Malezya",
+     "Endonezya"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ die Garnelensuppe Tom Yam Kung in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Vietnam",
+     "Thailand",
+     "Malaysia",
+     "Indonesien"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan sup udang tom yum kung ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Vietnam",
+     "Thailand",
+     "Malaysia",
+     "Indonesia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put kimjang, the making and sharing of kimchi, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Japan",
+   "China",
+   "Vietnam",
+   "South Korea"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire le kimjang, la préparation et le partage du kimchi, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Japon",
+     "Chine",
+     "Viêt Nam",
+     "Corée du Sud"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el kimjang, la preparación y el reparto del kimchi, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Japón",
+     "China",
+     "Vietnam",
+     "Corea del Sur"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o kimjang, o preparo e a partilha do kimchi, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Japão",
+     "China",
+     "Vietnã",
+     "Coreia do Sul"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto il kimjang, la preparazione e condivisione del kimchi, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Giappone",
+     "Cina",
+     "Vietnam",
+     "Corea del Sud"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла кимджан, приготовление кимчхи, в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Япония",
+     "Китай",
+     "Вьетнам",
+     "Южная Корея"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将制作并分享泡菜的“越冬泡菜文化”列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "日本",
+     "中国",
+     "越南",
+     "韩国"
+    ]
+   },
+   "ja": {
+    "question": "キムチを漬けて分け合う「キムジャン」をユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "日本",
+     "中国",
+     "ベトナム",
+     "韓国"
+    ]
+   },
+   "tr": {
+    "question": "Kimchi yapma ve paylaşma geleneği kimjang’ı UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Japonya",
+     "Çin",
+     "Vietnam",
+     "Güney Kore"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Kimjang, das Zubereiten und Teilen von Kimchi, in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Japan",
+     "China",
+     "Vietnam",
+     "Südkorea"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan kimjang, tradisi membuat dan berbagi kimchi, ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Jepang",
+     "Tiongkok",
+     "Vietnam",
+     "Korea Selatan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put washoku, its traditional food culture, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Japan",
+   "South Korea",
+   "China",
+   "Thailand"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire le washoku, sa culture alimentaire traditionnelle, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Japon",
+     "Corée du Sud",
+     "Chine",
+     "Thaïlande"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el washoku, su cultura alimentaria tradicional, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Japón",
+     "Corea del Sur",
+     "China",
+     "Tailandia"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o washoku, sua cultura alimentar tradicional, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Japão",
+     "Coreia do Sul",
+     "China",
+     "Tailândia"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto il washoku, la sua cultura alimentare tradizionale, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Giappone",
+     "Corea del Sud",
+     "Cina",
+     "Thailandia"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла васёку, свою традиционную культуру питания, в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Япония",
+     "Южная Корея",
+     "Китай",
+     "Таиланд"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将传统饮食文化“和食”列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "日本",
+     "韩国",
+     "中国",
+     "泰国"
+    ]
+   },
+   "ja": {
+    "question": "伝統的な食文化「和食」をユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "日本",
+     "韓国",
+     "中国",
+     "タイ"
+    ]
+   },
+   "tr": {
+    "question": "Geleneksel yemek kültürü washoku’yu UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Japonya",
+     "Güney Kore",
+     "Çin",
+     "Tayland"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Washoku, seine traditionelle Esskultur, in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Japan",
+     "Südkorea",
+     "China",
+     "Thailand"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan washoku, budaya makan tradisionalnya, ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Jepang",
+     "Korea Selatan",
+     "Tiongkok",
+     "Thailand"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put ceviche on UNESCO’s intangible heritage list?",
+  "options": [
+   "Chile",
+   "Mexico",
+   "Peru",
+   "Ecuador"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire le ceviche au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Chili",
+     "Mexique",
+     "Pérou",
+     "Équateur"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el ceviche en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Chile",
+     "México",
+     "Perú",
+     "Ecuador"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o ceviche no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Chile",
+     "México",
+     "Peru",
+     "Equador"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto il ceviche nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Cile",
+     "Messico",
+     "Perù",
+     "Ecuador"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла севиче в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Чили",
+     "Мексика",
+     "Перу",
+     "Эквадор"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将酸橘汁腌鱼（ceviche）列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "智利",
+     "墨西哥",
+     "秘鲁",
+     "厄瓜多尔"
+    ]
+   },
+   "ja": {
+    "question": "セビチェをユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "チリ",
+     "メキシコ",
+     "ペルー",
+     "エクアドル"
+    ]
+   },
+   "tr": {
+    "question": "Ceviche yemeğini UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Şili",
+     "Meksika",
+     "Peru",
+     "Ekvador"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Ceviche in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Chile",
+     "Mexiko",
+     "Peru",
+     "Ecuador"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan ceviche ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Cile",
+     "Meksiko",
+     "Peru",
+     "Ekuador"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put harissa, the hot chilli paste, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Libya",
+   "Tunisia",
+   "Egypt",
+   "Lebanon"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire la harissa au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Libye",
+     "Tunisie",
+     "Égypte",
+     "Liban"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió la harissa en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Libia",
+     "Túnez",
+     "Egipto",
+     "Líbano"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu a harissa no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Líbia",
+     "Tunísia",
+     "Egito",
+     "Líbano"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto l’harissa nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Libia",
+     "Tunisia",
+     "Egitto",
+     "Libano"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла острую пасту хариссу в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Ливия",
+     "Тунис",
+     "Египет",
+     "Ливан"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将哈里萨辣酱列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "利比亚",
+     "突尼斯",
+     "埃及",
+     "黎巴嫩"
+    ]
+   },
+   "ja": {
+    "question": "唐辛子ペーストのハリッサをユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "リビア",
+     "チュニジア",
+     "エジプト",
+     "レバノン"
+    ]
+   },
+   "tr": {
+    "question": "Acı biber ezmesi harissayı UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Libya",
+     "Tunus",
+     "Mısır",
+     "Lübnan"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ die Chilipaste Harissa in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Libyen",
+     "Tunesien",
+     "Ägypten",
+     "Libanon"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan pasta cabai harissa ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Libya",
+     "Tunisia",
+     "Mesir",
+     "Lebanon"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put koshary, a dish of rice, lentils and pasta, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Lebanon",
+   "Jordan",
+   "Tunisia",
+   "Egypt"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire le koshari, plat de riz, lentilles et pâtes, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Liban",
+     "Jordanie",
+     "Tunisie",
+     "Égypte"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el koshary, plato de arroz, lentejas y pasta, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Líbano",
+     "Jordania",
+     "Túnez",
+     "Egipto"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o koshary, prato de arroz, lentilha e massa, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Líbano",
+     "Jordânia",
+     "Tunísia",
+     "Egito"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto il koshary, piatto di riso, lenticchie e pasta, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Libano",
+     "Giordania",
+     "Tunisia",
+     "Egitto"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла кошари, блюдо из риса, чечевицы и макарон, в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Ливан",
+     "Иордания",
+     "Тунис",
+     "Египет"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将米饭、扁豆和通心粉做成的库莎丽列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "黎巴嫩",
+     "约旦",
+     "突尼斯",
+     "埃及"
+    ]
+   },
+   "ja": {
+    "question": "米とレンズ豆とパスタの料理コシャリをユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "レバノン",
+     "ヨルダン",
+     "チュニジア",
+     "エジプト"
+    ]
+   },
+   "tr": {
+    "question": "Pirinç, mercimek ve makarnalı koşariyi UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Lübnan",
+     "Ürdün",
+     "Tunus",
+     "Mısır"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Koshary, ein Gericht aus Reis, Linsen und Nudeln, in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Libanon",
+     "Jordanien",
+     "Tunesien",
+     "Ägypten"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan koshary, hidangan nasi, lentil, dan pasta, ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Lebanon",
+     "Yordania",
+     "Tunisia",
+     "Mesir"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put its hawker food centres on UNESCO’s intangible heritage list?",
+  "options": [
+   "Singapore",
+   "Thailand",
+   "Vietnam",
+   "Philippines"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire ses centres de restauration de rue « hawker » au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Singapour",
+     "Thaïlande",
+     "Viêt Nam",
+     "Philippines"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió sus centros de comida callejera «hawker» en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Singapur",
+     "Tailandia",
+     "Vietnam",
+     "Filipinas"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu seus centros de comida de rua “hawker” no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Singapura",
+     "Tailândia",
+     "Vietnã",
+     "Filipinas"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto i suoi centri di cibo di strada “hawker” nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Singapore",
+     "Thailandia",
+     "Vietnam",
+     "Filippine"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла свои центры уличной еды «хокер» в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Сингапур",
+     "Таиланд",
+     "Вьетнам",
+     "Филиппины"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将小贩中心饮食文化列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "新加坡",
+     "泰国",
+     "越南",
+     "菲律宾"
+    ]
+   },
+   "ja": {
+    "question": "屋台街「ホーカー」の食文化をユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "シンガポール",
+     "タイ",
+     "ベトナム",
+     "フィリピン"
+    ]
+   },
+   "tr": {
+    "question": "“hawker” sokak yemeği merkezlerini UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Singapur",
+     "Tayland",
+     "Vietnam",
+     "Filipinler"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ seine Hawker-Essensmärkte in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Singapur",
+     "Thailand",
+     "Vietnam",
+     "Philippinen"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan budaya pusat jajanan “hawker” ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Singapura",
+     "Thailand",
+     "Vietnam",
+     "Filipina"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put keşkek, a ceremonial wheat and meat dish, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Greece",
+   "Bulgaria",
+   "Turkey",
+   "Serbia"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire le keşkek, plat de fête au blé et à la viande, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Grèce",
+     "Bulgarie",
+     "Turquie",
+     "Serbie"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el keşkek, plato festivo de trigo y carne, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Grecia",
+     "Bulgaria",
+     "Turquía",
+     "Serbia"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o keşkek, prato festivo de trigo e carne, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Grécia",
+     "Bulgária",
+     "Turquia",
+     "Sérvia"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto il keşkek, piatto cerimoniale di grano e carne, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Grecia",
+     "Bulgaria",
+     "Turchia",
+     "Serbia"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла кешкек, праздничное блюдо из пшеницы и мяса, в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Греция",
+     "Болгария",
+     "Турция",
+     "Сербия"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将用小麦和肉做的仪式菜肴凯斯凯克列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "希腊",
+     "保加利亚",
+     "土耳其",
+     "塞尔维亚"
+    ]
+   },
+   "ja": {
+    "question": "小麦と肉の儀礼料理ケシケキをユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "ギリシャ",
+     "ブルガリア",
+     "トルコ",
+     "セルビア"
+    ]
+   },
+   "tr": {
+    "question": "Tören yemeği keşkeği UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Yunanistan",
+     "Bulgaristan",
+     "Türkiye",
+     "Sırbistan"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Keşkek, ein Festgericht aus Weizen und Fleisch, in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Griechenland",
+     "Bulgarien",
+     "Türkei",
+     "Serbien"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan keşkek, hidangan upacara dari gandum dan daging, ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Yunani",
+     "Bulgaria",
+     "Turki",
+     "Serbia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put mansaf, a festive lamb dish, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Saudi Arabia",
+   "Jordan",
+   "Iraq",
+   "Egypt"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire le mansaf, plat de fête à l’agneau, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Arabie saoudite",
+     "Jordanie",
+     "Irak",
+     "Égypte"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el mansaf, plato festivo de cordero, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Arabia Saudí",
+     "Jordania",
+     "Irak",
+     "Egipto"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o mansaf, prato festivo de cordeiro, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Arábia Saudita",
+     "Jordânia",
+     "Iraque",
+     "Egito"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto il mansaf, piatto festivo di agnello, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Arabia Saudita",
+     "Giordania",
+     "Iraq",
+     "Egitto"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла мансаф, праздничное блюдо из баранины, в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Саудовская Аравия",
+     "Иордания",
+     "Ирак",
+     "Египет"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将节庆羊肉菜曼萨夫列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "沙特阿拉伯",
+     "约旦",
+     "伊拉克",
+     "埃及"
+    ]
+   },
+   "ja": {
+    "question": "羊肉の祝宴料理マンサフをユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "サウジアラビア",
+     "ヨルダン",
+     "イラク",
+     "エジプト"
+    ]
+   },
+   "tr": {
+    "question": "Kuzu etli ziyafet yemeği mansafı UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Suudi Arabistan",
+     "Ürdün",
+     "Irak",
+     "Mısır"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Mansaf, ein festliches Lammgericht, in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Saudi-Arabien",
+     "Jordanien",
+     "Irak",
+     "Ägypten"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan mansaf, hidangan pesta dari daging domba, ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Arab Saudi",
+     "Yordania",
+     "Irak",
+     "Mesir"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put joumou soup, made with squash, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Dominican Republic",
+   "Jamaica",
+   "Cuba",
+   "Haiti"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire la soupe joumou, à la courge, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "République dominicaine",
+     "Jamaïque",
+     "Cuba",
+     "Haïti"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió la sopa joumou, de calabaza, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "República Dominicana",
+     "Jamaica",
+     "Cuba",
+     "Haití"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu a sopa joumou, de abóbora, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "República Dominicana",
+     "Jamaica",
+     "Cuba",
+     "Haiti"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto la zuppa joumou, a base di zucca, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Repubblica Dominicana",
+     "Giamaica",
+     "Cuba",
+     "Haiti"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла тыквенный суп жуму в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Доминиканская Республика",
+     "Ямайка",
+     "Куба",
+     "Гаити"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将南瓜汤“茹姆汤”列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "多米尼加共和国",
+     "牙买加",
+     "古巴",
+     "海地"
+    ]
+   },
+   "ja": {
+    "question": "カボチャのスープ「ジュムー」をユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "ドミニカ共和国",
+     "ジャマイカ",
+     "キューバ",
+     "ハイチ"
+    ]
+   },
+   "tr": {
+    "question": "Bal kabaklı joumou çorbasını UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Dominik Cumhuriyeti",
+     "Jamaika",
+     "Küba",
+     "Haiti"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ die Kürbissuppe Joumou in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Dominikanische Republik",
+     "Jamaika",
+     "Kuba",
+     "Haiti"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan sup labu joumou ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Republik Dominika",
+     "Jamaika",
+     "Kuba",
+     "Haiti"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put ftira, a flattened sourdough bread, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Malta",
+   "Cyprus",
+   "Italy",
+   "Greece"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire la ftira, un pain plat au levain, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Malte",
+     "Chypre",
+     "Italie",
+     "Grèce"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió la ftira, un pan plano de masa madre, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Malta",
+     "Chipre",
+     "Italia",
+     "Grecia"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu a ftira, um pão achatado de fermentação natural, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Malta",
+     "Chipre",
+     "Itália",
+     "Grécia"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto la ftira, un pane schiacciato a lievito madre, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Malta",
+     "Cipro",
+     "Italia",
+     "Grecia"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла фтиру, плоский хлеб на закваске, в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Мальта",
+     "Кипр",
+     "Италия",
+     "Греция"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将酸面团扁面包弗提拉列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "马耳他",
+     "塞浦路斯",
+     "意大利",
+     "希腊"
+    ]
+   },
+   "ja": {
+    "question": "サワードウの平たいパン「フティーラ」をユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "マルタ",
+     "キプロス",
+     "イタリア",
+     "ギリシャ"
+    ]
+   },
+   "tr": {
+    "question": "Ekşi mayalı yassı ekmek ftira’yı UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Malta",
+     "Kıbrıs",
+     "İtalya",
+     "Yunanistan"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Ftira, ein flaches Sauerteigbrot, in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Malta",
+     "Zypern",
+     "Italien",
+     "Griechenland"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan ftira, roti pipih dari adonan asam, ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Malta",
+     "Siprus",
+     "Italia",
+     "Yunani"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put nsima, a thick maize porridge, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Ghana",
+   "Egypt",
+   "Malawi",
+   "Senegal"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire le nsima, une bouillie épaisse de maïs, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Ghana",
+     "Égypte",
+     "Malawi",
+     "Sénégal"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el nsima, una papilla espesa de maíz, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Ghana",
+     "Egipto",
+     "Malaui",
+     "Senegal"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o nsima, um mingau espesso de milho, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Gana",
+     "Egito",
+     "Malaui",
+     "Senegal"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto il nsima, una polenta densa di mais, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Ghana",
+     "Egitto",
+     "Malawi",
+     "Senegal"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла нсиму, густую кукурузную кашу, в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Гана",
+     "Египет",
+     "Малави",
+     "Сенегал"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将浓稠的玉米粥恩西玛列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "加纳",
+     "埃及",
+     "马拉维",
+     "塞内加尔"
+    ]
+   },
+   "ja": {
+    "question": "トウモロコシの練りがゆ「シマ」をユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "ガーナ",
+     "エジプト",
+     "マラウイ",
+     "セネガル"
+    ]
+   },
+   "tr": {
+    "question": "Koyu mısır lapası nsima’yı UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Gana",
+     "Mısır",
+     "Malavi",
+     "Senegal"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Nsima, einen festen Maisbrei, in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Ghana",
+     "Ägypten",
+     "Malawi",
+     "Senegal"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan nsima, bubur jagung kental, ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Ghana",
+     "Mesir",
+     "Malawi",
+     "Senegal"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put attiéké, made from fermented cassava, on UNESCO’s intangible heritage list?",
+  "options": [
+   "Senegal",
+   "Ivory Coast",
+   "Ghana",
+   "Nigeria"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire l’attiéké, à base de manioc fermenté, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Sénégal",
+     "Côte d’Ivoire",
+     "Ghana",
+     "Nigeria"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el attiéké, hecho de yuca fermentada, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Senegal",
+     "Côte d’Ivoire",
+     "Ghana",
+     "Nigeria"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o attiéké, feito de mandioca fermentada, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Senegal",
+     "Costa do Marfim",
+     "Gana",
+     "Nigéria"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto l’attiéké, a base di manioca fermentata, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Senegal",
+     "Costa d’Avorio",
+     "Ghana",
+     "Nigeria"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла аттьеке из ферментированной маниоки в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Сенегал",
+     "Кот-д’Ивуар",
+     "Гана",
+     "Нигерия"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将发酵木薯做成的阿切凯列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "塞内加尔",
+     "科特迪瓦",
+     "加纳",
+     "尼日利亚"
+    ]
+   },
+   "ja": {
+    "question": "発酵キャッサバの料理アチェケをユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "セネガル",
+     "コートジボワール",
+     "ガーナ",
+     "ナイジェリア"
+    ]
+   },
+   "tr": {
+    "question": "Fermente manyoktan yapılan attiéké’yi UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Senegal",
+     "Côte d’Ivoire",
+     "Gana",
+     "Nijerya"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Attiéké aus fermentiertem Maniok in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Senegal",
+     "Côte d’Ivoire",
+     "Ghana",
+     "Nigeria"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan attiéké, olahan singkong fermentasi, ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Senegal",
+     "Côte d’Ivoire",
+     "Ghana",
+     "Nigeria"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put artisan Minas cheese on UNESCO’s intangible heritage list?",
+  "options": [
+   "Portugal",
+   "Argentina",
+   "Colombia",
+   "Brazil"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire le fromage artisanal de Minas au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Portugal",
+     "Argentine",
+     "Colombie",
+     "Brésil"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió el queso artesanal de Minas en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Portugal",
+     "Argentina",
+     "Colombia",
+     "Brasil"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu o queijo minas artesanal no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Portugal",
+     "Argentina",
+     "Colômbia",
+     "Brasil"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto il formaggio artigianale di Minas nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Portogallo",
+     "Argentina",
+     "Colombia",
+     "Brasile"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла ремесленный сыр Минас в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Португалия",
+     "Аргентина",
+     "Колумбия",
+     "Бразилия"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将米纳斯手工奶酪列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "葡萄牙",
+     "阿根廷",
+     "哥伦比亚",
+     "巴西"
+    ]
+   },
+   "ja": {
+    "question": "ミナスの手作りチーズをユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "ポルトガル",
+     "アルゼンチン",
+     "コロンビア",
+     "ブラジル"
+    ]
+   },
+   "tr": {
+    "question": "El yapımı Minas peynirini UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Portekiz",
+     "Arjantin",
+     "Kolombiya",
+     "Brezilya"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ den handwerklichen Minas-Käse in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Portugal",
+     "Argentinien",
+     "Kolumbien",
+     "Brasilien"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan keju artisan Minas ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Portugal",
+     "Argentina",
+     "Kolombia",
+     "Brasil"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "Which country put jang, its fermented soybean pastes and sauces, on UNESCO’s intangible heritage list?",
+  "options": [
+   "South Korea",
+   "Japan",
+   "China",
+   "Vietnam"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "UNESCO Intangible Cultural Heritage",
+  "i18n": {
+   "fr": {
+    "question": "Quel pays a fait inscrire les jang, ses pâtes et sauces de soja fermenté, au patrimoine immatériel de l’UNESCO ?",
+    "options": [
+     "Corée du Sud",
+     "Japon",
+     "Chine",
+     "Viêt Nam"
+    ]
+   },
+   "es": {
+    "question": "¿Qué país inscribió los jang, sus pastas y salsas de soja fermentada, en el patrimonio inmaterial de la UNESCO?",
+    "options": [
+     "Corea del Sur",
+     "Japón",
+     "China",
+     "Vietnam"
+    ]
+   },
+   "pt": {
+    "question": "Que país inscreveu os jang, suas pastas e molhos de soja fermentada, no patrimônio imaterial da UNESCO?",
+    "options": [
+     "Coreia do Sul",
+     "Japão",
+     "China",
+     "Vietnã"
+    ]
+   },
+   "it": {
+    "question": "Quale paese ha iscritto i jang, le sue paste e salse di soia fermentata, nel patrimonio immateriale dell’UNESCO?",
+    "options": [
+     "Corea del Sud",
+     "Giappone",
+     "Cina",
+     "Vietnam"
+    ]
+   },
+   "ru": {
+    "question": "Какая страна внесла чан, свои ферментированные соевые пасты и соусы, в список нематериального наследия ЮНЕСКО?",
+    "options": [
+     "Южная Корея",
+     "Япония",
+     "Китай",
+     "Вьетнам"
+    ]
+   },
+   "zh": {
+    "question": "哪个国家将发酵豆酱“酱”的制作列入了联合国教科文组织非物质文化遗产名录？",
+    "options": [
+     "韩国",
+     "日本",
+     "中国",
+     "越南"
+    ]
+   },
+   "ja": {
+    "question": "発酵大豆の調味料「ジャン」作りをユネスコ無形文化遺産に登録した国はどこ？",
+    "options": [
+     "韓国",
+     "日本",
+     "中国",
+     "ベトナム"
+    ]
+   },
+   "tr": {
+    "question": "Fermente soya ezmeleri jang’ı UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?",
+    "options": [
+     "Güney Kore",
+     "Japonya",
+     "Çin",
+     "Vietnam"
+    ]
+   },
+   "de": {
+    "question": "Welches Land ließ Jang, seine fermentierten Sojapasten und -soßen, in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?",
+    "options": [
+     "Südkorea",
+     "Japan",
+     "China",
+     "Vietnam"
+    ]
+   },
+   "id": {
+    "question": "Negara mana yang mendaftarkan jang, pasta dan saus kedelai fermentasinya, ke daftar warisan budaya takbenda UNESCO?",
+    "options": [
+     "Korea Selatan",
+     "Jepang",
+     "Tiongkok",
+     "Vietnam"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Feta”. Which country is this cheese from?",
+  "options": [
+   "Bulgaria",
+   "Italy",
+   "Greece",
+   "Cyprus"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Feta ». De quel pays vient ce fromage ?",
+    "options": [
+     "Bulgarie",
+     "Italie",
+     "Grèce",
+     "Chypre"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Feta». ¿De qué país es este queso?",
+    "options": [
+     "Bulgaria",
+     "Italia",
+     "Grecia",
+     "Chipre"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Feta”. De que país vem este queijo?",
+    "options": [
+     "Bulgária",
+     "Itália",
+     "Grécia",
+     "Chipre"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Feta”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Bulgaria",
+     "Italia",
+     "Grecia",
+     "Cipro"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Feta». Из какой страны этот сыр?",
+    "options": [
+     "Болгария",
+     "Италия",
+     "Греция",
+     "Кипр"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Feta”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "保加利亚",
+     "意大利",
+     "希腊",
+     "塞浦路斯"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Feta」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "ブルガリア",
+     "イタリア",
+     "ギリシャ",
+     "キプロス"
+    ]
+   },
+   "tr": {
+    "question": "AB “Feta” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "Bulgaristan",
+     "İtalya",
+     "Yunanistan",
+     "Kıbrıs"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Feta“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Bulgarien",
+     "Italien",
+     "Griechenland",
+     "Zypern"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Feta”. Dari negara mana keju ini?",
+    "options": [
+     "Bulgaria",
+     "Italia",
+     "Yunani",
+     "Siprus"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Roquefort”. Which country is this cheese from?",
+  "options": [
+   "Switzerland",
+   "France",
+   "Belgium",
+   "Italy"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Roquefort ». De quel pays vient ce fromage ?",
+    "options": [
+     "Suisse",
+     "France",
+     "Belgique",
+     "Italie"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Roquefort». ¿De qué país es este queso?",
+    "options": [
+     "Suiza",
+     "Francia",
+     "Bélgica",
+     "Italia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Roquefort”. De que país vem este queijo?",
+    "options": [
+     "Suíça",
+     "França",
+     "Bélgica",
+     "Itália"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Roquefort”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Svizzera",
+     "Francia",
+     "Belgio",
+     "Italia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Roquefort». Из какой страны этот сыр?",
+    "options": [
+     "Швейцария",
+     "Франция",
+     "Бельгия",
+     "Италия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Roquefort”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "瑞士",
+     "法国",
+     "比利时",
+     "意大利"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Roquefort」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "スイス",
+     "フランス",
+     "ベルギー",
+     "イタリア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Roquefort” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "İsviçre",
+     "Fransa",
+     "Belçika",
+     "İtalya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Roquefort“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Schweiz",
+     "Frankreich",
+     "Belgien",
+     "Italien"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Roquefort”. Dari negara mana keju ini?",
+    "options": [
+     "Swiss",
+     "Prancis",
+     "Belgia",
+     "Italia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Camembert de Normandie”. Which country is this cheese from?",
+  "options": [
+   "Belgium",
+   "Switzerland",
+   "Spain",
+   "France"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Camembert de Normandie ». De quel pays vient ce fromage ?",
+    "options": [
+     "Belgique",
+     "Suisse",
+     "Espagne",
+     "France"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Camembert de Normandie». ¿De qué país es este queso?",
+    "options": [
+     "Bélgica",
+     "Suiza",
+     "España",
+     "Francia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Camembert de Normandie”. De que país vem este queijo?",
+    "options": [
+     "Bélgica",
+     "Suíça",
+     "Espanha",
+     "França"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Camembert de Normandie”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Belgio",
+     "Svizzera",
+     "Spagna",
+     "Francia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Camembert de Normandie». Из какой страны этот сыр?",
+    "options": [
+     "Бельгия",
+     "Швейцария",
+     "Испания",
+     "Франция"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Camembert de Normandie”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "比利时",
+     "瑞士",
+     "西班牙",
+     "法国"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Camembert de Normandie」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "ベルギー",
+     "スイス",
+     "スペイン",
+     "フランス"
+    ]
+   },
+   "tr": {
+    "question": "AB “Camembert de Normandie” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "Belçika",
+     "İsviçre",
+     "İspanya",
+     "Fransa"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Camembert de Normandie“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Belgien",
+     "Schweiz",
+     "Spanien",
+     "Frankreich"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Camembert de Normandie”. Dari negara mana keju ini?",
+    "options": [
+     "Belgia",
+     "Swiss",
+     "Spanyol",
+     "Prancis"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Parmigiano Reggiano”. Which country is this cheese from?",
+  "options": [
+   "Italy",
+   "Spain",
+   "Greece",
+   "Portugal"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Parmigiano Reggiano ». De quel pays vient ce fromage ?",
+    "options": [
+     "Italie",
+     "Espagne",
+     "Grèce",
+     "Portugal"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Parmigiano Reggiano». ¿De qué país es este queso?",
+    "options": [
+     "Italia",
+     "España",
+     "Grecia",
+     "Portugal"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Parmigiano Reggiano”. De que país vem este queijo?",
+    "options": [
+     "Itália",
+     "Espanha",
+     "Grécia",
+     "Portugal"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Parmigiano Reggiano”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Italia",
+     "Spagna",
+     "Grecia",
+     "Portogallo"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Parmigiano Reggiano». Из какой страны этот сыр?",
+    "options": [
+     "Италия",
+     "Испания",
+     "Греция",
+     "Португалия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Parmigiano Reggiano”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "意大利",
+     "西班牙",
+     "希腊",
+     "葡萄牙"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Parmigiano Reggiano」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "イタリア",
+     "スペイン",
+     "ギリシャ",
+     "ポルトガル"
+    ]
+   },
+   "tr": {
+    "question": "AB “Parmigiano Reggiano” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "İtalya",
+     "İspanya",
+     "Yunanistan",
+     "Portekiz"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Parmigiano Reggiano“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Italien",
+     "Spanien",
+     "Griechenland",
+     "Portugal"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Parmigiano Reggiano”. Dari negara mana keju ini?",
+    "options": [
+     "Italia",
+     "Spanyol",
+     "Yunani",
+     "Portugal"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Mozzarella di Bufala Campana”. Which country is this cheese from?",
+  "options": [
+   "France",
+   "Spain",
+   "Italy",
+   "Croatia"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Mozzarella di Bufala Campana ». De quel pays vient ce fromage ?",
+    "options": [
+     "France",
+     "Espagne",
+     "Italie",
+     "Croatie"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Mozzarella di Bufala Campana». ¿De qué país es este queso?",
+    "options": [
+     "Francia",
+     "España",
+     "Italia",
+     "Croacia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Mozzarella di Bufala Campana”. De que país vem este queijo?",
+    "options": [
+     "França",
+     "Espanha",
+     "Itália",
+     "Croácia"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Mozzarella di Bufala Campana”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Francia",
+     "Spagna",
+     "Italia",
+     "Croazia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Mozzarella di Bufala Campana». Из какой страны этот сыр?",
+    "options": [
+     "Франция",
+     "Испания",
+     "Италия",
+     "Хорватия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Mozzarella di Bufala Campana”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "法国",
+     "西班牙",
+     "意大利",
+     "克罗地亚"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Mozzarella di Bufala Campana」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "フランス",
+     "スペイン",
+     "イタリア",
+     "クロアチア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Mozzarella di Bufala Campana” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "Fransa",
+     "İspanya",
+     "İtalya",
+     "Hırvatistan"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Mozzarella di Bufala Campana“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Frankreich",
+     "Spanien",
+     "Italien",
+     "Kroatien"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Mozzarella di Bufala Campana”. Dari negara mana keju ini?",
+    "options": [
+     "Prancis",
+     "Spanyol",
+     "Italia",
+     "Kroasia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Prosciutto di Parma”. Which country is this ham from?",
+  "options": [
+   "Spain",
+   "Italy",
+   "Portugal",
+   "France"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Prosciutto di Parma ». De quel pays vient ce jambon ?",
+    "options": [
+     "Espagne",
+     "Italie",
+     "Portugal",
+     "France"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Prosciutto di Parma». ¿De qué país es este jamón?",
+    "options": [
+     "España",
+     "Italia",
+     "Portugal",
+     "Francia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Prosciutto di Parma”. De que país vem este presunto?",
+    "options": [
+     "Espanha",
+     "Itália",
+     "Portugal",
+     "França"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Prosciutto di Parma”. Da quale paese viene questo prosciutto?",
+    "options": [
+     "Spagna",
+     "Italia",
+     "Portogallo",
+     "Francia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Prosciutto di Parma». Из какой страны эта ветчина?",
+    "options": [
+     "Испания",
+     "Италия",
+     "Португалия",
+     "Франция"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Prosciutto di Parma”这一名称。这种火腿来自哪个国家？",
+    "options": [
+     "西班牙",
+     "意大利",
+     "葡萄牙",
+     "法国"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Prosciutto di Parma」という名称を保護しています。このハムはどの国のもの？",
+    "options": [
+     "スペイン",
+     "イタリア",
+     "ポルトガル",
+     "フランス"
+    ]
+   },
+   "tr": {
+    "question": "AB “Prosciutto di Parma” adını koruyor. Bu jambon hangi ülkeden?",
+    "options": [
+     "İspanya",
+     "İtalya",
+     "Portekiz",
+     "Fransa"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Prosciutto di Parma“. Aus welchem Land kommt dieser Schinken?",
+    "options": [
+     "Spanien",
+     "Italien",
+     "Portugal",
+     "Frankreich"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Prosciutto di Parma”. Dari negara mana ham ini?",
+    "options": [
+     "Spanyol",
+     "Italia",
+     "Portugal",
+     "Prancis"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Queso Manchego”. Which country is this cheese from?",
+  "options": [
+   "Portugal",
+   "Italy",
+   "France",
+   "Spain"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Queso Manchego ». De quel pays vient ce fromage ?",
+    "options": [
+     "Portugal",
+     "Italie",
+     "France",
+     "Espagne"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Queso Manchego». ¿De qué país es este queso?",
+    "options": [
+     "Portugal",
+     "Italia",
+     "Francia",
+     "España"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Queso Manchego”. De que país vem este queijo?",
+    "options": [
+     "Portugal",
+     "Itália",
+     "França",
+     "Espanha"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Queso Manchego”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Portogallo",
+     "Italia",
+     "Francia",
+     "Spagna"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Queso Manchego». Из какой страны этот сыр?",
+    "options": [
+     "Португалия",
+     "Италия",
+     "Франция",
+     "Испания"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Queso Manchego”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "葡萄牙",
+     "意大利",
+     "法国",
+     "西班牙"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Queso Manchego」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "ポルトガル",
+     "イタリア",
+     "フランス",
+     "スペイン"
+    ]
+   },
+   "tr": {
+    "question": "AB “Queso Manchego” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "Portekiz",
+     "İtalya",
+     "Fransa",
+     "İspanya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Queso Manchego“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Portugal",
+     "Italien",
+     "Frankreich",
+     "Spanien"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Queso Manchego”. Dari negara mana keju ini?",
+    "options": [
+     "Portugal",
+     "Italia",
+     "Prancis",
+     "Spanyol"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Nürnberger Bratwürste”. Which country is this sausage from?",
+  "options": [
+   "Germany",
+   "Austria",
+   "Netherlands",
+   "Poland"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Nürnberger Bratwürste ». De quel pays vient cette saucisse ?",
+    "options": [
+     "Allemagne",
+     "Autriche",
+     "Pays-Bas",
+     "Pologne"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Nürnberger Bratwürste». ¿De qué país es esta salchicha?",
+    "options": [
+     "Alemania",
+     "Austria",
+     "Países Bajos",
+     "Polonia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Nürnberger Bratwürste”. De que país vem esta salsicha?",
+    "options": [
+     "Alemanha",
+     "Áustria",
+     "Países Baixos",
+     "Polônia"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Nürnberger Bratwürste”. Da quale paese viene questa salsiccia?",
+    "options": [
+     "Germania",
+     "Austria",
+     "Paesi Bassi",
+     "Polonia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Nürnberger Bratwürste». Из какой страны эта колбаска?",
+    "options": [
+     "Германия",
+     "Австрия",
+     "Нидерланды",
+     "Польша"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Nürnberger Bratwürste”这一名称。这种香肠来自哪个国家？",
+    "options": [
+     "德国",
+     "奥地利",
+     "荷兰",
+     "波兰"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Nürnberger Bratwürste」という名称を保護しています。このソーセージはどの国のもの？",
+    "options": [
+     "ドイツ",
+     "オーストリア",
+     "オランダ",
+     "ポーランド"
+    ]
+   },
+   "tr": {
+    "question": "AB “Nürnberger Bratwürste” adını koruyor. Bu sosis hangi ülkeden?",
+    "options": [
+     "Almanya",
+     "Avusturya",
+     "Hollanda",
+     "Polonya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Nürnberger Bratwürste“. Aus welchem Land kommt diese Wurst?",
+    "options": [
+     "Deutschland",
+     "Österreich",
+     "Niederlande",
+     "Polen"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Nürnberger Bratwürste”. Dari negara mana sosis ini?",
+    "options": [
+     "Jerman",
+     "Austria",
+     "Belanda",
+     "Polandia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Gorgonzola”. Which country is this cheese from?",
+  "options": [
+   "France",
+   "Switzerland",
+   "Italy",
+   "Austria"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Gorgonzola ». De quel pays vient ce fromage ?",
+    "options": [
+     "France",
+     "Suisse",
+     "Italie",
+     "Autriche"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Gorgonzola». ¿De qué país es este queso?",
+    "options": [
+     "Francia",
+     "Suiza",
+     "Italia",
+     "Austria"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Gorgonzola”. De que país vem este queijo?",
+    "options": [
+     "França",
+     "Suíça",
+     "Itália",
+     "Áustria"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Gorgonzola”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Francia",
+     "Svizzera",
+     "Italia",
+     "Austria"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Gorgonzola». Из какой страны этот сыр?",
+    "options": [
+     "Франция",
+     "Швейцария",
+     "Италия",
+     "Австрия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Gorgonzola”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "法国",
+     "瑞士",
+     "意大利",
+     "奥地利"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Gorgonzola」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "フランス",
+     "スイス",
+     "イタリア",
+     "オーストリア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Gorgonzola” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "Fransa",
+     "İsviçre",
+     "İtalya",
+     "Avusturya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Gorgonzola“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Frankreich",
+     "Schweiz",
+     "Italien",
+     "Österreich"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Gorgonzola”. Dari negara mana keju ini?",
+    "options": [
+     "Prancis",
+     "Swiss",
+     "Italia",
+     "Austria"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Aceto Balsamico di Modena”. Which country is this vinegar from?",
+  "options": [
+   "Spain",
+   "Italy",
+   "Greece",
+   "Portugal"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Aceto Balsamico di Modena ». De quel pays vient ce vinaigre ?",
+    "options": [
+     "Espagne",
+     "Italie",
+     "Grèce",
+     "Portugal"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Aceto Balsamico di Modena». ¿De qué país es este vinagre?",
+    "options": [
+     "España",
+     "Italia",
+     "Grecia",
+     "Portugal"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Aceto Balsamico di Modena”. De que país vem este vinagre?",
+    "options": [
+     "Espanha",
+     "Itália",
+     "Grécia",
+     "Portugal"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Aceto Balsamico di Modena”. Da quale paese viene questo aceto?",
+    "options": [
+     "Spagna",
+     "Italia",
+     "Grecia",
+     "Portogallo"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Aceto Balsamico di Modena». Из какой страны этот уксус?",
+    "options": [
+     "Испания",
+     "Италия",
+     "Греция",
+     "Португалия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Aceto Balsamico di Modena”这一名称。这种醋来自哪个国家？",
+    "options": [
+     "西班牙",
+     "意大利",
+     "希腊",
+     "葡萄牙"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Aceto Balsamico di Modena」という名称を保護しています。この酢はどの国のもの？",
+    "options": [
+     "スペイン",
+     "イタリア",
+     "ギリシャ",
+     "ポルトガル"
+    ]
+   },
+   "tr": {
+    "question": "AB “Aceto Balsamico di Modena” adını koruyor. Bu sirke hangi ülkeden?",
+    "options": [
+     "İspanya",
+     "İtalya",
+     "Yunanistan",
+     "Portekiz"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Aceto Balsamico di Modena“. Aus welchem Land kommt dieser Essig?",
+    "options": [
+     "Spanien",
+     "Italien",
+     "Griechenland",
+     "Portugal"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Aceto Balsamico di Modena”. Dari negara mana cuka ini?",
+    "options": [
+     "Spanyol",
+     "Italia",
+     "Yunani",
+     "Portugal"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Comté”. Which country is this cheese from?",
+  "options": [
+   "Belgium",
+   "Switzerland",
+   "Italy",
+   "France"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Comté ». De quel pays vient ce fromage ?",
+    "options": [
+     "Belgique",
+     "Suisse",
+     "Italie",
+     "France"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Comté». ¿De qué país es este queso?",
+    "options": [
+     "Bélgica",
+     "Suiza",
+     "Italia",
+     "Francia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Comté”. De que país vem este queijo?",
+    "options": [
+     "Bélgica",
+     "Suíça",
+     "Itália",
+     "França"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Comté”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Belgio",
+     "Svizzera",
+     "Italia",
+     "Francia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Comté». Из какой страны этот сыр?",
+    "options": [
+     "Бельгия",
+     "Швейцария",
+     "Италия",
+     "Франция"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Comté”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "比利时",
+     "瑞士",
+     "意大利",
+     "法国"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Comté」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "ベルギー",
+     "スイス",
+     "イタリア",
+     "フランス"
+    ]
+   },
+   "tr": {
+    "question": "AB “Comté” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "Belçika",
+     "İsviçre",
+     "İtalya",
+     "Fransa"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Comté“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Belgien",
+     "Schweiz",
+     "Italien",
+     "Frankreich"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Comté”. Dari negara mana keju ini?",
+    "options": [
+     "Belgia",
+     "Swiss",
+     "Italia",
+     "Prancis"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Reblochon”. Which country is this cheese from?",
+  "options": [
+   "France",
+   "Italy",
+   "Spain",
+   "Belgium"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Reblochon ». De quel pays vient ce fromage ?",
+    "options": [
+     "France",
+     "Italie",
+     "Espagne",
+     "Belgique"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Reblochon». ¿De qué país es este queso?",
+    "options": [
+     "Francia",
+     "Italia",
+     "España",
+     "Bélgica"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Reblochon”. De que país vem este queijo?",
+    "options": [
+     "França",
+     "Itália",
+     "Espanha",
+     "Bélgica"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Reblochon”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Francia",
+     "Italia",
+     "Spagna",
+     "Belgio"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Reblochon». Из какой страны этот сыр?",
+    "options": [
+     "Франция",
+     "Италия",
+     "Испания",
+     "Бельгия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Reblochon”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "法国",
+     "意大利",
+     "西班牙",
+     "比利时"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Reblochon」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "フランス",
+     "イタリア",
+     "スペイン",
+     "ベルギー"
+    ]
+   },
+   "tr": {
+    "question": "AB “Reblochon” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "Fransa",
+     "İtalya",
+     "İspanya",
+     "Belçika"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Reblochon“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Frankreich",
+     "Italien",
+     "Spanien",
+     "Belgien"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Reblochon”. Dari negara mana keju ini?",
+    "options": [
+     "Prancis",
+     "Italia",
+     "Spanyol",
+     "Belgia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Danablu”. Which country is this cheese from?",
+  "options": [
+   "Sweden",
+   "Norway",
+   "Denmark",
+   "Germany"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Danablu ». De quel pays vient ce fromage ?",
+    "options": [
+     "Suède",
+     "Norvège",
+     "Danemark",
+     "Allemagne"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Danablu». ¿De qué país es este queso?",
+    "options": [
+     "Suecia",
+     "Noruega",
+     "Dinamarca",
+     "Alemania"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Danablu”. De que país vem este queijo?",
+    "options": [
+     "Suécia",
+     "Noruega",
+     "Dinamarca",
+     "Alemanha"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Danablu”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Svezia",
+     "Norvegia",
+     "Danimarca",
+     "Germania"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Danablu». Из какой страны этот сыр?",
+    "options": [
+     "Швеция",
+     "Норвегия",
+     "Дания",
+     "Германия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Danablu”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "瑞典",
+     "挪威",
+     "丹麦",
+     "德国"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Danablu」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "スウェーデン",
+     "ノルウェー",
+     "デンマーク",
+     "ドイツ"
+    ]
+   },
+   "tr": {
+    "question": "AB “Danablu” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "İsveç",
+     "Norveç",
+     "Danimarka",
+     "Almanya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Danablu“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Schweden",
+     "Norwegen",
+     "Dänemark",
+     "Deutschland"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Danablu”. Dari negara mana keju ini?",
+    "options": [
+     "Swedia",
+     "Norwegia",
+     "Denmark",
+     "Jerman"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Tiroler Speck”. Which country is this ham from?",
+  "options": [
+   "Germany",
+   "Austria",
+   "Switzerland",
+   "Slovenia"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Tiroler Speck ». De quel pays vient ce jambon ?",
+    "options": [
+     "Allemagne",
+     "Autriche",
+     "Suisse",
+     "Slovénie"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Tiroler Speck». ¿De qué país es este jamón?",
+    "options": [
+     "Alemania",
+     "Austria",
+     "Suiza",
+     "Eslovenia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Tiroler Speck”. De que país vem este presunto?",
+    "options": [
+     "Alemanha",
+     "Áustria",
+     "Suíça",
+     "Eslovênia"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Tiroler Speck”. Da quale paese viene questo prosciutto?",
+    "options": [
+     "Germania",
+     "Austria",
+     "Svizzera",
+     "Slovenia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Tiroler Speck». Из какой страны эта ветчина?",
+    "options": [
+     "Германия",
+     "Австрия",
+     "Швейцария",
+     "Словения"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Tiroler Speck”这一名称。这种火腿来自哪个国家？",
+    "options": [
+     "德国",
+     "奥地利",
+     "瑞士",
+     "斯洛文尼亚"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Tiroler Speck」という名称を保護しています。このハムはどの国のもの？",
+    "options": [
+     "ドイツ",
+     "オーストリア",
+     "スイス",
+     "スロベニア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Tiroler Speck” adını koruyor. Bu jambon hangi ülkeden?",
+    "options": [
+     "Almanya",
+     "Avusturya",
+     "İsviçre",
+     "Slovenya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Tiroler Speck“. Aus welchem Land kommt dieser Schinken?",
+    "options": [
+     "Deutschland",
+     "Österreich",
+     "Schweiz",
+     "Slowenien"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Tiroler Speck”. Dari negara mana ham ini?",
+    "options": [
+     "Jerman",
+     "Austria",
+     "Swiss",
+     "Slovenia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Lübecker Marzipan”. Which country is this marzipan from?",
+  "options": [
+   "Austria",
+   "Denmark",
+   "Poland",
+   "Germany"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Lübecker Marzipan ». De quel pays vient cette pâte d’amande ?",
+    "options": [
+     "Autriche",
+     "Danemark",
+     "Pologne",
+     "Allemagne"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Lübecker Marzipan». ¿De qué país es este mazapán?",
+    "options": [
+     "Austria",
+     "Dinamarca",
+     "Polonia",
+     "Alemania"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Lübecker Marzipan”. De que país vem este marzipã?",
+    "options": [
+     "Áustria",
+     "Dinamarca",
+     "Polônia",
+     "Alemanha"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Lübecker Marzipan”. Da quale paese viene questo marzapane?",
+    "options": [
+     "Austria",
+     "Danimarca",
+     "Polonia",
+     "Germania"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Lübecker Marzipan». Из какой страны этот марципан?",
+    "options": [
+     "Австрия",
+     "Дания",
+     "Польша",
+     "Германия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Lübecker Marzipan”这一名称。这种杏仁膏来自哪个国家？",
+    "options": [
+     "奥地利",
+     "丹麦",
+     "波兰",
+     "德国"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Lübecker Marzipan」という名称を保護しています。このマジパンはどの国のもの？",
+    "options": [
+     "オーストリア",
+     "デンマーク",
+     "ポーランド",
+     "ドイツ"
+    ]
+   },
+   "tr": {
+    "question": "AB “Lübecker Marzipan” adını koruyor. Bu badem ezmesi hangi ülkeden?",
+    "options": [
+     "Avusturya",
+     "Danimarka",
+     "Polonya",
+     "Almanya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Lübecker Marzipan“. Aus welchem Land kommt dieses Marzipan?",
+    "options": [
+     "Österreich",
+     "Dänemark",
+     "Polen",
+     "Deutschland"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Lübecker Marzipan”. Dari negara mana marzipan ini?",
+    "options": [
+     "Austria",
+     "Denmark",
+     "Polandia",
+     "Jerman"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Szegedi szalámi”. Which country is this salami from?",
+  "options": [
+   "Hungary",
+   "Romania",
+   "Serbia",
+   "Slovakia"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Szegedi szalámi ». De quel pays vient ce salami ?",
+    "options": [
+     "Hongrie",
+     "Roumanie",
+     "Serbie",
+     "Slovaquie"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Szegedi szalámi». ¿De qué país es este salami?",
+    "options": [
+     "Hungría",
+     "Rumanía",
+     "Serbia",
+     "Eslovaquia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Szegedi szalámi”. De que país vem este salame?",
+    "options": [
+     "Hungria",
+     "Romênia",
+     "Sérvia",
+     "Eslováquia"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Szegedi szalámi”. Da quale paese viene questo salame?",
+    "options": [
+     "Ungheria",
+     "Romania",
+     "Serbia",
+     "Slovacchia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Szegedi szalámi». Из какой страны эта салями?",
+    "options": [
+     "Венгрия",
+     "Румыния",
+     "Сербия",
+     "Словакия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Szegedi szalámi”这一名称。这种萨拉米香肠来自哪个国家？",
+    "options": [
+     "匈牙利",
+     "罗马尼亚",
+     "塞尔维亚",
+     "斯洛伐克"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Szegedi szalámi」という名称を保護しています。このサラミはどの国のもの？",
+    "options": [
+     "ハンガリー",
+     "ルーマニア",
+     "セルビア",
+     "スロバキア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Szegedi szalámi” adını koruyor. Bu salam hangi ülkeden?",
+    "options": [
+     "Macaristan",
+     "Romanya",
+     "Sırbistan",
+     "Slovakya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Szegedi szalámi“. Aus welchem Land kommt diese Salami?",
+    "options": [
+     "Ungarn",
+     "Rumänien",
+     "Serbien",
+     "Slowakei"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Szegedi szalámi”. Dari negara mana salami ini?",
+    "options": [
+     "Hungaria",
+     "Rumania",
+     "Serbia",
+     "Slovakia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Elia Kalamatas”. Which country is this olive from?",
+  "options": [
+   "Italy",
+   "Spain",
+   "Greece",
+   "Cyprus"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Elia Kalamatas ». De quel pays vient cette olive ?",
+    "options": [
+     "Italie",
+     "Espagne",
+     "Grèce",
+     "Chypre"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Elia Kalamatas». ¿De qué país es esta aceituna?",
+    "options": [
+     "Italia",
+     "España",
+     "Grecia",
+     "Chipre"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Elia Kalamatas”. De que país vem esta azeitona?",
+    "options": [
+     "Itália",
+     "Espanha",
+     "Grécia",
+     "Chipre"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Elia Kalamatas”. Da quale paese viene questa oliva?",
+    "options": [
+     "Italia",
+     "Spagna",
+     "Grecia",
+     "Cipro"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Elia Kalamatas». Из какой страны эта маслина?",
+    "options": [
+     "Италия",
+     "Испания",
+     "Греция",
+     "Кипр"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Elia Kalamatas”这一名称。这种橄榄来自哪个国家？",
+    "options": [
+     "意大利",
+     "西班牙",
+     "希腊",
+     "塞浦路斯"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Elia Kalamatas」という名称を保護しています。このオリーブはどの国のもの？",
+    "options": [
+     "イタリア",
+     "スペイン",
+     "ギリシャ",
+     "キプロス"
+    ]
+   },
+   "tr": {
+    "question": "AB “Elia Kalamatas” adını koruyor. Bu zeytin hangi ülkeden?",
+    "options": [
+     "İtalya",
+     "İspanya",
+     "Yunanistan",
+     "Kıbrıs"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Elia Kalamatas“. Aus welchem Land kommt diese Olive?",
+    "options": [
+     "Italien",
+     "Spanien",
+     "Griechenland",
+     "Zypern"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Elia Kalamatas”. Dari negara mana zaitun ini?",
+    "options": [
+     "Italia",
+     "Spanyol",
+     "Yunani",
+     "Siprus"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Queijo S. Jorge”. Which country is this cheese from?",
+  "options": [
+   "Spain",
+   "Portugal",
+   "Brazil",
+   "Italy"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Queijo S. Jorge ». De quel pays vient ce fromage ?",
+    "options": [
+     "Espagne",
+     "Portugal",
+     "Brésil",
+     "Italie"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Queijo S. Jorge». ¿De qué país es este queso?",
+    "options": [
+     "España",
+     "Portugal",
+     "Brasil",
+     "Italia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Queijo S. Jorge”. De que país vem este queijo?",
+    "options": [
+     "Espanha",
+     "Portugal",
+     "Brasil",
+     "Itália"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Queijo S. Jorge”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Spagna",
+     "Portogallo",
+     "Brasile",
+     "Italia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Queijo S. Jorge». Из какой страны этот сыр?",
+    "options": [
+     "Испания",
+     "Португалия",
+     "Бразилия",
+     "Италия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Queijo S. Jorge”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "西班牙",
+     "葡萄牙",
+     "巴西",
+     "意大利"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Queijo S. Jorge」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "スペイン",
+     "ポルトガル",
+     "ブラジル",
+     "イタリア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Queijo S. Jorge” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "İspanya",
+     "Portekiz",
+     "Brezilya",
+     "İtalya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Queijo S. Jorge“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Spanien",
+     "Portugal",
+     "Brasilien",
+     "Italien"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Queijo S. Jorge”. Dari negara mana keju ini?",
+    "options": [
+     "Spanyol",
+     "Portugal",
+     "Brasil",
+     "Italia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Kranjska klobasa”. Which country is this sausage from?",
+  "options": [
+   "Croatia",
+   "Austria",
+   "Hungary",
+   "Slovenia"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Kranjska klobasa ». De quel pays vient cette saucisse ?",
+    "options": [
+     "Croatie",
+     "Autriche",
+     "Hongrie",
+     "Slovénie"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Kranjska klobasa». ¿De qué país es esta salchicha?",
+    "options": [
+     "Croacia",
+     "Austria",
+     "Hungría",
+     "Eslovenia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Kranjska klobasa”. De que país vem esta salsicha?",
+    "options": [
+     "Croácia",
+     "Áustria",
+     "Hungria",
+     "Eslovênia"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Kranjska klobasa”. Da quale paese viene questa salsiccia?",
+    "options": [
+     "Croazia",
+     "Austria",
+     "Ungheria",
+     "Slovenia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Kranjska klobasa». Из какой страны эта колбаска?",
+    "options": [
+     "Хорватия",
+     "Австрия",
+     "Венгрия",
+     "Словения"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Kranjska klobasa”这一名称。这种香肠来自哪个国家？",
+    "options": [
+     "克罗地亚",
+     "奥地利",
+     "匈牙利",
+     "斯洛文尼亚"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Kranjska klobasa」という名称を保護しています。このソーセージはどの国のもの？",
+    "options": [
+     "クロアチア",
+     "オーストリア",
+     "ハンガリー",
+     "スロベニア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Kranjska klobasa” adını koruyor. Bu sosis hangi ülkeden?",
+    "options": [
+     "Hırvatistan",
+     "Avusturya",
+     "Macaristan",
+     "Slovenya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Kranjska klobasa“. Aus welchem Land kommt diese Wurst?",
+    "options": [
+     "Kroatien",
+     "Österreich",
+     "Ungarn",
+     "Slowenien"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Kranjska klobasa”. Dari negara mana sosis ini?",
+    "options": [
+     "Kroasia",
+     "Austria",
+     "Hungaria",
+     "Slovenia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Magiun de prune Topoloveni”. Which country is this plum spread from?",
+  "options": [
+   "Romania",
+   "Bulgaria",
+   "Hungary",
+   "Serbia"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Magiun de prune Topoloveni ». De quel pays vient cette confiture de prunes ?",
+    "options": [
+     "Roumanie",
+     "Bulgarie",
+     "Hongrie",
+     "Serbie"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Magiun de prune Topoloveni». ¿De qué país es esta confitura de ciruela?",
+    "options": [
+     "Rumanía",
+     "Bulgaria",
+     "Hungría",
+     "Serbia"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Magiun de prune Topoloveni”. De que país vem este doce de ameixa?",
+    "options": [
+     "Romênia",
+     "Bulgária",
+     "Hungria",
+     "Sérvia"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Magiun de prune Topoloveni”. Da quale paese viene questa confettura di prugne?",
+    "options": [
+     "Romania",
+     "Bulgaria",
+     "Ungheria",
+     "Serbia"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Magiun de prune Topoloveni». Из какой страны это сливовое повидло?",
+    "options": [
+     "Румыния",
+     "Болгария",
+     "Венгрия",
+     "Сербия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Magiun de prune Topoloveni”这一名称。这种李子酱来自哪个国家？",
+    "options": [
+     "罗马尼亚",
+     "保加利亚",
+     "匈牙利",
+     "塞尔维亚"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Magiun de prune Topoloveni」という名称を保護しています。このプラムジャムはどの国のもの？",
+    "options": [
+     "ルーマニア",
+     "ブルガリア",
+     "ハンガリー",
+     "セルビア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Magiun de prune Topoloveni” adını koruyor. Bu erik marmelatı hangi ülkeden?",
+    "options": [
+     "Romanya",
+     "Bulgaristan",
+     "Macaristan",
+     "Sırbistan"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Magiun de prune Topoloveni“. Aus welchem Land kommt dieses Pflaumenmus?",
+    "options": [
+     "Rumänien",
+     "Bulgarien",
+     "Ungarn",
+     "Serbien"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Magiun de prune Topoloveni”. Dari negara mana selai prem ini?",
+    "options": [
+     "Rumania",
+     "Bulgaria",
+     "Hungaria",
+     "Serbia"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Loukoumi Geroskipou”. Which country is this sweet from?",
+  "options": [
+   "Greece",
+   "Malta",
+   "Cyprus",
+   "Bulgaria"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Loukoumi Geroskipou ». De quel pays vient cette confiserie ?",
+    "options": [
+     "Grèce",
+     "Malte",
+     "Chypre",
+     "Bulgarie"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Loukoumi Geroskipou». ¿De qué país es este dulce?",
+    "options": [
+     "Grecia",
+     "Malta",
+     "Chipre",
+     "Bulgaria"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Loukoumi Geroskipou”. De que país vem este doce?",
+    "options": [
+     "Grécia",
+     "Malta",
+     "Chipre",
+     "Bulgária"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Loukoumi Geroskipou”. Da quale paese viene questo dolce?",
+    "options": [
+     "Grecia",
+     "Malta",
+     "Cipro",
+     "Bulgaria"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Loukoumi Geroskipou». Из какой страны эта сладость?",
+    "options": [
+     "Греция",
+     "Мальта",
+     "Кипр",
+     "Болгария"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Loukoumi Geroskipou”这一名称。这种糖果来自哪个国家？",
+    "options": [
+     "希腊",
+     "马耳他",
+     "塞浦路斯",
+     "保加利亚"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Loukoumi Geroskipou」という名称を保護しています。このお菓子はどの国のもの？",
+    "options": [
+     "ギリシャ",
+     "マルタ",
+     "キプロス",
+     "ブルガリア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Loukoumi Geroskipou” adını koruyor. Bu tatlı hangi ülkeden?",
+    "options": [
+     "Yunanistan",
+     "Malta",
+     "Kıbrıs",
+     "Bulgaristan"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Loukoumi Geroskipou“. Aus welchem Land kommt diese Süßigkeit?",
+    "options": [
+     "Griechenland",
+     "Malta",
+     "Zypern",
+     "Bulgarien"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Loukoumi Geroskipou”. Dari negara mana manisan ini?",
+    "options": [
+     "Yunani",
+     "Malta",
+     "Siprus",
+     "Bulgaria"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Jijona”. Which country is this nougat from?",
+  "options": [
+   "Italy",
+   "Spain",
+   "France",
+   "Portugal"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Jijona ». De quel pays vient ce nougat ?",
+    "options": [
+     "Italie",
+     "Espagne",
+     "France",
+     "Portugal"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Jijona». ¿De qué país es este turrón?",
+    "options": [
+     "Italia",
+     "España",
+     "Francia",
+     "Portugal"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Jijona”. De que país vem este torrone?",
+    "options": [
+     "Itália",
+     "Espanha",
+     "França",
+     "Portugal"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Jijona”. Da quale paese viene questo torrone?",
+    "options": [
+     "Italia",
+     "Spagna",
+     "Francia",
+     "Portogallo"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Jijona». Из какой страны эта нуга?",
+    "options": [
+     "Италия",
+     "Испания",
+     "Франция",
+     "Португалия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Jijona”这一名称。这种牛轧糖来自哪个国家？",
+    "options": [
+     "意大利",
+     "西班牙",
+     "法国",
+     "葡萄牙"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Jijona」という名称を保護しています。このヌガーはどの国のもの？",
+    "options": [
+     "イタリア",
+     "スペイン",
+     "フランス",
+     "ポルトガル"
+    ]
+   },
+   "tr": {
+    "question": "AB “Jijona” adını koruyor. Bu nuga hangi ülkeden?",
+    "options": [
+     "İtalya",
+     "İspanya",
+     "Fransa",
+     "Portekiz"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Jijona“. Aus welchem Land kommt dieser Nougat?",
+    "options": [
+     "Italien",
+     "Spanien",
+     "Frankreich",
+     "Portugal"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Jijona”. Dari negara mana nougat ini?",
+    "options": [
+     "Italia",
+     "Spanyol",
+     "Prancis",
+     "Portugal"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Steirisches Kürbiskernöl”. Which country is this pumpkin seed oil from?",
+  "options": [
+   "Hungary",
+   "Slovenia",
+   "Germany",
+   "Austria"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Steirisches Kürbiskernöl ». De quel pays vient cette huile de pépins de courge ?",
+    "options": [
+     "Hongrie",
+     "Slovénie",
+     "Allemagne",
+     "Autriche"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Steirisches Kürbiskernöl». ¿De qué país es este aceite de semillas de calabaza?",
+    "options": [
+     "Hungría",
+     "Eslovenia",
+     "Alemania",
+     "Austria"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Steirisches Kürbiskernöl”. De que país vem este óleo de semente de abóbora?",
+    "options": [
+     "Hungria",
+     "Eslovênia",
+     "Alemanha",
+     "Áustria"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Steirisches Kürbiskernöl”. Da quale paese viene quest’olio di semi di zucca?",
+    "options": [
+     "Ungheria",
+     "Slovenia",
+     "Germania",
+     "Austria"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Steirisches Kürbiskernöl». Из какой страны это тыквенное масло?",
+    "options": [
+     "Венгрия",
+     "Словения",
+     "Германия",
+     "Австрия"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Steirisches Kürbiskernöl”这一名称。这种南瓜籽油来自哪个国家？",
+    "options": [
+     "匈牙利",
+     "斯洛文尼亚",
+     "德国",
+     "奥地利"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Steirisches Kürbiskernöl」という名称を保護しています。このカボチャ種子油はどの国のもの？",
+    "options": [
+     "ハンガリー",
+     "スロベニア",
+     "ドイツ",
+     "オーストリア"
+    ]
+   },
+   "tr": {
+    "question": "AB “Steirisches Kürbiskernöl” adını koruyor. Bu kabak çekirdeği yağı hangi ülkeden?",
+    "options": [
+     "Macaristan",
+     "Slovenya",
+     "Almanya",
+     "Avusturya"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Steirisches Kürbiskernöl“. Aus welchem Land kommt dieses Kürbiskernöl?",
+    "options": [
+     "Ungarn",
+     "Slowenien",
+     "Deutschland",
+     "Österreich"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Steirisches Kürbiskernöl”. Dari negara mana minyak biji labu ini?",
+    "options": [
+     "Hungaria",
+     "Slovenia",
+     "Jerman",
+     "Austria"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "food",
+  "question": "The EU protects the name “Asiago”. Which country is this cheese from?",
+  "options": [
+   "Italy",
+   "France",
+   "Spain",
+   "Switzerland"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "EU protected food names (PDO, PGI)",
+  "i18n": {
+   "fr": {
+    "question": "L’UE protège le nom « Asiago ». De quel pays vient ce fromage ?",
+    "options": [
+     "Italie",
+     "France",
+     "Espagne",
+     "Suisse"
+    ]
+   },
+   "es": {
+    "question": "La UE protege el nombre «Asiago». ¿De qué país es este queso?",
+    "options": [
+     "Italia",
+     "Francia",
+     "España",
+     "Suiza"
+    ]
+   },
+   "pt": {
+    "question": "A UE protege o nome “Asiago”. De que país vem este queijo?",
+    "options": [
+     "Itália",
+     "França",
+     "Espanha",
+     "Suíça"
+    ]
+   },
+   "it": {
+    "question": "L’UE protegge il nome “Asiago”. Da quale paese viene questo formaggio?",
+    "options": [
+     "Italia",
+     "Francia",
+     "Spagna",
+     "Svizzera"
+    ]
+   },
+   "ru": {
+    "question": "ЕС охраняет название «Asiago». Из какой страны этот сыр?",
+    "options": [
+     "Италия",
+     "Франция",
+     "Испания",
+     "Швейцария"
+    ]
+   },
+   "zh": {
+    "question": "欧盟保护“Asiago”这一名称。这种奶酪来自哪个国家？",
+    "options": [
+     "意大利",
+     "法国",
+     "西班牙",
+     "瑞士"
+    ]
+   },
+   "ja": {
+    "question": "EUは「Asiago」という名称を保護しています。このチーズはどの国のもの？",
+    "options": [
+     "イタリア",
+     "フランス",
+     "スペイン",
+     "スイス"
+    ]
+   },
+   "tr": {
+    "question": "AB “Asiago” adını koruyor. Bu peynir hangi ülkeden?",
+    "options": [
+     "İtalya",
+     "Fransa",
+     "İspanya",
+     "İsviçre"
+    ]
+   },
+   "de": {
+    "question": "Die EU schützt den Namen „Asiago“. Aus welchem Land kommt dieser Käse?",
+    "options": [
+     "Italien",
+     "Frankreich",
+     "Spanien",
+     "Schweiz"
+    ]
+   },
+   "id": {
+    "question": "Uni Eropa melindungi nama “Asiago”. Dari negara mana keju ini?",
+    "options": [
+     "Italia",
+     "Prancis",
+     "Spanyol",
+     "Swiss"
+    ]
+   }
+  }
+ }
+]
