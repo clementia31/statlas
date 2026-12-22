@@ -39,6 +39,8 @@ export const AGE_BANDS: [string, string][] = [
 ];
 
 export const USERNAME_RE = /^[A-Za-z0-9_.-]{3,30}$/;
+// Ce que le formulaire garde d'un pseudo pendant la saisie : lettres sans accent, chiffres, point, tiret, tiret bas, 30 signes au plus.
+export const cleanUsername = (v: string) => v.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '_').replace(/[^A-Za-z0-9_.-]/g, '').slice(0, 30);
 // Pseudos réservés (le même contrôle est dans la base, migration 083 : c'est elle qui fait foi).
 export const USERNAME_RESERVED = (u: string) => /(statlas|admin|moderat|official|support|gazette|know.?the.?world)/i.test(u) || ['atlas', 'mercator', 'meridian', 'compass', 'almanac', 'gazetteer', 'bot', 'system', 'staff', 'team'].includes(u.toLowerCase());
 

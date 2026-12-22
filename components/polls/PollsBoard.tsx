@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
 import { browserClient } from '@/lib/supabase-browser';
-import { AGE_BANDS, USERNAME_RE, USERNAME_RESERVED, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
+import { AGE_BANDS, USERNAME_RE, USERNAME_RESERVED, cleanUsername, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
 import { formatValue, unitLabel } from '@/lib/format';
 import { X_URL } from '@/lib/site';
 import RobotCheck, { ROBOT_CHECK_ON, type RobotCheckHandle } from '@/components/ui/RobotCheck';
@@ -614,11 +614,23 @@ type ProfileDefaults = { nationality_id?: string; residence_id?: string; age_ban
 function ProfileFields({ countries: all, idPrefix, defaults = {}, lang = 'en' }: { countries: Country[]; idPrefix: string; defaults?: ProfileDefaults; lang?: QuizLang }) {
   const r = READER_UI[lang];
   const countries = localCountries(all, lang);
+  // Le pseudo se corrige tout seul pendant la saisie (retour de Clem, 22 déc. 2026 : une erreur après coup « fait galérer ») :
+  // accents retirés, espaces changés en tiret bas, tout autre signe enlevé. Une ligne explique alors la règle.
+  const [fixed, setFixed] = useState(false);
+  const tidy = (el: HTMLInputElement) => {
+    const clean = cleanUsername(el.value);
+    if (clean !== el.value) { el.value = clean; setFixed(true); }
+  };
   return (
     <>
       <label className={lab}>
         {r.username}
-        <input name="username" required minLength={3} maxLength={30} pattern="[A-Za-z0-9_.\-]{3,30}" autoComplete="username" placeholder="datafan42" className={`mt-1 ${field}`} id={`${idPrefix}-username`} />
+        <input name="username" required minLength={3} maxLength={30} pattern="[A-Za-z0-9_.\-]{3,30}" autoComplete="username" placeholder="datafan42" className={`mt-1 ${field}`} id={`${idPrefix}-username`}
+          aria-describedby={fixed ? `${idPrefix}-username-note` : undefined}
+          onInput={(e) => { if (!(e.nativeEvent as InputEvent).isComposing) tidy(e.currentTarget); }}
+          onCompositionEnd={(e) => tidy(e.currentTarget)}
+          onBlur={(e) => tidy(e.currentTarget)} />
+        {fixed && <span id={`${idPrefix}-username-note`} role="status" className="mt-1 block text-[13px] font-normal text-textSecondary">{r.eUsername}</span>}
       </label>
       <label className={lab}>
         {r.nationality}
