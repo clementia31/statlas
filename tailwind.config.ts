@@ -2,6 +2,9 @@ import type { Config } from 'tailwindcss';
 
 const config: Config = {
   content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}'],
+  // Effets de survol réservés aux appareils à souris : sur téléphone, le survol restait collé à la place du dernier toucher
+  // et encadrait de noir une réponse de la question suivante (retour de Clem, 22 déc. 2026).
+  future: { hoverOnlyWhenSupported: true },
   theme: {
     extend: {
       colors: {
