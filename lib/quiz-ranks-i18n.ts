@@ -58,7 +58,7 @@ const LABELS: Record<string, string[]> = {
   "Rugby World Cup titles": ["le nombre de Coupes du monde de rugby remportées", "títulos de la Copa Mundial de Rugby", "títulos da Copa do Mundo de Rugby", "titoli della Coppa del mondo di rugby", "Число побед на чемпионатах мира по регби", "橄榄球世界杯冠军次数", "ラグビーワールドカップの優勝回数", "Rugby Dünya Kupası şampiyonluk sayısı", "Titel bei der Rugby-Weltmeisterschaft", "jumlah gelar Piala Dunia Rugbi"],
   "men's Grand Slam titles won by its players": ["le nombre de titres du Grand Chelem masculin remportés par ses joueurs", "títulos de Grand Slam masculinos ganados por sus jugadores", "títulos de Grand Slam masculinos conquistados pelos seus jogadores", "titoli del Grande Slam maschile vinti dai suoi giocatori", "Число титулов «Большого шлема» у мужчин, выигранных её игроками", "本国球员赢得的男子大满贯冠军数", "自国選手による男子グランドスラム優勝回数", "Oyuncularının kazandığı erkekler Grand Slam şampiyonluğu sayısı", "Grand-Slam-Titel der Herren, gewonnen von Spielern des Landes", "jumlah gelar Grand Slam putra yang diraih para pemainnya"],
   "Tour de France wins by its riders": ["le nombre de Tours de France remportés par ses coureurs", "victorias en el Tour de Francia de sus ciclistas", "vitórias na Volta a França dos seus ciclistas", "vittorie al Tour de France dei suoi corridori", "Число побед её гонщиков на «Тур де Франс»", "本国车手赢得的环法自行车赛冠军数", "自国選手によるツール・ド・フランス総合優勝回数", "Sporcularının Fransa Bisiklet Turu zafer sayısı", "Tour-de-France-Siege von Fahrern des Landes", "jumlah kemenangan Tour de France para pembalapnya"],
-  "real GDP": ["le PIB réel", "PIB real", "PIB real", "PIL reale", "Реальный ВВП", "实际GDP", "実質GDP", "Reel GSYH", "reales BIP", "PDB riil"],
+  "real GDP": ["la croissance du PIB réel", "crecimiento del PIB real", "crescimento do PIB real", "crescita del PIL reale", "Рост реального ВВП", "实际GDP增长率", "実質GDP成長率", "Reel GSYH büyümesi", "reales BIP-Wachstum", "pertumbuhan PDB riil"],
   "imports as a share of GDP": ["les importations en part du PIB", "importaciones como porcentaje del PIB", "importações em porcentagem do PIB", "importazioni in percentuale del PIL", "Импорт в процентах от ВВП", "进口占GDP比重", "GDPに対する輸入の割合", "İthalatın GSYH’ye oranı", "Importe in Prozent des BIP", "impor sebagai persentase PDB"],
   "share of industry in GDP": ["la part de l’industrie dans le PIB", "peso de la industria en el PIB", "peso da indústria no PIB", "quota dell’industria nel PIL", "Доля промышленности в ВВП", "工业占GDP比重", "GDPに占める工業の割合", "Sanayinin GSYH içindeki payı", "Anteil der Industrie am BIP", "porsi industri dalam PDB"],
   "remittances as a share of GDP": ["les transferts d’argent des migrants en part du PIB", "remesas como porcentaje del PIB", "remessas em porcentagem do PIB", "rimesse in percentuale del PIL", "Денежные переводы мигрантов в процентах от ВВП", "侨汇占GDP比重", "GDPに対する海外送金の割合", "İşçi dövizlerinin GSYH’ye oranı", "Rücküberweisungen in Prozent des BIP", "remitansi sebagai persentase PDB"],
@@ -113,7 +113,6 @@ const PLAIN = new Set<string>([
   "Rugby World Cup titles",
   "men's Grand Slam titles won by its players",
   "Tour de France wins by its riders",
-  "real GDP",
   "international tourist arrivals",
   "health spending per capita",
   "Fields Medal laureates by country of birth",
@@ -158,6 +157,8 @@ const WON: Record<string, string[]> = {
   "men's Alpine Ski World Cup overall titles won by its skiers": ["men's Alpine Ski World Cup overall titles", "gros globes de ski alpin masculin", "títulos generales de la Copa del Mundo de esquí alpino masculino", "títulos gerais da Copa do Mundo de esqui alpino masculino", "Coppe del Mondo generali di sci alpino maschile", "побед в общем зачёте Кубка мира по горным лыжам среди мужчин", "Gesamtweltcups im alpinen Skisport der Herren"],
   "women's Alpine Ski World Cup overall titles won by its skiers": ["women's Alpine Ski World Cup overall titles", "gros globes de ski alpin féminin", "títulos generales de la Copa del Mundo de esquí alpino femenino", "títulos gerais da Copa do Mundo de esqui alpino feminino", "Coppe del Mondo generali di sci alpino femminile", "побед в общем зачёте Кубка мира по горным лыжам среди женщин", "Gesamtweltcups im alpinen Skisport der Damen"],
 };
+// La base garde « real GDP » comme clé, mais la valeur est une croissance en % : le joueur lit « real GDP growth » (audit du 22 déc. 2026).
+const EN_SHOWN: Record<string, string> = { 'real GDP': 'real GDP growth' };
 const HOSTED = "Summer Olympic Games hosted";
 const WON_ORDER = ['en', 'fr', 'es', 'pt', 'it', 'ru', 'de'];
 const ES3: Record<number, string> = { 2: 'segundo', 3: 'tercer', 5: 'quinto' };
@@ -181,7 +182,7 @@ const WON_FRAME: Record<QuizLang, (o: string, l: string, n: number, h: boolean) 
 export function rankPrompt(lang: QuizLang, prompt: string): string | null {
   const m = prompt.match(RE);
   if (!m || !LABELS[m[1]]) return null;
-  const label = lang === 'en' ? m[1] : LABELS[m[1]][ORDER.indexOf(lang as (typeof ORDER)[number])];
+  const label = lang === 'en' ? (EN_SHOWN[m[1]] ?? m[1]) : LABELS[m[1]][ORDER.indexOf(lang as (typeof ORDER)[number])];
   const won = WON[m[1]];
   if (won && label) return WON_FRAME[lang](won[WON_ORDER.indexOf(lang)] ?? '', label, N[m[2]], m[1] === HOSTED);
   return label ? FRAME[lang](label, N[m[2]], !PLAIN.has(m[1])) : null;

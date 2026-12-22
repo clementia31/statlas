@@ -31,7 +31,7 @@ L={
 
 # Second lot (21 déc. 2026, soir) : les statistiques de la migration 057 qui ont au moins un rang utilisable.
 L2={
-'gdp-real-constant-prices':["real GDP","le PIB réel","PIB real","PIB real","PIL reale","Реальный ВВП","实际GDP","実質GDP","Reel GSYH","reales BIP","PDB riil"],
+'gdp-real-constant-prices':["real GDP","la croissance du PIB réel","crecimiento del PIB real","crescimento do PIB real","crescita del PIL reale","Рост реального ВВП","实际GDP增长率","実質GDP成長率","Reel GSYH büyümesi","reales BIP-Wachstum","pertumbuhan PDB riil"],
 'imports-gdp':["imports as a share of GDP","les importations en part du PIB","importaciones como porcentaje del PIB","importações em porcentagem do PIB","importazioni in percentuale del PIL","Импорт в процентах от ВВП","进口占GDP比重","GDPに対する輸入の割合","İthalatın GSYH’ye oranı","Importe in Prozent des BIP","impor sebagai persentase PDB"],
 'industry-share-gdp':["share of industry in GDP","la part de l’industrie dans le PIB","peso de la industria en el PIB","peso da indústria no PIB","quota dell’industria nel PIL","Доля промышленности в ВВП","工业占GDP比重","GDPに占める工業の割合","Sanayinin GSYH içindeki payı","Anteil der Industrie am BIP","porsi industri dalam PDB"],
 'remittances-gdp':["remittances as a share of GDP","les transferts d’argent des migrants en part du PIB","remesas como porcentaje del PIB","remessas em porcentagem do PIB","rimesse in percentuale del PIL","Денежные переводы мигрантов в процентах от ВВП","侨汇占GDP比重","GDPに対する海外送金の割合","İşçi dövizlerinin GSYH’ye oranı","Rücküberweisungen in Prozent des BIP","remitansi sebagai persentase PDB"],
@@ -76,7 +76,7 @@ L.update(L2)
 assert all(len(v)==11 and all(v) for v in L.values()) and len({v[0] for v in L.values()})==len(L)
 # Statistiques où « troisième au monde » se comprend seul (tailles, totaux, titres). Pour les autres (taux, parts),
 # la phrase précise que l'on compte à partir du plus élevé.
-PLAIN={'gdp-nominal-per-capita-usd','gdp-nominal-usd','gdp-real-constant-prices','tourist-arrivals','population-total','co2-emissions-total',
+PLAIN={'gdp-nominal-per-capita-usd','gdp-nominal-usd','tourist-arrivals','population-total','co2-emissions-total',
  'land-area','nobel-laureates','fields-medalists','satellites-active','health-expenditure-per-capita','football-world-cup-titles',
  'formula1-drivers-titles','olympics-summer-gold','olympics-summer-medals','olympics-winter-medals','rugby-world-cup-titles',
  'tennis-grand-slam-men','tour-de-france-wins','ballon-dor-wins','davis-cup-titles','football-champions-league-countries',
@@ -154,6 +154,8 @@ const PLAIN = new Set<string>([
 // valeur = ce que le pays a remporté, ordre en, fr, es, pt, it, ru, de. Les autres langues reprennent LABELS.
 const WON: Record<string, string[]> = {
 """+"".join("  "+json.dumps(L[k][0])+": ["+", ".join(json.dumps(x,ensure_ascii=False) for x in v)+"],\n" for k,v in WON.items())+"""};
+// La base garde « real GDP » comme clé, mais la valeur est une croissance en % : le joueur lit « real GDP growth » (audit du 22 déc. 2026).
+const EN_SHOWN: Record<string, string> = { 'real GDP': 'real GDP growth' };
 const HOSTED = """+json.dumps(L['hosts-olympics-summer'][0])+""";
 const WON_ORDER = ['en', 'fr', 'es', 'pt', 'it', 'ru', 'de'];
 const ES3: Record<number, string> = { 2: 'segundo', 3: 'tercer', 5: 'quinto' };
@@ -177,7 +179,7 @@ const WON_FRAME: Record<QuizLang, (o: string, l: string, n: number, h: boolean) 
 export function rankPrompt(lang: QuizLang, prompt: string): string | null {
   const m = prompt.match(RE);
   if (!m || !LABELS[m[1]]) return null;
-  const label = lang === 'en' ? m[1] : LABELS[m[1]][ORDER.indexOf(lang as (typeof ORDER)[number])];
+  const label = lang === 'en' ? (EN_SHOWN[m[1]] ?? m[1]) : LABELS[m[1]][ORDER.indexOf(lang as (typeof ORDER)[number])];
   const won = WON[m[1]];
   if (won && label) return WON_FRAME[lang](won[WON_ORDER.indexOf(lang)] ?? '', label, N[m[2]], m[1] === HOSTED);
   return label ? FRAME[lang](label, N[m[2]], !PLAIN.has(m[1])) : null;
