@@ -1,0 +1,5147 @@
+[
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Au?",
+"options": [
+"Silver",
+"Copper",
+"Aluminium",
+"Gold"
+],
+"answer": 3,
+"level": 1,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Au ?",
+"options": [
+"Argent",
+"Cuivre",
+"Aluminium",
+"Or"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Au?",
+"options": [
+"Plata",
+"Cobre",
+"Aluminio",
+"Oro"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Au?",
+"options": [
+"Prata",
+"Cobre",
+"Alumínio",
+"Ouro"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Au?",
+"options": [
+"Argento",
+"Rame",
+"Alluminio",
+"Oro"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Au?",
+"options": [
+"Серебро",
+"Медь",
+"Алюминий",
+"Золото"
+]
+},
+"zh": {
+"question": "化学符号Au代表哪种元素？",
+"options": [
+"银",
+"铜",
+"铝",
+"金"
+]
+},
+"ja": {
+"question": "元素記号Auの元素は？",
+"options": [
+"銀",
+"銅",
+"アルミニウム",
+"金"
+]
+},
+"tr": {
+"question": "Simgesi Au olan element hangisidir?",
+"options": [
+"Gümüş",
+"Bakır",
+"Alüminyum",
+"Altın"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Au?",
+"options": [
+"Silber",
+"Kupfer",
+"Aluminium",
+"Gold"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Au?",
+"options": [
+"Perak",
+"Tembaga",
+"Aluminium",
+"Emas"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Ag?",
+"options": [
+"Gold",
+"Silver",
+"Aluminium",
+"Argon"
+],
+"answer": 1,
+"level": 1,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Ag ?",
+"options": [
+"Or",
+"Argent",
+"Aluminium",
+"Argon"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Ag?",
+"options": [
+"Oro",
+"Plata",
+"Aluminio",
+"Argón"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Ag?",
+"options": [
+"Ouro",
+"Prata",
+"Alumínio",
+"Argônio"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Ag?",
+"options": [
+"Oro",
+"Argento",
+"Alluminio",
+"Argon"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Ag?",
+"options": [
+"Золото",
+"Серебро",
+"Алюминий",
+"Аргон"
+]
+},
+"zh": {
+"question": "化学符号Ag代表哪种元素？",
+"options": [
+"金",
+"银",
+"铝",
+"氩"
+]
+},
+"ja": {
+"question": "元素記号Agの元素は？",
+"options": [
+"金",
+"銀",
+"アルミニウム",
+"アルゴン"
+]
+},
+"tr": {
+"question": "Simgesi Ag olan element hangisidir?",
+"options": [
+"Altın",
+"Gümüş",
+"Alüminyum",
+"Argon"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Ag?",
+"options": [
+"Gold",
+"Silber",
+"Aluminium",
+"Argon"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Ag?",
+"options": [
+"Emas",
+"Perak",
+"Aluminium",
+"Argon"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Fe?",
+"options": [
+"Iron",
+"Lead",
+"Copper",
+"Zinc"
+],
+"answer": 0,
+"level": 1,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Fe ?",
+"options": [
+"Fer",
+"Plomb",
+"Cuivre",
+"Zinc"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Fe?",
+"options": [
+"Hierro",
+"Plomo",
+"Cobre",
+"Zinc"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Fe?",
+"options": [
+"Ferro",
+"Chumbo",
+"Cobre",
+"Zinco"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Fe?",
+"options": [
+"Ferro",
+"Piombo",
+"Rame",
+"Zinco"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Fe?",
+"options": [
+"Железо",
+"Свинец",
+"Медь",
+"Цинк"
+]
+},
+"zh": {
+"question": "化学符号Fe代表哪种元素？",
+"options": [
+"铁",
+"铅",
+"铜",
+"锌"
+]
+},
+"ja": {
+"question": "元素記号Feの元素は？",
+"options": [
+"鉄",
+"鉛",
+"銅",
+"亜鉛"
+]
+},
+"tr": {
+"question": "Simgesi Fe olan element hangisidir?",
+"options": [
+"Demir",
+"Kurşun",
+"Bakır",
+"Çinko"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Fe?",
+"options": [
+"Eisen",
+"Blei",
+"Kupfer",
+"Zink"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Fe?",
+"options": [
+"Besi",
+"Timbal",
+"Tembaga",
+"Seng"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Na?",
+"options": [
+"Nitrogen",
+"Neon",
+"Sodium",
+"Nickel"
+],
+"answer": 2,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Na ?",
+"options": [
+"Azote",
+"Néon",
+"Sodium",
+"Nickel"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Na?",
+"options": [
+"Nitrógeno",
+"Neón",
+"Sodio",
+"Níquel"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Na?",
+"options": [
+"Nitrogênio",
+"Neônio",
+"Sódio",
+"Níquel"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Na?",
+"options": [
+"Azoto",
+"Neon",
+"Sodio",
+"Nichel"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Na?",
+"options": [
+"Азот",
+"Неон",
+"Натрий",
+"Никель"
+]
+},
+"zh": {
+"question": "化学符号Na代表哪种元素？",
+"options": [
+"氮",
+"氖",
+"钠",
+"镍"
+]
+},
+"ja": {
+"question": "元素記号Naの元素は？",
+"options": [
+"窒素",
+"ネオン",
+"ナトリウム",
+"ニッケル"
+]
+},
+"tr": {
+"question": "Simgesi Na olan element hangisidir?",
+"options": [
+"Azot",
+"Neon",
+"Sodyum",
+"Nikel"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Na?",
+"options": [
+"Stickstoff",
+"Neon",
+"Natrium",
+"Nickel"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Na?",
+"options": [
+"Nitrogen",
+"Neon",
+"Natrium",
+"Nikel"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol K?",
+"options": [
+"Calcium",
+"Carbon",
+"Phosphorus",
+"Potassium"
+],
+"answer": 3,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole K ?",
+"options": [
+"Calcium",
+"Carbone",
+"Phosphore",
+"Potassium"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo K?",
+"options": [
+"Calcio",
+"Carbono",
+"Fósforo",
+"Potasio"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo K?",
+"options": [
+"Cálcio",
+"Carbono",
+"Fósforo",
+"Potássio"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo K?",
+"options": [
+"Calcio",
+"Carbonio",
+"Fosforo",
+"Potassio"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом K?",
+"options": [
+"Кальций",
+"Углерод",
+"Фосфор",
+"Калий"
+]
+},
+"zh": {
+"question": "化学符号K代表哪种元素？",
+"options": [
+"钙",
+"碳",
+"磷",
+"钾"
+]
+},
+"ja": {
+"question": "元素記号Kの元素は？",
+"options": [
+"カルシウム",
+"炭素",
+"リン",
+"カリウム"
+]
+},
+"tr": {
+"question": "Simgesi K olan element hangisidir?",
+"options": [
+"Kalsiyum",
+"Karbon",
+"Fosfor",
+"Potasyum"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol K?",
+"options": [
+"Kalzium",
+"Kohlenstoff",
+"Phosphor",
+"Kalium"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang K?",
+"options": [
+"Kalsium",
+"Karbon",
+"Fosfor",
+"Kalium"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Pb?",
+"options": [
+"Phosphorus",
+"Lead",
+"Tin",
+"Iron"
+],
+"answer": 1,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Pb ?",
+"options": [
+"Phosphore",
+"Plomb",
+"Étain",
+"Fer"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Pb?",
+"options": [
+"Fósforo",
+"Plomo",
+"Estaño",
+"Hierro"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Pb?",
+"options": [
+"Fósforo",
+"Chumbo",
+"Estanho",
+"Ferro"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Pb?",
+"options": [
+"Fosforo",
+"Piombo",
+"Stagno",
+"Ferro"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Pb?",
+"options": [
+"Фосфор",
+"Свинец",
+"Олово",
+"Железо"
+]
+},
+"zh": {
+"question": "化学符号Pb代表哪种元素？",
+"options": [
+"磷",
+"铅",
+"锡",
+"铁"
+]
+},
+"ja": {
+"question": "元素記号Pbの元素は？",
+"options": [
+"リン",
+"鉛",
+"スズ",
+"鉄"
+]
+},
+"tr": {
+"question": "Simgesi Pb olan element hangisidir?",
+"options": [
+"Fosfor",
+"Kurşun",
+"Kalay",
+"Demir"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Pb?",
+"options": [
+"Phosphor",
+"Blei",
+"Zinn",
+"Eisen"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Pb?",
+"options": [
+"Fosfor",
+"Timbal",
+"Timah",
+"Besi"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Hg?",
+"options": [
+"Mercury",
+"Magnesium",
+"Hydrogen",
+"Manganese"
+],
+"answer": 0,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Hg ?",
+"options": [
+"Mercure",
+"Magnésium",
+"Hydrogène",
+"Manganèse"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Hg?",
+"options": [
+"Mercurio",
+"Magnesio",
+"Hidrógeno",
+"Manganeso"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Hg?",
+"options": [
+"Mercúrio",
+"Magnésio",
+"Hidrogênio",
+"Manganês"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Hg?",
+"options": [
+"Mercurio",
+"Magnesio",
+"Idrogeno",
+"Manganese"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Hg?",
+"options": [
+"Ртуть",
+"Магний",
+"Водород",
+"Марганец"
+]
+},
+"zh": {
+"question": "化学符号Hg代表哪种元素？",
+"options": [
+"汞（水银）",
+"镁",
+"氢",
+"锰"
+]
+},
+"ja": {
+"question": "元素記号Hgの元素は？",
+"options": [
+"水銀",
+"マグネシウム",
+"水素",
+"マンガン"
+]
+},
+"tr": {
+"question": "Simgesi Hg olan element hangisidir?",
+"options": [
+"Cıva",
+"Magnezyum",
+"Hidrojen",
+"Mangan"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Hg?",
+"options": [
+"Quecksilber",
+"Magnesium",
+"Wasserstoff",
+"Mangan"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Hg?",
+"options": [
+"Raksa",
+"Magnesium",
+"Hidrogen",
+"Mangan"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Sn?",
+"options": [
+"Silicon",
+"Sodium",
+"Tin",
+"Zinc"
+],
+"answer": 2,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Sn ?",
+"options": [
+"Silicium",
+"Sodium",
+"Étain",
+"Zinc"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Sn?",
+"options": [
+"Silicio",
+"Sodio",
+"Estaño",
+"Zinc"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Sn?",
+"options": [
+"Silício",
+"Sódio",
+"Estanho",
+"Zinco"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Sn?",
+"options": [
+"Silicio",
+"Sodio",
+"Stagno",
+"Zinco"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Sn?",
+"options": [
+"Кремний",
+"Натрий",
+"Олово",
+"Цинк"
+]
+},
+"zh": {
+"question": "化学符号Sn代表哪种元素？",
+"options": [
+"硅",
+"钠",
+"锡",
+"锌"
+]
+},
+"ja": {
+"question": "元素記号Snの元素は？",
+"options": [
+"ケイ素",
+"ナトリウム",
+"スズ",
+"亜鉛"
+]
+},
+"tr": {
+"question": "Simgesi Sn olan element hangisidir?",
+"options": [
+"Silisyum",
+"Sodyum",
+"Kalay",
+"Çinko"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Sn?",
+"options": [
+"Silizium",
+"Natrium",
+"Zinn",
+"Zink"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Sn?",
+"options": [
+"Silikon",
+"Natrium",
+"Timah",
+"Seng"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Cu?",
+"options": [
+"Cobalt",
+"Carbon",
+"Iron",
+"Copper"
+],
+"answer": 3,
+"level": 1,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Cu ?",
+"options": [
+"Cobalt",
+"Carbone",
+"Fer",
+"Cuivre"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Cu?",
+"options": [
+"Cobalto",
+"Carbono",
+"Hierro",
+"Cobre"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Cu?",
+"options": [
+"Cobalto",
+"Carbono",
+"Ferro",
+"Cobre"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Cu?",
+"options": [
+"Cobalto",
+"Carbonio",
+"Ferro",
+"Rame"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Cu?",
+"options": [
+"Кобальт",
+"Углерод",
+"Железо",
+"Медь"
+]
+},
+"zh": {
+"question": "化学符号Cu代表哪种元素？",
+"options": [
+"钴",
+"碳",
+"铁",
+"铜"
+]
+},
+"ja": {
+"question": "元素記号Cuの元素は？",
+"options": [
+"コバルト",
+"炭素",
+"鉄",
+"銅"
+]
+},
+"tr": {
+"question": "Simgesi Cu olan element hangisidir?",
+"options": [
+"Kobalt",
+"Karbon",
+"Demir",
+"Bakır"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Cu?",
+"options": [
+"Kobalt",
+"Kohlenstoff",
+"Eisen",
+"Kupfer"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Cu?",
+"options": [
+"Kobalt",
+"Karbon",
+"Besi",
+"Tembaga"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol W?",
+"options": [
+"Uranium",
+"Tungsten",
+"Zinc",
+"Lead"
+],
+"answer": 1,
+"level": 3,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole W ?",
+"options": [
+"Uranium",
+"Tungstène",
+"Zinc",
+"Plomb"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo W?",
+"options": [
+"Uranio",
+"Wolframio",
+"Zinc",
+"Plomo"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo W?",
+"options": [
+"Urânio",
+"Tungstênio",
+"Zinco",
+"Chumbo"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo W?",
+"options": [
+"Uranio",
+"Tungsteno",
+"Zinco",
+"Piombo"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом W?",
+"options": [
+"Уран",
+"Вольфрам",
+"Цинк",
+"Свинец"
+]
+},
+"zh": {
+"question": "化学符号W代表哪种元素？",
+"options": [
+"铀",
+"钨",
+"锌",
+"铅"
+]
+},
+"ja": {
+"question": "元素記号Wの元素は？",
+"options": [
+"ウラン",
+"タングステン",
+"亜鉛",
+"鉛"
+]
+},
+"tr": {
+"question": "Simgesi W olan element hangisidir?",
+"options": [
+"Uranyum",
+"Tungsten",
+"Çinko",
+"Kurşun"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol W?",
+"options": [
+"Uran",
+"Wolfram",
+"Zink",
+"Blei"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang W?",
+"options": [
+"Uranium",
+"Wolfram",
+"Seng",
+"Timbal"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Sb?",
+"options": [
+"Antimony",
+"Tin",
+"Silicon",
+"Sodium"
+],
+"answer": 0,
+"level": 3,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Sb ?",
+"options": [
+"Antimoine",
+"Étain",
+"Silicium",
+"Sodium"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Sb?",
+"options": [
+"Antimonio",
+"Estaño",
+"Silicio",
+"Sodio"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Sb?",
+"options": [
+"Antimônio",
+"Estanho",
+"Silício",
+"Sódio"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Sb?",
+"options": [
+"Antimonio",
+"Stagno",
+"Silicio",
+"Sodio"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Sb?",
+"options": [
+"Сурьма",
+"Олово",
+"Кремний",
+"Натрий"
+]
+},
+"zh": {
+"question": "化学符号Sb代表哪种元素？",
+"options": [
+"锑",
+"锡",
+"硅",
+"钠"
+]
+},
+"ja": {
+"question": "元素記号Sbの元素は？",
+"options": [
+"アンチモン",
+"スズ",
+"ケイ素",
+"ナトリウム"
+]
+},
+"tr": {
+"question": "Simgesi Sb olan element hangisidir?",
+"options": [
+"Antimon",
+"Kalay",
+"Silisyum",
+"Sodyum"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Sb?",
+"options": [
+"Antimon",
+"Zinn",
+"Silizium",
+"Natrium"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Sb?",
+"options": [
+"Antimon",
+"Timah",
+"Silikon",
+"Natrium"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol He?",
+"options": [
+"Hydrogen",
+"Mercury",
+"Helium",
+"Neon"
+],
+"answer": 2,
+"level": 1,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole He ?",
+"options": [
+"Hydrogène",
+"Mercure",
+"Hélium",
+"Néon"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo He?",
+"options": [
+"Hidrógeno",
+"Mercurio",
+"Helio",
+"Neón"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo He?",
+"options": [
+"Hidrogênio",
+"Mercúrio",
+"Hélio",
+"Neônio"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo He?",
+"options": [
+"Idrogeno",
+"Mercurio",
+"Elio",
+"Neon"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом He?",
+"options": [
+"Водород",
+"Ртуть",
+"Гелий",
+"Неон"
+]
+},
+"zh": {
+"question": "化学符号He代表哪种元素？",
+"options": [
+"氢",
+"汞（水银）",
+"氦",
+"氖"
+]
+},
+"ja": {
+"question": "元素記号Heの元素は？",
+"options": [
+"水素",
+"水銀",
+"ヘリウム",
+"ネオン"
+]
+},
+"tr": {
+"question": "Simgesi He olan element hangisidir?",
+"options": [
+"Hidrojen",
+"Cıva",
+"Helyum",
+"Neon"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol He?",
+"options": [
+"Wasserstoff",
+"Quecksilber",
+"Helium",
+"Neon"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang He?",
+"options": [
+"Hidrogen",
+"Raksa",
+"Helium",
+"Neon"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol O?",
+"options": [
+"Gold",
+"Nitrogen",
+"Hydrogen",
+"Oxygen"
+],
+"answer": 3,
+"level": 1,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole O ?",
+"options": [
+"Or",
+"Azote",
+"Hydrogène",
+"Oxygène"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo O?",
+"options": [
+"Oro",
+"Nitrógeno",
+"Hidrógeno",
+"Oxígeno"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo O?",
+"options": [
+"Ouro",
+"Nitrogênio",
+"Hidrogênio",
+"Oxigênio"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo O?",
+"options": [
+"Oro",
+"Azoto",
+"Idrogeno",
+"Ossigeno"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом O?",
+"options": [
+"Золото",
+"Азот",
+"Водород",
+"Кислород"
+]
+},
+"zh": {
+"question": "化学符号O代表哪种元素？",
+"options": [
+"金",
+"氮",
+"氢",
+"氧"
+]
+},
+"ja": {
+"question": "元素記号Oの元素は？",
+"options": [
+"金",
+"窒素",
+"水素",
+"酸素"
+]
+},
+"tr": {
+"question": "Simgesi O olan element hangisidir?",
+"options": [
+"Altın",
+"Azot",
+"Hidrojen",
+"Oksijen"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol O?",
+"options": [
+"Gold",
+"Stickstoff",
+"Wasserstoff",
+"Sauerstoff"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang O?",
+"options": [
+"Emas",
+"Nitrogen",
+"Hidrogen",
+"Oksigen"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol C?",
+"options": [
+"Calcium",
+"Carbon",
+"Copper",
+"Chlorine"
+],
+"answer": 1,
+"level": 1,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole C ?",
+"options": [
+"Calcium",
+"Carbone",
+"Cuivre",
+"Chlore"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo C?",
+"options": [
+"Calcio",
+"Carbono",
+"Cobre",
+"Cloro"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo C?",
+"options": [
+"Cálcio",
+"Carbono",
+"Cobre",
+"Cloro"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo C?",
+"options": [
+"Calcio",
+"Carbonio",
+"Rame",
+"Cloro"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом C?",
+"options": [
+"Кальций",
+"Углерод",
+"Медь",
+"Хлор"
+]
+},
+"zh": {
+"question": "化学符号C代表哪种元素？",
+"options": [
+"钙",
+"碳",
+"铜",
+"氯"
+]
+},
+"ja": {
+"question": "元素記号Cの元素は？",
+"options": [
+"カルシウム",
+"炭素",
+"銅",
+"塩素"
+]
+},
+"tr": {
+"question": "Simgesi C olan element hangisidir?",
+"options": [
+"Kalsiyum",
+"Karbon",
+"Bakır",
+"Klor"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol C?",
+"options": [
+"Kalzium",
+"Kohlenstoff",
+"Kupfer",
+"Chlor"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang C?",
+"options": [
+"Kalsium",
+"Karbon",
+"Tembaga",
+"Klor"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Mg?",
+"options": [
+"Magnesium",
+"Manganese",
+"Mercury",
+"Silver"
+],
+"answer": 0,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Mg ?",
+"options": [
+"Magnésium",
+"Manganèse",
+"Mercure",
+"Argent"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Mg?",
+"options": [
+"Magnesio",
+"Manganeso",
+"Mercurio",
+"Plata"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Mg?",
+"options": [
+"Magnésio",
+"Manganês",
+"Mercúrio",
+"Prata"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Mg?",
+"options": [
+"Magnesio",
+"Manganese",
+"Mercurio",
+"Argento"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Mg?",
+"options": [
+"Магний",
+"Марганец",
+"Ртуть",
+"Серебро"
+]
+},
+"zh": {
+"question": "化学符号Mg代表哪种元素？",
+"options": [
+"镁",
+"锰",
+"汞（水银）",
+"银"
+]
+},
+"ja": {
+"question": "元素記号Mgの元素は？",
+"options": [
+"マグネシウム",
+"マンガン",
+"水銀",
+"銀"
+]
+},
+"tr": {
+"question": "Simgesi Mg olan element hangisidir?",
+"options": [
+"Magnezyum",
+"Mangan",
+"Cıva",
+"Gümüş"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Mg?",
+"options": [
+"Magnesium",
+"Mangan",
+"Quecksilber",
+"Silber"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Mg?",
+"options": [
+"Magnesium",
+"Mangan",
+"Raksa",
+"Perak"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Ca?",
+"options": [
+"Carbon",
+"Potassium",
+"Calcium",
+"Cobalt"
+],
+"answer": 2,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Ca ?",
+"options": [
+"Carbone",
+"Potassium",
+"Calcium",
+"Cobalt"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Ca?",
+"options": [
+"Carbono",
+"Potasio",
+"Calcio",
+"Cobalto"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Ca?",
+"options": [
+"Carbono",
+"Potássio",
+"Cálcio",
+"Cobalto"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Ca?",
+"options": [
+"Carbonio",
+"Potassio",
+"Calcio",
+"Cobalto"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Ca?",
+"options": [
+"Углерод",
+"Калий",
+"Кальций",
+"Кобальт"
+]
+},
+"zh": {
+"question": "化学符号Ca代表哪种元素？",
+"options": [
+"碳",
+"钾",
+"钙",
+"钴"
+]
+},
+"ja": {
+"question": "元素記号Caの元素は？",
+"options": [
+"炭素",
+"カリウム",
+"カルシウム",
+"コバルト"
+]
+},
+"tr": {
+"question": "Simgesi Ca olan element hangisidir?",
+"options": [
+"Karbon",
+"Potasyum",
+"Kalsiyum",
+"Kobalt"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Ca?",
+"options": [
+"Kohlenstoff",
+"Kalium",
+"Kalzium",
+"Kobalt"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Ca?",
+"options": [
+"Karbon",
+"Kalium",
+"Kalsium",
+"Kobalt"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Si?",
+"options": [
+"Silver",
+"Sodium",
+"Tin",
+"Silicon"
+],
+"answer": 3,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Si ?",
+"options": [
+"Argent",
+"Sodium",
+"Étain",
+"Silicium"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Si?",
+"options": [
+"Plata",
+"Sodio",
+"Estaño",
+"Silicio"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Si?",
+"options": [
+"Prata",
+"Sódio",
+"Estanho",
+"Silício"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Si?",
+"options": [
+"Argento",
+"Sodio",
+"Stagno",
+"Silicio"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Si?",
+"options": [
+"Серебро",
+"Натрий",
+"Олово",
+"Кремний"
+]
+},
+"zh": {
+"question": "化学符号Si代表哪种元素？",
+"options": [
+"银",
+"钠",
+"锡",
+"硅"
+]
+},
+"ja": {
+"question": "元素記号Siの元素は？",
+"options": [
+"銀",
+"ナトリウム",
+"スズ",
+"ケイ素"
+]
+},
+"tr": {
+"question": "Simgesi Si olan element hangisidir?",
+"options": [
+"Gümüş",
+"Sodyum",
+"Kalay",
+"Silisyum"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Si?",
+"options": [
+"Silber",
+"Natrium",
+"Zinn",
+"Silizium"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Si?",
+"options": [
+"Perak",
+"Natrium",
+"Timah",
+"Silikon"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which chemical element has the symbol Cl?",
+"options": [
+"Carbon",
+"Chlorine",
+"Calcium",
+"Copper"
+],
+"answer": 1,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément chimique a pour symbole Cl ?",
+"options": [
+"Carbone",
+"Chlore",
+"Calcium",
+"Cuivre"
+]
+},
+"es": {
+"question": "¿Qué elemento químico tiene el símbolo Cl?",
+"options": [
+"Carbono",
+"Cloro",
+"Calcio",
+"Cobre"
+]
+},
+"pt": {
+"question": "Qual elemento químico tem o símbolo Cl?",
+"options": [
+"Carbono",
+"Cloro",
+"Cálcio",
+"Cobre"
+]
+},
+"it": {
+"question": "Quale elemento chimico ha il simbolo Cl?",
+"options": [
+"Carbonio",
+"Cloro",
+"Calcio",
+"Rame"
+]
+},
+"ru": {
+"question": "Какой химический элемент обозначается символом Cl?",
+"options": [
+"Углерод",
+"Хлор",
+"Кальций",
+"Медь"
+]
+},
+"zh": {
+"question": "化学符号Cl代表哪种元素？",
+"options": [
+"碳",
+"氯",
+"钙",
+"铜"
+]
+},
+"ja": {
+"question": "元素記号Clの元素は？",
+"options": [
+"炭素",
+"塩素",
+"カルシウム",
+"銅"
+]
+},
+"tr": {
+"question": "Simgesi Cl olan element hangisidir?",
+"options": [
+"Karbon",
+"Klor",
+"Kalsiyum",
+"Bakır"
+]
+},
+"de": {
+"question": "Welches chemische Element hat das Symbol Cl?",
+"options": [
+"Kohlenstoff",
+"Chlor",
+"Kalzium",
+"Kupfer"
+]
+},
+"id": {
+"question": "Unsur kimia mana yang berlambang Cl?",
+"options": [
+"Karbon",
+"Klor",
+"Kalsium",
+"Tembaga"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which element has atomic number 1?",
+"options": [
+"Hydrogen",
+"Helium",
+"Oxygen",
+"Carbon"
+],
+"answer": 0,
+"level": 1,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément a le numéro atomique 1 ?",
+"options": [
+"Hydrogène",
+"Hélium",
+"Oxygène",
+"Carbone"
+]
+},
+"es": {
+"question": "¿Qué elemento tiene el número atómico 1?",
+"options": [
+"Hidrógeno",
+"Helio",
+"Oxígeno",
+"Carbono"
+]
+},
+"pt": {
+"question": "Qual elemento tem o número atômico 1?",
+"options": [
+"Hidrogênio",
+"Hélio",
+"Oxigênio",
+"Carbono"
+]
+},
+"it": {
+"question": "Quale elemento ha numero atomico 1?",
+"options": [
+"Idrogeno",
+"Elio",
+"Ossigeno",
+"Carbonio"
+]
+},
+"ru": {
+"question": "У какого элемента атомный номер 1?",
+"options": [
+"Водород",
+"Гелий",
+"Кислород",
+"Углерод"
+]
+},
+"zh": {
+"question": "原子序数为1的元素是哪一种？",
+"options": [
+"氢",
+"氦",
+"氧",
+"碳"
+]
+},
+"ja": {
+"question": "原子番号1の元素は？",
+"options": [
+"水素",
+"ヘリウム",
+"酸素",
+"炭素"
+]
+},
+"tr": {
+"question": "Atom numarası 1 olan element hangisidir?",
+"options": [
+"Hidrojen",
+"Helyum",
+"Oksijen",
+"Karbon"
+]
+},
+"de": {
+"question": "Welches Element hat die Ordnungszahl 1?",
+"options": [
+"Wasserstoff",
+"Helium",
+"Sauerstoff",
+"Kohlenstoff"
+]
+},
+"id": {
+"question": "Unsur mana yang memiliki nomor atom 1?",
+"options": [
+"Hidrogen",
+"Helium",
+"Oksigen",
+"Karbon"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which element has atomic number 2?",
+"options": [
+"Hydrogen",
+"Nitrogen",
+"Helium",
+"Neon"
+],
+"answer": 2,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément a le numéro atomique 2 ?",
+"options": [
+"Hydrogène",
+"Azote",
+"Hélium",
+"Néon"
+]
+},
+"es": {
+"question": "¿Qué elemento tiene el número atómico 2?",
+"options": [
+"Hidrógeno",
+"Nitrógeno",
+"Helio",
+"Neón"
+]
+},
+"pt": {
+"question": "Qual elemento tem o número atômico 2?",
+"options": [
+"Hidrogênio",
+"Nitrogênio",
+"Hélio",
+"Neônio"
+]
+},
+"it": {
+"question": "Quale elemento ha numero atomico 2?",
+"options": [
+"Idrogeno",
+"Azoto",
+"Elio",
+"Neon"
+]
+},
+"ru": {
+"question": "У какого элемента атомный номер 2?",
+"options": [
+"Водород",
+"Азот",
+"Гелий",
+"Неон"
+]
+},
+"zh": {
+"question": "原子序数为2的元素是哪一种？",
+"options": [
+"氢",
+"氮",
+"氦",
+"氖"
+]
+},
+"ja": {
+"question": "原子番号2の元素は？",
+"options": [
+"水素",
+"窒素",
+"ヘリウム",
+"ネオン"
+]
+},
+"tr": {
+"question": "Atom numarası 2 olan element hangisidir?",
+"options": [
+"Hidrojen",
+"Azot",
+"Helyum",
+"Neon"
+]
+},
+"de": {
+"question": "Welches Element hat die Ordnungszahl 2?",
+"options": [
+"Wasserstoff",
+"Stickstoff",
+"Helium",
+"Neon"
+]
+},
+"id": {
+"question": "Unsur mana yang memiliki nomor atom 2?",
+"options": [
+"Hidrogen",
+"Nitrogen",
+"Helium",
+"Neon"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which element has atomic number 6?",
+"options": [
+"Oxygen",
+"Nitrogen",
+"Silicon",
+"Carbon"
+],
+"answer": 3,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément a le numéro atomique 6 ?",
+"options": [
+"Oxygène",
+"Azote",
+"Silicium",
+"Carbone"
+]
+},
+"es": {
+"question": "¿Qué elemento tiene el número atómico 6?",
+"options": [
+"Oxígeno",
+"Nitrógeno",
+"Silicio",
+"Carbono"
+]
+},
+"pt": {
+"question": "Qual elemento tem o número atômico 6?",
+"options": [
+"Oxigênio",
+"Nitrogênio",
+"Silício",
+"Carbono"
+]
+},
+"it": {
+"question": "Quale elemento ha numero atomico 6?",
+"options": [
+"Ossigeno",
+"Azoto",
+"Silicio",
+"Carbonio"
+]
+},
+"ru": {
+"question": "У какого элемента атомный номер 6?",
+"options": [
+"Кислород",
+"Азот",
+"Кремний",
+"Углерод"
+]
+},
+"zh": {
+"question": "原子序数为6的元素是哪一种？",
+"options": [
+"氧",
+"氮",
+"硅",
+"碳"
+]
+},
+"ja": {
+"question": "原子番号6の元素は？",
+"options": [
+"酸素",
+"窒素",
+"ケイ素",
+"炭素"
+]
+},
+"tr": {
+"question": "Atom numarası 6 olan element hangisidir?",
+"options": [
+"Oksijen",
+"Azot",
+"Silisyum",
+"Karbon"
+]
+},
+"de": {
+"question": "Welches Element hat die Ordnungszahl 6?",
+"options": [
+"Sauerstoff",
+"Stickstoff",
+"Silizium",
+"Kohlenstoff"
+]
+},
+"id": {
+"question": "Unsur mana yang memiliki nomor atom 6?",
+"options": [
+"Oksigen",
+"Nitrogen",
+"Silikon",
+"Karbon"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which element has atomic number 8?",
+"options": [
+"Nitrogen",
+"Oxygen",
+"Carbon",
+"Helium"
+],
+"answer": 1,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément a le numéro atomique 8 ?",
+"options": [
+"Azote",
+"Oxygène",
+"Carbone",
+"Hélium"
+]
+},
+"es": {
+"question": "¿Qué elemento tiene el número atómico 8?",
+"options": [
+"Nitrógeno",
+"Oxígeno",
+"Carbono",
+"Helio"
+]
+},
+"pt": {
+"question": "Qual elemento tem o número atômico 8?",
+"options": [
+"Nitrogênio",
+"Oxigênio",
+"Carbono",
+"Hélio"
+]
+},
+"it": {
+"question": "Quale elemento ha numero atomico 8?",
+"options": [
+"Azoto",
+"Ossigeno",
+"Carbonio",
+"Elio"
+]
+},
+"ru": {
+"question": "У какого элемента атомный номер 8?",
+"options": [
+"Азот",
+"Кислород",
+"Углерод",
+"Гелий"
+]
+},
+"zh": {
+"question": "原子序数为8的元素是哪一种？",
+"options": [
+"氮",
+"氧",
+"碳",
+"氦"
+]
+},
+"ja": {
+"question": "原子番号8の元素は？",
+"options": [
+"窒素",
+"酸素",
+"炭素",
+"ヘリウム"
+]
+},
+"tr": {
+"question": "Atom numarası 8 olan element hangisidir?",
+"options": [
+"Azot",
+"Oksijen",
+"Karbon",
+"Helyum"
+]
+},
+"de": {
+"question": "Welches Element hat die Ordnungszahl 8?",
+"options": [
+"Stickstoff",
+"Sauerstoff",
+"Kohlenstoff",
+"Helium"
+]
+},
+"id": {
+"question": "Unsur mana yang memiliki nomor atom 8?",
+"options": [
+"Nitrogen",
+"Oksigen",
+"Karbon",
+"Helium"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which element has atomic number 79?",
+"options": [
+"Gold",
+"Silver",
+"Lead",
+"Iron"
+],
+"answer": 0,
+"level": 3,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément a le numéro atomique 79 ?",
+"options": [
+"Or",
+"Argent",
+"Plomb",
+"Fer"
+]
+},
+"es": {
+"question": "¿Qué elemento tiene el número atómico 79?",
+"options": [
+"Oro",
+"Plata",
+"Plomo",
+"Hierro"
+]
+},
+"pt": {
+"question": "Qual elemento tem o número atômico 79?",
+"options": [
+"Ouro",
+"Prata",
+"Chumbo",
+"Ferro"
+]
+},
+"it": {
+"question": "Quale elemento ha numero atomico 79?",
+"options": [
+"Oro",
+"Argento",
+"Piombo",
+"Ferro"
+]
+},
+"ru": {
+"question": "У какого элемента атомный номер 79?",
+"options": [
+"Золото",
+"Серебро",
+"Свинец",
+"Железо"
+]
+},
+"zh": {
+"question": "原子序数为79的元素是哪一种？",
+"options": [
+"金",
+"银",
+"铅",
+"铁"
+]
+},
+"ja": {
+"question": "原子番号79の元素は？",
+"options": [
+"金",
+"銀",
+"鉛",
+"鉄"
+]
+},
+"tr": {
+"question": "Atom numarası 79 olan element hangisidir?",
+"options": [
+"Altın",
+"Gümüş",
+"Kurşun",
+"Demir"
+]
+},
+"de": {
+"question": "Welches Element hat die Ordnungszahl 79?",
+"options": [
+"Gold",
+"Silber",
+"Blei",
+"Eisen"
+]
+},
+"id": {
+"question": "Unsur mana yang memiliki nomor atom 79?",
+"options": [
+"Emas",
+"Perak",
+"Timbal",
+"Besi"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which element has atomic number 26?",
+"options": [
+"Copper",
+"Aluminium",
+"Iron",
+"Zinc"
+],
+"answer": 2,
+"level": 3,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Quel élément a le numéro atomique 26 ?",
+"options": [
+"Cuivre",
+"Aluminium",
+"Fer",
+"Zinc"
+]
+},
+"es": {
+"question": "¿Qué elemento tiene el número atómico 26?",
+"options": [
+"Cobre",
+"Aluminio",
+"Hierro",
+"Zinc"
+]
+},
+"pt": {
+"question": "Qual elemento tem o número atômico 26?",
+"options": [
+"Cobre",
+"Alumínio",
+"Ferro",
+"Zinco"
+]
+},
+"it": {
+"question": "Quale elemento ha numero atomico 26?",
+"options": [
+"Rame",
+"Alluminio",
+"Ferro",
+"Zinco"
+]
+},
+"ru": {
+"question": "У какого элемента атомный номер 26?",
+"options": [
+"Медь",
+"Алюминий",
+"Железо",
+"Цинк"
+]
+},
+"zh": {
+"question": "原子序数为26的元素是哪一种？",
+"options": [
+"铜",
+"铝",
+"铁",
+"锌"
+]
+},
+"ja": {
+"question": "原子番号26の元素は？",
+"options": [
+"銅",
+"アルミニウム",
+"鉄",
+"亜鉛"
+]
+},
+"tr": {
+"question": "Atom numarası 26 olan element hangisidir?",
+"options": [
+"Bakır",
+"Alüminyum",
+"Demir",
+"Çinko"
+]
+},
+"de": {
+"question": "Welches Element hat die Ordnungszahl 26?",
+"options": [
+"Kupfer",
+"Aluminium",
+"Eisen",
+"Zink"
+]
+},
+"id": {
+"question": "Unsur mana yang memiliki nomor atom 26?",
+"options": [
+"Tembaga",
+"Aluminium",
+"Besi",
+"Seng"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in newtons?",
+"options": [
+"Pressure",
+"Energy",
+"Temperature",
+"Force"
+],
+"answer": 3,
+"level": 1,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en newtons ?",
+"options": [
+"La pression",
+"L’énergie",
+"La température",
+"La force"
+]
+},
+"es": {
+"question": "¿Qué se mide en newtons?",
+"options": [
+"La presión",
+"La energía",
+"La temperatura",
+"La fuerza"
+]
+},
+"pt": {
+"question": "O que se mede em newtons?",
+"options": [
+"A pressão",
+"A energia",
+"A temperatura",
+"A força"
+]
+},
+"it": {
+"question": "Che cosa si misura in newton?",
+"options": [
+"La pressione",
+"L’energia",
+"La temperatura",
+"La forza"
+]
+},
+"ru": {
+"question": "Что измеряют в ньютонах?",
+"options": [
+"Давление",
+"Энергию",
+"Температуру",
+"Силу"
+]
+},
+"zh": {
+"question": "牛顿是哪种量的单位？",
+"options": [
+"压强",
+"能量",
+"温度",
+"力"
+]
+},
+"ja": {
+"question": "ニュートンは何の単位？",
+"options": [
+"圧力",
+"エネルギー",
+"温度",
+"力"
+]
+},
+"tr": {
+"question": "Newton neyin birimidir?",
+"options": [
+"Basınç",
+"Enerji",
+"Sıcaklık",
+"Kuvvet"
+]
+},
+"de": {
+"question": "Was misst man in Newton?",
+"options": [
+"Der Druck",
+"Die Energie",
+"Die Temperatur",
+"Die Kraft"
+]
+},
+"id": {
+"question": "Newton adalah satuan untuk apa?",
+"options": [
+"Tekanan",
+"Energi",
+"Suhu",
+"Gaya"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in pascals?",
+"options": [
+"Force",
+"Pressure",
+"Power",
+"Voltage"
+],
+"answer": 1,
+"level": 2,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en pascals ?",
+"options": [
+"La force",
+"La pression",
+"La puissance",
+"La tension électrique"
+]
+},
+"es": {
+"question": "¿Qué se mide en pascales?",
+"options": [
+"La fuerza",
+"La presión",
+"La potencia",
+"La tensión eléctrica"
+]
+},
+"pt": {
+"question": "O que se mede em pascais?",
+"options": [
+"A força",
+"A pressão",
+"A potência",
+"A tensão elétrica"
+]
+},
+"it": {
+"question": "Che cosa si misura in pascal?",
+"options": [
+"La forza",
+"La pressione",
+"La potenza",
+"La tensione elettrica"
+]
+},
+"ru": {
+"question": "Что измеряют в паскалях?",
+"options": [
+"Силу",
+"Давление",
+"Мощность",
+"Электрическое напряжение"
+]
+},
+"zh": {
+"question": "帕斯卡是哪种量的单位？",
+"options": [
+"力",
+"压强",
+"功率",
+"电压"
+]
+},
+"ja": {
+"question": "パスカルは何の単位？",
+"options": [
+"力",
+"圧力",
+"仕事率",
+"電圧"
+]
+},
+"tr": {
+"question": "Pascal neyin birimidir?",
+"options": [
+"Kuvvet",
+"Basınç",
+"Güç",
+"Elektrik gerilimi"
+]
+},
+"de": {
+"question": "Was misst man in Pascal?",
+"options": [
+"Die Kraft",
+"Der Druck",
+"Die Leistung",
+"Die elektrische Spannung"
+]
+},
+"id": {
+"question": "Pascal adalah satuan untuk apa?",
+"options": [
+"Gaya",
+"Tekanan",
+"Daya",
+"Tegangan listrik"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in joules?",
+"options": [
+"Energy",
+"Force",
+"Frequency",
+"Pressure"
+],
+"answer": 0,
+"level": 2,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en joules ?",
+"options": [
+"L’énergie",
+"La force",
+"La fréquence",
+"La pression"
+]
+},
+"es": {
+"question": "¿Qué se mide en julios?",
+"options": [
+"La energía",
+"La fuerza",
+"La frecuencia",
+"La presión"
+]
+},
+"pt": {
+"question": "O que se mede em joules?",
+"options": [
+"A energia",
+"A força",
+"A frequência",
+"A pressão"
+]
+},
+"it": {
+"question": "Che cosa si misura in joule?",
+"options": [
+"L’energia",
+"La forza",
+"La frequenza",
+"La pressione"
+]
+},
+"ru": {
+"question": "Что измеряют в джоулях?",
+"options": [
+"Энергию",
+"Силу",
+"Частоту",
+"Давление"
+]
+},
+"zh": {
+"question": "焦耳是哪种量的单位？",
+"options": [
+"能量",
+"力",
+"频率",
+"压强"
+]
+},
+"ja": {
+"question": "ジュールは何の単位？",
+"options": [
+"エネルギー",
+"力",
+"周波数",
+"圧力"
+]
+},
+"tr": {
+"question": "Joule neyin birimidir?",
+"options": [
+"Enerji",
+"Kuvvet",
+"Frekans",
+"Basınç"
+]
+},
+"de": {
+"question": "Was misst man in Joule?",
+"options": [
+"Die Energie",
+"Die Kraft",
+"Die Frequenz",
+"Der Druck"
+]
+},
+"id": {
+"question": "Joule adalah satuan untuk apa?",
+"options": [
+"Energi",
+"Gaya",
+"Frekuensi",
+"Tekanan"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in watts?",
+"options": [
+"Speed",
+"Pressure",
+"Power",
+"Electric charge"
+],
+"answer": 2,
+"level": 1,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en watts ?",
+"options": [
+"La vitesse",
+"La pression",
+"La puissance",
+"La charge électrique"
+]
+},
+"es": {
+"question": "¿Qué se mide en vatios?",
+"options": [
+"La velocidad",
+"La presión",
+"La potencia",
+"La carga eléctrica"
+]
+},
+"pt": {
+"question": "O que se mede em watts?",
+"options": [
+"A velocidade",
+"A pressão",
+"A potência",
+"A carga elétrica"
+]
+},
+"it": {
+"question": "Che cosa si misura in watt?",
+"options": [
+"La velocità",
+"La pressione",
+"La potenza",
+"La carica elettrica"
+]
+},
+"ru": {
+"question": "Что измеряют в ваттах?",
+"options": [
+"Скорость",
+"Давление",
+"Мощность",
+"Электрический заряд"
+]
+},
+"zh": {
+"question": "瓦特是哪种量的单位？",
+"options": [
+"速度",
+"压强",
+"功率",
+"电荷量"
+]
+},
+"ja": {
+"question": "ワットは何の単位？",
+"options": [
+"速さ",
+"圧力",
+"仕事率",
+"電気量（電荷）"
+]
+},
+"tr": {
+"question": "Watt neyin birimidir?",
+"options": [
+"Hız",
+"Basınç",
+"Güç",
+"Elektrik yükü"
+]
+},
+"de": {
+"question": "Was misst man in Watt?",
+"options": [
+"Die Geschwindigkeit",
+"Der Druck",
+"Die Leistung",
+"Die elektrische Ladung"
+]
+},
+"id": {
+"question": "Watt adalah satuan untuk apa?",
+"options": [
+"Kecepatan",
+"Tekanan",
+"Daya",
+"Muatan listrik"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in hertz?",
+"options": [
+"Voltage",
+"Speed",
+"Temperature",
+"Frequency"
+],
+"answer": 3,
+"level": 1,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en hertz ?",
+"options": [
+"La tension électrique",
+"La vitesse",
+"La température",
+"La fréquence"
+]
+},
+"es": {
+"question": "¿Qué se mide en hercios?",
+"options": [
+"La tensión eléctrica",
+"La velocidad",
+"La temperatura",
+"La frecuencia"
+]
+},
+"pt": {
+"question": "O que se mede em hertz?",
+"options": [
+"A tensão elétrica",
+"A velocidade",
+"A temperatura",
+"A frequência"
+]
+},
+"it": {
+"question": "Che cosa si misura in hertz?",
+"options": [
+"La tensione elettrica",
+"La velocità",
+"La temperatura",
+"La frequenza"
+]
+},
+"ru": {
+"question": "Что измеряют в герцах?",
+"options": [
+"Электрическое напряжение",
+"Скорость",
+"Температуру",
+"Частоту"
+]
+},
+"zh": {
+"question": "赫兹是哪种量的单位？",
+"options": [
+"电压",
+"速度",
+"温度",
+"频率"
+]
+},
+"ja": {
+"question": "ヘルツは何の単位？",
+"options": [
+"電圧",
+"速さ",
+"温度",
+"周波数"
+]
+},
+"tr": {
+"question": "Hertz neyin birimidir?",
+"options": [
+"Elektrik gerilimi",
+"Hız",
+"Sıcaklık",
+"Frekans"
+]
+},
+"de": {
+"question": "Was misst man in Hertz?",
+"options": [
+"Die elektrische Spannung",
+"Die Geschwindigkeit",
+"Die Temperatur",
+"Die Frequenz"
+]
+},
+"id": {
+"question": "Hertz adalah satuan untuk apa?",
+"options": [
+"Tegangan listrik",
+"Kecepatan",
+"Suhu",
+"Frekuensi"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in ohms?",
+"options": [
+"Electric charge",
+"Electrical resistance",
+"Electric current",
+"Power"
+],
+"answer": 1,
+"level": 2,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en ohms ?",
+"options": [
+"La charge électrique",
+"La résistance électrique",
+"L’intensité du courant électrique",
+"La puissance"
+]
+},
+"es": {
+"question": "¿Qué se mide en ohmios?",
+"options": [
+"La carga eléctrica",
+"La resistencia eléctrica",
+"La corriente eléctrica",
+"La potencia"
+]
+},
+"pt": {
+"question": "O que se mede em ohms?",
+"options": [
+"A carga elétrica",
+"A resistência elétrica",
+"A corrente elétrica",
+"A potência"
+]
+},
+"it": {
+"question": "Che cosa si misura in ohm?",
+"options": [
+"La carica elettrica",
+"La resistenza elettrica",
+"La corrente elettrica",
+"La potenza"
+]
+},
+"ru": {
+"question": "Что измеряют в омах?",
+"options": [
+"Электрический заряд",
+"Электрическое сопротивление",
+"Силу электрического тока",
+"Мощность"
+]
+},
+"zh": {
+"question": "欧姆是哪种量的单位？",
+"options": [
+"电荷量",
+"电阻",
+"电流",
+"功率"
+]
+},
+"ja": {
+"question": "オームは何の単位？",
+"options": [
+"電気量（電荷）",
+"電気抵抗",
+"電流",
+"仕事率"
+]
+},
+"tr": {
+"question": "Ohm neyin birimidir?",
+"options": [
+"Elektrik yükü",
+"Elektrik direnci",
+"Elektrik akımı",
+"Güç"
+]
+},
+"de": {
+"question": "Was misst man in Ohm?",
+"options": [
+"Die elektrische Ladung",
+"Den elektrischen Widerstand",
+"Die elektrische Stromstärke",
+"Die Leistung"
+]
+},
+"id": {
+"question": "Ohm adalah satuan untuk apa?",
+"options": [
+"Muatan listrik",
+"Hambatan listrik",
+"Arus listrik",
+"Daya"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in coulombs?",
+"options": [
+"Electric charge",
+"Electrical resistance",
+"Voltage",
+"Frequency"
+],
+"answer": 0,
+"level": 3,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en coulombs ?",
+"options": [
+"La charge électrique",
+"La résistance électrique",
+"La tension électrique",
+"La fréquence"
+]
+},
+"es": {
+"question": "¿Qué se mide en culombios?",
+"options": [
+"La carga eléctrica",
+"La resistencia eléctrica",
+"La tensión eléctrica",
+"La frecuencia"
+]
+},
+"pt": {
+"question": "O que se mede em coulombs?",
+"options": [
+"A carga elétrica",
+"A resistência elétrica",
+"A tensão elétrica",
+"A frequência"
+]
+},
+"it": {
+"question": "Che cosa si misura in coulomb?",
+"options": [
+"La carica elettrica",
+"La resistenza elettrica",
+"La tensione elettrica",
+"La frequenza"
+]
+},
+"ru": {
+"question": "Что измеряют в кулонах?",
+"options": [
+"Электрический заряд",
+"Электрическое сопротивление",
+"Электрическое напряжение",
+"Частоту"
+]
+},
+"zh": {
+"question": "库仑是哪种量的单位？",
+"options": [
+"电荷量",
+"电阻",
+"电压",
+"频率"
+]
+},
+"ja": {
+"question": "クーロンは何の単位？",
+"options": [
+"電気量（電荷）",
+"電気抵抗",
+"電圧",
+"周波数"
+]
+},
+"tr": {
+"question": "Coulomb neyin birimidir?",
+"options": [
+"Elektrik yükü",
+"Elektrik direnci",
+"Elektrik gerilimi",
+"Frekans"
+]
+},
+"de": {
+"question": "Was misst man in Coulomb?",
+"options": [
+"Die elektrische Ladung",
+"Den elektrischen Widerstand",
+"Die elektrische Spannung",
+"Die Frequenz"
+]
+},
+"id": {
+"question": "Coulomb adalah satuan untuk apa?",
+"options": [
+"Muatan listrik",
+"Hambatan listrik",
+"Tegangan listrik",
+"Frekuensi"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in volts?",
+"options": [
+"Temperature",
+"Force",
+"Voltage",
+"Speed"
+],
+"answer": 2,
+"level": 1,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en volts ?",
+"options": [
+"La température",
+"La force",
+"La tension électrique",
+"La vitesse"
+]
+},
+"es": {
+"question": "¿Qué se mide en voltios?",
+"options": [
+"La temperatura",
+"La fuerza",
+"La tensión eléctrica",
+"La velocidad"
+]
+},
+"pt": {
+"question": "O que se mede em volts?",
+"options": [
+"A temperatura",
+"A força",
+"A tensão elétrica",
+"A velocidade"
+]
+},
+"it": {
+"question": "Che cosa si misura in volt?",
+"options": [
+"La temperatura",
+"La forza",
+"La tensione elettrica",
+"La velocità"
+]
+},
+"ru": {
+"question": "Что измеряют в вольтах?",
+"options": [
+"Температуру",
+"Силу",
+"Электрическое напряжение",
+"Скорость"
+]
+},
+"zh": {
+"question": "伏特是哪种量的单位？",
+"options": [
+"温度",
+"力",
+"电压",
+"速度"
+]
+},
+"ja": {
+"question": "ボルトは何の単位？",
+"options": [
+"温度",
+"力",
+"電圧",
+"速さ"
+]
+},
+"tr": {
+"question": "Volt neyin birimidir?",
+"options": [
+"Sıcaklık",
+"Kuvvet",
+"Elektrik gerilimi",
+"Hız"
+]
+},
+"de": {
+"question": "Was misst man in Volt?",
+"options": [
+"Die Temperatur",
+"Die Kraft",
+"Die elektrische Spannung",
+"Die Geschwindigkeit"
+]
+},
+"id": {
+"question": "Volt adalah satuan untuk apa?",
+"options": [
+"Suhu",
+"Gaya",
+"Tegangan listrik",
+"Kecepatan"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in farads?",
+"options": [
+"Electrical resistance",
+"Luminous intensity",
+"Energy",
+"Electrical capacitance"
+],
+"answer": 3,
+"level": 3,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en farads ?",
+"options": [
+"La résistance électrique",
+"L’intensité lumineuse",
+"L’énergie",
+"La capacité électrique"
+]
+},
+"es": {
+"question": "¿Qué se mide en faradios?",
+"options": [
+"La resistencia eléctrica",
+"La intensidad luminosa",
+"La energía",
+"La capacidad eléctrica"
+]
+},
+"pt": {
+"question": "O que se mede em farads?",
+"options": [
+"A resistência elétrica",
+"A intensidade luminosa",
+"A energia",
+"A capacitância"
+]
+},
+"it": {
+"question": "Che cosa si misura in farad?",
+"options": [
+"La resistenza elettrica",
+"L’intensità luminosa",
+"L’energia",
+"La capacità elettrica"
+]
+},
+"ru": {
+"question": "Что измеряют в фарадах?",
+"options": [
+"Электрическое сопротивление",
+"Силу света",
+"Энергию",
+"Электрическую ёмкость"
+]
+},
+"zh": {
+"question": "法拉是哪种量的单位？",
+"options": [
+"电阻",
+"发光强度",
+"能量",
+"电容"
+]
+},
+"ja": {
+"question": "ファラドは何の単位？",
+"options": [
+"電気抵抗",
+"光度",
+"エネルギー",
+"静電容量"
+]
+},
+"tr": {
+"question": "Farad neyin birimidir?",
+"options": [
+"Elektrik direnci",
+"Işık şiddeti",
+"Enerji",
+"Elektrik sığası"
+]
+},
+"de": {
+"question": "Was misst man in Farad?",
+"options": [
+"Den elektrischen Widerstand",
+"Die Lichtstärke",
+"Die Energie",
+"Die elektrische Kapazität"
+]
+},
+"id": {
+"question": "Farad adalah satuan untuk apa?",
+"options": [
+"Hambatan listrik",
+"Intensitas cahaya",
+"Energi",
+"Kapasitansi"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in teslas?",
+"options": [
+"Pressure",
+"Magnetic flux density",
+"Electrical capacitance",
+"Amount of substance"
+],
+"answer": 1,
+"level": 3,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en teslas ?",
+"options": [
+"La pression",
+"L’induction magnétique",
+"La capacité électrique",
+"La quantité de matière"
+]
+},
+"es": {
+"question": "¿Qué se mide en teslas?",
+"options": [
+"La presión",
+"La inducción magnética",
+"La capacidad eléctrica",
+"La cantidad de sustancia"
+]
+},
+"pt": {
+"question": "O que se mede em teslas?",
+"options": [
+"A pressão",
+"A indução magnética",
+"A capacitância",
+"A quantidade de matéria"
+]
+},
+"it": {
+"question": "Che cosa si misura in tesla?",
+"options": [
+"La pressione",
+"L’induzione magnetica",
+"La capacità elettrica",
+"La quantità di sostanza"
+]
+},
+"ru": {
+"question": "Что измеряют в теслах?",
+"options": [
+"Давление",
+"Магнитную индукцию",
+"Электрическую ёмкость",
+"Количество вещества"
+]
+},
+"zh": {
+"question": "特斯拉是哪种量的单位？",
+"options": [
+"压强",
+"磁感应强度",
+"电容",
+"物质的量"
+]
+},
+"ja": {
+"question": "テスラは何の単位？",
+"options": [
+"圧力",
+"磁束密度",
+"静電容量",
+"物質量"
+]
+},
+"tr": {
+"question": "Tesla neyin birimidir?",
+"options": [
+"Basınç",
+"Manyetik akı yoğunluğu",
+"Elektrik sığası",
+"Madde miktarı"
+]
+},
+"de": {
+"question": "Was misst man in Tesla?",
+"options": [
+"Der Druck",
+"Die magnetische Flussdichte",
+"Die elektrische Kapazität",
+"Die Stoffmenge"
+]
+},
+"id": {
+"question": "Tesla adalah satuan untuk apa?",
+"options": [
+"Tekanan",
+"Kerapatan fluks magnet",
+"Kapasitansi",
+"Jumlah zat"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in kelvins?",
+"options": [
+"Temperature",
+"Pressure",
+"Energy",
+"Speed"
+],
+"answer": 0,
+"level": 1,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en kelvins ?",
+"options": [
+"La température",
+"La pression",
+"L’énergie",
+"La vitesse"
+]
+},
+"es": {
+"question": "¿Qué se mide en kelvins?",
+"options": [
+"La temperatura",
+"La presión",
+"La energía",
+"La velocidad"
+]
+},
+"pt": {
+"question": "O que se mede em kelvins?",
+"options": [
+"A temperatura",
+"A pressão",
+"A energia",
+"A velocidade"
+]
+},
+"it": {
+"question": "Che cosa si misura in kelvin?",
+"options": [
+"La temperatura",
+"La pressione",
+"L’energia",
+"La velocità"
+]
+},
+"ru": {
+"question": "Что измеряют в кельвинах?",
+"options": [
+"Температуру",
+"Давление",
+"Энергию",
+"Скорость"
+]
+},
+"zh": {
+"question": "开尔文是哪种量的单位？",
+"options": [
+"温度",
+"压强",
+"能量",
+"速度"
+]
+},
+"ja": {
+"question": "ケルビンは何の単位？",
+"options": [
+"温度",
+"圧力",
+"エネルギー",
+"速さ"
+]
+},
+"tr": {
+"question": "Kelvin neyin birimidir?",
+"options": [
+"Sıcaklık",
+"Basınç",
+"Enerji",
+"Hız"
+]
+},
+"de": {
+"question": "Was misst man in Kelvin?",
+"options": [
+"Die Temperatur",
+"Der Druck",
+"Die Energie",
+"Die Geschwindigkeit"
+]
+},
+"id": {
+"question": "Kelvin adalah satuan untuk apa?",
+"options": [
+"Suhu",
+"Tekanan",
+"Energi",
+"Kecepatan"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in amperes?",
+"options": [
+"Force",
+"Frequency",
+"Electric current",
+"Pressure"
+],
+"answer": 2,
+"level": 2,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en ampères ?",
+"options": [
+"La force",
+"La fréquence",
+"L’intensité du courant électrique",
+"La pression"
+]
+},
+"es": {
+"question": "¿Qué se mide en amperios?",
+"options": [
+"La fuerza",
+"La frecuencia",
+"La corriente eléctrica",
+"La presión"
+]
+},
+"pt": {
+"question": "O que se mede em amperes?",
+"options": [
+"A força",
+"A frequência",
+"A corrente elétrica",
+"A pressão"
+]
+},
+"it": {
+"question": "Che cosa si misura in ampere?",
+"options": [
+"La forza",
+"La frequenza",
+"La corrente elettrica",
+"La pressione"
+]
+},
+"ru": {
+"question": "Что измеряют в амперах?",
+"options": [
+"Силу",
+"Частоту",
+"Силу электрического тока",
+"Давление"
+]
+},
+"zh": {
+"question": "安培是哪种量的单位？",
+"options": [
+"力",
+"频率",
+"电流",
+"压强"
+]
+},
+"ja": {
+"question": "アンペアは何の単位？",
+"options": [
+"力",
+"周波数",
+"電流",
+"圧力"
+]
+},
+"tr": {
+"question": "Amper neyin birimidir?",
+"options": [
+"Kuvvet",
+"Frekans",
+"Elektrik akımı",
+"Basınç"
+]
+},
+"de": {
+"question": "Was misst man in Ampere?",
+"options": [
+"Die Kraft",
+"Die Frequenz",
+"Die elektrische Stromstärke",
+"Der Druck"
+]
+},
+"id": {
+"question": "Ampere adalah satuan untuk apa?",
+"options": [
+"Gaya",
+"Frekuensi",
+"Arus listrik",
+"Tekanan"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in candelas?",
+"options": [
+"Electric current",
+"Speed",
+"Amount of substance",
+"Luminous intensity"
+],
+"answer": 3,
+"level": 3,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en candelas ?",
+"options": [
+"L’intensité du courant électrique",
+"La vitesse",
+"La quantité de matière",
+"L’intensité lumineuse"
+]
+},
+"es": {
+"question": "¿Qué se mide en candelas?",
+"options": [
+"La corriente eléctrica",
+"La velocidad",
+"La cantidad de sustancia",
+"La intensidad luminosa"
+]
+},
+"pt": {
+"question": "O que se mede em candelas?",
+"options": [
+"A corrente elétrica",
+"A velocidade",
+"A quantidade de matéria",
+"A intensidade luminosa"
+]
+},
+"it": {
+"question": "Che cosa si misura in candele?",
+"options": [
+"La corrente elettrica",
+"La velocità",
+"La quantità di sostanza",
+"L’intensità luminosa"
+]
+},
+"ru": {
+"question": "Что измеряют в канделах?",
+"options": [
+"Силу электрического тока",
+"Скорость",
+"Количество вещества",
+"Силу света"
+]
+},
+"zh": {
+"question": "坎德拉是哪种量的单位？",
+"options": [
+"电流",
+"速度",
+"物质的量",
+"发光强度"
+]
+},
+"ja": {
+"question": "カンデラは何の単位？",
+"options": [
+"電流",
+"速さ",
+"物質量",
+"光度"
+]
+},
+"tr": {
+"question": "Kandela neyin birimidir?",
+"options": [
+"Elektrik akımı",
+"Hız",
+"Madde miktarı",
+"Işık şiddeti"
+]
+},
+"de": {
+"question": "Was misst man in Candela?",
+"options": [
+"Die elektrische Stromstärke",
+"Die Geschwindigkeit",
+"Die Stoffmenge",
+"Die Lichtstärke"
+]
+},
+"id": {
+"question": "Kandela adalah satuan untuk apa?",
+"options": [
+"Arus listrik",
+"Kecepatan",
+"Jumlah zat",
+"Intensitas cahaya"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is measured in moles?",
+"options": [
+"Energy",
+"Amount of substance",
+"Force",
+"Luminous intensity"
+],
+"answer": 1,
+"level": 3,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Que mesure-t-on en moles ?",
+"options": [
+"L’énergie",
+"La quantité de matière",
+"La force",
+"L’intensité lumineuse"
+]
+},
+"es": {
+"question": "¿Qué se mide en moles?",
+"options": [
+"La energía",
+"La cantidad de sustancia",
+"La fuerza",
+"La intensidad luminosa"
+]
+},
+"pt": {
+"question": "O que se mede em mols?",
+"options": [
+"A energia",
+"A quantidade de matéria",
+"A força",
+"A intensidade luminosa"
+]
+},
+"it": {
+"question": "Che cosa si misura in moli?",
+"options": [
+"L’energia",
+"La quantità di sostanza",
+"La forza",
+"L’intensità luminosa"
+]
+},
+"ru": {
+"question": "Что измеряют в молях?",
+"options": [
+"Энергию",
+"Количество вещества",
+"Силу",
+"Силу света"
+]
+},
+"zh": {
+"question": "摩尔是哪种量的单位？",
+"options": [
+"能量",
+"物质的量",
+"力",
+"发光强度"
+]
+},
+"ja": {
+"question": "モルは何の単位？",
+"options": [
+"エネルギー",
+"物質量",
+"力",
+"光度"
+]
+},
+"tr": {
+"question": "Mol neyin birimidir?",
+"options": [
+"Enerji",
+"Madde miktarı",
+"Kuvvet",
+"Işık şiddeti"
+]
+},
+"de": {
+"question": "Was misst man in Mol?",
+"options": [
+"Die Energie",
+"Die Stoffmenge",
+"Die Kraft",
+"Die Lichtstärke"
+]
+},
+"id": {
+"question": "Mol adalah satuan untuk apa?",
+"options": [
+"Energi",
+"Jumlah zat",
+"Gaya",
+"Intensitas cahaya"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What is the largest organ of the human body?",
+"options": [
+"The skin",
+"The liver",
+"The lungs",
+"The brain"
+],
+"answer": 0,
+"level": 1,
+"source": "Live Science, human body",
+"i18n": {
+"fr": {
+"question": "Quel est le plus grand organe du corps humain ?",
+"options": [
+"La peau",
+"Le foie",
+"Les poumons",
+"Le cerveau"
+]
+},
+"es": {
+"question": "¿Cuál es el órgano más grande del cuerpo humano?",
+"options": [
+"La piel",
+"El hígado",
+"Los pulmones",
+"El cerebro"
+]
+},
+"pt": {
+"question": "Qual é o maior órgão do corpo humano?",
+"options": [
+"A pele",
+"O fígado",
+"Os pulmões",
+"O cérebro"
+]
+},
+"it": {
+"question": "Qual è l’organo più grande del corpo umano?",
+"options": [
+"La pelle",
+"Il fegato",
+"I polmoni",
+"Il cervello"
+]
+},
+"ru": {
+"question": "Какой орган человеческого тела самый большой?",
+"options": [
+"Кожа",
+"Печень",
+"Лёгкие",
+"Мозг"
+]
+},
+"zh": {
+"question": "人体最大的器官是什么？",
+"options": [
+"皮肤",
+"肝脏",
+"肺",
+"大脑"
+]
+},
+"ja": {
+"question": "人体で最も大きい臓器・器官は？",
+"options": [
+"皮膚",
+"肝臓",
+"肺",
+"脳"
+]
+},
+"tr": {
+"question": "İnsan vücudunun en büyük organı hangisidir?",
+"options": [
+"Deri",
+"Karaciğer",
+"Akciğerler",
+"Beyin"
+]
+},
+"de": {
+"question": "Welches ist das größte Organ des menschlichen Körpers?",
+"options": [
+"Die Haut",
+"Die Leber",
+"Die Lunge",
+"Das Gehirn"
+]
+},
+"id": {
+"question": "Organ terbesar tubuh manusia adalah?",
+"options": [
+"Kulit",
+"Hati",
+"Paru-paru",
+"Otak"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which organ produces insulin?",
+"options": [
+"The liver",
+"The kidneys",
+"The pancreas",
+"The spleen"
+],
+"answer": 2,
+"level": 2,
+"source": "Live Science, human body",
+"i18n": {
+"fr": {
+"question": "Quel organe produit l’insuline ?",
+"options": [
+"Le foie",
+"Les reins",
+"Le pancréas",
+"La rate"
+]
+},
+"es": {
+"question": "¿Qué órgano produce la insulina?",
+"options": [
+"El hígado",
+"Los riñones",
+"El páncreas",
+"El bazo"
+]
+},
+"pt": {
+"question": "Qual órgão produz a insulina?",
+"options": [
+"O fígado",
+"Os rins",
+"O pâncreas",
+"O baço"
+]
+},
+"it": {
+"question": "Quale organo produce l’insulina?",
+"options": [
+"Il fegato",
+"I reni",
+"Il pancreas",
+"La milza"
+]
+},
+"ru": {
+"question": "Какой орган вырабатывает инсулин?",
+"options": [
+"Печень",
+"Почки",
+"Поджелудочная железа",
+"Селезёнка"
+]
+},
+"zh": {
+"question": "哪个器官分泌胰岛素？",
+"options": [
+"肝脏",
+"肾脏",
+"胰腺",
+"脾脏"
+]
+},
+"ja": {
+"question": "インスリンを作る臓器は？",
+"options": [
+"肝臓",
+"腎臓",
+"膵臓",
+"脾臓"
+]
+},
+"tr": {
+"question": "İnsülini hangi organ üretir?",
+"options": [
+"Karaciğer",
+"Böbrekler",
+"Pankreas",
+"Dalak"
+]
+},
+"de": {
+"question": "Welches Organ produziert Insulin?",
+"options": [
+"Die Leber",
+"Die Nieren",
+"Die Bauchspeicheldrüse",
+"Die Milz"
+]
+},
+"id": {
+"question": "Organ mana yang memproduksi insulin?",
+"options": [
+"Hati",
+"Ginjal",
+"Pankreas",
+"Limpa"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Where is the longest bone in the human body?",
+"options": [
+"In the arm",
+"In the back",
+"In the foot",
+"In the thigh"
+],
+"answer": 3,
+"level": 1,
+"source": "Live Science, longest and shortest bones",
+"i18n": {
+"fr": {
+"question": "Où se trouve l’os le plus long du corps humain ?",
+"options": [
+"Dans le bras",
+"Dans le dos",
+"Dans le pied",
+"Dans la cuisse"
+]
+},
+"es": {
+"question": "¿Dónde está el hueso más largo del cuerpo humano?",
+"options": [
+"En el brazo",
+"En la espalda",
+"En el pie",
+"En el muslo"
+]
+},
+"pt": {
+"question": "Onde fica o osso mais longo do corpo humano?",
+"options": [
+"No braço",
+"Nas costas",
+"No pé",
+"Na coxa"
+]
+},
+"it": {
+"question": "Dove si trova l’osso più lungo del corpo umano?",
+"options": [
+"Nel braccio",
+"Nella schiena",
+"Nel piede",
+"Nella coscia"
+]
+},
+"ru": {
+"question": "Где находится самая длинная кость человека?",
+"options": [
+"В руке",
+"В спине",
+"В стопе",
+"В бедре"
+]
+},
+"zh": {
+"question": "人体最长的骨头在哪里？",
+"options": [
+"手臂",
+"背部",
+"脚",
+"大腿"
+]
+},
+"ja": {
+"question": "人体で最も長い骨はどこにある？",
+"options": [
+"腕",
+"背中",
+"足先",
+"太もも"
+]
+},
+"tr": {
+"question": "İnsan vücudunun en uzun kemiği nerededir?",
+"options": [
+"Kolda",
+"Sırtta",
+"Ayakta",
+"Uylukta"
+]
+},
+"de": {
+"question": "Wo befindet sich der längste Knochen des Menschen?",
+"options": [
+"Im Arm",
+"Im Rücken",
+"Im Fuß",
+"Im Oberschenkel"
+]
+},
+"id": {
+"question": "Di mana letak tulang terpanjang manusia?",
+"options": [
+"Di lengan",
+"Di punggung",
+"Di kaki bagian bawah",
+"Di paha"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Where is the smallest bone in the human body?",
+"options": [
+"In the nose",
+"In the ear",
+"In the hand",
+"In the foot"
+],
+"answer": 1,
+"level": 2,
+"source": "Live Science, longest and shortest bones",
+"i18n": {
+"fr": {
+"question": "Où se trouve le plus petit os du corps humain ?",
+"options": [
+"Dans le nez",
+"Dans l’oreille",
+"Dans la main",
+"Dans le pied"
+]
+},
+"es": {
+"question": "¿Dónde está el hueso más pequeño del cuerpo humano?",
+"options": [
+"En la nariz",
+"En el oído",
+"En la mano",
+"En el pie"
+]
+},
+"pt": {
+"question": "Onde fica o menor osso do corpo humano?",
+"options": [
+"No nariz",
+"No ouvido",
+"Na mão",
+"No pé"
+]
+},
+"it": {
+"question": "Dove si trova l’osso più piccolo del corpo umano?",
+"options": [
+"Nel naso",
+"Nell’orecchio",
+"Nella mano",
+"Nel piede"
+]
+},
+"ru": {
+"question": "Где находится самая маленькая кость человека?",
+"options": [
+"В носу",
+"В ухе",
+"В кисти руки",
+"В стопе"
+]
+},
+"zh": {
+"question": "人体最小的骨头在哪里？",
+"options": [
+"鼻子",
+"耳朵",
+"手",
+"脚"
+]
+},
+"ja": {
+"question": "人体で最も小さい骨はどこにある？",
+"options": [
+"鼻",
+"耳",
+"手",
+"足先"
+]
+},
+"tr": {
+"question": "İnsan vücudunun en küçük kemiği nerededir?",
+"options": [
+"Burunda",
+"Kulakta",
+"Elde",
+"Ayakta"
+]
+},
+"de": {
+"question": "Wo befindet sich der kleinste Knochen des Menschen?",
+"options": [
+"In der Nase",
+"Im Ohr",
+"In der Hand",
+"Im Fuß"
+]
+},
+"id": {
+"question": "Di mana letak tulang terkecil manusia?",
+"options": [
+"Di hidung",
+"Di telinga",
+"Di tangan",
+"Di kaki bagian bawah"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "How many bones does an adult usually have?",
+"options": [
+"106",
+"156",
+"206",
+"306"
+],
+"answer": 2,
+"level": 2,
+"source": "Discover Magazine, the human body",
+"i18n": {
+"fr": {
+"question": "Combien d’os un adulte a-t-il en général ?",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+},
+"es": {
+"question": "¿Cuántos huesos suele tener un adulto?",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+},
+"pt": {
+"question": "Quantos ossos um adulto costuma ter?",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+},
+"it": {
+"question": "Quante ossa ha di solito un adulto?",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+},
+"ru": {
+"question": "Сколько костей обычно у взрослого человека?",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+},
+"zh": {
+"question": "成年人通常有多少块骨头？",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+},
+"ja": {
+"question": "大人の骨はふつう何本？",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+},
+"tr": {
+"question": "Bir yetişkinde genellikle kaç kemik vardır?",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+},
+"de": {
+"question": "Wie viele Knochen hat ein Erwachsener normalerweise?",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+},
+"id": {
+"question": "Berapa jumlah tulang orang dewasa pada umumnya?",
+"options": [
+"106",
+"156",
+"206",
+"306"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "How many chambers does the human heart have?",
+"options": [
+"2",
+"3",
+"4",
+"6"
+],
+"answer": 2,
+"level": 1,
+"source": "IIT Kanpur, SATHEE Biology",
+"i18n": {
+"fr": {
+"question": "Combien de cavités le cœur humain a-t-il ?",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+},
+"es": {
+"question": "¿Cuántas cavidades tiene el corazón humano?",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+},
+"pt": {
+"question": "Quantas cavidades tem o coração humano?",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+},
+"it": {
+"question": "Quante cavità ha il cuore umano?",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+},
+"ru": {
+"question": "Сколько камер в сердце человека?",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+},
+"zh": {
+"question": "人的心脏有几个腔？",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+},
+"ja": {
+"question": "人の心臓にはいくつの部屋がある？",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+},
+"tr": {
+"question": "İnsan kalbinde kaç odacık vardır?",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+},
+"de": {
+"question": "Wie viele Kammern und Vorhöfe hat das menschliche Herz insgesamt?",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+},
+"id": {
+"question": "Ada berapa ruang di jantung manusia?",
+"options": [
+"2",
+"3",
+"4",
+"6"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "How many elements are there in the periodic table?",
+"options": [
+"88",
+"98",
+"118",
+"148"
+],
+"answer": 2,
+"level": 2,
+"source": "IUPAC, table of the elements",
+"i18n": {
+"fr": {
+"question": "Combien d’éléments le tableau périodique compte-t-il ?",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+},
+"es": {
+"question": "¿Cuántos elementos tiene la tabla periódica?",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+},
+"pt": {
+"question": "Quantos elementos tem a tabela periódica?",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+},
+"it": {
+"question": "Quanti elementi ci sono nella tavola periodica?",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+},
+"ru": {
+"question": "Сколько элементов в периодической таблице?",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+},
+"zh": {
+"question": "元素周期表中有多少种元素？",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+},
+"ja": {
+"question": "周期表にある元素はいくつ？",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+},
+"tr": {
+"question": "Periyodik tabloda kaç element vardır?",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+},
+"de": {
+"question": "Wie viele Elemente hat das Periodensystem?",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+},
+"id": {
+"question": "Ada berapa unsur dalam tabel periodik?",
+"options": [
+"88",
+"98",
+"118",
+"148"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "How many base units does the International System (SI) have?",
+"options": [
+"5",
+"7",
+"10",
+"12"
+],
+"answer": 1,
+"level": 3,
+"source": "BIPM, International System of Units (SI)",
+"i18n": {
+"fr": {
+"question": "Combien d’unités de base le Système international (SI) compte-t-il ?",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+},
+"es": {
+"question": "¿Cuántas unidades básicas tiene el Sistema Internacional (SI)?",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+},
+"pt": {
+"question": "Quantas unidades de base tem o Sistema Internacional (SI)?",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+},
+"it": {
+"question": "Quante unità di base ha il Sistema internazionale (SI)?",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+},
+"ru": {
+"question": "Сколько основных единиц в Международной системе (СИ)?",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+},
+"zh": {
+"question": "国际单位制（SI）有几个基本单位？",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+},
+"ja": {
+"question": "国際単位系（SI）の基本単位はいくつ？",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+},
+"tr": {
+"question": "Uluslararası Birimler Sistemi’nde (SI) kaç temel birim vardır?",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+},
+"de": {
+"question": "Wie viele Basiseinheiten hat das Internationale Einheitensystem (SI)?",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+},
+"id": {
+"question": "Ada berapa satuan pokok dalam Sistem Internasional (SI)?",
+"options": [
+"5",
+"7",
+"10",
+"12"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which mineral is the hardest?",
+"options": [
+"Diamond",
+"Quartz",
+"Topaz",
+"Corundum"
+],
+"answer": 0,
+"level": 1,
+"source": "Queensborough Community College, Hardness of Minerals",
+"i18n": {
+"fr": {
+"question": "Quel minéral est le plus dur ?",
+"options": [
+"Le diamant",
+"Le quartz",
+"La topaze",
+"Le corindon"
+]
+},
+"es": {
+"question": "¿Qué mineral es el más duro?",
+"options": [
+"El diamante",
+"El cuarzo",
+"El topacio",
+"El corindón"
+]
+},
+"pt": {
+"question": "Qual mineral é o mais duro?",
+"options": [
+"O diamante",
+"O quartzo",
+"O topázio",
+"O coríndon"
+]
+},
+"it": {
+"question": "Quale minerale è il più duro?",
+"options": [
+"Il diamante",
+"Il quarzo",
+"Il topazio",
+"Il corindone"
+]
+},
+"ru": {
+"question": "Какой минерал самый твёрдый?",
+"options": [
+"Алмаз",
+"Кварц",
+"Топаз",
+"Корунд"
+]
+},
+"zh": {
+"question": "哪种矿物最硬？",
+"options": [
+"钻石",
+"石英",
+"黄玉",
+"刚玉"
+]
+},
+"ja": {
+"question": "最も硬い鉱物は？",
+"options": [
+"ダイヤモンド",
+"石英",
+"トパーズ",
+"コランダム"
+]
+},
+"tr": {
+"question": "En sert mineral hangisidir?",
+"options": [
+"Elmas",
+"Kuvars",
+"Topaz",
+"Korindon"
+]
+},
+"de": {
+"question": "Welches Mineral ist das härteste?",
+"options": [
+"Diamant",
+"Quarz",
+"Topas",
+"Korund"
+]
+},
+"id": {
+"question": "Mineral mana yang paling keras?",
+"options": [
+"Intan",
+"Kuarsa",
+"Topas",
+"Korundum"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "Which mineral is the softest on the Mohs scale?",
+"options": [
+"Gypsum",
+"Quartz",
+"Talc",
+"Topaz"
+],
+"answer": 2,
+"level": 3,
+"source": "Queensborough Community College, Hardness of Minerals",
+"i18n": {
+"fr": {
+"question": "Quel minéral est le plus tendre sur l’échelle de Mohs ?",
+"options": [
+"Le gypse",
+"Le quartz",
+"Le talc",
+"La topaze"
+]
+},
+"es": {
+"question": "¿Qué mineral es el más blando en la escala de Mohs?",
+"options": [
+"El yeso",
+"El cuarzo",
+"El talco",
+"El topacio"
+]
+},
+"pt": {
+"question": "Qual mineral é o mais mole na escala de Mohs?",
+"options": [
+"A gipsita",
+"O quartzo",
+"O talco",
+"O topázio"
+]
+},
+"it": {
+"question": "Quale minerale è il più tenero nella scala di Mohs?",
+"options": [
+"Il gesso",
+"Il quarzo",
+"Il talco",
+"Il topazio"
+]
+},
+"ru": {
+"question": "Какой минерал самый мягкий по шкале Мооса?",
+"options": [
+"Гипс",
+"Кварц",
+"Тальк",
+"Топаз"
+]
+},
+"zh": {
+"question": "莫氏硬度表中最软的矿物是哪一种？",
+"options": [
+"石膏",
+"石英",
+"滑石",
+"黄玉"
+]
+},
+"ja": {
+"question": "モース硬度で最も軟らかい鉱物は？",
+"options": [
+"石膏",
+"石英",
+"滑石（タルク）",
+"トパーズ"
+]
+},
+"tr": {
+"question": "Mohs ölçeğinde en yumuşak mineral hangisidir?",
+"options": [
+"Alçıtaşı",
+"Kuvars",
+"Talk",
+"Topaz"
+]
+},
+"de": {
+"question": "Welches Mineral ist auf der Mohs-Skala das weichste?",
+"options": [
+"Gips",
+"Quarz",
+"Talk",
+"Topas"
+]
+},
+"id": {
+"question": "Mineral mana yang paling lunak pada skala Mohs?",
+"options": [
+"Gipsum",
+"Kuarsa",
+"Talk",
+"Topas"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "What does the Mohs scale measure?",
+"options": [
+"The strength of earthquakes",
+"Wind speed",
+"The acidity of liquids",
+"The hardness of minerals"
+],
+"answer": 3,
+"level": 2,
+"source": "Queensborough Community College, Hardness of Minerals",
+"i18n": {
+"fr": {
+"question": "Que mesure l’échelle de Mohs ?",
+"options": [
+"La force des séismes",
+"La vitesse du vent",
+"L’acidité des liquides",
+"La dureté des minéraux"
+]
+},
+"es": {
+"question": "¿Qué mide la escala de Mohs?",
+"options": [
+"La fuerza de los terremotos",
+"La velocidad del viento",
+"La acidez de los líquidos",
+"La dureza de los minerales"
+]
+},
+"pt": {
+"question": "O que mede a escala de Mohs?",
+"options": [
+"A força dos terremotos",
+"A velocidade do vento",
+"A acidez dos líquidos",
+"A dureza dos minerais"
+]
+},
+"it": {
+"question": "Che cosa misura la scala di Mohs?",
+"options": [
+"La forza dei terremoti",
+"La velocità del vento",
+"L’acidità dei liquidi",
+"La durezza dei minerali"
+]
+},
+"ru": {
+"question": "Что измеряет шкала Мооса?",
+"options": [
+"Силу землетрясений",
+"Скорость ветра",
+"Кислотность жидкостей",
+"Твёрдость минералов"
+]
+},
+"zh": {
+"question": "莫氏标度衡量的是什么？",
+"options": [
+"地震的强度",
+"风速",
+"液体的酸度",
+"矿物的硬度"
+]
+},
+"ja": {
+"question": "モース・スケールは何を測るもの？",
+"options": [
+"地震の強さ",
+"風の速さ",
+"液体の酸性度",
+"鉱物の硬さ"
+]
+},
+"tr": {
+"question": "Mohs ölçeği neyi ölçer?",
+"options": [
+"Depremlerin gücü",
+"Rüzgâr hızı",
+"Sıvıların asitliği",
+"Minerallerin sertliği"
+]
+},
+"de": {
+"question": "Was misst die Mohs-Skala?",
+"options": [
+"Die Stärke von Erdbeben",
+"Die Windgeschwindigkeit",
+"Den Säuregehalt von Flüssigkeiten",
+"Die Härte von Mineralen"
+]
+},
+"id": {
+"question": "Apa yang diukur oleh skala Mohs?",
+"options": [
+"Kekuatan gempa bumi",
+"Kecepatan angin",
+"Keasaman cairan",
+"Kekerasan mineral"
+]
+}
+}
+}
+]

@@ -1,0 +1,5147 @@
+[
+{
+"theme": "planet",
+"question": "Counting from the Sun, which planet is number 1?",
+"options": [
+"Venus",
+"Mars",
+"Neptune",
+"Mercury"
+],
+"answer": 3,
+"level": 1,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "En partant du Soleil, quelle planète est la numéro 1 ?",
+"options": [
+"Vénus",
+"Mars",
+"Neptune",
+"Mercure"
+]
+},
+"es": {
+"question": "Contando desde el Sol, ¿qué planeta es el número 1?",
+"options": [
+"Venus",
+"Marte",
+"Neptuno",
+"Mercurio"
+]
+},
+"pt": {
+"question": "Contando a partir do Sol, qual planeta é o número 1?",
+"options": [
+"Vênus",
+"Marte",
+"Netuno",
+"Mercúrio"
+]
+},
+"it": {
+"question": "Partendo dal Sole, qual è il pianeta numero 1?",
+"options": [
+"Venere",
+"Marte",
+"Nettuno",
+"Mercurio"
+]
+},
+"ru": {
+"question": "Какая планета стоит под номером 1, если считать от Солнца?",
+"options": [
+"Венера",
+"Марс",
+"Нептун",
+"Меркурий"
+]
+},
+"zh": {
+"question": "从太阳往外数，第1颗行星是哪一颗？",
+"options": [
+"金星",
+"火星",
+"海王星",
+"水星"
+]
+},
+"ja": {
+"question": "太陽から数えて1番目の惑星は？",
+"options": [
+"金星",
+"火星",
+"海王星",
+"水星"
+]
+},
+"tr": {
+"question": "Güneş’ten başlayarak 1. gezegen hangisidir?",
+"options": [
+"Venüs",
+"Mars",
+"Neptün",
+"Merkür"
+]
+},
+"de": {
+"question": "Welcher Planet ist, von der Sonne aus gezählt, Nummer 1?",
+"options": [
+"Venus",
+"Mars",
+"Neptun",
+"Merkur"
+]
+},
+"id": {
+"question": "Dihitung dari Matahari, planet nomor 1 adalah?",
+"options": [
+"Venus",
+"Mars",
+"Neptunus",
+"Merkurius"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Counting from the Sun, which planet is number 2?",
+"options": [
+"Mercury",
+"Venus",
+"Mars",
+"Jupiter"
+],
+"answer": 1,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "En partant du Soleil, quelle planète est la numéro 2 ?",
+"options": [
+"Mercure",
+"Vénus",
+"Mars",
+"Jupiter"
+]
+},
+"es": {
+"question": "Contando desde el Sol, ¿qué planeta es el número 2?",
+"options": [
+"Mercurio",
+"Venus",
+"Marte",
+"Júpiter"
+]
+},
+"pt": {
+"question": "Contando a partir do Sol, qual planeta é o número 2?",
+"options": [
+"Mercúrio",
+"Vênus",
+"Marte",
+"Júpiter"
+]
+},
+"it": {
+"question": "Partendo dal Sole, qual è il pianeta numero 2?",
+"options": [
+"Mercurio",
+"Venere",
+"Marte",
+"Giove"
+]
+},
+"ru": {
+"question": "Какая планета стоит под номером 2, если считать от Солнца?",
+"options": [
+"Меркурий",
+"Венера",
+"Марс",
+"Юпитер"
+]
+},
+"zh": {
+"question": "从太阳往外数，第2颗行星是哪一颗？",
+"options": [
+"水星",
+"金星",
+"火星",
+"木星"
+]
+},
+"ja": {
+"question": "太陽から数えて2番目の惑星は？",
+"options": [
+"水星",
+"金星",
+"火星",
+"木星"
+]
+},
+"tr": {
+"question": "Güneş’ten başlayarak 2. gezegen hangisidir?",
+"options": [
+"Merkür",
+"Venüs",
+"Mars",
+"Jüpiter"
+]
+},
+"de": {
+"question": "Welcher Planet ist, von der Sonne aus gezählt, Nummer 2?",
+"options": [
+"Merkur",
+"Venus",
+"Mars",
+"Jupiter"
+]
+},
+"id": {
+"question": "Dihitung dari Matahari, planet nomor 2 adalah?",
+"options": [
+"Merkurius",
+"Venus",
+"Mars",
+"Jupiter"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Counting from the Sun, which planet is number 3?",
+"options": [
+"Earth",
+"Venus",
+"Mars",
+"Jupiter"
+],
+"answer": 0,
+"level": 1,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "En partant du Soleil, quelle planète est la numéro 3 ?",
+"options": [
+"La Terre",
+"Vénus",
+"Mars",
+"Jupiter"
+]
+},
+"es": {
+"question": "Contando desde el Sol, ¿qué planeta es el número 3?",
+"options": [
+"La Tierra",
+"Venus",
+"Marte",
+"Júpiter"
+]
+},
+"pt": {
+"question": "Contando a partir do Sol, qual planeta é o número 3?",
+"options": [
+"Terra",
+"Vênus",
+"Marte",
+"Júpiter"
+]
+},
+"it": {
+"question": "Partendo dal Sole, qual è il pianeta numero 3?",
+"options": [
+"Terra",
+"Venere",
+"Marte",
+"Giove"
+]
+},
+"ru": {
+"question": "Какая планета стоит под номером 3, если считать от Солнца?",
+"options": [
+"Земля",
+"Венера",
+"Марс",
+"Юпитер"
+]
+},
+"zh": {
+"question": "从太阳往外数，第3颗行星是哪一颗？",
+"options": [
+"地球",
+"金星",
+"火星",
+"木星"
+]
+},
+"ja": {
+"question": "太陽から数えて3番目の惑星は？",
+"options": [
+"地球",
+"金星",
+"火星",
+"木星"
+]
+},
+"tr": {
+"question": "Güneş’ten başlayarak 3. gezegen hangisidir?",
+"options": [
+"Dünya",
+"Venüs",
+"Mars",
+"Jüpiter"
+]
+},
+"de": {
+"question": "Welcher Planet ist, von der Sonne aus gezählt, Nummer 3?",
+"options": [
+"Erde",
+"Venus",
+"Mars",
+"Jupiter"
+]
+},
+"id": {
+"question": "Dihitung dari Matahari, planet nomor 3 adalah?",
+"options": [
+"Bumi",
+"Venus",
+"Mars",
+"Jupiter"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Counting from the Sun, which planet is number 4?",
+"options": [
+"Venus",
+"Jupiter",
+"Mars",
+"Saturn"
+],
+"answer": 2,
+"level": 1,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "En partant du Soleil, quelle planète est la numéro 4 ?",
+"options": [
+"Vénus",
+"Jupiter",
+"Mars",
+"Saturne"
+]
+},
+"es": {
+"question": "Contando desde el Sol, ¿qué planeta es el número 4?",
+"options": [
+"Venus",
+"Júpiter",
+"Marte",
+"Saturno"
+]
+},
+"pt": {
+"question": "Contando a partir do Sol, qual planeta é o número 4?",
+"options": [
+"Vênus",
+"Júpiter",
+"Marte",
+"Saturno"
+]
+},
+"it": {
+"question": "Partendo dal Sole, qual è il pianeta numero 4?",
+"options": [
+"Venere",
+"Giove",
+"Marte",
+"Saturno"
+]
+},
+"ru": {
+"question": "Какая планета стоит под номером 4, если считать от Солнца?",
+"options": [
+"Венера",
+"Юпитер",
+"Марс",
+"Сатурн"
+]
+},
+"zh": {
+"question": "从太阳往外数，第4颗行星是哪一颗？",
+"options": [
+"金星",
+"木星",
+"火星",
+"土星"
+]
+},
+"ja": {
+"question": "太陽から数えて4番目の惑星は？",
+"options": [
+"金星",
+"木星",
+"火星",
+"土星"
+]
+},
+"tr": {
+"question": "Güneş’ten başlayarak 4. gezegen hangisidir?",
+"options": [
+"Venüs",
+"Jüpiter",
+"Mars",
+"Satürn"
+]
+},
+"de": {
+"question": "Welcher Planet ist, von der Sonne aus gezählt, Nummer 4?",
+"options": [
+"Venus",
+"Jupiter",
+"Mars",
+"Saturn"
+]
+},
+"id": {
+"question": "Dihitung dari Matahari, planet nomor 4 adalah?",
+"options": [
+"Venus",
+"Jupiter",
+"Mars",
+"Saturnus"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Counting from the Sun, which planet is number 5?",
+"options": [
+"Mars",
+"Saturn",
+"Uranus",
+"Jupiter"
+],
+"answer": 3,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "En partant du Soleil, quelle planète est la numéro 5 ?",
+"options": [
+"Mars",
+"Saturne",
+"Uranus",
+"Jupiter"
+]
+},
+"es": {
+"question": "Contando desde el Sol, ¿qué planeta es el número 5?",
+"options": [
+"Marte",
+"Saturno",
+"Urano",
+"Júpiter"
+]
+},
+"pt": {
+"question": "Contando a partir do Sol, qual planeta é o número 5?",
+"options": [
+"Marte",
+"Saturno",
+"Urano",
+"Júpiter"
+]
+},
+"it": {
+"question": "Partendo dal Sole, qual è il pianeta numero 5?",
+"options": [
+"Marte",
+"Saturno",
+"Urano",
+"Giove"
+]
+},
+"ru": {
+"question": "Какая планета стоит под номером 5, если считать от Солнца?",
+"options": [
+"Марс",
+"Сатурн",
+"Уран",
+"Юпитер"
+]
+},
+"zh": {
+"question": "从太阳往外数，第5颗行星是哪一颗？",
+"options": [
+"火星",
+"土星",
+"天王星",
+"木星"
+]
+},
+"ja": {
+"question": "太陽から数えて5番目の惑星は？",
+"options": [
+"火星",
+"土星",
+"天王星",
+"木星"
+]
+},
+"tr": {
+"question": "Güneş’ten başlayarak 5. gezegen hangisidir?",
+"options": [
+"Mars",
+"Satürn",
+"Uranüs",
+"Jüpiter"
+]
+},
+"de": {
+"question": "Welcher Planet ist, von der Sonne aus gezählt, Nummer 5?",
+"options": [
+"Mars",
+"Saturn",
+"Uranus",
+"Jupiter"
+]
+},
+"id": {
+"question": "Dihitung dari Matahari, planet nomor 5 adalah?",
+"options": [
+"Mars",
+"Saturnus",
+"Uranus",
+"Jupiter"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Counting from the Sun, which planet is number 6?",
+"options": [
+"Jupiter",
+"Saturn",
+"Uranus",
+"Neptune"
+],
+"answer": 1,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "En partant du Soleil, quelle planète est la numéro 6 ?",
+"options": [
+"Jupiter",
+"Saturne",
+"Uranus",
+"Neptune"
+]
+},
+"es": {
+"question": "Contando desde el Sol, ¿qué planeta es el número 6?",
+"options": [
+"Júpiter",
+"Saturno",
+"Urano",
+"Neptuno"
+]
+},
+"pt": {
+"question": "Contando a partir do Sol, qual planeta é o número 6?",
+"options": [
+"Júpiter",
+"Saturno",
+"Urano",
+"Netuno"
+]
+},
+"it": {
+"question": "Partendo dal Sole, qual è il pianeta numero 6?",
+"options": [
+"Giove",
+"Saturno",
+"Urano",
+"Nettuno"
+]
+},
+"ru": {
+"question": "Какая планета стоит под номером 6, если считать от Солнца?",
+"options": [
+"Юпитер",
+"Сатурн",
+"Уран",
+"Нептун"
+]
+},
+"zh": {
+"question": "从太阳往外数，第6颗行星是哪一颗？",
+"options": [
+"木星",
+"土星",
+"天王星",
+"海王星"
+]
+},
+"ja": {
+"question": "太陽から数えて6番目の惑星は？",
+"options": [
+"木星",
+"土星",
+"天王星",
+"海王星"
+]
+},
+"tr": {
+"question": "Güneş’ten başlayarak 6. gezegen hangisidir?",
+"options": [
+"Jüpiter",
+"Satürn",
+"Uranüs",
+"Neptün"
+]
+},
+"de": {
+"question": "Welcher Planet ist, von der Sonne aus gezählt, Nummer 6?",
+"options": [
+"Jupiter",
+"Saturn",
+"Uranus",
+"Neptun"
+]
+},
+"id": {
+"question": "Dihitung dari Matahari, planet nomor 6 adalah?",
+"options": [
+"Jupiter",
+"Saturnus",
+"Uranus",
+"Neptunus"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Counting from the Sun, which planet is number 7?",
+"options": [
+"Uranus",
+"Saturn",
+"Neptune",
+"Jupiter"
+],
+"answer": 0,
+"level": 3,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "En partant du Soleil, quelle planète est la numéro 7 ?",
+"options": [
+"Uranus",
+"Saturne",
+"Neptune",
+"Jupiter"
+]
+},
+"es": {
+"question": "Contando desde el Sol, ¿qué planeta es el número 7?",
+"options": [
+"Urano",
+"Saturno",
+"Neptuno",
+"Júpiter"
+]
+},
+"pt": {
+"question": "Contando a partir do Sol, qual planeta é o número 7?",
+"options": [
+"Urano",
+"Saturno",
+"Netuno",
+"Júpiter"
+]
+},
+"it": {
+"question": "Partendo dal Sole, qual è il pianeta numero 7?",
+"options": [
+"Urano",
+"Saturno",
+"Nettuno",
+"Giove"
+]
+},
+"ru": {
+"question": "Какая планета стоит под номером 7, если считать от Солнца?",
+"options": [
+"Уран",
+"Сатурн",
+"Нептун",
+"Юпитер"
+]
+},
+"zh": {
+"question": "从太阳往外数，第7颗行星是哪一颗？",
+"options": [
+"天王星",
+"土星",
+"海王星",
+"木星"
+]
+},
+"ja": {
+"question": "太陽から数えて7番目の惑星は？",
+"options": [
+"天王星",
+"土星",
+"海王星",
+"木星"
+]
+},
+"tr": {
+"question": "Güneş’ten başlayarak 7. gezegen hangisidir?",
+"options": [
+"Uranüs",
+"Satürn",
+"Neptün",
+"Jüpiter"
+]
+},
+"de": {
+"question": "Welcher Planet ist, von der Sonne aus gezählt, Nummer 7?",
+"options": [
+"Uranus",
+"Saturn",
+"Neptun",
+"Jupiter"
+]
+},
+"id": {
+"question": "Dihitung dari Matahari, planet nomor 7 adalah?",
+"options": [
+"Uranus",
+"Saturnus",
+"Neptunus",
+"Jupiter"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Counting from the Sun, which planet is number 8?",
+"options": [
+"Uranus",
+"Saturn",
+"Neptune",
+"Mercury"
+],
+"answer": 2,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "En partant du Soleil, quelle planète est la numéro 8 ?",
+"options": [
+"Uranus",
+"Saturne",
+"Neptune",
+"Mercure"
+]
+},
+"es": {
+"question": "Contando desde el Sol, ¿qué planeta es el número 8?",
+"options": [
+"Urano",
+"Saturno",
+"Neptuno",
+"Mercurio"
+]
+},
+"pt": {
+"question": "Contando a partir do Sol, qual planeta é o número 8?",
+"options": [
+"Urano",
+"Saturno",
+"Netuno",
+"Mercúrio"
+]
+},
+"it": {
+"question": "Partendo dal Sole, qual è il pianeta numero 8?",
+"options": [
+"Urano",
+"Saturno",
+"Nettuno",
+"Mercurio"
+]
+},
+"ru": {
+"question": "Какая планета стоит под номером 8, если считать от Солнца?",
+"options": [
+"Уран",
+"Сатурн",
+"Нептун",
+"Меркурий"
+]
+},
+"zh": {
+"question": "从太阳往外数，第8颗行星是哪一颗？",
+"options": [
+"天王星",
+"土星",
+"海王星",
+"水星"
+]
+},
+"ja": {
+"question": "太陽から数えて8番目の惑星は？",
+"options": [
+"天王星",
+"土星",
+"海王星",
+"水星"
+]
+},
+"tr": {
+"question": "Güneş’ten başlayarak 8. gezegen hangisidir?",
+"options": [
+"Uranüs",
+"Satürn",
+"Neptün",
+"Merkür"
+]
+},
+"de": {
+"question": "Welcher Planet ist, von der Sonne aus gezählt, Nummer 8?",
+"options": [
+"Uranus",
+"Saturn",
+"Neptun",
+"Merkur"
+]
+},
+"id": {
+"question": "Dihitung dari Matahari, planet nomor 8 adalah?",
+"options": [
+"Uranus",
+"Saturnus",
+"Neptunus",
+"Merkurius"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Phobos orbit?",
+"options": [
+"Jupiter",
+"Saturn",
+"Neptune",
+"Mars"
+],
+"answer": 3,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Phobos ?",
+"options": [
+"Jupiter",
+"Saturne",
+"Neptune",
+"Mars"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Fobos?",
+"options": [
+"Júpiter",
+"Saturno",
+"Neptuno",
+"Marte"
+]
+},
+"pt": {
+"question": "A lua Fobos gira em torno de qual planeta?",
+"options": [
+"Júpiter",
+"Saturno",
+"Netuno",
+"Marte"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Fobos?",
+"options": [
+"Giove",
+"Saturno",
+"Nettuno",
+"Marte"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Фобос?",
+"options": [
+"Юпитер",
+"Сатурн",
+"Нептун",
+"Марс"
+]
+},
+"zh": {
+"question": "卫星“福波斯”围绕哪颗行星运行？",
+"options": [
+"木星",
+"土星",
+"海王星",
+"火星"
+]
+},
+"ja": {
+"question": "衛星「フォボス」はどの惑星を回っている？",
+"options": [
+"木星",
+"土星",
+"海王星",
+"火星"
+]
+},
+"tr": {
+"question": "Phobos adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Jüpiter",
+"Satürn",
+"Neptün",
+"Mars"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Phobos?",
+"options": [
+"Jupiter",
+"Saturn",
+"Neptun",
+"Mars"
+]
+},
+"id": {
+"question": "Bulan bernama Phobos mengorbit planet apa?",
+"options": [
+"Jupiter",
+"Saturnus",
+"Neptunus",
+"Mars"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Deimos orbit?",
+"options": [
+"Uranus",
+"Mars",
+"Saturn",
+"Jupiter"
+],
+"answer": 1,
+"level": 3,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Déimos ?",
+"options": [
+"Uranus",
+"Mars",
+"Saturne",
+"Jupiter"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Deimos?",
+"options": [
+"Urano",
+"Marte",
+"Saturno",
+"Júpiter"
+]
+},
+"pt": {
+"question": "A lua Deimos gira em torno de qual planeta?",
+"options": [
+"Urano",
+"Marte",
+"Saturno",
+"Júpiter"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Deimos?",
+"options": [
+"Urano",
+"Marte",
+"Saturno",
+"Giove"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Деймос?",
+"options": [
+"Уран",
+"Марс",
+"Сатурн",
+"Юпитер"
+]
+},
+"zh": {
+"question": "卫星“得摩斯”围绕哪颗行星运行？",
+"options": [
+"天王星",
+"火星",
+"土星",
+"木星"
+]
+},
+"ja": {
+"question": "衛星「ダイモス」はどの惑星を回っている？",
+"options": [
+"天王星",
+"火星",
+"土星",
+"木星"
+]
+},
+"tr": {
+"question": "Deimos adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Uranüs",
+"Mars",
+"Satürn",
+"Jüpiter"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Deimos?",
+"options": [
+"Uranus",
+"Mars",
+"Saturn",
+"Jupiter"
+]
+},
+"id": {
+"question": "Bulan bernama Deimos mengorbit planet apa?",
+"options": [
+"Uranus",
+"Mars",
+"Saturnus",
+"Jupiter"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Io orbit?",
+"options": [
+"Jupiter",
+"Saturn",
+"Mars",
+"Uranus"
+],
+"answer": 0,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Io ?",
+"options": [
+"Jupiter",
+"Saturne",
+"Mars",
+"Uranus"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Ío?",
+"options": [
+"Júpiter",
+"Saturno",
+"Marte",
+"Urano"
+]
+},
+"pt": {
+"question": "A lua Io gira em torno de qual planeta?",
+"options": [
+"Júpiter",
+"Saturno",
+"Marte",
+"Urano"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Io?",
+"options": [
+"Giove",
+"Saturno",
+"Marte",
+"Urano"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Ио?",
+"options": [
+"Юпитер",
+"Сатурн",
+"Марс",
+"Уран"
+]
+},
+"zh": {
+"question": "卫星“艾奥”围绕哪颗行星运行？",
+"options": [
+"木星",
+"土星",
+"火星",
+"天王星"
+]
+},
+"ja": {
+"question": "衛星「イオ」はどの惑星を回っている？",
+"options": [
+"木星",
+"土星",
+"火星",
+"天王星"
+]
+},
+"tr": {
+"question": "Io adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Jüpiter",
+"Satürn",
+"Mars",
+"Uranüs"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Io?",
+"options": [
+"Jupiter",
+"Saturn",
+"Mars",
+"Uranus"
+]
+},
+"id": {
+"question": "Bulan bernama Io mengorbit planet apa?",
+"options": [
+"Jupiter",
+"Saturnus",
+"Mars",
+"Uranus"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Europa orbit?",
+"options": [
+"Neptune",
+"Saturn",
+"Jupiter",
+"Mars"
+],
+"answer": 2,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Europe ?",
+"options": [
+"Neptune",
+"Saturne",
+"Jupiter",
+"Mars"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Europa?",
+"options": [
+"Neptuno",
+"Saturno",
+"Júpiter",
+"Marte"
+]
+},
+"pt": {
+"question": "A lua Europa gira em torno de qual planeta?",
+"options": [
+"Netuno",
+"Saturno",
+"Júpiter",
+"Marte"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Europa?",
+"options": [
+"Nettuno",
+"Saturno",
+"Giove",
+"Marte"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Европа?",
+"options": [
+"Нептун",
+"Сатурн",
+"Юпитер",
+"Марс"
+]
+},
+"zh": {
+"question": "卫星“欧罗巴”围绕哪颗行星运行？",
+"options": [
+"海王星",
+"土星",
+"木星",
+"火星"
+]
+},
+"ja": {
+"question": "衛星「エウロパ」はどの惑星を回っている？",
+"options": [
+"海王星",
+"土星",
+"木星",
+"火星"
+]
+},
+"tr": {
+"question": "Europa adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Neptün",
+"Satürn",
+"Jüpiter",
+"Mars"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Europa?",
+"options": [
+"Neptun",
+"Saturn",
+"Jupiter",
+"Mars"
+]
+},
+"id": {
+"question": "Bulan bernama Europa mengorbit planet apa?",
+"options": [
+"Neptunus",
+"Saturnus",
+"Jupiter",
+"Mars"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Callisto orbit?",
+"options": [
+"Uranus",
+"Neptune",
+"Saturn",
+"Jupiter"
+],
+"answer": 3,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Callisto ?",
+"options": [
+"Uranus",
+"Neptune",
+"Saturne",
+"Jupiter"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Calisto?",
+"options": [
+"Urano",
+"Neptuno",
+"Saturno",
+"Júpiter"
+]
+},
+"pt": {
+"question": "A lua Calisto gira em torno de qual planeta?",
+"options": [
+"Urano",
+"Netuno",
+"Saturno",
+"Júpiter"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Callisto?",
+"options": [
+"Urano",
+"Nettuno",
+"Saturno",
+"Giove"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Каллисто?",
+"options": [
+"Уран",
+"Нептун",
+"Сатурн",
+"Юпитер"
+]
+},
+"zh": {
+"question": "卫星“卡利斯托”围绕哪颗行星运行？",
+"options": [
+"天王星",
+"海王星",
+"土星",
+"木星"
+]
+},
+"ja": {
+"question": "衛星「カリスト」はどの惑星を回っている？",
+"options": [
+"天王星",
+"海王星",
+"土星",
+"木星"
+]
+},
+"tr": {
+"question": "Callisto adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Uranüs",
+"Neptün",
+"Satürn",
+"Jüpiter"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Kallisto?",
+"options": [
+"Uranus",
+"Neptun",
+"Saturn",
+"Jupiter"
+]
+},
+"id": {
+"question": "Bulan bernama Callisto mengorbit planet apa?",
+"options": [
+"Uranus",
+"Neptunus",
+"Saturnus",
+"Jupiter"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Titan orbit?",
+"options": [
+"Jupiter",
+"Saturn",
+"Uranus",
+"Mars"
+],
+"answer": 1,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Titan ?",
+"options": [
+"Jupiter",
+"Saturne",
+"Uranus",
+"Mars"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Titán?",
+"options": [
+"Júpiter",
+"Saturno",
+"Urano",
+"Marte"
+]
+},
+"pt": {
+"question": "A lua Titã gira em torno de qual planeta?",
+"options": [
+"Júpiter",
+"Saturno",
+"Urano",
+"Marte"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Titano?",
+"options": [
+"Giove",
+"Saturno",
+"Urano",
+"Marte"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Титан?",
+"options": [
+"Юпитер",
+"Сатурн",
+"Уран",
+"Марс"
+]
+},
+"zh": {
+"question": "卫星“泰坦”围绕哪颗行星运行？",
+"options": [
+"木星",
+"土星",
+"天王星",
+"火星"
+]
+},
+"ja": {
+"question": "衛星「タイタン」はどの惑星を回っている？",
+"options": [
+"木星",
+"土星",
+"天王星",
+"火星"
+]
+},
+"tr": {
+"question": "Titan adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Jüpiter",
+"Satürn",
+"Uranüs",
+"Mars"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Titan?",
+"options": [
+"Jupiter",
+"Saturn",
+"Uranus",
+"Mars"
+]
+},
+"id": {
+"question": "Bulan bernama Titan mengorbit planet apa?",
+"options": [
+"Jupiter",
+"Saturnus",
+"Uranus",
+"Mars"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Enceladus orbit?",
+"options": [
+"Saturn",
+"Neptune",
+"Jupiter",
+"Uranus"
+],
+"answer": 0,
+"level": 3,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Encelade ?",
+"options": [
+"Saturne",
+"Neptune",
+"Jupiter",
+"Uranus"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Encélado?",
+"options": [
+"Saturno",
+"Neptuno",
+"Júpiter",
+"Urano"
+]
+},
+"pt": {
+"question": "A lua Encélado gira em torno de qual planeta?",
+"options": [
+"Saturno",
+"Netuno",
+"Júpiter",
+"Urano"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Encelado?",
+"options": [
+"Saturno",
+"Nettuno",
+"Giove",
+"Urano"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Энцелад?",
+"options": [
+"Сатурн",
+"Нептун",
+"Юпитер",
+"Уран"
+]
+},
+"zh": {
+"question": "卫星“恩克拉多斯”围绕哪颗行星运行？",
+"options": [
+"土星",
+"海王星",
+"木星",
+"天王星"
+]
+},
+"ja": {
+"question": "衛星「エンケラドゥス」はどの惑星を回っている？",
+"options": [
+"土星",
+"海王星",
+"木星",
+"天王星"
+]
+},
+"tr": {
+"question": "Enceladus adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Satürn",
+"Neptün",
+"Jüpiter",
+"Uranüs"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Enceladus?",
+"options": [
+"Saturn",
+"Neptun",
+"Jupiter",
+"Uranus"
+]
+},
+"id": {
+"question": "Bulan bernama Enceladus mengorbit planet apa?",
+"options": [
+"Saturnus",
+"Neptunus",
+"Jupiter",
+"Uranus"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Titania orbit?",
+"options": [
+"Saturn",
+"Neptune",
+"Uranus",
+"Jupiter"
+],
+"answer": 2,
+"level": 3,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Titania ?",
+"options": [
+"Saturne",
+"Neptune",
+"Uranus",
+"Jupiter"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Titania?",
+"options": [
+"Saturno",
+"Neptuno",
+"Urano",
+"Júpiter"
+]
+},
+"pt": {
+"question": "A lua Titânia gira em torno de qual planeta?",
+"options": [
+"Saturno",
+"Netuno",
+"Urano",
+"Júpiter"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Titania?",
+"options": [
+"Saturno",
+"Nettuno",
+"Urano",
+"Giove"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Титания?",
+"options": [
+"Сатурн",
+"Нептун",
+"Уран",
+"Юпитер"
+]
+},
+"zh": {
+"question": "卫星“泰坦妮亚”围绕哪颗行星运行？",
+"options": [
+"土星",
+"海王星",
+"天王星",
+"木星"
+]
+},
+"ja": {
+"question": "衛星「チタニア」はどの惑星を回っている？",
+"options": [
+"土星",
+"海王星",
+"天王星",
+"木星"
+]
+},
+"tr": {
+"question": "Titania adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Satürn",
+"Neptün",
+"Uranüs",
+"Jüpiter"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Titania?",
+"options": [
+"Saturn",
+"Neptun",
+"Uranus",
+"Jupiter"
+]
+},
+"id": {
+"question": "Bulan bernama Titania mengorbit planet apa?",
+"options": [
+"Saturnus",
+"Neptunus",
+"Uranus",
+"Jupiter"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Miranda orbit?",
+"options": [
+"Jupiter",
+"Mars",
+"Neptune",
+"Uranus"
+],
+"answer": 3,
+"level": 3,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Miranda ?",
+"options": [
+"Jupiter",
+"Mars",
+"Neptune",
+"Uranus"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Miranda?",
+"options": [
+"Júpiter",
+"Marte",
+"Neptuno",
+"Urano"
+]
+},
+"pt": {
+"question": "A lua Miranda gira em torno de qual planeta?",
+"options": [
+"Júpiter",
+"Marte",
+"Netuno",
+"Urano"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Miranda?",
+"options": [
+"Giove",
+"Marte",
+"Nettuno",
+"Urano"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Миранда?",
+"options": [
+"Юпитер",
+"Марс",
+"Нептун",
+"Уран"
+]
+},
+"zh": {
+"question": "卫星“米兰达”围绕哪颗行星运行？",
+"options": [
+"木星",
+"火星",
+"海王星",
+"天王星"
+]
+},
+"ja": {
+"question": "衛星「ミランダ」はどの惑星を回っている？",
+"options": [
+"木星",
+"火星",
+"海王星",
+"天王星"
+]
+},
+"tr": {
+"question": "Miranda adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Jüpiter",
+"Mars",
+"Neptün",
+"Uranüs"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Miranda?",
+"options": [
+"Jupiter",
+"Mars",
+"Neptun",
+"Uranus"
+]
+},
+"id": {
+"question": "Bulan bernama Miranda mengorbit planet apa?",
+"options": [
+"Jupiter",
+"Mars",
+"Neptunus",
+"Uranus"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet does the moon Triton orbit?",
+"options": [
+"Uranus",
+"Neptune",
+"Saturn",
+"Jupiter"
+],
+"answer": 1,
+"level": 3,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Autour de quelle planète tourne la lune Triton ?",
+"options": [
+"Uranus",
+"Neptune",
+"Saturne",
+"Jupiter"
+]
+},
+"es": {
+"question": "¿Alrededor de qué planeta gira la luna Tritón?",
+"options": [
+"Urano",
+"Neptuno",
+"Saturno",
+"Júpiter"
+]
+},
+"pt": {
+"question": "A lua Tritão gira em torno de qual planeta?",
+"options": [
+"Urano",
+"Netuno",
+"Saturno",
+"Júpiter"
+]
+},
+"it": {
+"question": "Attorno a quale pianeta ruota la luna Tritone?",
+"options": [
+"Urano",
+"Nettuno",
+"Saturno",
+"Giove"
+]
+},
+"ru": {
+"question": "Вокруг какой планеты обращается спутник Тритон?",
+"options": [
+"Уран",
+"Нептун",
+"Сатурн",
+"Юпитер"
+]
+},
+"zh": {
+"question": "卫星“特里同”围绕哪颗行星运行？",
+"options": [
+"天王星",
+"海王星",
+"土星",
+"木星"
+]
+},
+"ja": {
+"question": "衛星「トリトン」はどの惑星を回っている？",
+"options": [
+"天王星",
+"海王星",
+"土星",
+"木星"
+]
+},
+"tr": {
+"question": "Triton adlı uydu hangi gezegenin çevresinde döner?",
+"options": [
+"Uranüs",
+"Neptün",
+"Satürn",
+"Jüpiter"
+]
+},
+"de": {
+"question": "Um welchen Planeten kreist der Mond Triton?",
+"options": [
+"Uranus",
+"Neptun",
+"Saturn",
+"Jupiter"
+]
+},
+"id": {
+"question": "Bulan bernama Triton mengorbit planet apa?",
+"options": [
+"Uranus",
+"Neptunus",
+"Saturnus",
+"Jupiter"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet is the largest in the solar system?",
+"options": [
+"Jupiter",
+"Saturn",
+"Neptune",
+"Earth"
+],
+"answer": 0,
+"level": 1,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Quelle est la plus grande planète du Système solaire ?",
+"options": [
+"Jupiter",
+"Saturne",
+"Neptune",
+"La Terre"
+]
+},
+"es": {
+"question": "¿Cuál es el planeta más grande del sistema solar?",
+"options": [
+"Júpiter",
+"Saturno",
+"Neptuno",
+"La Tierra"
+]
+},
+"pt": {
+"question": "Qual é o maior planeta do Sistema Solar?",
+"options": [
+"Júpiter",
+"Saturno",
+"Netuno",
+"Terra"
+]
+},
+"it": {
+"question": "Qual è il pianeta più grande del Sistema solare?",
+"options": [
+"Giove",
+"Saturno",
+"Nettuno",
+"Terra"
+]
+},
+"ru": {
+"question": "Какая планета самая большая в Солнечной системе?",
+"options": [
+"Юпитер",
+"Сатурн",
+"Нептун",
+"Земля"
+]
+},
+"zh": {
+"question": "太阳系中最大的行星是哪一颗？",
+"options": [
+"木星",
+"土星",
+"海王星",
+"地球"
+]
+},
+"ja": {
+"question": "太陽系で最も大きい惑星は？",
+"options": [
+"木星",
+"土星",
+"海王星",
+"地球"
+]
+},
+"tr": {
+"question": "Güneş Sistemi’nin en büyük gezegeni hangisidir?",
+"options": [
+"Jüpiter",
+"Satürn",
+"Neptün",
+"Dünya"
+]
+},
+"de": {
+"question": "Welcher Planet ist der größte im Sonnensystem?",
+"options": [
+"Jupiter",
+"Saturn",
+"Neptun",
+"Erde"
+]
+},
+"id": {
+"question": "Planet terbesar di tata surya adalah?",
+"options": [
+"Jupiter",
+"Saturnus",
+"Neptunus",
+"Bumi"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet is the second-largest in the solar system?",
+"options": [
+"Uranus",
+"Neptune",
+"Saturn",
+"Earth"
+],
+"answer": 2,
+"level": 2,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Quelle est la deuxième plus grande planète du Système solaire ?",
+"options": [
+"Uranus",
+"Neptune",
+"Saturne",
+"La Terre"
+]
+},
+"es": {
+"question": "¿Cuál es el segundo planeta más grande del sistema solar?",
+"options": [
+"Urano",
+"Neptuno",
+"Saturno",
+"La Tierra"
+]
+},
+"pt": {
+"question": "Qual é o segundo maior planeta do Sistema Solar?",
+"options": [
+"Urano",
+"Netuno",
+"Saturno",
+"Terra"
+]
+},
+"it": {
+"question": "Qual è il secondo pianeta più grande del Sistema solare?",
+"options": [
+"Urano",
+"Nettuno",
+"Saturno",
+"Terra"
+]
+},
+"ru": {
+"question": "Какая планета вторая по величине в Солнечной системе?",
+"options": [
+"Уран",
+"Нептун",
+"Сатурн",
+"Земля"
+]
+},
+"zh": {
+"question": "太阳系中第二大的行星是哪一颗？",
+"options": [
+"天王星",
+"海王星",
+"土星",
+"地球"
+]
+},
+"ja": {
+"question": "太陽系で2番目に大きい惑星は？",
+"options": [
+"天王星",
+"海王星",
+"土星",
+"地球"
+]
+},
+"tr": {
+"question": "Güneş Sistemi’nin ikinci büyük gezegeni hangisidir?",
+"options": [
+"Uranüs",
+"Neptün",
+"Satürn",
+"Dünya"
+]
+},
+"de": {
+"question": "Welcher Planet ist der zweitgrößte im Sonnensystem?",
+"options": [
+"Uranus",
+"Neptun",
+"Saturn",
+"Erde"
+]
+},
+"id": {
+"question": "Planet terbesar kedua di tata surya adalah?",
+"options": [
+"Uranus",
+"Neptunus",
+"Saturnus",
+"Bumi"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet is the smallest in the solar system?",
+"options": [
+"Mars",
+"Venus",
+"Earth",
+"Mercury"
+],
+"answer": 3,
+"level": 1,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Quelle est la plus petite planète du Système solaire ?",
+"options": [
+"Mars",
+"Vénus",
+"La Terre",
+"Mercure"
+]
+},
+"es": {
+"question": "¿Cuál es el planeta más pequeño del sistema solar?",
+"options": [
+"Marte",
+"Venus",
+"La Tierra",
+"Mercurio"
+]
+},
+"pt": {
+"question": "Qual é o menor planeta do Sistema Solar?",
+"options": [
+"Marte",
+"Vênus",
+"Terra",
+"Mercúrio"
+]
+},
+"it": {
+"question": "Qual è il pianeta più piccolo del Sistema solare?",
+"options": [
+"Marte",
+"Venere",
+"Terra",
+"Mercurio"
+]
+},
+"ru": {
+"question": "Какая планета самая маленькая в Солнечной системе?",
+"options": [
+"Марс",
+"Венера",
+"Земля",
+"Меркурий"
+]
+},
+"zh": {
+"question": "太阳系中最小的行星是哪一颗？",
+"options": [
+"火星",
+"金星",
+"地球",
+"水星"
+]
+},
+"ja": {
+"question": "太陽系で最も小さい惑星は？",
+"options": [
+"火星",
+"金星",
+"地球",
+"水星"
+]
+},
+"tr": {
+"question": "Güneş Sistemi’nin en küçük gezegeni hangisidir?",
+"options": [
+"Mars",
+"Venüs",
+"Dünya",
+"Merkür"
+]
+},
+"de": {
+"question": "Welcher Planet ist der kleinste im Sonnensystem?",
+"options": [
+"Mars",
+"Venus",
+"Erde",
+"Merkur"
+]
+},
+"id": {
+"question": "Planet terkecil di tata surya adalah?",
+"options": [
+"Mars",
+"Venus",
+"Bumi",
+"Merkurius"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet is the hottest in the solar system?",
+"options": [
+"Mercury",
+"Venus",
+"Mars",
+"Jupiter"
+],
+"answer": 1,
+"level": 2,
+"source": "BBC Science Focus, solar system planets in order",
+"i18n": {
+"fr": {
+"question": "Quelle est la planète la plus chaude du Système solaire ?",
+"options": [
+"Mercure",
+"Vénus",
+"Mars",
+"Jupiter"
+]
+},
+"es": {
+"question": "¿Cuál es el planeta más caliente del sistema solar?",
+"options": [
+"Mercurio",
+"Venus",
+"Marte",
+"Júpiter"
+]
+},
+"pt": {
+"question": "Qual é o planeta mais quente do Sistema Solar?",
+"options": [
+"Mercúrio",
+"Vênus",
+"Marte",
+"Júpiter"
+]
+},
+"it": {
+"question": "Qual è il pianeta più caldo del Sistema solare?",
+"options": [
+"Mercurio",
+"Venere",
+"Marte",
+"Giove"
+]
+},
+"ru": {
+"question": "Какая планета самая горячая в Солнечной системе?",
+"options": [
+"Меркурий",
+"Венера",
+"Марс",
+"Юпитер"
+]
+},
+"zh": {
+"question": "太阳系中最热的行星是哪一颗？",
+"options": [
+"水星",
+"金星",
+"火星",
+"木星"
+]
+},
+"ja": {
+"question": "太陽系で最も熱い惑星は？",
+"options": [
+"水星",
+"金星",
+"火星",
+"木星"
+]
+},
+"tr": {
+"question": "Güneş Sistemi’nin en sıcak gezegeni hangisidir?",
+"options": [
+"Merkür",
+"Venüs",
+"Mars",
+"Jüpiter"
+]
+},
+"de": {
+"question": "Welcher Planet ist der heißeste im Sonnensystem?",
+"options": [
+"Merkur",
+"Venus",
+"Mars",
+"Jupiter"
+]
+},
+"id": {
+"question": "Planet terpanas di tata surya adalah?",
+"options": [
+"Merkurius",
+"Venus",
+"Mars",
+"Jupiter"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet has the shortest day?",
+"options": [
+"Jupiter",
+"Earth",
+"Mars",
+"Neptune"
+],
+"answer": 0,
+"level": 3,
+"source": "BBC Science Focus, solar system planets in order",
+"i18n": {
+"fr": {
+"question": "Quelle planète a la journée la plus courte ?",
+"options": [
+"Jupiter",
+"La Terre",
+"Mars",
+"Neptune"
+]
+},
+"es": {
+"question": "¿Qué planeta tiene el día más corto?",
+"options": [
+"Júpiter",
+"La Tierra",
+"Marte",
+"Neptuno"
+]
+},
+"pt": {
+"question": "Qual planeta tem o dia mais curto?",
+"options": [
+"Júpiter",
+"Terra",
+"Marte",
+"Netuno"
+]
+},
+"it": {
+"question": "Quale pianeta ha il giorno più corto?",
+"options": [
+"Giove",
+"Terra",
+"Marte",
+"Nettuno"
+]
+},
+"ru": {
+"question": "На какой планете самые короткие сутки?",
+"options": [
+"Юпитер",
+"Земля",
+"Марс",
+"Нептун"
+]
+},
+"zh": {
+"question": "哪颗行星的一天最短？",
+"options": [
+"木星",
+"地球",
+"火星",
+"海王星"
+]
+},
+"ja": {
+"question": "1日が最も短い惑星は？",
+"options": [
+"木星",
+"地球",
+"火星",
+"海王星"
+]
+},
+"tr": {
+"question": "Hangi gezegende bir gün en kısadır?",
+"options": [
+"Jüpiter",
+"Dünya",
+"Mars",
+"Neptün"
+]
+},
+"de": {
+"question": "Auf welchem Planeten ist ein Tag am kürzesten?",
+"options": [
+"Jupiter",
+"Erde",
+"Mars",
+"Neptun"
+]
+},
+"id": {
+"question": "Planet mana yang memiliki hari terpendek?",
+"options": [
+"Jupiter",
+"Bumi",
+"Mars",
+"Neptunus"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "On which planet is a day longer than a year?",
+"options": [
+"Mars",
+"Saturn",
+"Venus",
+"Earth"
+],
+"answer": 2,
+"level": 3,
+"source": "NASA JPL, Solar System Extremes",
+"i18n": {
+"fr": {
+"question": "Sur quelle planète un jour dure-t-il plus longtemps qu’une année ?",
+"options": [
+"Mars",
+"Saturne",
+"Vénus",
+"La Terre"
+]
+},
+"es": {
+"question": "¿En qué planeta un día dura más que un año?",
+"options": [
+"Marte",
+"Saturno",
+"Venus",
+"La Tierra"
+]
+},
+"pt": {
+"question": "Em qual planeta um dia dura mais que um ano?",
+"options": [
+"Marte",
+"Saturno",
+"Vênus",
+"Terra"
+]
+},
+"it": {
+"question": "Su quale pianeta un giorno dura più di un anno?",
+"options": [
+"Marte",
+"Saturno",
+"Venere",
+"Terra"
+]
+},
+"ru": {
+"question": "На какой планете сутки длиннее года?",
+"options": [
+"Марс",
+"Сатурн",
+"Венера",
+"Земля"
+]
+},
+"zh": {
+"question": "哪颗行星上的一天比一年还长？",
+"options": [
+"火星",
+"土星",
+"金星",
+"地球"
+]
+},
+"ja": {
+"question": "1日が1年より長い惑星は？",
+"options": [
+"火星",
+"土星",
+"金星",
+"地球"
+]
+},
+"tr": {
+"question": "Hangi gezegende bir gün bir yıldan uzundur?",
+"options": [
+"Mars",
+"Satürn",
+"Venüs",
+"Dünya"
+]
+},
+"de": {
+"question": "Auf welchem Planeten dauert ein Tag länger als ein Jahr?",
+"options": [
+"Mars",
+"Saturn",
+"Venus",
+"Erde"
+]
+},
+"id": {
+"question": "Di planet mana satu hari lebih lama daripada satu tahun?",
+"options": [
+"Mars",
+"Saturnus",
+"Venus",
+"Bumi"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which planet has the most known moons?",
+"options": [
+"Mars",
+"Neptune",
+"Earth",
+"Saturn"
+],
+"answer": 3,
+"level": 2,
+"source": "NASA, Planetary Fact Sheet",
+"i18n": {
+"fr": {
+"question": "Quelle planète a le plus de lunes connues ?",
+"options": [
+"Mars",
+"Neptune",
+"La Terre",
+"Saturne"
+]
+},
+"es": {
+"question": "¿Qué planeta tiene más lunas conocidas?",
+"options": [
+"Marte",
+"Neptuno",
+"La Tierra",
+"Saturno"
+]
+},
+"pt": {
+"question": "Qual planeta tem mais luas conhecidas?",
+"options": [
+"Marte",
+"Netuno",
+"Terra",
+"Saturno"
+]
+},
+"it": {
+"question": "Quale pianeta ha più lune conosciute?",
+"options": [
+"Marte",
+"Nettuno",
+"Terra",
+"Saturno"
+]
+},
+"ru": {
+"question": "У какой планеты больше всего известных спутников?",
+"options": [
+"Марс",
+"Нептун",
+"Земля",
+"Сатурн"
+]
+},
+"zh": {
+"question": "哪颗行星已知的卫星最多？",
+"options": [
+"火星",
+"海王星",
+"地球",
+"土星"
+]
+},
+"ja": {
+"question": "知られている衛星が最も多い惑星は？",
+"options": [
+"火星",
+"海王星",
+"地球",
+"土星"
+]
+},
+"tr": {
+"question": "Bilinen uydusu en çok olan gezegen hangisidir?",
+"options": [
+"Mars",
+"Neptün",
+"Dünya",
+"Satürn"
+]
+},
+"de": {
+"question": "Welcher Planet hat die meisten bekannten Monde?",
+"options": [
+"Mars",
+"Neptun",
+"Erde",
+"Saturn"
+]
+},
+"id": {
+"question": "Planet mana yang memiliki bulan terbanyak yang diketahui?",
+"options": [
+"Mars",
+"Neptunus",
+"Bumi",
+"Saturnus"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Olympus Mons is a giant volcano on which planet?",
+"options": [
+"Venus",
+"Mars",
+"Mercury",
+"Earth"
+],
+"answer": 1,
+"level": 2,
+"source": "BBC Science Focus, solar system planets in order",
+"i18n": {
+"fr": {
+"question": "Sur quelle planète se trouve le volcan géant Olympus Mons ?",
+"options": [
+"Vénus",
+"Mars",
+"Mercure",
+"La Terre"
+]
+},
+"es": {
+"question": "¿En qué planeta está el volcán gigante Monte Olimpo (Olympus Mons)?",
+"options": [
+"Venus",
+"Marte",
+"Mercurio",
+"La Tierra"
+]
+},
+"pt": {
+"question": "Em qual planeta fica o vulcão gigante Monte Olimpo (Olympus Mons)?",
+"options": [
+"Vênus",
+"Marte",
+"Mercúrio",
+"Terra"
+]
+},
+"it": {
+"question": "Su quale pianeta si trova il vulcano gigante Olympus Mons?",
+"options": [
+"Venere",
+"Marte",
+"Mercurio",
+"Terra"
+]
+},
+"ru": {
+"question": "На какой планете находится гигантский вулкан Олимп (Olympus Mons)?",
+"options": [
+"Венера",
+"Марс",
+"Меркурий",
+"Земля"
+]
+},
+"zh": {
+"question": "巨型火山奥林帕斯山位于哪颗行星？",
+"options": [
+"金星",
+"火星",
+"水星",
+"地球"
+]
+},
+"ja": {
+"question": "巨大な山オリンポス山（Olympus Mons）がある惑星は？",
+"options": [
+"金星",
+"火星",
+"水星",
+"地球"
+]
+},
+"tr": {
+"question": "Dev yanardağ Olympus Mons hangi gezegendedir?",
+"options": [
+"Venüs",
+"Mars",
+"Merkür",
+"Dünya"
+]
+},
+"de": {
+"question": "Auf welchem Planeten liegt der Riesenvulkan Olympus Mons?",
+"options": [
+"Venus",
+"Mars",
+"Merkur",
+"Erde"
+]
+},
+"id": {
+"question": "Gunung berapi raksasa Olympus Mons ada di planet mana?",
+"options": [
+"Venus",
+"Mars",
+"Merkurius",
+"Bumi"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which moon is the largest in the solar system?",
+"options": [
+"Ganymede",
+"Titan",
+"The Moon",
+"Triton"
+],
+"answer": 0,
+"level": 3,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Quelle est la plus grande lune du Système solaire ?",
+"options": [
+"Ganymède",
+"Titan",
+"La Lune",
+"Triton"
+]
+},
+"es": {
+"question": "¿Cuál es la luna más grande del sistema solar?",
+"options": [
+"Ganímedes",
+"Titán",
+"La Luna",
+"Tritón"
+]
+},
+"pt": {
+"question": "Qual é a maior lua do Sistema Solar?",
+"options": [
+"Ganimedes",
+"Titã",
+"A Lua",
+"Tritão"
+]
+},
+"it": {
+"question": "Qual è la luna più grande del Sistema solare?",
+"options": [
+"Ganimede",
+"Titano",
+"La Luna",
+"Tritone"
+]
+},
+"ru": {
+"question": "Какой спутник самый большой в Солнечной системе?",
+"options": [
+"Ганимед",
+"Титан",
+"Луна",
+"Тритон"
+]
+},
+"zh": {
+"question": "太阳系中最大的卫星是哪一颗？",
+"options": [
+"木卫三（盖尼米德）",
+"土卫六（泰坦）",
+"月球",
+"海卫一（特里同）"
+]
+},
+"ja": {
+"question": "太陽系で最も大きい衛星は？",
+"options": [
+"ガニメデ",
+"タイタン",
+"月",
+"トリトン"
+]
+},
+"tr": {
+"question": "Güneş Sistemi’nin en büyük uydusu hangisidir?",
+"options": [
+"Ganymede",
+"Titan",
+"Ay",
+"Triton"
+]
+},
+"de": {
+"question": "Welcher Mond ist der größte im Sonnensystem?",
+"options": [
+"Ganymed",
+"Titan",
+"Der Erdmond",
+"Triton"
+]
+},
+"id": {
+"question": "Bulan terbesar di tata surya adalah?",
+"options": [
+"Ganimede",
+"Titan",
+"Bulan",
+"Triton"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which ocean is the largest?",
+"options": [
+"Atlantic Ocean",
+"Indian Ocean",
+"Pacific Ocean",
+"Arctic Ocean"
+],
+"answer": 2,
+"level": 1,
+"source": "NOAA, ocean facts",
+"i18n": {
+"fr": {
+"question": "Quel est le plus grand océan ?",
+"options": [
+"Océan Atlantique",
+"Océan Indien",
+"Océan Pacifique",
+"Océan Arctique"
+]
+},
+"es": {
+"question": "¿Cuál es el océano más grande?",
+"options": [
+"Océano Atlántico",
+"Océano Índico",
+"Océano Pacífico",
+"Océano Ártico"
+]
+},
+"pt": {
+"question": "Qual é o maior oceano?",
+"options": [
+"Oceano Atlântico",
+"Oceano Índico",
+"Oceano Pacífico",
+"Oceano Ártico"
+]
+},
+"it": {
+"question": "Qual è l’oceano più grande?",
+"options": [
+"Oceano Atlantico",
+"Oceano Indiano",
+"Oceano Pacifico",
+"Oceano Artico"
+]
+},
+"ru": {
+"question": "Какой океан самый большой?",
+"options": [
+"Атлантический океан",
+"Индийский океан",
+"Тихий океан",
+"Северный Ледовитый океан"
+]
+},
+"zh": {
+"question": "世界上最大的洋是哪一个？",
+"options": [
+"大西洋",
+"印度洋",
+"太平洋",
+"北冰洋"
+]
+},
+"ja": {
+"question": "世界で最も広い海洋は？",
+"options": [
+"大西洋",
+"インド洋",
+"太平洋",
+"北極海"
+]
+},
+"tr": {
+"question": "En büyük okyanus hangisidir?",
+"options": [
+"Atlas Okyanusu",
+"Hint Okyanusu",
+"Büyük Okyanus (Pasifik)",
+"Arktik Okyanusu"
+]
+},
+"de": {
+"question": "Welcher Ozean ist der größte?",
+"options": [
+"Atlantischer Ozean",
+"Indischer Ozean",
+"Pazifischer Ozean",
+"Arktischer Ozean"
+]
+},
+"id": {
+"question": "Samudra terluas di dunia adalah?",
+"options": [
+"Samudra Atlantik",
+"Samudra Hindia",
+"Samudra Pasifik",
+"Samudra Arktik"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which ocean is the smallest?",
+"options": [
+"Indian Ocean",
+"Atlantic Ocean",
+"Southern Ocean",
+"Arctic Ocean"
+],
+"answer": 3,
+"level": 2,
+"source": "NOAA, ocean facts",
+"i18n": {
+"fr": {
+"question": "Quel est le plus petit océan ?",
+"options": [
+"Océan Indien",
+"Océan Atlantique",
+"Océan Austral",
+"Océan Arctique"
+]
+},
+"es": {
+"question": "¿Cuál es el océano más pequeño?",
+"options": [
+"Océano Índico",
+"Océano Atlántico",
+"Océano Antártico",
+"Océano Ártico"
+]
+},
+"pt": {
+"question": "Qual é o menor oceano?",
+"options": [
+"Oceano Índico",
+"Oceano Atlântico",
+"Oceano Antártico",
+"Oceano Ártico"
+]
+},
+"it": {
+"question": "Qual è l’oceano più piccolo?",
+"options": [
+"Oceano Indiano",
+"Oceano Atlantico",
+"Oceano Antartico",
+"Oceano Artico"
+]
+},
+"ru": {
+"question": "Какой океан самый маленький?",
+"options": [
+"Индийский океан",
+"Атлантический океан",
+"Южный океан",
+"Северный Ледовитый океан"
+]
+},
+"zh": {
+"question": "世界上最小的洋是哪一个？",
+"options": [
+"印度洋",
+"大西洋",
+"南冰洋",
+"北冰洋"
+]
+},
+"ja": {
+"question": "世界で最も狭い海洋は？",
+"options": [
+"インド洋",
+"大西洋",
+"南極海",
+"北極海"
+]
+},
+"tr": {
+"question": "En küçük okyanus hangisidir?",
+"options": [
+"Hint Okyanusu",
+"Atlas Okyanusu",
+"Güney Okyanusu",
+"Arktik Okyanusu"
+]
+},
+"de": {
+"question": "Welcher Ozean ist der kleinste?",
+"options": [
+"Indischer Ozean",
+"Atlantischer Ozean",
+"Südlicher Ozean",
+"Arktischer Ozean"
+]
+},
+"id": {
+"question": "Samudra tersempit di dunia adalah?",
+"options": [
+"Samudra Hindia",
+"Samudra Atlantik",
+"Samudra Selatan",
+"Samudra Arktik"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which ocean is the second-largest?",
+"options": [
+"Indian Ocean",
+"Atlantic Ocean",
+"Arctic Ocean",
+"Southern Ocean"
+],
+"answer": 1,
+"level": 2,
+"source": "NOAA, ocean facts",
+"i18n": {
+"fr": {
+"question": "Quel est le deuxième plus grand océan ?",
+"options": [
+"Océan Indien",
+"Océan Atlantique",
+"Océan Arctique",
+"Océan Austral"
+]
+},
+"es": {
+"question": "¿Cuál es el segundo océano más grande?",
+"options": [
+"Océano Índico",
+"Océano Atlántico",
+"Océano Ártico",
+"Océano Antártico"
+]
+},
+"pt": {
+"question": "Qual é o segundo maior oceano?",
+"options": [
+"Oceano Índico",
+"Oceano Atlântico",
+"Oceano Ártico",
+"Oceano Antártico"
+]
+},
+"it": {
+"question": "Qual è il secondo oceano più grande?",
+"options": [
+"Oceano Indiano",
+"Oceano Atlantico",
+"Oceano Artico",
+"Oceano Antartico"
+]
+},
+"ru": {
+"question": "Какой океан второй по величине?",
+"options": [
+"Индийский океан",
+"Атлантический океан",
+"Северный Ледовитый океан",
+"Южный океан"
+]
+},
+"zh": {
+"question": "世界第二大洋是哪一个？",
+"options": [
+"印度洋",
+"大西洋",
+"北冰洋",
+"南冰洋"
+]
+},
+"ja": {
+"question": "世界で2番目に広い海洋は？",
+"options": [
+"インド洋",
+"大西洋",
+"北極海",
+"南極海"
+]
+},
+"tr": {
+"question": "İkinci büyük okyanus hangisidir?",
+"options": [
+"Hint Okyanusu",
+"Atlas Okyanusu",
+"Arktik Okyanusu",
+"Güney Okyanusu"
+]
+},
+"de": {
+"question": "Welcher Ozean ist der zweitgrößte?",
+"options": [
+"Indischer Ozean",
+"Atlantischer Ozean",
+"Arktischer Ozean",
+"Südlicher Ozean"
+]
+},
+"id": {
+"question": "Samudra terluas kedua di dunia adalah?",
+"options": [
+"Samudra Hindia",
+"Samudra Atlantik",
+"Samudra Arktik",
+"Samudra Selatan"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "In which ocean is the Mariana Trench, the deepest place on Earth?",
+"options": [
+"Pacific Ocean",
+"Atlantic Ocean",
+"Indian Ocean",
+"Arctic Ocean"
+],
+"answer": 0,
+"level": 2,
+"source": "NOAA, ocean facts",
+"i18n": {
+"fr": {
+"question": "Dans quel océan se trouve la fosse des Mariannes, l’endroit le plus profond de la Terre ?",
+"options": [
+"Océan Pacifique",
+"Océan Atlantique",
+"Océan Indien",
+"Océan Arctique"
+]
+},
+"es": {
+"question": "¿En qué océano está la fosa de las Marianas, el lugar más profundo de la Tierra?",
+"options": [
+"Océano Pacífico",
+"Océano Atlántico",
+"Océano Índico",
+"Océano Ártico"
+]
+},
+"pt": {
+"question": "Em qual oceano fica a Fossa das Marianas, o lugar mais profundo da Terra?",
+"options": [
+"Oceano Pacífico",
+"Oceano Atlântico",
+"Oceano Índico",
+"Oceano Ártico"
+]
+},
+"it": {
+"question": "In quale oceano si trova la Fossa delle Marianne, il punto più profondo della Terra?",
+"options": [
+"Oceano Pacifico",
+"Oceano Atlantico",
+"Oceano Indiano",
+"Oceano Artico"
+]
+},
+"ru": {
+"question": "В каком океане находится Марианская впадина, самое глубокое место на Земле?",
+"options": [
+"Тихий океан",
+"Атлантический океан",
+"Индийский океан",
+"Северный Ледовитый океан"
+]
+},
+"zh": {
+"question": "地球最深处马里亚纳海沟位于哪个洋？",
+"options": [
+"太平洋",
+"大西洋",
+"印度洋",
+"北冰洋"
+]
+},
+"ja": {
+"question": "地球で最も深いマリアナ海溝がある海洋は？",
+"options": [
+"太平洋",
+"大西洋",
+"インド洋",
+"北極海"
+]
+},
+"tr": {
+"question": "Dünyanın en derin yeri Mariana Çukuru hangi okyanustadır?",
+"options": [
+"Büyük Okyanus (Pasifik)",
+"Atlas Okyanusu",
+"Hint Okyanusu",
+"Arktik Okyanusu"
+]
+},
+"de": {
+"question": "In welchem Ozean liegt der Marianengraben, der tiefste Ort der Erde?",
+"options": [
+"Pazifischer Ozean",
+"Atlantischer Ozean",
+"Indischer Ozean",
+"Arktischer Ozean"
+]
+},
+"id": {
+"question": "Palung Mariana, tempat terdalam di Bumi, ada di samudra mana?",
+"options": [
+"Samudra Pasifik",
+"Samudra Atlantik",
+"Samudra Hindia",
+"Samudra Arktik"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "What is the largest animal alive today?",
+"options": [
+"African elephant",
+"Whale shark",
+"Blue whale",
+"Hippopotamus"
+],
+"answer": 2,
+"level": 1,
+"source": "Live Science, largest animals of their kind",
+"i18n": {
+"fr": {
+"question": "Quel est le plus grand animal vivant aujourd’hui ?",
+"options": [
+"Éléphant d’Afrique",
+"Requin-baleine",
+"Baleine bleue",
+"Hippopotame"
+]
+},
+"es": {
+"question": "¿Cuál es el animal más grande que vive hoy?",
+"options": [
+"Elefante africano",
+"Tiburón ballena",
+"Ballena azul",
+"Hipopótamo"
+]
+},
+"pt": {
+"question": "Qual é o maior animal vivo hoje?",
+"options": [
+"Elefante-africano",
+"Tubarão-baleia",
+"Baleia-azul",
+"Hipopótamo"
+]
+},
+"it": {
+"question": "Qual è il più grande animale vivente?",
+"options": [
+"Elefante africano",
+"Squalo balena",
+"Balenottera azzurra",
+"Ippopotamo"
+]
+},
+"ru": {
+"question": "Какое животное самое большое из ныне живущих?",
+"options": [
+"Африканский слон",
+"Китовая акула",
+"Синий кит",
+"Бегемот"
+]
+},
+"zh": {
+"question": "现存最大的动物是什么？",
+"options": [
+"非洲象",
+"鲸鲨",
+"蓝鲸",
+"河马"
+]
+},
+"ja": {
+"question": "現在生きている最大の動物は？",
+"options": [
+"アフリカゾウ",
+"ジンベエザメ",
+"シロナガスクジラ",
+"カバ"
+]
+},
+"tr": {
+"question": "Bugün yaşayan en büyük hayvan hangisidir?",
+"options": [
+"Afrika fili",
+"Balina köpekbalığı",
+"Mavi balina",
+"Su aygırı"
+]
+},
+"de": {
+"question": "Welches heute lebende Tier ist das größte?",
+"options": [
+"Afrikanischer Elefant",
+"Walhai",
+"Blauwal",
+"Flusspferd"
+]
+},
+"id": {
+"question": "Hewan terbesar yang hidup saat ini adalah?",
+"options": [
+"Gajah afrika",
+"Hiu paus",
+"Paus biru",
+"Kuda nil"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "What is the heaviest land animal?",
+"options": [
+"Hippopotamus",
+"White rhinoceros",
+"Horse",
+"African elephant"
+],
+"answer": 3,
+"level": 1,
+"source": "Discover Wildlife, biggest animals",
+"i18n": {
+"fr": {
+"question": "Quel est l’animal terrestre le plus lourd ?",
+"options": [
+"Hippopotame",
+"Rhinocéros blanc",
+"Cheval",
+"Éléphant d’Afrique"
+]
+},
+"es": {
+"question": "¿Cuál es el animal terrestre más pesado?",
+"options": [
+"Hipopótamo",
+"Rinoceronte blanco",
+"Caballo",
+"Elefante africano"
+]
+},
+"pt": {
+"question": "Qual é o animal terrestre mais pesado?",
+"options": [
+"Hipopótamo",
+"Rinoceronte-branco",
+"Cavalo",
+"Elefante-africano"
+]
+},
+"it": {
+"question": "Qual è l’animale terrestre più pesante?",
+"options": [
+"Ippopotamo",
+"Rinoceronte bianco",
+"Cavallo",
+"Elefante africano"
+]
+},
+"ru": {
+"question": "Какое сухопутное животное самое тяжёлое?",
+"options": [
+"Бегемот",
+"Белый носорог",
+"Лошадь",
+"Африканский слон"
+]
+},
+"zh": {
+"question": "最重的陆地动物是什么？",
+"options": [
+"河马",
+"白犀牛",
+"马",
+"非洲象"
+]
+},
+"ja": {
+"question": "最も重い陸上動物は？",
+"options": [
+"カバ",
+"シロサイ",
+"ウマ",
+"アフリカゾウ"
+]
+},
+"tr": {
+"question": "En ağır kara hayvanı hangisidir?",
+"options": [
+"Su aygırı",
+"Beyaz gergedan",
+"At",
+"Afrika fili"
+]
+},
+"de": {
+"question": "Welches Landtier ist das schwerste?",
+"options": [
+"Flusspferd",
+"Breitmaulnashorn",
+"Pferd",
+"Afrikanischer Elefant"
+]
+},
+"id": {
+"question": "Hewan darat terberat adalah?",
+"options": [
+"Kuda nil",
+"Badak putih",
+"Kuda",
+"Gajah afrika"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "What is the tallest land animal?",
+"options": [
+"African elephant",
+"Giraffe",
+"Ostrich",
+"Horse"
+],
+"answer": 1,
+"level": 1,
+"source": "BBC Science Focus, largest animals",
+"i18n": {
+"fr": {
+"question": "Quel est l’animal terrestre le plus haut ?",
+"options": [
+"Éléphant d’Afrique",
+"Girafe",
+"Autruche",
+"Cheval"
+]
+},
+"es": {
+"question": "¿Cuál es el animal terrestre más alto?",
+"options": [
+"Elefante africano",
+"Jirafa",
+"Avestruz",
+"Caballo"
+]
+},
+"pt": {
+"question": "Qual é o animal terrestre mais alto?",
+"options": [
+"Elefante-africano",
+"Girafa",
+"Avestruz",
+"Cavalo"
+]
+},
+"it": {
+"question": "Qual è l’animale terrestre più alto?",
+"options": [
+"Elefante africano",
+"Giraffa",
+"Struzzo",
+"Cavallo"
+]
+},
+"ru": {
+"question": "Какое сухопутное животное самое высокое?",
+"options": [
+"Африканский слон",
+"Жираф",
+"Страус",
+"Лошадь"
+]
+},
+"zh": {
+"question": "最高的陆地动物是什么？",
+"options": [
+"非洲象",
+"长颈鹿",
+"鸵鸟",
+"马"
+]
+},
+"ja": {
+"question": "最も背が高い陸上動物は？",
+"options": [
+"アフリカゾウ",
+"キリン",
+"ダチョウ",
+"ウマ"
+]
+},
+"tr": {
+"question": "En uzun boylu kara hayvanı hangisidir?",
+"options": [
+"Afrika fili",
+"Zürafa",
+"Deve kuşu",
+"At"
+]
+},
+"de": {
+"question": "Welches Landtier ist das höchste?",
+"options": [
+"Afrikanischer Elefant",
+"Giraffe",
+"Strauß",
+"Pferd"
+]
+},
+"id": {
+"question": "Hewan darat tertinggi adalah?",
+"options": [
+"Gajah afrika",
+"Jerapah",
+"Burung unta",
+"Kuda"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "What is the largest bird alive today?",
+"options": [
+"Ostrich",
+"Emu",
+"Andean condor",
+"Emperor penguin"
+],
+"answer": 0,
+"level": 1,
+"source": "CBS News, largest animals of their kind",
+"i18n": {
+"fr": {
+"question": "Quel est le plus grand oiseau vivant aujourd’hui ?",
+"options": [
+"Autruche",
+"Émeu",
+"Condor des Andes",
+"Manchot empereur"
+]
+},
+"es": {
+"question": "¿Cuál es el ave más grande que vive hoy?",
+"options": [
+"Avestruz",
+"Emú",
+"Cóndor andino",
+"Pingüino emperador"
+]
+},
+"pt": {
+"question": "Qual é a maior ave viva hoje?",
+"options": [
+"Avestruz",
+"Emu",
+"Condor-dos-andes",
+"Pinguim-imperador"
+]
+},
+"it": {
+"question": "Qual è il più grande uccello vivente?",
+"options": [
+"Struzzo",
+"Emù",
+"Condor delle Ande",
+"Pinguino imperatore"
+]
+},
+"ru": {
+"question": "Какая птица самая большая из ныне живущих?",
+"options": [
+"Страус",
+"Эму",
+"Андский кондор",
+"Императорский пингвин"
+]
+},
+"zh": {
+"question": "现存最大的鸟是什么？",
+"options": [
+"鸵鸟",
+"鸸鹋",
+"安第斯神鹫",
+"帝企鹅"
+]
+},
+"ja": {
+"question": "現在生きている最大の鳥は？",
+"options": [
+"ダチョウ",
+"エミュー",
+"コンドル",
+"コウテイペンギン"
+]
+},
+"tr": {
+"question": "Bugün yaşayan en büyük kuş hangisidir?",
+"options": [
+"Deve kuşu",
+"Emu",
+"And kondoru",
+"İmparator penguen"
+]
+},
+"de": {
+"question": "Welcher heute lebende Vogel ist der größte?",
+"options": [
+"Strauß",
+"Emu",
+"Andenkondor",
+"Kaiserpinguin"
+]
+},
+"id": {
+"question": "Burung terbesar yang hidup saat ini adalah?",
+"options": [
+"Burung unta",
+"Emu",
+"Kondor andes",
+"Penguin kaisar"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "What is the largest fish?",
+"options": [
+"Great white shark",
+"Bluefin tuna",
+"Whale shark",
+"Manta ray"
+],
+"answer": 2,
+"level": 2,
+"source": "Live Science, largest animals of their kind",
+"i18n": {
+"fr": {
+"question": "Quel est le plus grand poisson ?",
+"options": [
+"Grand requin blanc",
+"Thon rouge",
+"Requin-baleine",
+"Raie manta"
+]
+},
+"es": {
+"question": "¿Cuál es el pez más grande?",
+"options": [
+"Tiburón blanco",
+"Atún rojo",
+"Tiburón ballena",
+"Mantarraya"
+]
+},
+"pt": {
+"question": "Qual é o maior peixe?",
+"options": [
+"Tubarão-branco",
+"Atum-rabilho",
+"Tubarão-baleia",
+"Raia-manta"
+]
+},
+"it": {
+"question": "Qual è il pesce più grande?",
+"options": [
+"Squalo bianco",
+"Tonno rosso",
+"Squalo balena",
+"Manta"
+]
+},
+"ru": {
+"question": "Какая рыба самая большая?",
+"options": [
+"Большая белая акула",
+"Синий тунец",
+"Китовая акула",
+"Манта"
+]
+},
+"zh": {
+"question": "最大的鱼是什么？",
+"options": [
+"大白鲨",
+"蓝鳍金枪鱼",
+"鲸鲨",
+"蝠鲼"
+]
+},
+"ja": {
+"question": "最も大きい魚は？",
+"options": [
+"ホホジロザメ",
+"クロマグロ",
+"ジンベエザメ",
+"マンタ"
+]
+},
+"tr": {
+"question": "En büyük balık hangisidir?",
+"options": [
+"Büyük beyaz köpekbalığı",
+"Mavi yüzgeçli orkinos",
+"Balina köpekbalığı",
+"Manta vatozu"
+]
+},
+"de": {
+"question": "Welcher Fisch ist der größte?",
+"options": [
+"Weißer Hai",
+"Roter Thun",
+"Walhai",
+"Mantarochen"
+]
+},
+"id": {
+"question": "Ikan terbesar adalah?",
+"options": [
+"Hiu putih besar",
+"Tuna sirip biru",
+"Hiu paus",
+"Pari manta"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "What is the largest lizard?",
+"options": [
+"Green iguana",
+"Chameleon",
+"Gecko",
+"Komodo dragon"
+],
+"answer": 3,
+"level": 2,
+"source": "Live Science, largest animals of their kind",
+"i18n": {
+"fr": {
+"question": "Quel est le plus grand lézard ?",
+"options": [
+"Iguane vert",
+"Caméléon",
+"Gecko",
+"Dragon de Komodo"
+]
+},
+"es": {
+"question": "¿Cuál es el lagarto más grande?",
+"options": [
+"Iguana verde",
+"Camaleón",
+"Geco",
+"Dragón de Komodo"
+]
+},
+"pt": {
+"question": "Qual é o maior lagarto?",
+"options": [
+"Iguana-verde",
+"Camaleão",
+"Lagartixa",
+"Dragão-de-komodo"
+]
+},
+"it": {
+"question": "Qual è la lucertola più grande?",
+"options": [
+"Iguana verde",
+"Camaleonte",
+"Geco",
+"Drago di Komodo"
+]
+},
+"ru": {
+"question": "Какая ящерица самая большая?",
+"options": [
+"Зелёная игуана",
+"Хамелеон",
+"Геккон",
+"Комодский варан"
+]
+},
+"zh": {
+"question": "最大的蜥蜴是什么？",
+"options": [
+"绿鬣蜥",
+"变色龙",
+"壁虎",
+"科莫多龙"
+]
+},
+"ja": {
+"question": "最も大きいトカゲは？",
+"options": [
+"グリーンイグアナ",
+"カメレオン",
+"ヤモリ",
+"コモドドラゴン"
+]
+},
+"tr": {
+"question": "En büyük kertenkele hangisidir?",
+"options": [
+"Yeşil iguana",
+"Bukalemun",
+"Geko",
+"Komodo ejderi"
+]
+},
+"de": {
+"question": "Welche Echse ist die größte?",
+"options": [
+"Grüner Leguan",
+"Chamäleon",
+"Gecko",
+"Komodowaran"
+]
+},
+"id": {
+"question": "Kadal terbesar adalah?",
+"options": [
+"Iguana hijau",
+"Bunglon",
+"Tokek",
+"Komodo"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "What is the largest rodent?",
+"options": [
+"Beaver",
+"Capybara",
+"Porcupine",
+"Rat"
+],
+"answer": 1,
+"level": 2,
+"source": "Live Science, largest animals of their kind",
+"i18n": {
+"fr": {
+"question": "Quel est le plus grand rongeur ?",
+"options": [
+"Castor",
+"Capybara",
+"Porc-épic",
+"Rat"
+]
+},
+"es": {
+"question": "¿Cuál es el roedor más grande?",
+"options": [
+"Castor",
+"Capibara",
+"Puercoespín",
+"Rata"
+]
+},
+"pt": {
+"question": "Qual é o maior roedor?",
+"options": [
+"Castor",
+"Capivara",
+"Porco-espinho",
+"Rato"
+]
+},
+"it": {
+"question": "Qual è il roditore più grande?",
+"options": [
+"Castoro",
+"Capibara",
+"Istrice",
+"Ratto"
+]
+},
+"ru": {
+"question": "Какой грызун самый большой?",
+"options": [
+"Бобр",
+"Капибара",
+"Дикобраз",
+"Крыса"
+]
+},
+"zh": {
+"question": "最大的啮齿动物是什么？",
+"options": [
+"河狸",
+"水豚",
+"豪猪",
+"老鼠"
+]
+},
+"ja": {
+"question": "最も大きいげっ歯類は？",
+"options": [
+"ビーバー",
+"カピバラ",
+"ヤマアラシ",
+"ネズミ"
+]
+},
+"tr": {
+"question": "En büyük kemirgen hangisidir?",
+"options": [
+"Kunduz",
+"Kapibara",
+"Oklu kirpi",
+"Sıçan"
+]
+},
+"de": {
+"question": "Welches Nagetier ist das größte?",
+"options": [
+"Biber",
+"Capybara",
+"Stachelschwein",
+"Ratte"
+]
+},
+"id": {
+"question": "Hewan pengerat terbesar adalah?",
+"options": [
+"Biwara",
+"Kapibara",
+"Landak",
+"Tikus"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "What is the fastest land animal?",
+"options": [
+"Cheetah",
+"Lion",
+"Horse",
+"Ostrich"
+],
+"answer": 0,
+"level": 1,
+"source": "IFAW, fastest animals on Earth",
+"i18n": {
+"fr": {
+"question": "Quel est l’animal terrestre le plus rapide ?",
+"options": [
+"Guépard",
+"Lion",
+"Cheval",
+"Autruche"
+]
+},
+"es": {
+"question": "¿Cuál es el animal terrestre más rápido?",
+"options": [
+"Guepardo",
+"León",
+"Caballo",
+"Avestruz"
+]
+},
+"pt": {
+"question": "Qual é o animal terrestre mais rápido?",
+"options": [
+"Guepardo",
+"Leão",
+"Cavalo",
+"Avestruz"
+]
+},
+"it": {
+"question": "Qual è l’animale terrestre più veloce?",
+"options": [
+"Ghepardo",
+"Leone",
+"Cavallo",
+"Struzzo"
+]
+},
+"ru": {
+"question": "Какое сухопутное животное самое быстрое?",
+"options": [
+"Гепард",
+"Лев",
+"Лошадь",
+"Страус"
+]
+},
+"zh": {
+"question": "跑得最快的陆地动物是什么？",
+"options": [
+"猎豹",
+"狮子",
+"马",
+"鸵鸟"
+]
+},
+"ja": {
+"question": "最も速い陸上動物は？",
+"options": [
+"チーター",
+"ライオン",
+"ウマ",
+"ダチョウ"
+]
+},
+"tr": {
+"question": "En hızlı kara hayvanı hangisidir?",
+"options": [
+"Çita",
+"Aslan",
+"At",
+"Deve kuşu"
+]
+},
+"de": {
+"question": "Welches Landtier ist das schnellste?",
+"options": [
+"Gepard",
+"Löwe",
+"Pferd",
+"Strauß"
+]
+},
+"id": {
+"question": "Hewan darat tercepat adalah?",
+"options": [
+"Cheetah",
+"Singa",
+"Kuda",
+"Burung unta"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which bird is the fastest when it dives?",
+"options": [
+"Owl",
+"Pelican",
+"Peregrine falcon",
+"Andean condor"
+],
+"answer": 2,
+"level": 2,
+"source": "IFAW, fastest animals on Earth",
+"i18n": {
+"fr": {
+"question": "Quel oiseau est le plus rapide en piqué ?",
+"options": [
+"Hibou",
+"Pélican",
+"Faucon pèlerin",
+"Condor des Andes"
+]
+},
+"es": {
+"question": "¿Qué ave es la más rápida al lanzarse en picado?",
+"options": [
+"Búho",
+"Pelícano",
+"Halcón peregrino",
+"Cóndor andino"
+]
+},
+"pt": {
+"question": "Qual ave é a mais rápida em mergulho no ar?",
+"options": [
+"Coruja",
+"Pelicano",
+"Falcão-peregrino",
+"Condor-dos-andes"
+]
+},
+"it": {
+"question": "Quale uccello è il più veloce in picchiata?",
+"options": [
+"Gufo",
+"Pellicano",
+"Falco pellegrino",
+"Condor delle Ande"
+]
+},
+"ru": {
+"question": "Какая птица самая быстрая в пикировании?",
+"options": [
+"Сова",
+"Пеликан",
+"Сапсан",
+"Андский кондор"
+]
+},
+"zh": {
+"question": "哪种鸟俯冲速度最快？",
+"options": [
+"猫头鹰",
+"鹈鹕",
+"游隼",
+"安第斯神鹫"
+]
+},
+"ja": {
+"question": "急降下が最も速い鳥は？",
+"options": [
+"フクロウ",
+"ペリカン",
+"ハヤブサ",
+"コンドル"
+]
+},
+"tr": {
+"question": "Dalışta en hızlı kuş hangisidir?",
+"options": [
+"Baykuş",
+"Pelikan",
+"Gökdoğan",
+"And kondoru"
+]
+},
+"de": {
+"question": "Welcher Vogel ist im Sturzflug der schnellste?",
+"options": [
+"Eule",
+"Pelikan",
+"Wanderfalke",
+"Andenkondor"
+]
+},
+"id": {
+"question": "Burung mana yang tercepat saat menukik?",
+"options": [
+"Burung hantu",
+"Pelikan",
+"Alap-alap kawah",
+"Kondor andes"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which gas makes up most of the air around us?",
+"options": [
+"Oxygen",
+"Carbon dioxide",
+"Argon",
+"Nitrogen"
+],
+"answer": 3,
+"level": 1,
+"source": "Met Office, Earth’s atmosphere",
+"i18n": {
+"fr": {
+"question": "Quel gaz compose la plus grande partie de l’air ?",
+"options": [
+"Oxygène",
+"Dioxyde de carbone",
+"Argon",
+"Azote"
+]
+},
+"es": {
+"question": "¿Qué gas forma la mayor parte del aire?",
+"options": [
+"Oxígeno",
+"Dióxido de carbono",
+"Argón",
+"Nitrógeno"
+]
+},
+"pt": {
+"question": "Qual gás compõe a maior parte do ar?",
+"options": [
+"Oxigênio",
+"Dióxido de carbono",
+"Argônio",
+"Nitrogênio"
+]
+},
+"it": {
+"question": "Quale gas costituisce la maggior parte dell’aria?",
+"options": [
+"Ossigeno",
+"Anidride carbonica",
+"Argon",
+"Azoto"
+]
+},
+"ru": {
+"question": "Какого газа больше всего в воздухе?",
+"options": [
+"Кислород",
+"Углекислый газ",
+"Аргон",
+"Азот"
+]
+},
+"zh": {
+"question": "空气中含量最多的气体是什么？",
+"options": [
+"氧",
+"二氧化碳",
+"氩",
+"氮"
+]
+},
+"ja": {
+"question": "空気中に最も多く含まれる気体は？",
+"options": [
+"酸素",
+"二酸化炭素",
+"アルゴン",
+"窒素"
+]
+},
+"tr": {
+"question": "Havada en çok bulunan gaz hangisidir?",
+"options": [
+"Oksijen",
+"Karbondioksit",
+"Argon",
+"Azot"
+]
+},
+"de": {
+"question": "Welches Gas macht den größten Teil der Luft aus?",
+"options": [
+"Sauerstoff",
+"Kohlendioxid",
+"Argon",
+"Stickstoff"
+]
+},
+"id": {
+"question": "Gas apa yang paling banyak terdapat di udara?",
+"options": [
+"Oksigen",
+"Karbon dioksida",
+"Argon",
+"Nitrogen"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which gas is the third most abundant in dry air?",
+"options": [
+"Carbon dioxide",
+"Argon",
+"Helium",
+"Neon"
+],
+"answer": 1,
+"level": 3,
+"source": "UCAR, What’s in the Air?",
+"i18n": {
+"fr": {
+"question": "Quel est le troisième gaz le plus abondant de l’air sec ?",
+"options": [
+"Dioxyde de carbone",
+"Argon",
+"Hélium",
+"Néon"
+]
+},
+"es": {
+"question": "¿Cuál es el tercer gas más abundante del aire seco?",
+"options": [
+"Dióxido de carbono",
+"Argón",
+"Helio",
+"Neón"
+]
+},
+"pt": {
+"question": "Qual é o terceiro gás mais abundante no ar seco?",
+"options": [
+"Dióxido de carbono",
+"Argônio",
+"Hélio",
+"Neônio"
+]
+},
+"it": {
+"question": "Qual è il terzo gas più abbondante nell’aria secca?",
+"options": [
+"Anidride carbonica",
+"Argon",
+"Elio",
+"Neon"
+]
+},
+"ru": {
+"question": "Какой газ занимает третье место по содержанию в сухом воздухе?",
+"options": [
+"Углекислый газ",
+"Аргон",
+"Гелий",
+"Неон"
+]
+},
+"zh": {
+"question": "干燥空气中含量排第三的气体是什么？",
+"options": [
+"二氧化碳",
+"氩",
+"氦",
+"氖"
+]
+},
+"ja": {
+"question": "乾いた空気中で3番目に多い気体は？",
+"options": [
+"二酸化炭素",
+"アルゴン",
+"ヘリウム",
+"ネオン"
+]
+},
+"tr": {
+"question": "Kuru havada en çok bulunan üçüncü gaz hangisidir?",
+"options": [
+"Karbondioksit",
+"Argon",
+"Helyum",
+"Neon"
+]
+},
+"de": {
+"question": "Welches Gas ist in trockener Luft das dritthäufigste?",
+"options": [
+"Kohlendioxid",
+"Argon",
+"Helium",
+"Neon"
+]
+},
+"id": {
+"question": "Gas terbanyak ketiga di udara kering adalah?",
+"options": [
+"Karbon dioksida",
+"Argon",
+"Helium",
+"Neon"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which layer of the atmosphere contains the ozone layer?",
+"options": [
+"Stratosphere",
+"Troposphere",
+"Mesosphere",
+"Thermosphere"
+],
+"answer": 0,
+"level": 2,
+"source": "National Geographic, Atmosphere",
+"i18n": {
+"fr": {
+"question": "Dans quelle couche de l’atmosphère se trouve la couche d’ozone ?",
+"options": [
+"Stratosphère",
+"Troposphère",
+"Mésosphère",
+"Thermosphère"
+]
+},
+"es": {
+"question": "¿En qué capa de la atmósfera está la capa de ozono?",
+"options": [
+"Estratosfera",
+"Troposfera",
+"Mesosfera",
+"Termosfera"
+]
+},
+"pt": {
+"question": "Em qual camada da atmosfera fica a camada de ozônio?",
+"options": [
+"Estratosfera",
+"Troposfera",
+"Mesosfera",
+"Termosfera"
+]
+},
+"it": {
+"question": "In quale strato dell’atmosfera si trova lo strato di ozono?",
+"options": [
+"Stratosfera",
+"Troposfera",
+"Mesosfera",
+"Termosfera"
+]
+},
+"ru": {
+"question": "В каком слое атмосферы находится озоновый слой?",
+"options": [
+"Стратосфера",
+"Тропосфера",
+"Мезосфера",
+"Термосфера"
+]
+},
+"zh": {
+"question": "臭氧层位于大气的哪一层？",
+"options": [
+"平流层",
+"对流层",
+"中间层",
+"热层"
+]
+},
+"ja": {
+"question": "オゾン層がある大気の層は？",
+"options": [
+"成層圏",
+"対流圏",
+"中間圏",
+"熱圏"
+]
+},
+"tr": {
+"question": "Ozon tabakası atmosferin hangi katmanındadır?",
+"options": [
+"Stratosfer",
+"Troposfer",
+"Mezosfer",
+"Termosfer"
+]
+},
+"de": {
+"question": "In welcher Schicht der Atmosphäre liegt die Ozonschicht?",
+"options": [
+"Stratosphäre",
+"Troposphäre",
+"Mesosphäre",
+"Thermosphäre"
+]
+},
+"id": {
+"question": "Lapisan ozon berada di lapisan atmosfer mana?",
+"options": [
+"Stratosfer",
+"Troposfer",
+"Mesosfer",
+"Termosfer"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "In which layer of the atmosphere does most weather occur?",
+"options": [
+"Stratosphere",
+"Mesosphere",
+"Troposphere",
+"Thermosphere"
+],
+"answer": 2,
+"level": 2,
+"source": "EBSCO, Atmosphere",
+"i18n": {
+"fr": {
+"question": "Dans quelle couche de l’atmosphère se forme l’essentiel de la météo ?",
+"options": [
+"Stratosphère",
+"Mésosphère",
+"Troposphère",
+"Thermosphère"
+]
+},
+"es": {
+"question": "¿En qué capa de la atmósfera ocurre la mayor parte del tiempo meteorológico?",
+"options": [
+"Estratosfera",
+"Mesosfera",
+"Troposfera",
+"Termosfera"
+]
+},
+"pt": {
+"question": "Em qual camada da atmosfera ocorre a maior parte dos fenômenos do tempo?",
+"options": [
+"Estratosfera",
+"Mesosfera",
+"Troposfera",
+"Termosfera"
+]
+},
+"it": {
+"question": "In quale strato dell’atmosfera avviene la maggior parte dei fenomeni meteorologici?",
+"options": [
+"Stratosfera",
+"Mesosfera",
+"Troposfera",
+"Termosfera"
+]
+},
+"ru": {
+"question": "В каком слое атмосферы происходит большинство погодных явлений?",
+"options": [
+"Стратосфера",
+"Мезосфера",
+"Тропосфера",
+"Термосфера"
+]
+},
+"zh": {
+"question": "大多数天气现象发生在大气的哪一层？",
+"options": [
+"平流层",
+"中间层",
+"对流层",
+"热层"
+]
+},
+"ja": {
+"question": "天気の変化のほとんどが起こる大気の層は？",
+"options": [
+"成層圏",
+"中間圏",
+"対流圏",
+"熱圏"
+]
+},
+"tr": {
+"question": "Hava olaylarının çoğu atmosferin hangi katmanında görülür?",
+"options": [
+"Stratosfer",
+"Mezosfer",
+"Troposfer",
+"Termosfer"
+]
+},
+"de": {
+"question": "In welcher Schicht der Atmosphäre spielt sich das meiste Wetter ab?",
+"options": [
+"Stratosphäre",
+"Mesosphäre",
+"Troposphäre",
+"Thermosphäre"
+]
+},
+"id": {
+"question": "Sebagian besar cuaca terjadi di lapisan atmosfer mana?",
+"options": [
+"Stratosfer",
+"Mesosfer",
+"Troposfer",
+"Termosfer"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which layer of the Earth is liquid?",
+"options": [
+"The crust",
+"The mantle",
+"The inner core",
+"The outer core"
+],
+"answer": 3,
+"level": 2,
+"source": "USGS, Inside the Earth",
+"i18n": {
+"fr": {
+"question": "Quelle couche de la Terre est liquide ?",
+"options": [
+"La croûte",
+"Le manteau",
+"Le noyau interne",
+"Le noyau externe"
+]
+},
+"es": {
+"question": "¿Qué capa de la Tierra es líquida?",
+"options": [
+"La corteza",
+"El manto",
+"El núcleo interno",
+"El núcleo externo"
+]
+},
+"pt": {
+"question": "Qual camada da Terra é líquida?",
+"options": [
+"A crosta",
+"O manto",
+"O núcleo interno",
+"O núcleo externo"
+]
+},
+"it": {
+"question": "Quale strato della Terra è liquido?",
+"options": [
+"La crosta",
+"Il mantello",
+"Il nucleo interno",
+"Il nucleo esterno"
+]
+},
+"ru": {
+"question": "Какой слой Земли жидкий?",
+"options": [
+"Кора",
+"Мантия",
+"Внутреннее ядро",
+"Внешнее ядро"
+]
+},
+"zh": {
+"question": "地球的哪一层是液态的？",
+"options": [
+"地壳",
+"地幔",
+"内核",
+"外核"
+]
+},
+"ja": {
+"question": "地球の層のうち、液体なのは？",
+"options": [
+"地殻",
+"マントル",
+"内核",
+"外核"
+]
+},
+"tr": {
+"question": "Dünya’nın hangi katmanı sıvıdır?",
+"options": [
+"Yer kabuğu",
+"Manto",
+"İç çekirdek",
+"Dış çekirdek"
+]
+},
+"de": {
+"question": "Welche Schicht der Erde ist flüssig?",
+"options": [
+"Die Erdkruste",
+"Der Erdmantel",
+"Der innere Kern",
+"Der äußere Kern"
+]
+},
+"id": {
+"question": "Lapisan Bumi mana yang cair?",
+"options": [
+"Kerak bumi",
+"Mantel bumi",
+"Inti dalam",
+"Inti luar"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which layer makes up most of the Earth’s volume?",
+"options": [
+"The crust",
+"The mantle",
+"The outer core",
+"The inner core"
+],
+"answer": 1,
+"level": 2,
+"source": "University of Saskatchewan, Physical Geology",
+"i18n": {
+"fr": {
+"question": "Quelle couche occupe la plus grande partie du volume de la Terre ?",
+"options": [
+"La croûte",
+"Le manteau",
+"Le noyau externe",
+"Le noyau interne"
+]
+},
+"es": {
+"question": "¿Qué capa ocupa la mayor parte del volumen de la Tierra?",
+"options": [
+"La corteza",
+"El manto",
+"El núcleo externo",
+"El núcleo interno"
+]
+},
+"pt": {
+"question": "Qual camada ocupa a maior parte do volume da Terra?",
+"options": [
+"A crosta",
+"O manto",
+"O núcleo externo",
+"O núcleo interno"
+]
+},
+"it": {
+"question": "Quale strato occupa la maggior parte del volume della Terra?",
+"options": [
+"La crosta",
+"Il mantello",
+"Il nucleo esterno",
+"Il nucleo interno"
+]
+},
+"ru": {
+"question": "Какой слой занимает большую часть объёма Земли?",
+"options": [
+"Кора",
+"Мантия",
+"Внешнее ядро",
+"Внутреннее ядро"
+]
+},
+"zh": {
+"question": "地球体积中占比最大的是哪一层？",
+"options": [
+"地壳",
+"地幔",
+"外核",
+"内核"
+]
+},
+"ja": {
+"question": "地球の体積の大部分を占める層は？",
+"options": [
+"地殻",
+"マントル",
+"外核",
+"内核"
+]
+},
+"tr": {
+"question": "Dünya’nın hacminin çoğunu hangi katman oluşturur?",
+"options": [
+"Yer kabuğu",
+"Manto",
+"Dış çekirdek",
+"İç çekirdek"
+]
+},
+"de": {
+"question": "Welche Schicht macht den größten Teil des Erdvolumens aus?",
+"options": [
+"Die Erdkruste",
+"Der Erdmantel",
+"Der äußere Kern",
+"Der innere Kern"
+]
+},
+"id": {
+"question": "Lapisan mana yang mengisi sebagian besar volume Bumi?",
+"options": [
+"Kerak bumi",
+"Mantel bumi",
+"Inti luar",
+"Inti dalam"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "Which element is the most abundant in the Earth’s crust?",
+"options": [
+"Oxygen",
+"Iron",
+"Silicon",
+"Aluminium"
+],
+"answer": 0,
+"level": 3,
+"source": "NSF, Voyage Into Planet Earth",
+"i18n": {
+"fr": {
+"question": "Quel est l’élément le plus abondant de la croûte terrestre ?",
+"options": [
+"Oxygène",
+"Fer",
+"Silicium",
+"Aluminium"
+]
+},
+"es": {
+"question": "¿Cuál es el elemento más abundante de la corteza terrestre?",
+"options": [
+"Oxígeno",
+"Hierro",
+"Silicio",
+"Aluminio"
+]
+},
+"pt": {
+"question": "Qual é o elemento mais abundante da crosta terrestre?",
+"options": [
+"Oxigênio",
+"Ferro",
+"Silício",
+"Alumínio"
+]
+},
+"it": {
+"question": "Qual è l’elemento più abbondante della crosta terrestre?",
+"options": [
+"Ossigeno",
+"Ferro",
+"Silicio",
+"Alluminio"
+]
+},
+"ru": {
+"question": "Какого элемента больше всего в земной коре?",
+"options": [
+"Кислород",
+"Железо",
+"Кремний",
+"Алюминий"
+]
+},
+"zh": {
+"question": "地壳中含量最多的元素是什么？",
+"options": [
+"氧",
+"铁",
+"硅",
+"铝"
+]
+},
+"ja": {
+"question": "地殻に最も多く含まれる元素は？",
+"options": [
+"酸素",
+"鉄",
+"ケイ素",
+"アルミニウム"
+]
+},
+"tr": {
+"question": "Yer kabuğunda en çok bulunan element hangisidir?",
+"options": [
+"Oksijen",
+"Demir",
+"Silisyum",
+"Alüminyum"
+]
+},
+"de": {
+"question": "Welches Element ist in der Erdkruste am häufigsten?",
+"options": [
+"Sauerstoff",
+"Eisen",
+"Silizium",
+"Aluminium"
+]
+},
+"id": {
+"question": "Unsur yang paling melimpah di kerak bumi adalah?",
+"options": [
+"Oksigen",
+"Besi",
+"Silikon",
+"Aluminium"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "How many planets are there in the solar system?",
+"options": [
+"7",
+"8",
+"9",
+"12"
+],
+"answer": 1,
+"level": 1,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Combien y a-t-il de planètes dans le Système solaire ?",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+},
+"es": {
+"question": "¿Cuántos planetas hay en el sistema solar?",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+},
+"pt": {
+"question": "Quantos planetas há no Sistema Solar?",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+},
+"it": {
+"question": "Quanti pianeti ci sono nel Sistema solare?",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+},
+"ru": {
+"question": "Сколько планет в Солнечной системе?",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+},
+"zh": {
+"question": "太阳系有几颗行星？",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+},
+"ja": {
+"question": "太陽系の惑星はいくつ？",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+},
+"tr": {
+"question": "Güneş Sistemi’nde kaç gezegen vardır?",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+},
+"de": {
+"question": "Wie viele Planeten gibt es im Sonnensystem?",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+},
+"id": {
+"question": "Ada berapa planet di tata surya?",
+"options": [
+"7",
+"8",
+"9",
+"12"
+]
+}
+}
+},
+{
+"theme": "planet",
+"question": "How many moons does Mars have?",
+"options": [
+"1",
+"2",
+"4",
+"5"
+],
+"answer": 1,
+"level": 3,
+"source": "NASA Science, solar system",
+"i18n": {
+"fr": {
+"question": "Combien de lunes Mars a-t-elle ?",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+},
+"es": {
+"question": "¿Cuántas lunas tiene Marte?",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+},
+"pt": {
+"question": "Quantas luas Marte tem?",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+},
+"it": {
+"question": "Quante lune ha Marte?",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+},
+"ru": {
+"question": "Сколько спутников у Марса?",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+},
+"zh": {
+"question": "火星有几颗卫星？",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+},
+"ja": {
+"question": "火星の衛星はいくつ？",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+},
+"tr": {
+"question": "Mars’ın kaç uydusu vardır?",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+},
+"de": {
+"question": "Wie viele Monde hat der Mars?",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+},
+"id": {
+"question": "Berapa jumlah bulan yang dimiliki Mars?",
+"options": [
+"1",
+"2",
+"4",
+"5"
+]
+}
+}
+}
+]
