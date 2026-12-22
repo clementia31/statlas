@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import type { QuizScore, QuizStats, QuizVersus } from '@/lib/quiz';
+import { setQuizBoard } from '@/lib/quiz-board-store';
 import { QUIZ_UI, countryName, localeOf, type QuizLang } from '@/lib/quiz-i18n';
 import { QUIZ_STATS_UI } from '@/lib/quiz-stats-i18n';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
@@ -127,7 +128,7 @@ export function MyScore({ sb, lang, refreshKey, onRematch }: { sb: SupabaseClien
   useEffect(() => {
     if (!sb) return;
     let off = false;
-    sb.rpc('get_my_quiz_score').then(({ data }) => { if (!off && data) setScore(data as QuizScore); });
+    sb.rpc('get_my_quiz_score').then(({ data }) => { if (!off && data) { setScore(data as QuizScore); setQuizBoard((data as QuizScore).board); } });
     return () => { off = true; };
   }, [sb, refreshKey, again]);
   // Les revanches reçues montent en haut de l'écran (emplacement prévu par QuizGame), pour ne pas être ratées sur téléphone.

@@ -4,7 +4,8 @@ import { useState } from 'react';
 import Link from 'next/link';
 import PageHeader from '@/components/ui/PageHeader';
 import Flag from '@/components/ui/Flag';
-import { QUIZ_MIN_GAMES, QUIZ_NAME, QUIZ_THEMES, type QuizRankRow } from '@/lib/quiz';
+import { QUIZ_MIN_GAMES, QUIZ_NAME, QUIZ_RATED_MIN, QUIZ_THEMES, type QuizRankRow } from '@/lib/quiz';
+import { QUIZ_BOARD_UI } from '@/lib/quiz-board-i18n';
 import { QUIZ_UI, countryName, localeOf } from '@/lib/quiz-i18n';
 import { QUIZ_FAIR_UI } from '@/lib/quiz-fair-i18n';
 import { QUIZ_REMATCH_UI } from '@/lib/quiz-rematch-i18n';
@@ -79,6 +80,7 @@ export function QuizHow() {
   const t = QUIZ_PAGE_UI[lang];
   const rule = QUIZ_SCORE_UI[lang].rule;
   const duel = QUIZ_REMATCH_UI[lang].rule;
+  const board = QUIZ_BOARD_UI[lang].rule(QUIZ_RATED_MIN);
   const strong = 'font-semibold text-text';
   return (
     <section id="how" aria-labelledby="how-title" className="mt-14 max-w-3xl scroll-mt-24" lang={localeOf(lang)}>
@@ -90,6 +92,7 @@ export function QuizHow() {
         <p><strong className={strong}>{rule[0]}</strong> {rule[1]}</p>
         <p><strong className={strong}>{duel[0]}</strong> {duel[1]}</p>
         <p><strong className={strong}>{QUIZ_FAIR_UI[lang].head}</strong> {QUIZ_FAIR_UI[lang].body}</p>
+        <p data-testid="board-rule"><strong className={strong}>{board[0]}</strong> {board[1]}</p>
         <p>
           <strong className={strong}>{t.keepTitle}</strong> {t.keepBefore}
           <Link href="/polls#how" className="font-semibold text-accent hover:underline">{t.keepLink}</Link>
