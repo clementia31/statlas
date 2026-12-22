@@ -20,7 +20,7 @@ const SECTIONS: [string, string[]][] = [
   ]],
   ['Your account', [
     'An account is needed to play the quiz and to answer polls. We keep your email address, your username and your nationality and, only if you give them, your country of residence and your age group.',
-    'Your email is used to sign you in. We do not send newsletters and we do not sell or rent personal data.',
+    'Your email is used to sign you in and to send you a code if you forget your password. We do not send newsletters and we do not sell or rent personal data.',
     'If you choose “Continue with Google”, Google sends us your email address, your name and your profile picture. They are stored with your account; your name and picture are never shown on the site. We get no access to your Gmail, contacts or files.',
   ]],
   ['Playing the quiz', [
@@ -35,7 +35,7 @@ const SECTIONS: [string, string[]][] = [
     'Your browser keeps your sign-in session, the language you chose for the quiz, and small reminders such as an invitation you opened. Signing out ends the session.',
   ]],
   ['Services we rely on', [
-    'Supabase stores accounts and game data. Vercel hosts the site. Cloudflare Turnstile checks that a sign-up comes from a person. Google handles sign-in if you choose it. Flags, fonts and map outlines are loaded from flagcdn.com, Google Fonts and jsDelivr. These services receive your network address, as any website does.',
+    'Supabase stores accounts and game data. Vercel hosts the site. Resend delivers our sign-in and password emails. Cloudflare Turnstile checks that a sign-up comes from a person. Google handles sign-in if you choose it. Flags, fonts and map outlines are loaded from flagcdn.com, Google Fonts and jsDelivr. These services receive your network address, as any website does.',
   ]],
   ['Deleting your account', [
     'Sign in, open the Polls page and choose to delete your account. Your email, profile, statistics and place in the rankings are removed immediately. Past votes and answers stay in the totals, no longer linked to an account. The username you used in past duels stays visible to the opponents you played; write to us to have it removed.',

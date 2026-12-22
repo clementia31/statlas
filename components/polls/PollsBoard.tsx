@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
-import { browserClient } from '@/lib/supabase-browser';
+import { browserClient, recoveryClient } from '@/lib/supabase-browser';
 import { AGE_BANDS, USERNAME_RE, USERNAME_RESERVED, cleanUsername, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
 import { formatValue, unitLabel } from '@/lib/format';
 import { X_URL } from '@/lib/site';
@@ -14,6 +14,7 @@ import RobotCheck, { ROBOT_CHECK_ON, type RobotCheckHandle } from '@/components/
 
 import { READER_UI, type ReaderUi } from '@/lib/reader-i18n';
 import { countryName, type QuizLang } from '@/lib/quiz-i18n';
+import { RESET_UI } from '@/lib/reset-i18n';
 
 type Country = { id: string; name: string; iso?: string | null };
 
@@ -778,6 +779,137 @@ function useAuthSettings(): AuthSettings {
   return settings;
 }
 
+const textLink = 'inline-flex h-11 items-center text-[14px] font-medium text-accent hover:underline';
+
+// Champ mot de passe avec son œil (afficher / masquer).
+function PasswordField({ r, label, fresh }: { r: ReaderUi; label: string; fresh: boolean }) {
+  const [show, setShow] = useState(false);
+  return (
+    <label className={lab}>
+      {label}
+      <span className="relative mt-1 block">
+        <input name="password" type={show ? 'text' : 'password'} required minLength={8} autoComplete={fresh ? 'new-password' : 'current-password'} className={`${field} pr-11`} />
+        <button
+          type="button"
+          onClick={() => setShow((v) => !v)}
+          aria-label={show ? r.hidePassword : r.showPassword}
+          aria-pressed={show}
+          title={show ? r.hidePassword : r.showPassword}
+          className="absolute inset-y-0 right-0 flex w-11 items-center justify-center text-textSecondary hover:text-text"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
+            <circle cx="12" cy="12" r="3" />
+            {show && <path d="M4 4l16 16" />}
+          </svg>
+        </button>
+      </span>
+    </label>
+  );
+}
+
+// Mot de passe oublié (maquette validée le 22 déc. 2026) : un code reçu par e-mail, tapé ici avec le nouveau mot de passe.
+// Un code plutôt qu'un lien, pour que le joueur ne quitte pas la page (navigateur interne de Facebook, Instagram).
+// Le code est vérifié par un client à part : la session du joueur ne s'ouvre qu'une fois le mot de passe enregistré.
+function ForgotPassword({ sb, lang, email: initial, onBack }: { sb: SupabaseClient | null; lang: QuizLang; email: string; onBack: () => void }) {
+  const r = READER_UI[lang];
+  const t = RESET_UI[lang];
+  const [email, setEmail] = useState(initial);
+  const [step, setStep] = useState<'ask' | 'code'>('ask');
+  const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [robot, setRobot] = useState('');
+  const [robotDown, setRobotDown] = useState(false);
+  const robotRef = useRef<RobotCheckHandle>(null);
+  const recovery = useRef<{ client: SupabaseClient; done: boolean } | null>(null);
+
+  const ask = async () => {
+    const to = email.trim().toLowerCase();
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(to)) return setError(r.eEmail);
+    if (ROBOT_CHECK_ON && !robot) return setError(robotDown ? r.eCheckLoad : r.eCheck);
+    setBusy(true);
+    setError('');
+    const { error } = await sb!.auth.resetPasswordForEmail(to, { captchaToken: ROBOT_CHECK_ON ? robot : undefined });
+    setBusy(false);
+    robotRef.current?.reset();
+    if (!error) {
+      recovery.current = null;
+      setEmail(to);
+      return setStep('code');
+    }
+    if (/captcha/i.test(error.message)) return setError(r.eCheck);
+    if (error.status === 429 || /rate limit|security purposes/i.test(error.message)) return setError(r.eTooManyEmails);
+    setError(t.eSend);
+  };
+
+  const save = async (form: FormData) => {
+    const token = String(form.get('code') ?? '').normalize('NFKC').replace(/\D/g, '');
+    const password = String(form.get('password') ?? '');
+    if (token.length < 6) return setError(t.eCode);
+    if (password.length < 8) return setError(r.ePwNew);
+    setBusy(true);
+    setError('');
+    const fail = (m: string) => { setBusy(false); setError(m); };
+    if (!recovery.current) recovery.current = { client: recoveryClient(), done: false };
+    const rec = recovery.current;
+    // Le code ne sert qu'une fois : si seul le mot de passe est refusé, l'essai suivant ne le revérifie pas.
+    if (!rec.done) {
+      const { error } = await rec.client.auth.verifyOtp({ email, token, type: 'recovery' });
+      if (error) return fail(error.status === 429 ? r.eTooMany : error.status && error.status >= 400 && error.status < 500 ? t.eBadCode : r.eSignIn);
+      rec.done = true;
+    }
+    const { error } = await rec.client.auth.updateUser({ password });
+    // Même mot de passe qu'avant : il est bon, on laisse entrer le joueur.
+    if (error && !/different from the old/i.test(error.message)) return fail(/password/i.test(error.message) ? r.ePwRejected : r.eSignIn);
+    const { data } = await rec.client.auth.getSession();
+    if (!data.session) return fail(r.eSignIn);
+    const { error: opened } = await sb!.auth.setSession({ access_token: data.session.access_token, refresh_token: data.session.refresh_token });
+    if (opened) fail(r.eSignIn);
+  };
+
+  return (
+    <form
+      key={step}
+      noValidate
+      onSubmit={(e) => {
+        e.preventDefault();
+        if (!sb || busy) return;
+        if (step === 'ask') void ask();
+        else void save(new FormData(e.currentTarget));
+      }}
+      className="rounded-xl border border-border bg-panel p-4 sm:p-6"
+    >
+      <h2 className="font-serif text-[22px] font-semibold">{step === 'ask' ? t.title : t.title2}</h2>
+      <p role={step === 'code' ? 'status' : undefined} className="mt-1 break-words text-[14.5px] text-textSecondary">
+        {step === 'ask' ? t.lead : <Rich text={t.sent} token="{email}" value={email} />}
+      </p>
+      <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+        {step === 'ask' ? (
+          <label className={lab}>
+            {r.email}
+            <input name="email" type="email" required autoComplete="email" placeholder="name@example.com" value={email} onChange={(e) => setEmail(e.target.value)} className={`mt-1 ${field}`} />
+          </label>
+        ) : (
+          <>
+            <label className={lab}>
+              {t.code}
+              <input name="code" type="text" required inputMode="numeric" autoComplete="one-time-code" maxLength={14} className={`mt-1 ${field} text-center text-[20px] tracking-[0.2em]`} />
+            </label>
+            <PasswordField r={r} label={`${t.newPassword}${r.passwordHint}`} fresh />
+          </>
+        )}
+      </div>
+      {step === 'ask' && <RobotCheck ref={robotRef} lang={lang} onToken={(tk) => { setRobot(tk); if (tk) setRobotDown(false); }} onFail={() => setRobotDown(true)} />}
+      {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
+      <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
+        <button disabled={busy} className={primary} data-testid="forgot-submit">{busy ? (step === 'ask' ? r.sending : r.moment) : step === 'ask' ? t.send : t.save}</button>
+        {step === 'code' && <button type="button" onClick={() => { setError(''); setStep('ask'); }} className={textLink}>{t.again}</button>}
+        <button type="button" onClick={onBack} className={textLink}>{t.back}</button>
+      </div>
+    </form>
+  );
+}
+
 // redirectPath : page où le lecteur revient après le lien reçu par e-mail, Google ou Apple (/polls par défaut, /quiz pour le jeu).
 // allowPassword : le jeu accepte e-mail + mot de passe, sans e-mail de vérification (décision de Clem) ; les Polls non.
 export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/polls', allowPassword = false, lang = 'en' }: { countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null; redirectPath?: string; allowPassword?: boolean; lang?: QuizLang }) {
@@ -787,7 +919,8 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
   const [busy, setBusy] = useState(false);
   const [sentTo, setSentTo] = useState('');
   const [useLink, setUseLink] = useState(false);
-  const [showPassword, setShowPassword] = useState(false);
+  // Mot de passe oublié : adresse déjà saisie, reprise dans l'écran suivant (null = écran fermé).
+  const [forgot, setForgot] = useState<string | null>(null);
   const settings = useAuthSettings();
   // Test anti-robot : un jeton par essai, redemandé après chaque envoi (il ne sert qu'une fois).
   const [robot, setRobot] = useState('');
@@ -802,6 +935,8 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
     const { error } = await sb.auth.signInWithOAuth({ provider, options: { redirectTo: `${window.location.origin}${redirectPath}` } });
     if (error) setError(r.eOauth);
   };
+
+  if (forgot !== null) return <ForgotPassword sb={sb} lang={lang} email={forgot} onBack={() => setForgot(null)} />;
 
   if (sentTo) {
     return (
@@ -897,26 +1032,7 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
           <input name="email" type="email" required autoComplete="email" placeholder="name@example.com" className={`mt-1 ${field}`} />
         </label>
         {withPassword && (
-          <label className={lab}>
-            {r.password}{mode === 'new' ? r.passwordHint : ''}
-            <span className="relative mt-1 block">
-              <input name="password" type={showPassword ? 'text' : 'password'} required minLength={8} autoComplete={mode === 'new' ? 'new-password' : 'current-password'} className={`${field} pr-11`} />
-              <button
-                type="button"
-                onClick={() => setShowPassword((v) => !v)}
-                aria-label={showPassword ? r.hidePassword : r.showPassword}
-                aria-pressed={showPassword}
-                title={showPassword ? r.hidePassword : r.showPassword}
-                className="absolute inset-y-0 right-0 flex w-11 items-center justify-center text-textSecondary hover:text-text"
-              >
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                  <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
-                  <circle cx="12" cy="12" r="3" />
-                  {showPassword && <path d="M4 4l16 16" />}
-                </svg>
-              </button>
-            </span>
-          </label>
+          <PasswordField r={r} label={`${r.password}${mode === 'new' ? r.passwordHint : ''}`} fresh={mode === 'new'} />
         )}
         {mode === 'new' && <ProfileFields countries={countries} idPrefix="signup" lang={lang} />}
       </div>
@@ -925,6 +1041,11 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
       {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
       <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
         <button disabled={busy} className={primary} data-testid="auth-submit">{busy ? (withPassword ? r.moment : r.sending) : withPassword ? (mode === 'new' ? r.create : r.signIn) : r.emailLink}</button>
+        {withPassword && mode === 'returning' && (
+          <button type="button" data-testid="forgot-open" onClick={(e) => { setError(''); setForgot(String(new FormData(e.currentTarget.form!).get('email') ?? '').trim()); }} className={textLink}>
+            {RESET_UI[lang].link}
+          </button>
+        )}
         {canPassword && (
           <button type="button" onClick={() => { setUseLink((v) => !v); setError(''); }} className="inline-flex h-11 items-center text-[14px] font-medium text-accent hover:underline">
             {useLink ? r.usePassword : r.useLink}

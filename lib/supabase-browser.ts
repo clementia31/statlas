@@ -14,3 +14,10 @@ export function browserClient(): SupabaseClient {
   }
   return client;
 }
+
+// Mot de passe oublié : client de passage, qui ne garde rien dans le navigateur et ne touche pas à la session du lecteur.
+export function recoveryClient(): SupabaseClient {
+  return createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!, {
+    auth: { persistSession: false, autoRefreshToken: false, detectSessionInUrl: false, storageKey: 'statlas-recovery' },
+  });
+}
