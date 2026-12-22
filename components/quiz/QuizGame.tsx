@@ -257,6 +257,12 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           <h2 className="mt-5 font-serif text-[24px] font-semibold leading-snug sm:text-[28px]">
             {withYear(lang, questionText(lang, q.kind, q.prompt, countries.find((c) => c.name === q.prompt)?.iso, false, q.i18n), q.year)}
           </h2>
+          {q.kind === 'shape' && (
+            // Silhouette d'un pays : le tracé arrive dans la question (migration 078), aucune adresse d'image ne trahit la réponse.
+            <svg viewBox="0 0 100 100" role="img" aria-label={questionText(lang, 'shape', '', null, true)} className="mx-auto mt-5 h-48 w-48 text-text sm:h-56 sm:w-56" data-testid="shape">
+              <path d={q.prompt} fill="currentColor" fillRule="evenodd" />
+            </svg>
+          )}
 
           <div className={`mt-6 grid gap-x-3 gap-y-5 ${q.kind === 'flag' ? 'grid-cols-2' : 'grid-cols-1 sm:grid-cols-2'}`}>
             {q.options.map((o, i) => {

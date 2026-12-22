@@ -22,13 +22,13 @@ export const QUIZ_THEMES: { id: string | null; label: string }[] = [
   { id: 'planet', label: 'Planet' },
 ];
 
-export const THEME_LABEL: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', history: 'History', geography: 'Geography', math: 'Maths', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' };
+export const THEME_LABEL: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', history: 'History', geography: 'Geography', math: 'Maths', shapes: 'Country shapes', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' };
 
 export type QuizRankRow = { rank: number; country: string; slug: string; iso: string; pct: number; games: number; answers: number };
 export type QuizTotals = { games: number; countries: number; questions: number };
 
 export type QuizOption = { label?: string; iso?: string | null };
-export type QuizQuestion = { kind: 'stat' | 'flag' | 'capital' | 'capital_of' | 'top' | 'text'; theme: string; prompt: string; year?: number | null; options: QuizOption[]; i18n?: Record<string, { prompt?: string; options?: string[] }> | null };
+export type QuizQuestion = { kind: 'stat' | 'flag' | 'capital' | 'capital_of' | 'top' | 'text' | 'shape'; theme: string; prompt: string; year?: number | null; options: QuizOption[]; i18n?: Record<string, { prompt?: string; options?: string[] }> | null };
 // Duel en différé : l'adversaire a déjà répondu aux mêmes cinq questions (second joueur), ou répondra plus tard (premier joueur).
 export type QuizOpponent = { name: string; country: string; iso: string };
 export type QuizDuelEnd =
@@ -63,6 +63,16 @@ export type QuizScore = {
   me: { points: number; bonus: number; answers: number; games: number; strike: number; best_strike: number; pct: number | null; players: number; answers_needed: number; better_than: number | null } | null;
   themes: { theme: string; answers: number; pct: number }[];
   rematch?: QuizRematch | null;
+  stats?: QuizStats | null;
+};
+
+// Fiche de statistiques du joueur (migration 077). rating et best_rating sont vides tant qu'aucun duel classé n'est joué.
+export type QuizVersus = { country: string; iso: string; wins: number; losses: number; ties: number; pct: number };
+export type QuizStats = {
+  games: number; answers: number; correct: number; points: number; points_max: number;
+  wins: number; losses: number; ties: number; streak: number; best_streak: number;
+  rating: number | null; best_rating: number | null; rated: number; fastest_ms: number | null;
+  beaten: number; played: number; best: QuizVersus | null; toughest: QuizVersus | null; last: ('won' | 'lost' | 'tie')[];
 };
 
 // Revanches (migration 075) : `after` = la partie qui vient de finir permet-elle d'en demander une ; le reste = ce qui attend le joueur.

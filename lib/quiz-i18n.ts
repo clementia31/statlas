@@ -7,6 +7,8 @@ import { PROMPTS_MORE } from './quiz-prompts-more';
 // (Intl.DisplayNames, à partir du code à deux lettres), donc aucune table de traduction à tenir.
 // Toute nouvelle phrase ajoutée dans quiz_indicators doit recevoir ses traductions ici ; sans elles, elle reste en anglais.
 
+import { QUIZ_SHAPE_UI } from './quiz-shape-i18n';
+
 export type QuizLang = 'en' | 'fr' | 'es' | 'pt' | 'it' | 'ru' | 'zh' | 'ja' | 'tr' | 'de' | 'id';
 
 export const QUIZ_LANGS: { id: QuizLang; label: string; locale: string }[] = [
@@ -115,7 +117,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `Ready, ${u}?`,
     readyText: 'Five questions, 15 seconds each. Every answer counts for your country.',
     theme: 'Theme',
-    themes: { all: 'All themes', flags: 'Flags', capitals: 'Capitals', history: 'History', geography: 'Geography', math: 'Maths', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' },
+    themes: { all: 'All themes', flags: 'Flags', capitals: 'Capitals', history: 'History', geography: 'Geography', math: 'Maths', shapes: "Country shapes", people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' },
     start: 'Start a game',
     starting: 'Starting…',
     signOut: 'Sign out',
@@ -158,7 +160,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `Prêt, ${u} ?`,
     readyText: 'Cinq questions, 15 secondes chacune. Chaque réponse compte pour votre pays.',
     theme: 'Thème',
-    themes: { all: 'Tous les thèmes', flags: 'Drapeaux', capitals: 'Capitales', history: 'Histoire', geography: 'Géographie', math: 'Maths', people: 'Population', economy: 'Économie', sport: 'Sport', planet: 'Planète', science: 'Sciences' },
+    themes: { all: 'Tous les thèmes', flags: 'Drapeaux', capitals: 'Capitales', history: 'Histoire', geography: 'Géographie', math: 'Maths', shapes: "Silhouettes", people: 'Population', economy: 'Économie', sport: 'Sport', planet: 'Planète', science: 'Sciences' },
     start: 'Lancer une partie',
     starting: 'Lancement…',
     signOut: 'Se déconnecter',
@@ -201,7 +203,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `¿Listo, ${u}?`,
     readyText: 'Cinco preguntas, 15 segundos cada una. Cada respuesta cuenta para tu país.',
     theme: 'Tema',
-    themes: { all: 'Todos los temas', flags: 'Banderas', capitals: 'Capitales', history: 'Historia', geography: 'Geografía', math: 'Matemáticas', people: 'Población', economy: 'Economía', sport: 'Deporte', planet: 'Planeta', science: 'Ciencia' },
+    themes: { all: 'Todos los temas', flags: 'Banderas', capitals: 'Capitales', history: 'Historia', geography: 'Geografía', math: 'Matemáticas', shapes: "Siluetas", people: 'Población', economy: 'Economía', sport: 'Deporte', planet: 'Planeta', science: 'Ciencia' },
     start: 'Empezar una partida',
     starting: 'Empezando…',
     signOut: 'Cerrar sesión',
@@ -244,7 +246,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `Pronto, ${u}?`,
     readyText: 'Cinco perguntas, 15 segundos cada. Cada resposta conta para o seu país.',
     theme: 'Tema',
-    themes: { all: 'Todos os temas', flags: 'Bandeiras', capitals: 'Capitais', history: 'História', geography: 'Geografia', math: 'Matemática', people: 'População', economy: 'Economia', sport: 'Esporte', planet: 'Planeta', science: 'Ciência' },
+    themes: { all: 'Todos os temas', flags: 'Bandeiras', capitals: 'Capitais', history: 'História', geography: 'Geografia', math: 'Matemática', shapes: "Contornos", people: 'População', economy: 'Economia', sport: 'Esporte', planet: 'Planeta', science: 'Ciência' },
     start: 'Começar uma partida',
     starting: 'Começando…',
     signOut: 'Sair',
@@ -287,7 +289,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `Pronto, ${u}?`,
     readyText: 'Cinque domande, 15 secondi ciascuna. Ogni risposta conta per il tuo paese.',
     theme: 'Tema',
-    themes: { all: 'Tutti i temi', flags: 'Bandiere', capitals: 'Capitali', history: 'Storia', geography: 'Geografia', math: 'Matematica', people: 'Popolazione', economy: 'Economia', sport: 'Sport', planet: 'Pianeta', science: 'Scienza' },
+    themes: { all: 'Tutti i temi', flags: 'Bandiere', capitals: 'Capitali', history: 'Storia', geography: 'Geografia', math: 'Matematica', shapes: "Sagome", people: 'Popolazione', economy: 'Economia', sport: 'Sport', planet: 'Pianeta', science: 'Scienza' },
     start: 'Inizia una partita',
     starting: 'Avvio…',
     signOut: 'Esci',
@@ -330,7 +332,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `Готовы, ${u}?`,
     readyText: 'Пять вопросов, по 15 секунд на каждый. Каждый ответ идёт в счёт вашей страны.',
     theme: 'Тема',
-    themes: { all: 'Все темы', flags: 'Флаги', capitals: 'Столицы', history: 'История', geography: 'География', math: 'Математика', people: 'Население', economy: 'Экономика', sport: 'Спорт', planet: 'Планета', science: 'Наука' },
+    themes: { all: 'Все темы', flags: 'Флаги', capitals: 'Столицы', history: 'История', geography: 'География', math: 'Математика', shapes: "Очертания", people: 'Население', economy: 'Экономика', sport: 'Спорт', planet: 'Планета', science: 'Наука' },
     start: 'Начать игру',
     starting: 'Запуск…',
     signOut: 'Выйти',
@@ -373,7 +375,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `${u}，准备好了吗？`,
     readyText: '共五题，每题15秒。每个答案都会计入你的国家。',
     theme: '主题',
-    themes: { all: '全部主题', flags: '国旗', capitals: '首都', history: '历史', geography: '地理', math: '数学', people: '人口', economy: '经济', sport: '体育', planet: '地球', science: '科学' },
+    themes: { all: '全部主题', flags: '国旗', capitals: '首都', history: '历史', geography: '地理', math: '数学', shapes: "国家轮廓", people: '人口', economy: '经济', sport: '体育', planet: '地球', science: '科学' },
     start: '开始游戏',
     starting: '正在开始…',
     signOut: '退出登录',
@@ -416,7 +418,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `${u}さん、準備はいいですか？`,
     readyText: '全5問、1問15秒。すべての答えがあなたの国の成績になります。',
     theme: 'テーマ',
-    themes: { all: 'すべてのテーマ', flags: '国旗', capitals: '首都', history: '歴史', geography: '地理', math: '数学', people: '人口', economy: '経済', sport: 'スポーツ', planet: '地球', science: '科学' },
+    themes: { all: 'すべてのテーマ', flags: '国旗', capitals: '首都', history: '歴史', geography: '地理', math: '数学', shapes: "国の形", people: '人口', economy: '経済', sport: 'スポーツ', planet: '地球', science: '科学' },
     start: 'ゲームを始める',
     starting: '開始中…',
     signOut: 'ログアウト',
@@ -459,7 +461,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `Hazır mısın, ${u}?`,
     readyText: 'Beş soru, her biri 15 saniye. Her cevap ülken için sayılır.',
     theme: 'Tema',
-    themes: { all: 'Tüm temalar', flags: 'Bayraklar', capitals: 'Başkentler', history: 'Tarih', geography: 'Coğrafya', math: 'Matematik', people: 'Nüfus', economy: 'Ekonomi', sport: 'Spor', planet: 'Gezegen', science: 'Bilim' },
+    themes: { all: 'Tüm temalar', flags: 'Bayraklar', capitals: 'Başkentler', history: 'Tarih', geography: 'Coğrafya', math: 'Matematik', shapes: "Silüetler", people: 'Nüfus', economy: 'Ekonomi', sport: 'Spor', planet: 'Gezegen', science: 'Bilim' },
     start: 'Oyunu başlat',
     starting: 'Başlatılıyor…',
     signOut: 'Çıkış yap',
@@ -502,7 +504,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `Bereit, ${u}?`,
     readyText: 'Fünf Fragen, je 15 Sekunden. Jede Antwort zählt für dein Land.',
     theme: 'Thema',
-    themes: { all: 'Alle Themen', flags: 'Flaggen', capitals: 'Hauptstädte', history: 'Geschichte', geography: 'Geografie', math: 'Mathe', people: 'Bevölkerung', economy: 'Wirtschaft', sport: 'Sport', planet: 'Planet', science: 'Wissenschaft' },
+    themes: { all: 'Alle Themen', flags: 'Flaggen', capitals: 'Hauptstädte', history: 'Geschichte', geography: 'Geografie', math: 'Mathe', shapes: "Umrisse", people: 'Bevölkerung', economy: 'Wirtschaft', sport: 'Sport', planet: 'Planet', science: 'Wissenschaft' },
     start: 'Spiel starten',
     starting: 'Wird gestartet…',
     signOut: 'Abmelden',
@@ -545,7 +547,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     ready: (u) => `Siap, ${u}?`,
     readyText: 'Lima pertanyaan, masing-masing 15 detik. Setiap jawaban dihitung untuk negaramu.',
     theme: 'Tema',
-    themes: { all: 'Semua tema', flags: 'Bendera', capitals: 'Ibu kota', history: 'Sejarah', geography: 'Geografi', math: 'Matematika', people: 'Penduduk', economy: 'Ekonomi', sport: 'Olahraga', planet: 'Planet', science: 'Sains' },
+    themes: { all: 'Semua tema', flags: 'Bendera', capitals: 'Ibu kota', history: 'Sejarah', geography: 'Geografi', math: 'Matematika', shapes: "Bentuk negara", people: 'Penduduk', economy: 'Ekonomi', sport: 'Olahraga', planet: 'Planet', science: 'Sains' },
     start: 'Mulai permainan',
     starting: 'Memulai…',
     signOut: 'Keluar',
@@ -1500,6 +1502,7 @@ export function optionText(lang: QuizLang, i18n: QuizI18n, idx: number, iso: str
 export function questionText(lang: QuizLang, kind: string, prompt: string, iso?: string | null, short = false, i18n?: QuizI18n): string {
   const t = QUIZ_UI[lang];
   if (kind === 'text') return (lang !== 'en' && i18n?.[lang]?.prompt) || prompt;
+  if (kind === 'shape') return short ? QUIZ_SHAPE_UI[lang].short : QUIZ_SHAPE_UI[lang].question;
   if (kind === 'flag') return (short ? t.flagOf : t.flagQuestion)(countryName(iso, lang, prompt));
   if (kind === 'capital') return t.capitalQuestion(countryName(iso, lang, prompt));
   if (kind === 'capital_of') return t.capitalOfQuestion(cityName(lang, prompt));
