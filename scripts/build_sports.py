@@ -149,16 +149,30 @@ NEUTRAL_PLAYERS = {"Aryna Sabalenka": "Belarus", "Mirra Andreeva": "Russia"}
 
 
 def grand_slams(f):
-    t = table_with(f, ["Australian", "Wimbledon"]); out = []
-    for tr in t.select("tr"):
-        cells = tr.find_all(["td", "th"])
-        m = re.match(r"(18|19|20)\d{2}", cells[0].get_text(strip=True)) if cells else None
+    # Corrigé le 22 déc. 2026 (audit) : tableau lu case par case en tenant compte des lignes fusionnées (Open d'Australie 1977 joué deux fois,
+    # 1968 coupé en deux par « Open Era » : ces titres manquaient) ; championnat de France d'avant 1925 (réservé aux membres de clubs français)
+    # et Tournoi de France de l'Occupation non comptés, comme le fait la Fédération internationale.
+    t = table_with(f, ["Australian", "Wimbledon"]); out = []; grid = {}; rows = t.select("tr")
+    num = lambda c, k: int(re.sub(r"\D", "", c.get(k, "1")) or 1)
+    for ri, tr in enumerate(rows):
+        ci = 0
+        for c in tr.find_all(["td", "th"]):
+            while (ri, ci) in grid: ci += 1
+            for i in range(num(c, "rowspan")):
+                for j in range(num(c, "colspan")): grid[(ri + i, ci + j)] = (c, i == 0 and j == 0)
+            ci += num(c, "colspan")
+    for ri in range(len(rows)):
+        y = grid.get((ri, 0)); m = re.match(r"(18|19|20)\d{2}", y[0].get_text(strip=True)) if y else None
         if not m: continue
-        for c in cells[1:]:
+        year = int(m.group(0))
+        for col in range(1, 5):
+            c, first = grid.get((ri, col), (None, False))
+            if c is None or not first: continue
+            if col == 2 and (year < 1925 or 1940 <= year <= 1945): continue
             for n in flags(c):
                 if not (n or "").strip():   # joueuse affichée sans drapeau depuis 2022 : nationalité renseignée ici, à la main
                     n = next((country for player, country in NEUTRAL_PLAYERS.items() if player in c.get_text(" ", strip=True)), "")
-                out.append((int(m.group(0)), n))
+                out.append((year, n))
     return out
 
 

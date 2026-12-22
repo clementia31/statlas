@@ -22,58 +22,40 @@ year,winner,iso
 1895,United States,US
 1896,United Kingdom,GB
 1896,United States,US
-1897,France,FR
 1897,United Kingdom,GB
 1897,United States,US
-1898,France,FR
 1898,United Kingdom,GB
 1898,United States,US
-1899,France,FR
 1899,United Kingdom,GB
 1899,United States,US
-1900,France,FR
 1900,United Kingdom,GB
 1900,United States,US
-1901,France,FR
 1901,United Kingdom,GB
 1901,United States,US
-1902,France,FR
 1902,United Kingdom,GB
 1902,United States,US
-1903,France,FR
 1903,United Kingdom,GB
 1903,United States,US
-1904,France,FR
 1904,United Kingdom,GB
 1904,United States,US
-1905,France,FR
 1905,United States,US
 1905,United States,US
-1906,France,FR
 1906,United Kingdom,GB
 1906,United States,US
-1907,France,FR
 1907,United States,US
 1907,United States,US
-1908,France,FR
 1908,United Kingdom,GB
 1908,United States,US
-1909,France,FR
 1909,United Kingdom,GB
 1909,United States,US
-1910,France,FR
 1910,United Kingdom,GB
 1910,United States,US
-1911,France,FR
 1911,United Kingdom,GB
 1911,United States,US
-1912,France,FR
 1912,United Kingdom,GB
 1912,United States,US
-1913,France,FR
 1913,United Kingdom,GB
 1913,United States,US
-1914,France,FR
 1914,United Kingdom,GB
 1914,United States,US
 1915,Norway,NO
@@ -83,21 +65,16 @@ year,winner,iso
 1919,France,FR
 1919,United States,US
 1920,France,FR
-1920,France,FR
 1920,United States,US
-1921,France,FR
 1921,France,FR
 1921,United States,US
 1922,Australia,AU
 1922,France,FR
-1922,France,FR
 1922,United States,US
 1923,Australia,AU
 1923,France,FR
-1923,France,FR
 1923,United States,US
 1924,Australia,AU
-1924,France,FR
 1924,United Kingdom,GB
 1924,United States,US
 1925,Australia,AU
@@ -162,15 +139,10 @@ year,winner,iso
 1939,United States,US
 1940,Australia,AU
 1940,United States,US
-1941,Luxembourg,LU
 1941,United States,US
-1942,Luxembourg,LU
 1942,United States,US
-1943,France,FR
 1943,United States,US
-1944,France,FR
 1944,United States,US
-1945,Switzerland,CH
 1945,United States,US
 1946,Australia,AU
 1946,United States,US
@@ -261,6 +233,9 @@ year,winner,iso
 1967,United States,US
 1967,United States,US
 1968,United States,US
+1968,United States,US
+1968,United States,US
+1968,United Kingdom,GB
 1969,Australia,AU
 1969,Australia,AU
 1969,United Kingdom,GB
@@ -297,6 +272,7 @@ year,winner,iso
 1977,Socialist Federal Republic of Yugoslavia,RS
 1977,United Kingdom,GB
 1977,United States,US
+1977,Australia,AU
 1978,Australia,AU
 1978,Romania,RO
 1978,United States,US

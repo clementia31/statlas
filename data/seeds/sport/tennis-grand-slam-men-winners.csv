@@ -24,85 +24,61 @@ year,winner,iso
 1890,United Kingdom,GB
 1890,United States,US
 1891,United Kingdom,GB
-1891,United Kingdom,GB
 1891,United States,US
-1892,France,FR
 1892,United Kingdom,GB
 1892,United States,US
-1893,France,FR
 1893,United Kingdom,GB
 1893,United States,US
-1894,France,FR
 1894,United Kingdom,GB
 1894,United States,US
-1895,France,FR
 1895,United Kingdom,GB
 1895,United States,US
-1896,France,FR
 1896,United Kingdom,GB
 1896,United States,US
-1897,France,FR
 1897,United Kingdom,GB
 1897,United States,US
-1898,France,FR
 1898,United Kingdom,GB
 1898,United States,US
-1899,France,FR
 1899,United Kingdom,GB
 1899,United States,US
-1900,France,FR
 1900,United Kingdom,GB
 1900,United States,US
-1901,France,FR
 1901,United Kingdom,GB
 1901,United States,US
-1902,France,FR
 1902,United Kingdom,GB
 1902,United States,US
-1903,France,FR
 1903,United Kingdom,GB
 1903,United Kingdom,GB
-1904,France,FR
 1904,United Kingdom,GB
 1904,United States,US
 1905,Australia,AU
-1905,France,FR
 1905,United Kingdom,GB
 1905,United States,US
 1906,New Zealand,NZ
-1906,France,FR
 1906,United Kingdom,GB
 1906,United States,US
 1907,Australia,AU
-1907,France,FR
 1907,Australia,AU
 1907,United States,US
 1908,United States,US
-1908,France,FR
 1908,United Kingdom,GB
 1908,United States,US
 1909,New Zealand,NZ
-1909,France,FR
 1909,United Kingdom,GB
 1909,United States,US
 1910,Australia,AU
-1910,France,FR
 1910,New Zealand,NZ
 1910,United States,US
 1911,Australia,AU
-1911,France,FR
 1911,New Zealand,NZ
 1911,United States,US
 1912,United Kingdom,GB
-1912,France,FR
 1912,New Zealand,NZ
 1912,United States,US
 1913,Australia,AU
-1913,France,FR
 1913,New Zealand,NZ
 1913,United States,US
 1914,Australia,AU
-1914,France,FR
 1914,Australia,AU
 1914,United States,US
 1915,United Kingdom,GB
@@ -114,23 +90,18 @@ year,winner,iso
 1919,Australia,AU
 1919,United States,US
 1920,Australia,AU
-1920,France,FR
 1920,United States,US
 1920,United States,US
 1921,Australia,AU
-1921,France,FR
 1921,United States,US
 1921,United States,US
 1922,Australia,AU
-1922,France,FR
 1922,Australia,AU
 1922,United States,US
 1923,Australia,AU
-1923,France,FR
 1923,United States,US
 1923,United States,US
 1924,Australia,AU
-1924,France,FR
 1924,France,FR
 1924,United States,US
 1925,Australia,AU
@@ -289,6 +260,9 @@ year,winner,iso
 1967,Australia,AU
 1967,Australia,AU
 1968,Australia,AU
+1968,Australia,AU
+1968,Australia,AU
+1968,United States,US
 1969,Australia,AU
 1969,Australia,AU
 1969,Australia,AU
@@ -325,6 +299,7 @@ year,winner,iso
 1977,Argentina,AR
 1977,Sweden,SE
 1977,Argentina,AR
+1977,United States,US
 1978,Argentina,AR
 1978,Sweden,SE
 1978,Sweden,SE
