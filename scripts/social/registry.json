@@ -647,6 +647,39 @@
    "title": "Nobel Prizes per million people",
    "period": "1901-2026",
    "selection": "top 10 (over 1m people)"
+  },
+  {
+   "slug": "video-quiz-usa-uk-v2",
+   "made": "2026-12-22",
+   "kind": "video",
+   "format": "quiz_demo",
+   "channel": "x, facebook",
+   "indicator": "none",
+   "title": "Know the World: USA vs UK, simulated game",
+   "period": "2026",
+   "selection": "simulated game, five quiz questions"
+  },
+  {
+   "slug": "video-quiz-turkiye-russia-v2-en",
+   "made": "2026-12-22",
+   "kind": "video",
+   "format": "quiz_demo",
+   "channel": "x, facebook",
+   "indicator": "none",
+   "title": "Know the World: Türkiye vs Russia, simulated game (English)",
+   "period": "2026",
+   "selection": "simulated game, five quiz questions"
+  },
+  {
+   "slug": "video-quiz-turkiye-russia-v2-tr",
+   "made": "2026-12-22",
+   "kind": "video",
+   "format": "quiz_demo",
+   "channel": "x, facebook",
+   "indicator": "none",
+   "title": "Know the World: Türkiye vs Russia, simulated game (Turkish)",
+   "period": "2026",
+   "selection": "simulated game, five quiz questions"
   }
  ]
 }

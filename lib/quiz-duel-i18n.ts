@@ -2,6 +2,10 @@
 // Les noms de pays sont glissés après deux-points ou entre parenthèses, pour éviter les accords et les déclinaisons.
 import type { QuizLang } from './quiz-i18n';
 
+// Anglais : « against the United Kingdom », « players from the Netherlands ».
+const THE = /^(United |Netherlands|Philippines|Bahamas|Maldives|Gambia|Comoros|Seychelles|Solomon Islands|Marshall Islands|Central African Republic|Dominican Republic|Czech Republic|Faroe Islands|Cayman Islands)/;
+const the = (c: string) => (THE.test(c) ? `the ${c}` : c);
+
 export type DuelUi = {
   you: string;
   them: string;
@@ -83,11 +87,11 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     houseWon: 'You did better.',
     houseLost: 'The house player did better.',
     houseTie: 'Same score.',
-    duelWon: (c) => `You win against ${c}`,
+    duelWon: (c) => `You win against ${the(c)}`,
     duelLost: (c) => `${c} wins this one`,
-    duelTie: (c) => `A draw with ${c}`,
-    plusWin: (c) => `+1 win for you against players from ${c}`,
-    plusLoss: (c) => `+1 loss against players from ${c}`,
+    duelTie: (c) => `A draw with ${the(c)}`,
+    plusWin: (c) => `+1 win for you against players from ${the(c)}`,
+    plusLoss: (c) => `+1 loss against players from ${the(c)}`,
     byTime: 'Same score: decided by total answer time.',
     qByQ: 'Question by question',
     question: 'Question',
@@ -109,7 +113,7 @@ export const QUIZ_DUEL_UI: Record<QuizLang, DuelUi> = {
     whereLead: 'Where you lead',
     whereTrail: 'Where you trail',
     record: (w, l) => `${w} won · ${l} lost`,
-    against: (c) => `Against players from ${c}`,
+    against: (c) => `Against players from ${the(c)}`,
     tapCountry: 'Tap a country to see your record against its players.',
     noDuels: 'No duel finished yet. Play a game: it becomes a duel as soon as a player from another country answers the same five questions.',
     mapFailed: 'The map could not be loaded. Your record is in the list below.',
