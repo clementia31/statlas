@@ -2,7 +2,7 @@ import Link from 'next/link';
 import StudioShell, { Eyebrow, Notice } from '@/components/studio/Shell';
 import SubmitButton from '@/components/studio/SubmitButton';
 import { QUIZ_LANGS, findCountries, findPrompts, optionText, questionText, type QuizI18n } from '@/lib/quiz-i18n';
-import { getQuizByNationality, getQuizExamples, getQuizMetrics, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
+import { getQuizByNationality, getQuizDemo, getQuizExamples, getQuizMetrics, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
 import { approveQuestion, deleteProposal, postponeQuestion, removeModel, removeQuestion, restoreModel, restoreQuestion, setModelLevel } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -359,7 +359,7 @@ const PERIODS: [string, string, number | null][] = [['7', '7 days', 7], ['30', '
 
 async function Metrics({ sp }: { sp: SP }) {
   const period = PERIODS.find((p) => p[0] === sp.period) ?? PERIODS[1];
-  const { data: m, error } = await getQuizMetrics(period[2]);
+  const [{ data: m, error }, { data: demo }] = await Promise.all([getQuizMetrics(period[2]), getQuizDemo(period[2])]);
   const span = period[2] === null ? 'since launch' : `in the last ${period[2]} days`;
   const tile = (label: string, value: string, sub?: string) => (
     <div className="rounded-xl bg-panel2 px-4 py-3">
@@ -398,6 +398,19 @@ async function Metrics({ sp }: { sp: SP }) {
             {tile('Friend challenges', nf(m.challenge_links), `${m.challenge_links > 0 ? (m.challenge_friends / m.challenge_links).toFixed(1) : '0'} friends per link`)}
             {tile('Countries with players', nf(m.countries), `${nf(m.countries_ranked)} in the public ranking`)}
           </div>
+
+          {demo && (
+            <div className="mt-5 rounded-xl border border-border bg-panel px-4 py-4" data-testid="metrics-guest">
+              <h3 className="text-[14.5px] font-semibold">From visit to account: the trial game without an account</h3>
+              <p className="mt-1 text-[12.5px] text-textSecondary">{demo.since ? `Counted since ${demo.since}. ` : 'Nothing counted yet. '}Page views, not people: one visitor can open the page several times.</p>
+              <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-4">
+                {tile('Views of the quiz page', nf(demo.visits))}
+                {tile('Trial games started', nf(demo.start), `${pct(demo.start, demo.visits)} of views`)}
+                {tile('Trial games finished', nf(demo.finish), `${pct(demo.finish, demo.start)} of started`)}
+                {tile('Accounts created after', nf(demo.signup), `${pct(demo.signup, demo.finish)} of finished`)}
+              </div>
+            </div>
+          )}
 
           <div className="mt-5 rounded-xl border border-border bg-panel px-4 py-4">
             <h3 className="text-[14.5px] font-semibold">New players and games per day, last 14 days</h3>

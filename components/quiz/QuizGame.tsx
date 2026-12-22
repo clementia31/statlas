@@ -21,7 +21,9 @@ import { QUIZ_FAIR_UI } from '@/lib/quiz-fair-i18n';
 import { MyScore, ScoreCard } from '@/components/quiz/QuizScore';
 import { CHALLENGE_KEY, ChallengeInvite, ChallengeReady, RematchAfter, RematchInbox } from '@/components/quiz/QuizRematch';
 import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
-import type { QuizInvite } from '@/lib/quiz';
+import type { QuizBot, QuizInvite, QuizRace } from '@/lib/quiz';
+import { QUIZ_GUEST_UI, fillGuest } from '@/lib/quiz-guest-i18n';
+import Flag from '@/components/ui/Flag';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
 
 // Le jeu : cinq questions, quinze secondes chacune. Tout se joue dans le navigateur avec le compte lecteur ;
@@ -29,7 +31,13 @@ import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
 
 type Country = { id: string; name: string; iso: string | null };
 type Me = { username: string; nationality_id?: string | null };
-const LANG_KEY = 'statlas-quiz-lang';
+// Partie d'essai sans compte (migration 095) : les réponses arrivent avec les questions, prises dans une petite réserve à part.
+type GuestAnswer = { correct_idx: number; options: QuizReveal['options']; unit: string | null; source: string | null; year: number | null; bot: number };
+type GuestGame = { seconds: number; bot: QuizBot; questions: Game['questions']; answers: GuestAnswer[] };
+// Gardé dans le navigateur : l'essai a été fait, et le pays choisi à la fin (pour le retrouver après un passage par Google).
+const GUEST_KEY = 'statlas-quiz-guest';
+const readGuest = (): { nat: string } | null => { try { const v = window.localStorage.getItem(GUEST_KEY); return v ? { nat: String(JSON.parse(v).nat ?? '') } : null; } catch { return null; } };
+const saveGuest = (nat: string) => { try { window.localStorage.setItem(GUEST_KEY, JSON.stringify({ nat })); } catch { /* sans stockage : l'essai reste possible */ } };
 type Phase = 'idle' | 'starting' | 'question' | 'sending' | 'reveal' | 'done';
 
 // Durée de l'écran de réponse. La base laisse 4 secondes avant de faire courir le temps de la question suivante.
@@ -44,7 +52,7 @@ function flagUrl(iso: string) {
   return `https://flagcdn.com/w320/${iso.toLowerCase()}.png`;
 }
 
-export default function QuizGame({ countries }: { countries: Country[] }) {
+export default function QuizGame({ countries, race }: { countries: Country[]; race: QuizRace }) {
   const sbRef = useRef<SupabaseClient | null>(null);
   const [ready, setReady] = useState(false);
   const [user, setUser] = useState<User | null>(null);
@@ -68,6 +76,11 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const [left, setLeft] = useState(0);
   const [error, setError] = useState('');
   const sending = useRef(false);
+  const guest = useRef<GuestGame | null>(null);
+  const [guestDone, setGuestDone] = useState(false);
+  const [guestNat, setGuestNat] = useState('');
+  const [returning, setReturning] = useState(false);
+  useEffect(() => { const g = readGuest(); if (g) { setGuestDone(true); setGuestNat(g.nat); } }, []);
   // Signal anti-triche (migration 079) : nombre de fois où l'écran du jeu a été quitté pendant la question en cours.
   const away = useRef(0);
   // Défi entre amis (migration 080) : la partie en cours est-elle un défi que je lance ; l'invitation reçue par un lien.
@@ -114,6 +127,8 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
         else if (err?.code === '23505') setProfileError(`The username ${meta.username} is already taken. Choose another one.`);
         else if (err?.code === 'P0002') setProfileError(READER_UI[lang].eReserved);
       }
+      // L'essai sans compte remplace les trois parties d'entraînement : à dire à la base avant la première vraie partie.
+      if (prof && readGuest()) { await sb.rpc('quiz_demo_claim'); try { window.localStorage.removeItem(GUEST_KEY); } catch { /* rien à effacer */ } }
       if (off) return;
       setProfile((prof as Me) ?? null);
       setSignIn(false);
@@ -146,6 +161,28 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     setLeft(g.seconds);
     setPhase('question');
   }, [theme, lang]);
+
+  // Partie d'essai sans compte. Si elle ne peut pas démarrer, le visiteur arrive sur l'inscription, comme avant.
+  const startGuest = async () => {
+    const sb = sbRef.current;
+    if (!sb || phase === 'starting') return;
+    setError('');
+    setPhase('starting');
+    const { data, error: err } = await sb.rpc('quiz_demo_start');
+    if (err || !data) { setPhase('idle'); setSignIn(true); return; }
+    const g = data as GuestGame;
+    guest.current = g;
+    sending.current = false;
+    setGame({ game_id: 'guest', seconds: g.seconds, questions: g.questions, bot: g.bot });
+    setStep(0); setPicked(null); setReveals([]); setLeft(g.seconds);
+    setPhase('question');
+  };
+  const leaveGuest = (nat: string, known: boolean) => {
+    guest.current = null;
+    setGame(null); setPhase('idle'); setReturning(known); setGuestNat(nat);
+    if (guestDone) saveGuest(nat);
+    setSignIn(true);
+  };
 
   const forgetInvite = () => {
     setInvite(null);
@@ -183,6 +220,13 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
       sending.current = true;
       setPicked(choice);
       setPhase('sending');
+      if (game.game_id === 'guest' && guest.current) {
+        const all = guest.current.answers, a = all[step], finished = step + 1 === all.length;
+        setReveals((r) => [...r, { step: step + 1, is_correct: choice === a.correct_idx, timed_out: choice === null, correct_idx: a.correct_idx, options: a.options, unit: a.unit, source: a.source, year: a.year, indicator: null, finished, opponent_choice: a.bot, opponent_score: all.slice(0, step + 1).filter((x) => x.bot === x.correct_idx).length }]);
+        setPhase('reveal');
+        if (finished) { setGuestDone(true); saveGuest(''); sb.rpc('quiz_demo_finish').then(() => undefined); }
+        return;
+      }
       const { data, error: err } = await sb.rpc('quiz_answer', { p_game: game.game_id, p_choice: choice, p_away: away.current });
       if (err || !data) {
         // Partie interrompue : la base la soldera au prochain départ (les questions restantes comptent comme fausses).
@@ -194,7 +238,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
       setReveals((r) => [...r, data as QuizReveal]);
       setPhase('reveal');
     },
-    [game, lang],
+    [game, lang, step],
   );
 
   // Pendant une question, on compte les fois où le joueur quitte l'écran (autre onglet, autre application).
@@ -333,40 +377,9 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
 
       {!ready || (user && profile === undefined) ? (
         <div className={`${card} text-[15px] text-textSecondary`} aria-busy="true">{t.loading}</div>
-      ) : !user ? (
-        signIn ? (
-          <SignInPanel countries={countries} sb={sbRef.current} redirectPath="/quiz" allowPassword lang={lang} />
-        ) : (
-          <div className={card}>
-            <h2 className="font-serif text-[24px] font-semibold">{t.playTitle}</h2>
-            <p className="mt-1.5 text-[15px] leading-relaxed text-textSecondary">
-              {t.playText}
-            </p>
-            <div className="mt-4 flex flex-wrap gap-2.5">
-              <button type="button" onClick={() => setSignIn(true)} className={primary} data-testid="open-signup">{t.play}</button>
-              <a href="#ranking" className={secondary + ' h-12'}>{t.seeRanking}</a>
-            </div>
-          </div>
-        )
-      ) : !profile ? (
-        <ProfileForm
-          countries={countries}
-          lang={lang}
-          lead={t.profileLead}
-          defaults={{ nationality_id: user.user_metadata?.nationality_id || undefined, residence_id: user.user_metadata?.residence_id || undefined, age_band: user.user_metadata?.age_band || undefined }}
-          initialError={profileError}
-          onSave={async (values) => {
-            const sb = sbRef.current;
-            if (!sb) return 'Not connected.';
-            const { error: err } = await sb.from('reader_profiles').insert({ id: user.id, ...values });
-            if (err) return err.code === '23505' ? 'That username is already taken. Choose another one.' : err.code === 'P0002' ? READER_UI[lang].eReserved : 'Your profile could not be saved. Try again.';
-            setProfile({ username: values.username, nationality_id: values.nationality_id });
-            return '';
-          }}
-          onSignOut={() => sbRef.current?.auth.signOut()}
-        />
       ) : playing && game && q ? (
         <div className={`${card} quiz-play`} data-testid="play">
+          {game.game_id === 'guest' && <p className="quiz-play-note mb-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[13.5px] font-medium text-textSecondary">{QUIZ_GUEST_UI[lang].banner}</p>}
           {game.practice && <p className="quiz-play-note mb-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[13.5px] font-medium text-textSecondary">{dt.practiceBanner(game.practice.n, game.practice.of)}</p>}
           {opp && <DuelBoard lang={lang} myIso={myIso} myScore={reveals.filter((r) => r.is_correct).length} opponent={opp} theirScore={reveals[reveals.length - 1]?.opponent_score ?? 0} botLevel={bot?.level} replay={!!game.duel?.replay} />}
           <div className="flex items-center justify-between gap-3 text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">
@@ -439,7 +452,44 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           </div>
           <BrandFooter />
         </div>
-      ) : final && game ? (
+      ) : !user && final && game?.game_id === 'guest' ? (
+        <GuestResult lang={lang} countries={countries} reveals={reveals} bot={game.bot!} onPlay={leaveGuest} />
+      ) : !user ? (
+        signIn ? (
+          <SignInPanel countries={countries} sb={sbRef.current} redirectPath="/quiz" allowPassword lang={lang} nationality={guestNat || undefined} returning={returning} />
+        ) : !guestDone && !invite ? (
+          <GuestStart lang={lang} race={race} busy={phase === 'starting'} onPlay={startGuest} onKnown={() => { setReturning(true); setSignIn(true); }} />
+        ) : (
+          <div className={card}>
+            <h2 className="font-serif text-[24px] font-semibold">{t.playTitle}</h2>
+            <p className="mt-1.5 text-[15px] leading-relaxed text-textSecondary">
+              {t.playText}
+            </p>
+            <div className="mt-4 flex flex-wrap gap-2.5">
+              <button type="button" onClick={() => setSignIn(true)} className={primary} data-testid="open-signup">{t.play}</button>
+              <a href="#ranking" className={secondary + ' h-12'}>{t.seeRanking}</a>
+            </div>
+          </div>
+        )
+      ) : !profile ? (
+        <ProfileForm
+          countries={countries}
+          lang={lang}
+          lead={t.profileLead}
+          defaults={{ nationality_id: user.user_metadata?.nationality_id || guestNat || undefined, residence_id: user.user_metadata?.residence_id || undefined, age_band: user.user_metadata?.age_band || undefined }}
+          initialError={profileError}
+          onSave={async (values) => {
+            const sb = sbRef.current;
+            if (!sb) return 'Not connected.';
+            const { error: err } = await sb.from('reader_profiles').insert({ id: user.id, ...values });
+            if (err) return err.code === '23505' ? 'That username is already taken. Choose another one.' : err.code === 'P0002' ? READER_UI[lang].eReserved : 'Your profile could not be saved. Try again.';
+            if (readGuest()) { await sb.rpc('quiz_demo_claim'); try { window.localStorage.removeItem(GUEST_KEY); } catch { /* rien à effacer */ } }
+            setProfile({ username: values.username, nationality_id: values.nationality_id });
+            return '';
+          }}
+          onSignOut={() => sbRef.current?.auth.signOut()}
+        />
+      ) : final && game && game.game_id !== 'guest' ? (
         <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={() => start()} onRematch={() => start(undefined, true)} challenging={challenging} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
       ) : (
         <div className={card}>
@@ -481,6 +531,59 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
       {user && profile && phase === 'idle' && <MyScore sb={sbRef.current} lang={lang} refreshKey={duelsKey} onRematch={() => start(undefined, true)} />}
       {user && profile && !playing && <MyDuels sb={sbRef.current} lang={lang} myIso={myIso} refreshKey={duelsKey} onGames={setGames} />}
     </div>
+  );
+}
+
+// Arrivée sans compte : une partie tout de suite, et le pays le plus proche d'entrer au classement.
+function GuestStart({ lang, race, busy, onPlay, onKnown }: { lang: QuizLang; race: QuizRace; busy: boolean; onPlay: () => void; onKnown: () => void }) {
+  const g = QUIZ_GUEST_UI[lang], r = QUIZ_RACE_UI[lang], next = race.next.all?.[0];
+  const left = next ? Math.ceil((race.min_all - next.answers) / QUIZ_QUESTIONS) : 0;
+  return (
+    <>
+      <div className={card}>
+        <h2 className="font-serif text-[24px] font-semibold">{g.tryTitle}</h2>
+        <p className="mt-1.5 text-[15px] leading-relaxed text-textSecondary">{g.tryText}</p>
+        <div className="mt-4 flex flex-col gap-2.5 sm:flex-row">
+          <button type="button" onClick={onPlay} disabled={busy} className={primary} data-testid="guest-start">{busy ? QUIZ_UI[lang].starting : g.playNow}</button>
+          <button type="button" onClick={onKnown} disabled={busy} className={secondary + ' h-12'} data-testid="guest-known">{g.haveAccount}</button>
+        </div>
+      </div>
+      {next && left > 0 && (
+        <p className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-border bg-panel px-4 py-3 text-[14.5px] text-textSecondary" data-testid="guest-next">
+          <span>{r.next}</span><Flag iso={next.iso} /><strong className="font-semibold text-text">{countryName(next.iso, lang, next.country)}</strong><span>{r.toGo(new Intl.NumberFormat(localeOf(lang)).format(left), left, true)}</span>
+        </p>
+      )}
+    </>
+  );
+}
+
+// Fin de l'essai : le score, puis le choix du pays, repris dans l'inscription.
+function GuestResult({ lang, countries, reveals, bot, onPlay }: { lang: QuizLang; countries: Country[]; reveals: QuizReveal[]; bot: QuizBot; onPlay: (nat: string, known: boolean) => void }) {
+  const g = QUIZ_GUEST_UI[lang];
+  const [nat, setNat] = useState('');
+  const you = reveals.filter((x) => x.is_correct).length, them = reveals[reveals.length - 1]?.opponent_score ?? 0;
+  const list = countries.map((c) => ({ id: c.id, iso: c.iso, name: countryName(c.iso, lang, c.name) })).sort((a, b) => a.name.localeCompare(b.name, localeOf(lang)));
+  return (
+    <>
+      <div className={card} data-testid="guest-result">
+        <p className="text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">{g.result}</p>
+        <p className="mt-1 font-serif text-[44px] font-semibold leading-none">{you}<span className="text-textMuted">/{QUIZ_QUESTIONS}</span></p>
+        <p className="mt-2 text-[15px] text-textSecondary">{fillGuest(you > them ? g.won : you < them ? g.lost : g.tie, bot.name, you, them)}</p>
+      </div>
+      <div className="mt-3 rounded-xl border-2 border-accent bg-panel p-4 sm:p-6">
+        <h2 className="font-serif text-[24px] font-semibold leading-snug">{g.nextTitle}</h2>
+        <p className="mt-1.5 text-[15px] leading-relaxed text-textSecondary">{g.nextText}</p>
+        <label className="mt-3 block text-[14px] font-medium text-text">{g.country}
+          <select value={nat} onChange={(e) => setNat(e.target.value)} className="mt-1 h-12 w-full rounded-lg border border-borderStrong bg-panel px-3 text-[16px] text-text outline-none focus:border-accent" data-testid="guest-country">
+            <option value="">—</option>
+            {list.map((c) => <option key={c.id} value={c.id}>{`${flagEmoji(c.iso)} ${c.name}`.trim()}</option>)}
+          </select>
+        </label>
+        <button type="button" onClick={() => onPlay(nat, false)} className={primary + ' mt-3 w-full'} data-testid="guest-signup">{g.playFor}</button>
+        <p className="mt-2 text-center text-[13px] text-textMuted">{g.free}</p>
+        <button type="button" onClick={() => onPlay(nat, true)} className="mx-auto mt-1 flex h-11 items-center text-[14px] font-medium text-accent hover:underline">{g.haveAccount}</button>
+      </div>
+    </>
   );
 }
 

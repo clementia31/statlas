@@ -40,3 +40,7 @@ export type QMetrics = {
   ages: { band: string; players: number }[]; age_missing: number;
 };
 export const getQuizMetrics = (days: number | null) => call<QMetrics>('studio_quiz_metrics', { p_days: days });
+
+// Partie d'essai sans compte (migration 095) : totaux par jour, rien sur les personnes.
+export type QDemo = { since: string | null; visits: number; start: number; finish: number; signup: number };
+export const getQuizDemo = (days: number | null) => call<QDemo>('studio_quiz_demo', { p_days: days });

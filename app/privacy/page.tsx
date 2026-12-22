@@ -19,11 +19,12 @@ const SECTIONS: [string, string[]][] = [
     'We count visits as daily totals by page, origin and country. To avoid counting the same visitor twice in a day, a scrambled fingerprint is computed from the network address and the browser. It is erased the next day; the address itself is not stored. Browsers that ask not to be tracked are not counted.',
   ]],
   ['Your account', [
-    'An account is needed to play the quiz and to answer polls. We keep your email address, your username and your nationality and, only if you give them, your country of residence and your age group.',
+    'An account is needed to answer polls and to play the quiz beyond one trial game. We keep your email address, your username and your nationality and, only if you give them, your country of residence and your age group.',
     'Your email is used to sign you in and to send you a code if you forget your password. We do not send newsletters and we do not sell or rent personal data.',
     'If you choose “Continue with Google”, Google sends us your email address, your name and your profile picture. They are stored with your account; your name and picture are never shown on the site. We get no access to your Gmail, contacts or files.',
   ]],
   ['Playing the quiz', [
+    'You can try one quiz game without an account. We record nothing about you for it, only how many trial games are started and finished each day. A note in your browser remembers that you played it and the country you chose, until you have an account.',
     'We record your games: the questions, your answers, the time taken for each answer and how many times you left the game screen during a question. The last two help us find automated or assisted play; a person decides whether an account is taken out of the rankings.',
     'Your answers count towards the total of your country. Your opponents see your username, your country and your answers to the questions you both played.',
     'After 10 ranked duels, your username, country, rating, number of duels and share of right answers appear in the public ranking of players.',

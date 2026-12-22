@@ -912,9 +912,9 @@ function ForgotPassword({ sb, lang, email: initial, onBack }: { sb: SupabaseClie
 
 // redirectPath : page où le lecteur revient après le lien reçu par e-mail, Google ou Apple (/polls par défaut, /quiz pour le jeu).
 // allowPassword : le jeu accepte e-mail + mot de passe, sans e-mail de vérification (décision de Clem) ; les Polls non.
-export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/polls', allowPassword = false, lang = 'en' }: { countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null; redirectPath?: string; allowPassword?: boolean; lang?: QuizLang }) {
+export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/polls', allowPassword = false, lang = 'en', nationality, returning = false }: { nationality?: string; returning?: boolean; countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null; redirectPath?: string; allowPassword?: boolean; lang?: QuizLang }) {
   const r = READER_UI[lang];
-  const [mode, setMode] = useState<'new' | 'returning'>('new');
+  const [mode, setMode] = useState<'new' | 'returning'>(returning ? 'returning' : 'new');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [sentTo, setSentTo] = useState('');
@@ -1034,7 +1034,7 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
         {withPassword && (
           <PasswordField r={r} label={`${r.password}${mode === 'new' ? r.passwordHint : ''}`} fresh={mode === 'new'} />
         )}
-        {mode === 'new' && <ProfileFields countries={countries} idPrefix="signup" lang={lang} />}
+        {mode === 'new' && <ProfileFields countries={countries} idPrefix="signup" defaults={nationality ? { nationality_id: nationality } : undefined} lang={lang} />}
       </div>
       {mode === 'new' && <ConsentBox lang={lang} />}
       <RobotCheck ref={robotRef} lang={lang} onToken={(tk) => { setRobot(tk); if (tk) setRobotDown(false); }} onFail={() => setRobotDown(true)} />

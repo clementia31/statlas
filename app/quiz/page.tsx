@@ -22,7 +22,7 @@ export default async function QuizPage() {
   return (
     <AppShell active="Quiz">
       <QuizIntro />
-      <QuizGame countries={countries.map((c) => ({ id: c.id, name: c.name, iso: c.iso }))} />
+      <QuizGame countries={countries.map((c) => ({ id: c.id, name: c.name, iso: c.iso }))} race={race} />
       <QuizRanking rankings={rankings} race={race} games={totals.games} />
       <QuizPlayers players={players} />
       <QuizHow />
