@@ -41,6 +41,10 @@ export function guessLang(tags: readonly string[]): QuizLang {
 }
 
 // Nom du pays dans la langue du joueur ; le nom anglais de la base sert de repli.
+// Anglais : « against the United Kingdom », « players from the Netherlands ».
+const THE = /^(United |Netherlands|Philippines|Bahamas|Maldives|Gambia|Comoros|Seychelles|Solomon Islands|Marshall Islands|Central African Republic|Dominican Republic|Czech Republic|Faroe Islands|Cayman Islands)/;
+export const the = (c: string) => (THE.test(c) ? `the ${c}` : c);
+
 export function countryName(iso: string | null | undefined, lang: QuizLang, fallback: string): string {
   if (lang === 'en' || !iso || !/^[a-zA-Z]{2}$/.test(iso)) return fallback;
   try {
@@ -107,7 +111,7 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     questionOf: (n, t) => `Question ${n} of ${t}`,
     timeLeft: 'Time left',
     seconds: (n) => `${n} s`,
-    flagQuestion: (c) => `Which one is the flag of ${c}?`,
+    flagQuestion: (c) => `Which one is the flag of ${the(c)}?`,
     flagChoice: (n) => `Flag ${n}`,
     correct: 'Correct.',
     timeUp: 'Time is up.',
@@ -128,15 +132,15 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     shareX: 'Share on X',
     shareFacebook: 'Share on Facebook',
     answers: 'The answers',
-    flagOf: (c) => `The flag of ${c}`,
-    capitalQuestion: (c) => `What is the capital of ${c}?`,
+    flagOf: (c) => `The flag of ${the(c)}`,
+    capitalQuestion: (c) => `What is the capital of ${the(c)}?`,
     capitalOfQuestion: (c) => `${c} is the capital of which country?`,
     rightLabel: 'Correct: ',
     wrongLabel: 'Wrong: ',
     fullRanking: 'See the full ranking',
     startFailed: 'The game could not start. Check your connection and try again.',
     answerFailed: 'Your answer could not be sent, so this game was stopped. Check your connection and start again.',
-    share: (s, t, c, f) => `I scored ${s}/${t} for ${c} ${f} on Know the World, the Statlas quiz. Can your country do better?`,
+    share: (s, t, c, f) => `I scored ${s}/${t} for ${the(c)} ${f} on Know the World, the Statlas quiz. Can your country do better?`,
     shareAlone: (s, t) => `I scored ${s}/${t} on Know the World, the Statlas quiz. Can you do better?`,
   },
   fr: {

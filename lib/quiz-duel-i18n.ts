@@ -1,10 +1,6 @@
 // Statlas Quiz : textes des duels et de la carte « You against the world », dans les huit langues du jeu.
 // Les noms de pays sont glissés après deux-points ou entre parenthèses, pour éviter les accords et les déclinaisons.
-import type { QuizLang } from './quiz-i18n';
-
-// Anglais : « against the United Kingdom », « players from the Netherlands ».
-const THE = /^(United |Netherlands|Philippines|Bahamas|Maldives|Gambia|Comoros|Seychelles|Solomon Islands|Marshall Islands|Central African Republic|Dominican Republic|Czech Republic|Faroe Islands|Cayman Islands)/;
-const the = (c: string) => (THE.test(c) ? `the ${c}` : c);
+import { the, type QuizLang } from './quiz-i18n';
 
 export type DuelUi = {
   you: string;

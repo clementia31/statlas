@@ -680,6 +680,17 @@
    "title": "Know the World: Türkiye vs Russia, simulated game (Turkish)",
    "period": "2026",
    "selection": "simulated game, five quiz questions"
+  },
+  {
+   "slug": "video-quiz-india-philippines",
+   "made": "2026-12-22",
+   "kind": "video",
+   "format": "quiz_demo",
+   "channel": "facebook",
+   "indicator": "none",
+   "title": "Know the World: India vs Philippines, simulated game (ad for the UAE)",
+   "period": "2026",
+   "selection": "simulated game, five quiz questions"
   }
  ]
 }
