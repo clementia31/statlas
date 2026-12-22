@@ -6,7 +6,7 @@
    "Belgium",
    "Austria",
    "Switzerland",
-   "Hungary"
+   "Netherlands"
   ],
   "answer": 1,
   "level": 2,
@@ -18,7 +18,7 @@
      "Belgique",
      "Autriche",
      "Suisse",
-     "Hongrie"
+     "Pays-Bas"
     ]
    },
    "es": {
@@ -27,7 +27,7 @@
      "Bélgica",
      "Austria",
      "Suiza",
-     "Hungría"
+     "Países Bajos"
     ]
    },
    "pt": {
@@ -36,7 +36,7 @@
      "Bélgica",
      "Áustria",
      "Suíça",
-     "Hungria"
+     "Países Baixos"
     ]
    },
    "it": {
@@ -45,7 +45,7 @@
      "Belgio",
      "Austria",
      "Svizzera",
-     "Ungheria"
+     "Paesi Bassi"
     ]
    },
    "ru": {
@@ -54,7 +54,7 @@
      "Бельгия",
      "Австрия",
      "Швейцария",
-     "Венгрия"
+     "Нидерланды"
     ]
    },
    "zh": {
@@ -63,7 +63,7 @@
      "比利时",
      "奥地利",
      "瑞士",
-     "匈牙利"
+     "荷兰"
     ]
    },
    "ja": {
@@ -72,7 +72,7 @@
      "ベルギー",
      "オーストリア",
      "スイス",
-     "ハンガリー"
+     "オランダ"
     ]
    },
    "tr": {
@@ -81,7 +81,7 @@
      "Belçika",
      "Avusturya",
      "İsviçre",
-     "Macaristan"
+     "Hollanda"
     ]
    },
    "de": {
@@ -90,7 +90,7 @@
      "Belgien",
      "Österreich",
      "Schweiz",
-     "Ungarn"
+     "Niederlande"
     ]
    },
    "id": {
@@ -99,7 +99,7 @@
      "Belgia",
      "Austria",
      "Swiss",
-     "Hungaria"
+     "Belanda"
     ]
    }
   }

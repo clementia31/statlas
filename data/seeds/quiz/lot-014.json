@@ -3783,7 +3783,7 @@
 "theme": "history",
 "question": "Cleopatra is a historical figure of which country?",
 "options": [
-"Greece",
+"Iraq",
 "Iran",
 "Italy",
 "Egypt"
@@ -3795,7 +3795,7 @@
 "fr": {
 "question": "Cléopâtre : de quel pays est-ce une figure historique ?",
 "options": [
-"Grèce",
+"Irak",
 "Iran",
 "Italie",
 "Égypte"
@@ -3804,7 +3804,7 @@
 "es": {
 "question": "Cleopatra: ¿de qué país es una figura histórica?",
 "options": [
-"Grecia",
+"Irak",
 "Irán",
 "Italia",
 "Egipto"
@@ -3813,7 +3813,7 @@
 "pt": {
 "question": "Cleópatra: é uma figura histórica de que país?",
 "options": [
-"Grécia",
+"Iraque",
 "Irã",
 "Itália",
 "Egito"
@@ -3822,7 +3822,7 @@
 "it": {
 "question": "Cleopatra: di quale paese è una figura storica?",
 "options": [
-"Grecia",
+"Iraq",
 "Iran",
 "Italia",
 "Egitto"
@@ -3831,7 +3831,7 @@
 "ru": {
 "question": "Клеопатра: историческая личность какой страны?",
 "options": [
-"Греция",
+"Ирак",
 "Иран",
 "Италия",
 "Египет"
@@ -3840,7 +3840,7 @@
 "zh": {
 "question": "克利奥帕特拉（埃及艳后）是哪个国家的历史人物？",
 "options": [
-"希腊",
+"伊拉克",
 "伊朗",
 "意大利",
 "埃及"
@@ -3849,7 +3849,7 @@
 "ja": {
 "question": "クレオパトラはどの国の歴史的人物？",
 "options": [
-"ギリシャ",
+"イラク",
 "イラン",
 "イタリア",
 "エジプト"
@@ -3858,7 +3858,7 @@
 "tr": {
 "question": "Kleopatra: Hangi ülkenin tarihî şahsiyetidir?",
 "options": [
-"Yunanistan",
+"Irak",
 "İran",
 "İtalya",
 "Mısır"
@@ -3867,7 +3867,7 @@
 "de": {
 "question": "Kleopatra: Zu welchem Land gehört diese historische Persönlichkeit?",
 "options": [
-"Griechenland",
+"Irak",
 "Iran",
 "Italien",
 "Ägypten"
@@ -3876,7 +3876,7 @@
 "id": {
 "question": "Cleopatra: tokoh sejarah negara mana?",
 "options": [
-"Yunani",
+"Irak",
 "Iran",
 "Italia",
 "Mesir"
@@ -4098,7 +4098,7 @@
 "theme": "history",
 "question": "Napoleon Bonaparte is a historical figure of which country?",
 "options": [
-"Italy",
+"Spain",
 "Austria",
 "France",
 "Russia"
@@ -4110,7 +4110,7 @@
 "fr": {
 "question": "Napoléon Bonaparte : de quel pays est-ce une figure historique ?",
 "options": [
-"Italie",
+"Espagne",
 "Autriche",
 "France",
 "Russie"
@@ -4119,7 +4119,7 @@
 "es": {
 "question": "Napoleón Bonaparte: ¿de qué país es una figura histórica?",
 "options": [
-"Italia",
+"España",
 "Austria",
 "Francia",
 "Rusia"
@@ -4128,7 +4128,7 @@
 "pt": {
 "question": "Napoleão Bonaparte: é uma figura histórica de que país?",
 "options": [
-"Itália",
+"Espanha",
 "Áustria",
 "França",
 "Rússia"
@@ -4137,7 +4137,7 @@
 "it": {
 "question": "Napoleone Bonaparte: di quale paese è una figura storica?",
 "options": [
-"Italia",
+"Spagna",
 "Austria",
 "Francia",
 "Russia"
@@ -4146,7 +4146,7 @@
 "ru": {
 "question": "Наполеон Бонапарт: историческая личность какой страны?",
 "options": [
-"Италия",
+"Испания",
 "Австрия",
 "Франция",
 "Россия"
@@ -4155,7 +4155,7 @@
 "zh": {
 "question": "拿破仑·波拿巴是哪个国家的历史人物？",
 "options": [
-"意大利",
+"西班牙",
 "奥地利",
 "法国",
 "俄罗斯"
@@ -4164,7 +4164,7 @@
 "ja": {
 "question": "ナポレオン・ボナパルトはどの国の歴史的人物？",
 "options": [
-"イタリア",
+"スペイン",
 "オーストリア",
 "フランス",
 "ロシア"
@@ -4173,7 +4173,7 @@
 "tr": {
 "question": "Napolyon Bonapart: Hangi ülkenin tarihî şahsiyetidir?",
 "options": [
-"İtalya",
+"İspanya",
 "Avusturya",
 "Fransa",
 "Rusya"
@@ -4182,7 +4182,7 @@
 "de": {
 "question": "Napoleon Bonaparte: Zu welchem Land gehört diese historische Persönlichkeit?",
 "options": [
-"Italien",
+"Spanien",
 "Österreich",
 "Frankreich",
 "Russland"
@@ -4191,7 +4191,7 @@
 "id": {
 "question": "Napoleon Bonaparte: tokoh sejarah negara mana?",
 "options": [
-"Italia",
+"Spanyol",
 "Austria",
 "Prancis",
 "Rusia"
@@ -5254,7 +5254,7 @@
 "question": "Catherine the Great is a historical figure of which country?",
 "options": [
 "Russia",
-"Poland",
+"Denmark",
 "Sweden",
 "Austria"
 ],
@@ -5266,7 +5266,7 @@
 "question": "Catherine la Grande : de quel pays est-ce une figure historique ?",
 "options": [
 "Russie",
-"Pologne",
+"Danemark",
 "Suède",
 "Autriche"
 ]
@@ -5275,7 +5275,7 @@
 "question": "Catalina la Grande: ¿de qué país es una figura histórica?",
 "options": [
 "Rusia",
-"Polonia",
+"Dinamarca",
 "Suecia",
 "Austria"
 ]
@@ -5284,7 +5284,7 @@
 "question": "Catarina, a Grande: é uma figura histórica de que país?",
 "options": [
 "Rússia",
-"Polônia",
+"Dinamarca",
 "Suécia",
 "Áustria"
 ]
@@ -5293,7 +5293,7 @@
 "question": "Caterina la Grande: di quale paese è una figura storica?",
 "options": [
 "Russia",
-"Polonia",
+"Danimarca",
 "Svezia",
 "Austria"
 ]
@@ -5302,7 +5302,7 @@
 "question": "Екатерина Великая: историческая личность какой страны?",
 "options": [
 "Россия",
-"Польша",
+"Дания",
 "Швеция",
 "Австрия"
 ]
@@ -5311,7 +5311,7 @@
 "question": "叶卡捷琳娜大帝是哪个国家的历史人物？",
 "options": [
 "俄罗斯",
-"波兰",
+"丹麦",
 "瑞典",
 "奥地利"
 ]
@@ -5320,7 +5320,7 @@
 "question": "エカチェリーナ2世はどの国の歴史的人物？",
 "options": [
 "ロシア",
-"ポーランド",
+"デンマーク",
 "スウェーデン",
 "オーストリア"
 ]
@@ -5329,7 +5329,7 @@
 "question": "Büyük Katerina: Hangi ülkenin tarihî şahsiyetidir?",
 "options": [
 "Rusya",
-"Polonya",
+"Danimarka",
 "İsveç",
 "Avusturya"
 ]
@@ -5338,7 +5338,7 @@
 "question": "Katharina die Große: Zu welchem Land gehört diese historische Persönlichkeit?",
 "options": [
 "Russland",
-"Polen",
+"Dänemark",
 "Schweden",
 "Österreich"
 ]
@@ -5347,7 +5347,7 @@
 "question": "Yekaterina yang Agung: tokoh sejarah negara mana?",
 "options": [
 "Rusia",
-"Polandia",
+"Denmark",
 "Swedia",
 "Austria"
 ]
@@ -5358,7 +5358,7 @@
 "theme": "history",
 "question": "Mustafa Kemal Atatürk is a historical figure of which country?",
 "options": [
-"Greece",
+"Iraq",
 "Iran",
 "Turkey",
 "Egypt"
@@ -5370,7 +5370,7 @@
 "fr": {
 "question": "Mustafa Kemal Atatürk : de quel pays est-ce une figure historique ?",
 "options": [
-"Grèce",
+"Irak",
 "Iran",
 "Turquie",
 "Égypte"
@@ -5379,7 +5379,7 @@
 "es": {
 "question": "Mustafa Kemal Atatürk: ¿de qué país es una figura histórica?",
 "options": [
-"Grecia",
+"Irak",
 "Irán",
 "Turquía",
 "Egipto"
@@ -5388,7 +5388,7 @@
 "pt": {
 "question": "Mustafa Kemal Atatürk: é uma figura histórica de que país?",
 "options": [
-"Grécia",
+"Iraque",
 "Irã",
 "Turquia",
 "Egito"
@@ -5397,7 +5397,7 @@
 "it": {
 "question": "Mustafa Kemal Atatürk: di quale paese è una figura storica?",
 "options": [
-"Grecia",
+"Iraq",
 "Iran",
 "Turchia",
 "Egitto"
@@ -5406,7 +5406,7 @@
 "ru": {
 "question": "Мустафа Кемаль Ататюрк: историческая личность какой страны?",
 "options": [
-"Греция",
+"Ирак",
 "Иран",
 "Турция",
 "Египет"
@@ -5415,7 +5415,7 @@
 "zh": {
 "question": "穆斯塔法·凯末尔·阿塔图尔克是哪个国家的历史人物？",
 "options": [
-"希腊",
+"伊拉克",
 "伊朗",
 "土耳其",
 "埃及"
@@ -5424,7 +5424,7 @@
 "ja": {
 "question": "ムスタファ・ケマル・アタテュルクはどの国の歴史的人物？",
 "options": [
-"ギリシャ",
+"イラク",
 "イラン",
 "トルコ",
 "エジプト"
@@ -5433,7 +5433,7 @@
 "tr": {
 "question": "Mustafa Kemal Atatürk: Hangi ülkenin tarihî şahsiyetidir?",
 "options": [
-"Yunanistan",
+"Irak",
 "İran",
 "Türkiye",
 "Mısır"
@@ -5442,7 +5442,7 @@
 "de": {
 "question": "Mustafa Kemal Atatürk: Zu welchem Land gehört diese historische Persönlichkeit?",
 "options": [
-"Griechenland",
+"Irak",
 "Iran",
 "Türkei",
 "Ägypten"
@@ -5451,7 +5451,7 @@
 "id": {
 "question": "Mustafa Kemal Atatürk: tokoh sejarah negara mana?",
 "options": [
-"Yunani",
+"Irak",
 "Iran",
 "Turki",
 "Mesir"

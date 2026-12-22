@@ -5358,7 +5358,7 @@
 "theme": "geography",
 "question": "Which of these countries borders Sweden?",
 "options": [
-"Denmark",
+"Poland",
 "Finland",
 "Latvia",
 "United Kingdom"
@@ -5370,7 +5370,7 @@
 "fr": {
 "question": "Suède : lequel de ces pays a une frontière avec ce pays ?",
 "options": [
-"Danemark",
+"Pologne",
 "Finlande",
 "Lettonie",
 "Royaume-Uni"
@@ -5379,7 +5379,7 @@
 "es": {
 "question": "Suecia: ¿cuál de estos países tiene frontera con este país?",
 "options": [
-"Dinamarca",
+"Polonia",
 "Finlandia",
 "Letonia",
 "Reino Unido"
@@ -5388,7 +5388,7 @@
 "pt": {
 "question": "Suécia: qual destes países faz fronteira com esse país?",
 "options": [
-"Dinamarca",
+"Polônia",
 "Finlândia",
 "Letônia",
 "Reino Unido"
@@ -5397,7 +5397,7 @@
 "it": {
 "question": "Svezia: quale di questi paesi confina con questo paese?",
 "options": [
-"Danimarca",
+"Polonia",
 "Finlandia",
 "Lettonia",
 "Regno Unito"
@@ -5406,7 +5406,7 @@
 "ru": {
 "question": "Швеция: какая из этих стран граничит с этой страной?",
 "options": [
-"Дания",
+"Польша",
 "Финляндия",
 "Латвия",
 "Великобритания"
@@ -5415,7 +5415,7 @@
 "zh": {
 "question": "以下哪个国家与瑞典接壤？",
 "options": [
-"丹麦",
+"波兰",
 "芬兰",
 "拉脱维亚",
 "英国"
@@ -5424,7 +5424,7 @@
 "ja": {
 "question": "スウェーデンと国境を接している国はどれ？",
 "options": [
-"デンマーク",
+"ポーランド",
 "フィンランド",
 "ラトビア",
 "イギリス"
@@ -5433,7 +5433,7 @@
 "tr": {
 "question": "İsveç: Bu ülkelerden hangisi bu ülkeyle sınır komşusudur?",
 "options": [
-"Danimarka",
+"Polonya",
 "Finlandiya",
 "Letonya",
 "Birleşik Krallık"
@@ -5442,7 +5442,7 @@
 "de": {
 "question": "Schweden: Welches dieser Länder grenzt an dieses Land?",
 "options": [
-"Dänemark",
+"Polen",
 "Finnland",
 "Lettland",
 "Vereinigtes Königreich"
@@ -5451,7 +5451,7 @@
 "id": {
 "question": "Negara mana yang berbatasan dengan Swedia?",
 "options": [
-"Denmark",
+"Polandia",
 "Finlandia",
 "Latvia",
 "Inggris Raya"
@@ -7670,7 +7670,7 @@
 "options": [
 "Indonesia",
 "Philippines",
-"Australia",
+"Fiji",
 "New Zealand"
 ],
 "answer": 0,
@@ -7682,7 +7682,7 @@
 "options": [
 "Indonésie",
 "Philippines",
-"Australie",
+"Fidji",
 "Nouvelle-Zélande"
 ]
 },
@@ -7691,7 +7691,7 @@
 "options": [
 "Indonesia",
 "Filipinas",
-"Australia",
+"Fiyi",
 "Nueva Zelanda"
 ]
 },
@@ -7700,7 +7700,7 @@
 "options": [
 "Indonésia",
 "Filipinas",
-"Austrália",
+"Fiji",
 "Nova Zelândia"
 ]
 },
@@ -7709,7 +7709,7 @@
 "options": [
 "Indonesia",
 "Filippine",
-"Australia",
+"Figi",
 "Nuova Zelanda"
 ]
 },
@@ -7718,7 +7718,7 @@
 "options": [
 "Индонезия",
 "Филиппины",
-"Австралия",
+"Фиджи",
 "Новая Зеландия"
 ]
 },
@@ -7727,7 +7727,7 @@
 "options": [
 "印度尼西亚",
 "菲律宾",
-"澳大利亚",
+"斐济",
 "新西兰"
 ]
 },
@@ -7736,7 +7736,7 @@
 "options": [
 "インドネシア",
 "フィリピン",
-"オーストラリア",
+"フィジー",
 "ニュージーランド"
 ]
 },
@@ -7745,7 +7745,7 @@
 "options": [
 "Endonezya",
 "Filipinler",
-"Avustralya",
+"Fiji",
 "Yeni Zelanda"
 ]
 },
@@ -7754,7 +7754,7 @@
 "options": [
 "Indonesien",
 "Philippinen",
-"Australien",
+"Fidschi",
 "Neuseeland"
 ]
 },
@@ -7763,7 +7763,7 @@
 "options": [
 "Indonesia",
 "Filipina",
-"Australia",
+"Fiji",
 "Selandia Baru"
 ]
 }
