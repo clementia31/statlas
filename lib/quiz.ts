@@ -16,6 +16,7 @@ export const QUIZ_THEMES: { id: string | null; label: string }[] = [
   { id: 'history', label: 'History' },
   { id: 'geography', label: 'Geography' },
   { id: 'math', label: 'Maths' },
+  { id: 'shapes', label: 'Country shapes' },
   { id: 'people', label: 'People' },
   { id: 'economy', label: 'Economy' },
   { id: 'sport', label: 'Sport' },
