@@ -1,0 +1,5462 @@
+[
+{
+"theme": "food",
+"question": "Paella is a national dish of which country?",
+"options": [
+"Italy",
+"France",
+"Greece",
+"Spain"
+],
+"answer": 3,
+"level": 1,
+"source": "World Population Review, National dishes",
+"i18n": {
+"fr": {
+"question": "Paella : de quel pays est-ce un plat national ?",
+"options": [
+"Italie",
+"France",
+"Grèce",
+"Espagne"
+]
+},
+"es": {
+"question": "Paella: ¿de qué país es un plato nacional?",
+"options": [
+"Italia",
+"Francia",
+"Grecia",
+"España"
+]
+},
+"pt": {
+"question": "Paella: é um prato nacional de que país?",
+"options": [
+"Itália",
+"França",
+"Grécia",
+"Espanha"
+]
+},
+"it": {
+"question": "Paella: di quale paese è un piatto nazionale?",
+"options": [
+"Italia",
+"Francia",
+"Grecia",
+"Spagna"
+]
+},
+"ru": {
+"question": "Паэлья: национальное блюдо какой страны?",
+"options": [
+"Италия",
+"Франция",
+"Греция",
+"Испания"
+]
+},
+"zh": {
+"question": "西班牙海鲜饭（paella）是哪个国家的国菜？",
+"options": [
+"意大利",
+"法国",
+"希腊",
+"西班牙"
+]
+},
+"ja": {
+"question": "パエリアはどの国の国民食？",
+"options": [
+"イタリア",
+"フランス",
+"ギリシャ",
+"スペイン"
+]
+},
+"tr": {
+"question": "Paella: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"İtalya",
+"Fransa",
+"Yunanistan",
+"İspanya"
+]
+},
+"de": {
+"question": "Paella: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Italien",
+"Frankreich",
+"Griechenland",
+"Spanien"
+]
+},
+"id": {
+"question": "Paella: makanan nasional negara mana?",
+"options": [
+"Italia",
+"Prancis",
+"Yunani",
+"Spanyol"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Sushi is a national dish of which country?",
+"options": [
+"China",
+"Japan",
+"Thailand",
+"Philippines"
+],
+"answer": 1,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Sushis : de quel pays est-ce un plat national ?",
+"options": [
+"Chine",
+"Japon",
+"Thaïlande",
+"Philippines"
+]
+},
+"es": {
+"question": "Sushi: ¿de qué país es un plato nacional?",
+"options": [
+"China",
+"Japón",
+"Tailandia",
+"Filipinas"
+]
+},
+"pt": {
+"question": "Sushi: é um prato nacional de que país?",
+"options": [
+"China",
+"Japão",
+"Tailândia",
+"Filipinas"
+]
+},
+"it": {
+"question": "Sushi: di quale paese è un piatto nazionale?",
+"options": [
+"Cina",
+"Giappone",
+"Thailandia",
+"Filippine"
+]
+},
+"ru": {
+"question": "Суши: национальное блюдо какой страны?",
+"options": [
+"Китай",
+"Япония",
+"Таиланд",
+"Филиппины"
+]
+},
+"zh": {
+"question": "寿司是哪个国家的国菜？",
+"options": [
+"中国",
+"日本",
+"泰国",
+"菲律宾"
+]
+},
+"ja": {
+"question": "寿司はどの国の国民食？",
+"options": [
+"中国",
+"日本",
+"タイ",
+"フィリピン"
+]
+},
+"tr": {
+"question": "Suşi: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Çin",
+"Japonya",
+"Tayland",
+"Filipinler"
+]
+},
+"de": {
+"question": "Sushi: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"China",
+"Japan",
+"Thailand",
+"Philippinen"
+]
+},
+"id": {
+"question": "Sushi: makanan nasional negara mana?",
+"options": [
+"Tiongkok",
+"Jepang",
+"Thailand",
+"Filipina"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Goulash is a national dish of which country?",
+"options": [
+"Hungary",
+"Italy",
+"Portugal",
+"Norway"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Goulasch : de quel pays est-ce un plat national ?",
+"options": [
+"Hongrie",
+"Italie",
+"Portugal",
+"Norvège"
+]
+},
+"es": {
+"question": "Gulash: ¿de qué país es un plato nacional?",
+"options": [
+"Hungría",
+"Italia",
+"Portugal",
+"Noruega"
+]
+},
+"pt": {
+"question": "Goulash: é um prato nacional de que país?",
+"options": [
+"Hungria",
+"Itália",
+"Portugal",
+"Noruega"
+]
+},
+"it": {
+"question": "Gulasch: di quale paese è un piatto nazionale?",
+"options": [
+"Ungheria",
+"Italia",
+"Portogallo",
+"Norvegia"
+]
+},
+"ru": {
+"question": "Гуляш: национальное блюдо какой страны?",
+"options": [
+"Венгрия",
+"Италия",
+"Португалия",
+"Норвегия"
+]
+},
+"zh": {
+"question": "古拉什炖牛肉是哪个国家的国菜？",
+"options": [
+"匈牙利",
+"意大利",
+"葡萄牙",
+"挪威"
+]
+},
+"ja": {
+"question": "グヤーシュはどの国の国民食？",
+"options": [
+"ハンガリー",
+"イタリア",
+"ポルトガル",
+"ノルウェー"
+]
+},
+"tr": {
+"question": "Gulaş: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Macaristan",
+"İtalya",
+"Portekiz",
+"Norveç"
+]
+},
+"de": {
+"question": "Gulasch: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Ungarn",
+"Italien",
+"Portugal",
+"Norwegen"
+]
+},
+"id": {
+"question": "Goulash: makanan nasional negara mana?",
+"options": [
+"Hungaria",
+"Italia",
+"Portugal",
+"Norwegia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Cheese fondue is a national dish of which country?",
+"options": [
+"Spain",
+"Poland",
+"Switzerland",
+"Ireland"
+],
+"answer": 2,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Fondue au fromage : de quel pays est-ce un plat national ?",
+"options": [
+"Espagne",
+"Pologne",
+"Suisse",
+"Irlande"
+]
+},
+"es": {
+"question": "Fondue de queso: ¿de qué país es un plato nacional?",
+"options": [
+"España",
+"Polonia",
+"Suiza",
+"Irlanda"
+]
+},
+"pt": {
+"question": "Fondue de queijo: é um prato nacional de que país?",
+"options": [
+"Espanha",
+"Polônia",
+"Suíça",
+"Irlanda"
+]
+},
+"it": {
+"question": "Fonduta di formaggio: di quale paese è un piatto nazionale?",
+"options": [
+"Spagna",
+"Polonia",
+"Svizzera",
+"Irlanda"
+]
+},
+"ru": {
+"question": "Сырное фондю: национальное блюдо какой страны?",
+"options": [
+"Испания",
+"Польша",
+"Швейцария",
+"Ирландия"
+]
+},
+"zh": {
+"question": "奶酪火锅是哪个国家的国菜？",
+"options": [
+"西班牙",
+"波兰",
+"瑞士",
+"爱尔兰"
+]
+},
+"ja": {
+"question": "チーズフォンデュはどの国の国民食？",
+"options": [
+"スペイン",
+"ポーランド",
+"スイス",
+"アイルランド"
+]
+},
+"tr": {
+"question": "Peynir fondüsü: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"İspanya",
+"Polonya",
+"İsviçre",
+"İrlanda"
+]
+},
+"de": {
+"question": "Käsefondue: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Spanien",
+"Polen",
+"Schweiz",
+"Irland"
+]
+},
+"id": {
+"question": "Fondue keju: makanan nasional negara mana?",
+"options": [
+"Spanyol",
+"Polandia",
+"Swiss",
+"Irlandia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Pho noodle soup is a national dish of which country?",
+"options": [
+"Japan",
+"Indonesia",
+"India",
+"Vietnam"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Soupe pho : de quel pays est-ce un plat national ?",
+"options": [
+"Japon",
+"Indonésie",
+"Inde",
+"Viêt Nam"
+]
+},
+"es": {
+"question": "Sopa pho: ¿de qué país es un plato nacional?",
+"options": [
+"Japón",
+"Indonesia",
+"India",
+"Vietnam"
+]
+},
+"pt": {
+"question": "Sopa pho: é um prato nacional de que país?",
+"options": [
+"Japão",
+"Indonésia",
+"Índia",
+"Vietnã"
+]
+},
+"it": {
+"question": "Zuppa pho: di quale paese è un piatto nazionale?",
+"options": [
+"Giappone",
+"Indonesia",
+"India",
+"Vietnam"
+]
+},
+"ru": {
+"question": "Суп фо: национальное блюдо какой страны?",
+"options": [
+"Япония",
+"Индонезия",
+"Индия",
+"Вьетнам"
+]
+},
+"zh": {
+"question": "越南河粉（pho）是哪个国家的国菜？",
+"options": [
+"日本",
+"印度尼西亚",
+"印度",
+"越南"
+]
+},
+"ja": {
+"question": "フォーはどの国の国民食？",
+"options": [
+"日本",
+"インドネシア",
+"インド",
+"ベトナム"
+]
+},
+"tr": {
+"question": "Pho çorbası: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Japonya",
+"Endonezya",
+"Hindistan",
+"Vietnam"
+]
+},
+"de": {
+"question": "Pho-Suppe: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Japan",
+"Indonesien",
+"Indien",
+"Vietnam"
+]
+},
+"id": {
+"question": "Sup pho: makanan nasional negara mana?",
+"options": [
+"Jepang",
+"Indonesia",
+"India",
+"Vietnam"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Moussaka is a national dish of which country?",
+"options": [
+"Spain",
+"Greece",
+"Ireland",
+"France"
+],
+"answer": 1,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Moussaka : de quel pays est-ce un plat national ?",
+"options": [
+"Espagne",
+"Grèce",
+"Irlande",
+"France"
+]
+},
+"es": {
+"question": "Musaca: ¿de qué país es un plato nacional?",
+"options": [
+"España",
+"Grecia",
+"Irlanda",
+"Francia"
+]
+},
+"pt": {
+"question": "Moussaka: é um prato nacional de que país?",
+"options": [
+"Espanha",
+"Grécia",
+"Irlanda",
+"França"
+]
+},
+"it": {
+"question": "Moussaka: di quale paese è un piatto nazionale?",
+"options": [
+"Spagna",
+"Grecia",
+"Irlanda",
+"Francia"
+]
+},
+"ru": {
+"question": "Мусака: национальное блюдо какой страны?",
+"options": [
+"Испания",
+"Греция",
+"Ирландия",
+"Франция"
+]
+},
+"zh": {
+"question": "慕萨卡是哪个国家的国菜？",
+"options": [
+"西班牙",
+"希腊",
+"爱尔兰",
+"法国"
+]
+},
+"ja": {
+"question": "ムサカはどの国の国民食？",
+"options": [
+"スペイン",
+"ギリシャ",
+"アイルランド",
+"フランス"
+]
+},
+"tr": {
+"question": "Musakka: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"İspanya",
+"Yunanistan",
+"İrlanda",
+"Fransa"
+]
+},
+"de": {
+"question": "Moussaka: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Spanien",
+"Griechenland",
+"Irland",
+"Frankreich"
+]
+},
+"id": {
+"question": "Moussaka: makanan nasional negara mana?",
+"options": [
+"Spanyol",
+"Yunani",
+"Irlandia",
+"Prancis"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Poutine is a national dish of which country?",
+"options": [
+"Canada",
+"United States",
+"United Kingdom",
+"Australia"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Poutine : de quel pays est-ce un plat national ?",
+"options": [
+"Canada",
+"États-Unis",
+"Royaume-Uni",
+"Australie"
+]
+},
+"es": {
+"question": "Poutine: ¿de qué país es un plato nacional?",
+"options": [
+"Canadá",
+"Estados Unidos",
+"Reino Unido",
+"Australia"
+]
+},
+"pt": {
+"question": "Poutine: é um prato nacional de que país?",
+"options": [
+"Canadá",
+"Estados Unidos",
+"Reino Unido",
+"Austrália"
+]
+},
+"it": {
+"question": "Poutine: di quale paese è un piatto nazionale?",
+"options": [
+"Canada",
+"Stati Uniti",
+"Regno Unito",
+"Australia"
+]
+},
+"ru": {
+"question": "Путин (картофель с сыром и соусом): национальное блюдо какой страны?",
+"options": [
+"Канада",
+"США",
+"Великобритания",
+"Австралия"
+]
+},
+"zh": {
+"question": "肉汁奶酪薯条（poutine）是哪个国家的国菜？",
+"options": [
+"加拿大",
+"美国",
+"英国",
+"澳大利亚"
+]
+},
+"ja": {
+"question": "プーティンはどの国の国民食？",
+"options": [
+"カナダ",
+"アメリカ合衆国",
+"イギリス",
+"オーストラリア"
+]
+},
+"tr": {
+"question": "Poutine: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Kanada",
+"Amerika Birleşik Devletleri",
+"Birleşik Krallık",
+"Avustralya"
+]
+},
+"de": {
+"question": "Poutine: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Kanada",
+"Vereinigte Staaten",
+"Vereinigtes Königreich",
+"Australien"
+]
+},
+"id": {
+"question": "Poutine: makanan nasional negara mana?",
+"options": [
+"Kanada",
+"Amerika Serikat",
+"Inggris Raya",
+"Australia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Fish and chips is a national dish of which country?",
+"options": [
+"Germany",
+"France",
+"United Kingdom",
+"Italy"
+],
+"answer": 2,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Fish and chips : de quel pays est-ce un plat national ?",
+"options": [
+"Allemagne",
+"France",
+"Royaume-Uni",
+"Italie"
+]
+},
+"es": {
+"question": "Fish and chips: ¿de qué país es un plato nacional?",
+"options": [
+"Alemania",
+"Francia",
+"Reino Unido",
+"Italia"
+]
+},
+"pt": {
+"question": "Fish and chips: é um prato nacional de que país?",
+"options": [
+"Alemanha",
+"França",
+"Reino Unido",
+"Itália"
+]
+},
+"it": {
+"question": "Fish and chips: di quale paese è un piatto nazionale?",
+"options": [
+"Germania",
+"Francia",
+"Regno Unito",
+"Italia"
+]
+},
+"ru": {
+"question": "Фиш-энд-чипс: национальное блюдо какой страны?",
+"options": [
+"Германия",
+"Франция",
+"Великобритания",
+"Италия"
+]
+},
+"zh": {
+"question": "炸鱼薯条是哪个国家的国菜？",
+"options": [
+"德国",
+"法国",
+"英国",
+"意大利"
+]
+},
+"ja": {
+"question": "フィッシュ・アンド・チップスはどの国の国民食？",
+"options": [
+"ドイツ",
+"フランス",
+"イギリス",
+"イタリア"
+]
+},
+"tr": {
+"question": "Fish and chips: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Almanya",
+"Fransa",
+"Birleşik Krallık",
+"İtalya"
+]
+},
+"de": {
+"question": "Fish and chips: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Deutschland",
+"Frankreich",
+"Vereinigtes Königreich",
+"Italien"
+]
+},
+"id": {
+"question": "Fish and chips: makanan nasional negara mana?",
+"options": [
+"Jerman",
+"Prancis",
+"Inggris Raya",
+"Italia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Tacos are a national dish of which country?",
+"options": [
+"Brazil",
+"Argentina",
+"Spain",
+"Mexico"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Tacos : de quel pays est-ce un plat national ?",
+"options": [
+"Brésil",
+"Argentine",
+"Espagne",
+"Mexique"
+]
+},
+"es": {
+"question": "Tacos: ¿de qué país es un plato nacional?",
+"options": [
+"Brasil",
+"Argentina",
+"España",
+"México"
+]
+},
+"pt": {
+"question": "Tacos: é um prato nacional de que país?",
+"options": [
+"Brasil",
+"Argentina",
+"Espanha",
+"México"
+]
+},
+"it": {
+"question": "Tacos: di quale paese è un piatto nazionale?",
+"options": [
+"Brasile",
+"Argentina",
+"Spagna",
+"Messico"
+]
+},
+"ru": {
+"question": "Тако: национальное блюдо какой страны?",
+"options": [
+"Бразилия",
+"Аргентина",
+"Испания",
+"Мексика"
+]
+},
+"zh": {
+"question": "塔可是哪个国家的国菜？",
+"options": [
+"巴西",
+"阿根廷",
+"西班牙",
+"墨西哥"
+]
+},
+"ja": {
+"question": "タコスはどの国の国民食？",
+"options": [
+"ブラジル",
+"アルゼンチン",
+"スペイン",
+"メキシコ"
+]
+},
+"tr": {
+"question": "Taco: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Brezilya",
+"Arjantin",
+"İspanya",
+"Meksika"
+]
+},
+"de": {
+"question": "Tacos: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Brasilien",
+"Argentinien",
+"Spanien",
+"Mexiko"
+]
+},
+"id": {
+"question": "Tacos: makanan nasional negara mana?",
+"options": [
+"Brasil",
+"Argentina",
+"Spanyol",
+"Meksiko"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Bibimbap is a national dish of which country?",
+"options": [
+"Japan",
+"South Korea",
+"China",
+"Vietnam"
+],
+"answer": 1,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Bibimbap : de quel pays est-ce un plat national ?",
+"options": [
+"Japon",
+"Corée du Sud",
+"Chine",
+"Viêt Nam"
+]
+},
+"es": {
+"question": "Bibimbap: ¿de qué país es un plato nacional?",
+"options": [
+"Japón",
+"Corea del Sur",
+"China",
+"Vietnam"
+]
+},
+"pt": {
+"question": "Bibimbap: é um prato nacional de que país?",
+"options": [
+"Japão",
+"Coreia do Sul",
+"China",
+"Vietnã"
+]
+},
+"it": {
+"question": "Bibimbap: di quale paese è un piatto nazionale?",
+"options": [
+"Giappone",
+"Corea del Sud",
+"Cina",
+"Vietnam"
+]
+},
+"ru": {
+"question": "Пибимпап: национальное блюдо какой страны?",
+"options": [
+"Япония",
+"Южная Корея",
+"Китай",
+"Вьетнам"
+]
+},
+"zh": {
+"question": "石锅拌饭是哪个国家的国菜？",
+"options": [
+"日本",
+"韩国",
+"中国",
+"越南"
+]
+},
+"ja": {
+"question": "ビビンバはどの国の国民食？",
+"options": [
+"日本",
+"韓国",
+"中国",
+"ベトナム"
+]
+},
+"tr": {
+"question": "Bibimbap: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Japonya",
+"Güney Kore",
+"Çin",
+"Vietnam"
+]
+},
+"de": {
+"question": "Bibimbap: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Japan",
+"Südkorea",
+"China",
+"Vietnam"
+]
+},
+"id": {
+"question": "Bibimbap: makanan nasional negara mana?",
+"options": [
+"Jepang",
+"Korea Selatan",
+"Tiongkok",
+"Vietnam"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Tagine is a national dish of which country?",
+"options": [
+"Morocco",
+"Turkey",
+"Senegal",
+"Pakistan"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Tajine : de quel pays est-ce un plat national ?",
+"options": [
+"Maroc",
+"Turquie",
+"Sénégal",
+"Pakistan"
+]
+},
+"es": {
+"question": "Tajín: ¿de qué país es un plato nacional?",
+"options": [
+"Marruecos",
+"Turquía",
+"Senegal",
+"Pakistán"
+]
+},
+"pt": {
+"question": "Tagine: é um prato nacional de que país?",
+"options": [
+"Marrocos",
+"Turquia",
+"Senegal",
+"Paquistão"
+]
+},
+"it": {
+"question": "Tajine: di quale paese è un piatto nazionale?",
+"options": [
+"Marocco",
+"Turchia",
+"Senegal",
+"Pakistan"
+]
+},
+"ru": {
+"question": "Тажин: национальное блюдо какой страны?",
+"options": [
+"Марокко",
+"Турция",
+"Сенегал",
+"Пакистан"
+]
+},
+"zh": {
+"question": "塔吉锅是哪个国家的国菜？",
+"options": [
+"摩洛哥",
+"土耳其",
+"塞内加尔",
+"巴基斯坦"
+]
+},
+"ja": {
+"question": "タジンはどの国の国民食？",
+"options": [
+"モロッコ",
+"トルコ",
+"セネガル",
+"パキスタン"
+]
+},
+"tr": {
+"question": "Tajin: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Fas",
+"Türkiye",
+"Senegal",
+"Pakistan"
+]
+},
+"de": {
+"question": "Tajine: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Marokko",
+"Türkei",
+"Senegal",
+"Pakistan"
+]
+},
+"id": {
+"question": "Tagine: makanan nasional negara mana?",
+"options": [
+"Maroko",
+"Turki",
+"Senegal",
+"Pakistan"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Wiener schnitzel is a national dish of which country?",
+"options": [
+"France",
+"Spain",
+"Austria",
+"Sweden"
+],
+"answer": 2,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Escalope viennoise : de quel pays est-ce un plat national ?",
+"options": [
+"France",
+"Espagne",
+"Autriche",
+"Suède"
+]
+},
+"es": {
+"question": "Escalope vienés: ¿de qué país es un plato nacional?",
+"options": [
+"Francia",
+"España",
+"Austria",
+"Suecia"
+]
+},
+"pt": {
+"question": "Wiener schnitzel: é um prato nacional de que país?",
+"options": [
+"França",
+"Espanha",
+"Áustria",
+"Suécia"
+]
+},
+"it": {
+"question": "Cotoletta viennese: di quale paese è un piatto nazionale?",
+"options": [
+"Francia",
+"Spagna",
+"Austria",
+"Svezia"
+]
+},
+"ru": {
+"question": "Венский шницель: национальное блюдо какой страны?",
+"options": [
+"Франция",
+"Испания",
+"Австрия",
+"Швеция"
+]
+},
+"zh": {
+"question": "维也纳炸牛排是哪个国家的国菜？",
+"options": [
+"法国",
+"西班牙",
+"奥地利",
+"瑞典"
+]
+},
+"ja": {
+"question": "ウィンナーシュニッツェルはどの国の国民食？",
+"options": [
+"フランス",
+"スペイン",
+"オーストリア",
+"スウェーデン"
+]
+},
+"tr": {
+"question": "Viyana şnitzeli: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Fransa",
+"İspanya",
+"Avusturya",
+"İsveç"
+]
+},
+"de": {
+"question": "Wiener Schnitzel: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Frankreich",
+"Spanien",
+"Österreich",
+"Schweden"
+]
+},
+"id": {
+"question": "Wiener schnitzel: makanan nasional negara mana?",
+"options": [
+"Prancis",
+"Spanyol",
+"Austria",
+"Swedia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Bacalhau (salt cod) is a national dish of which country?",
+"options": [
+"Germany",
+"Hungary",
+"Poland",
+"Portugal"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Bacalhau (morue salée) : de quel pays est-ce un plat national ?",
+"options": [
+"Allemagne",
+"Hongrie",
+"Pologne",
+"Portugal"
+]
+},
+"es": {
+"question": "Bacalhau (bacalao salado): ¿de qué país es un plato nacional?",
+"options": [
+"Alemania",
+"Hungría",
+"Polonia",
+"Portugal"
+]
+},
+"pt": {
+"question": "Bacalhau: é um prato nacional de que país?",
+"options": [
+"Alemanha",
+"Hungria",
+"Polônia",
+"Portugal"
+]
+},
+"it": {
+"question": "Bacalhau (baccalà): di quale paese è un piatto nazionale?",
+"options": [
+"Germania",
+"Ungheria",
+"Polonia",
+"Portogallo"
+]
+},
+"ru": {
+"question": "Бакаляу (солёная треска): национальное блюдо какой страны?",
+"options": [
+"Германия",
+"Венгрия",
+"Польша",
+"Португалия"
+]
+},
+"zh": {
+"question": "葡式鳕鱼干（bacalhau）是哪个国家的国菜？",
+"options": [
+"德国",
+"匈牙利",
+"波兰",
+"葡萄牙"
+]
+},
+"ja": {
+"question": "バカリャウ（干しダラ）はどの国の国民食？",
+"options": [
+"ドイツ",
+"ハンガリー",
+"ポーランド",
+"ポルトガル"
+]
+},
+"tr": {
+"question": "Bacalhau (tuzlu morina): Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Almanya",
+"Macaristan",
+"Polonya",
+"Portekiz"
+]
+},
+"de": {
+"question": "Bacalhau (Klippfisch): Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Deutschland",
+"Ungarn",
+"Polen",
+"Portugal"
+]
+},
+"id": {
+"question": "Bacalhau (ikan kod asin): makanan nasional negara mana?",
+"options": [
+"Jerman",
+"Hungaria",
+"Polandia",
+"Portugal"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Feijoada is a national dish of which country?",
+"options": [
+"Argentina",
+"Brazil",
+"Colombia",
+"Chile"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Feijoada : de quel pays est-ce un plat national ?",
+"options": [
+"Argentine",
+"Brésil",
+"Colombie",
+"Chili"
+]
+},
+"es": {
+"question": "Feijoada: ¿de qué país es un plato nacional?",
+"options": [
+"Argentina",
+"Brasil",
+"Colombia",
+"Chile"
+]
+},
+"pt": {
+"question": "Feijoada: é um prato nacional de que país?",
+"options": [
+"Argentina",
+"Brasil",
+"Colômbia",
+"Chile"
+]
+},
+"it": {
+"question": "Feijoada: di quale paese è un piatto nazionale?",
+"options": [
+"Argentina",
+"Brasile",
+"Colombia",
+"Cile"
+]
+},
+"ru": {
+"question": "Фейжоада: национальное блюдо какой страны?",
+"options": [
+"Аргентина",
+"Бразилия",
+"Колумбия",
+"Чили"
+]
+},
+"zh": {
+"question": "黑豆炖肉（feijoada）是哪个国家的国菜？",
+"options": [
+"阿根廷",
+"巴西",
+"哥伦比亚",
+"智利"
+]
+},
+"ja": {
+"question": "フェイジョアーダはどの国の国民食？",
+"options": [
+"アルゼンチン",
+"ブラジル",
+"コロンビア",
+"チリ"
+]
+},
+"tr": {
+"question": "Feijoada: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Arjantin",
+"Brezilya",
+"Kolombiya",
+"Şili"
+]
+},
+"de": {
+"question": "Feijoada: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Argentinien",
+"Brasilien",
+"Kolumbien",
+"Chile"
+]
+},
+"id": {
+"question": "Feijoada: makanan nasional negara mana?",
+"options": [
+"Argentina",
+"Brasil",
+"Kolombia",
+"Cile"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Asado is a national dish of which country?",
+"options": [
+"Argentina",
+"Mexico",
+"Peru",
+"Cuba"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Asado : de quel pays est-ce un plat national ?",
+"options": [
+"Argentine",
+"Mexique",
+"Pérou",
+"Cuba"
+]
+},
+"es": {
+"question": "Asado: ¿de qué país es un plato nacional?",
+"options": [
+"Argentina",
+"México",
+"Perú",
+"Cuba"
+]
+},
+"pt": {
+"question": "Asado: é um prato nacional de que país?",
+"options": [
+"Argentina",
+"México",
+"Peru",
+"Cuba"
+]
+},
+"it": {
+"question": "Asado: di quale paese è un piatto nazionale?",
+"options": [
+"Argentina",
+"Messico",
+"Perù",
+"Cuba"
+]
+},
+"ru": {
+"question": "Асадо: национальное блюдо какой страны?",
+"options": [
+"Аргентина",
+"Мексика",
+"Перу",
+"Куба"
+]
+},
+"zh": {
+"question": "阿根廷式烤肉（asado）是哪个国家的国菜？",
+"options": [
+"阿根廷",
+"墨西哥",
+"秘鲁",
+"古巴"
+]
+},
+"ja": {
+"question": "アサードはどの国の国民食？",
+"options": [
+"アルゼンチン",
+"メキシコ",
+"ペルー",
+"キューバ"
+]
+},
+"tr": {
+"question": "Asado: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Arjantin",
+"Meksika",
+"Peru",
+"Küba"
+]
+},
+"de": {
+"question": "Asado: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Argentinien",
+"Mexiko",
+"Peru",
+"Kuba"
+]
+},
+"id": {
+"question": "Asado: makanan nasional negara mana?",
+"options": [
+"Argentina",
+"Meksiko",
+"Peru",
+"Kuba"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Nasi goreng is a national dish of which country?",
+"options": [
+"India",
+"South Korea",
+"Indonesia",
+"Japan"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Nasi goreng : de quel pays est-ce un plat national ?",
+"options": [
+"Inde",
+"Corée du Sud",
+"Indonésie",
+"Japon"
+]
+},
+"es": {
+"question": "Nasi goreng: ¿de qué país es un plato nacional?",
+"options": [
+"India",
+"Corea del Sur",
+"Indonesia",
+"Japón"
+]
+},
+"pt": {
+"question": "Nasi goreng: é um prato nacional de que país?",
+"options": [
+"Índia",
+"Coreia do Sul",
+"Indonésia",
+"Japão"
+]
+},
+"it": {
+"question": "Nasi goreng: di quale paese è un piatto nazionale?",
+"options": [
+"India",
+"Corea del Sud",
+"Indonesia",
+"Giappone"
+]
+},
+"ru": {
+"question": "Наси-горенг: национальное блюдо какой страны?",
+"options": [
+"Индия",
+"Южная Корея",
+"Индонезия",
+"Япония"
+]
+},
+"zh": {
+"question": "印尼炒饭（nasi goreng）是哪个国家的国菜？",
+"options": [
+"印度",
+"韩国",
+"印度尼西亚",
+"日本"
+]
+},
+"ja": {
+"question": "ナシゴレンはどの国の国民食？",
+"options": [
+"インド",
+"韓国",
+"インドネシア",
+"日本"
+]
+},
+"tr": {
+"question": "Nasi goreng: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Hindistan",
+"Güney Kore",
+"Endonezya",
+"Japonya"
+]
+},
+"de": {
+"question": "Nasi goreng: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Indien",
+"Südkorea",
+"Indonesien",
+"Japan"
+]
+},
+"id": {
+"question": "Nasi goreng: makanan nasional negara mana?",
+"options": [
+"India",
+"Korea Selatan",
+"Indonesia",
+"Jepang"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Rendang is a national dish of which country?",
+"options": [
+"Thailand",
+"India",
+"Philippines",
+"Indonesia"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Rendang : de quel pays est-ce un plat national ?",
+"options": [
+"Thaïlande",
+"Inde",
+"Philippines",
+"Indonésie"
+]
+},
+"es": {
+"question": "Rendang: ¿de qué país es un plato nacional?",
+"options": [
+"Tailandia",
+"India",
+"Filipinas",
+"Indonesia"
+]
+},
+"pt": {
+"question": "Rendang: é um prato nacional de que país?",
+"options": [
+"Tailândia",
+"Índia",
+"Filipinas",
+"Indonésia"
+]
+},
+"it": {
+"question": "Rendang: di quale paese è un piatto nazionale?",
+"options": [
+"Thailandia",
+"India",
+"Filippine",
+"Indonesia"
+]
+},
+"ru": {
+"question": "Ренданг: национальное блюдо какой страны?",
+"options": [
+"Таиланд",
+"Индия",
+"Филиппины",
+"Индонезия"
+]
+},
+"zh": {
+"question": "仁当牛肉是哪个国家的国菜？",
+"options": [
+"泰国",
+"印度",
+"菲律宾",
+"印度尼西亚"
+]
+},
+"ja": {
+"question": "ルンダンはどの国の国民食？",
+"options": [
+"タイ",
+"インド",
+"フィリピン",
+"インドネシア"
+]
+},
+"tr": {
+"question": "Rendang: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Tayland",
+"Hindistan",
+"Filipinler",
+"Endonezya"
+]
+},
+"de": {
+"question": "Rendang: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Thailand",
+"Indien",
+"Philippinen",
+"Indonesien"
+]
+},
+"id": {
+"question": "Rendang: makanan nasional negara mana?",
+"options": [
+"Thailand",
+"India",
+"Filipina",
+"Indonesia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Nasi lemak is a national dish of which country?",
+"options": [
+"Vietnam",
+"Malaysia",
+"India",
+"South Korea"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Nasi lemak : de quel pays est-ce un plat national ?",
+"options": [
+"Viêt Nam",
+"Malaisie",
+"Inde",
+"Corée du Sud"
+]
+},
+"es": {
+"question": "Nasi lemak: ¿de qué país es un plato nacional?",
+"options": [
+"Vietnam",
+"Malasia",
+"India",
+"Corea del Sur"
+]
+},
+"pt": {
+"question": "Nasi lemak: é um prato nacional de que país?",
+"options": [
+"Vietnã",
+"Malásia",
+"Índia",
+"Coreia do Sul"
+]
+},
+"it": {
+"question": "Nasi lemak: di quale paese è un piatto nazionale?",
+"options": [
+"Vietnam",
+"Malaysia",
+"India",
+"Corea del Sud"
+]
+},
+"ru": {
+"question": "Наси-лемак: национальное блюдо какой страны?",
+"options": [
+"Вьетнам",
+"Малайзия",
+"Индия",
+"Южная Корея"
+]
+},
+"zh": {
+"question": "椰浆饭是哪个国家的国菜？",
+"options": [
+"越南",
+"马来西亚",
+"印度",
+"韩国"
+]
+},
+"ja": {
+"question": "ナシレマはどの国の国民食？",
+"options": [
+"ベトナム",
+"マレーシア",
+"インド",
+"韓国"
+]
+},
+"tr": {
+"question": "Nasi lemak: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Vietnam",
+"Malezya",
+"Hindistan",
+"Güney Kore"
+]
+},
+"de": {
+"question": "Nasi lemak: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Vietnam",
+"Malaysia",
+"Indien",
+"Südkorea"
+]
+},
+"id": {
+"question": "Nasi lemak: makanan nasional negara mana?",
+"options": [
+"Vietnam",
+"Malaysia",
+"India",
+"Korea Selatan"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Adobo is a national dish of which country?",
+"options": [
+"Philippines",
+"Cambodia",
+"Japan",
+"Laos"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Adobo : de quel pays est-ce un plat national ?",
+"options": [
+"Philippines",
+"Cambodge",
+"Japon",
+"Laos"
+]
+},
+"es": {
+"question": "Adobo: ¿de qué país es un plato nacional?",
+"options": [
+"Filipinas",
+"Camboya",
+"Japón",
+"Laos"
+]
+},
+"pt": {
+"question": "Adobo: é um prato nacional de que país?",
+"options": [
+"Filipinas",
+"Camboja",
+"Japão",
+"Laos"
+]
+},
+"it": {
+"question": "Adobo: di quale paese è un piatto nazionale?",
+"options": [
+"Filippine",
+"Cambogia",
+"Giappone",
+"Laos"
+]
+},
+"ru": {
+"question": "Адобо: национальное блюдо какой страны?",
+"options": [
+"Филиппины",
+"Камбоджа",
+"Япония",
+"Лаос"
+]
+},
+"zh": {
+"question": "阿斗波炖肉（adobo）是哪个国家的国菜？",
+"options": [
+"菲律宾",
+"柬埔寨",
+"日本",
+"老挝"
+]
+},
+"ja": {
+"question": "アドボはどの国の国民食？",
+"options": [
+"フィリピン",
+"カンボジア",
+"日本",
+"ラオス"
+]
+},
+"tr": {
+"question": "Adobo: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Filipinler",
+"Kamboçya",
+"Japonya",
+"Laos"
+]
+},
+"de": {
+"question": "Adobo: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Philippinen",
+"Kambodscha",
+"Japan",
+"Laos"
+]
+},
+"id": {
+"question": "Adobo: makanan nasional negara mana?",
+"options": [
+"Filipina",
+"Kamboja",
+"Jepang",
+"Laos"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Haggis is a national dish of which country?",
+"options": [
+"Iceland",
+"Netherlands",
+"United Kingdom",
+"Denmark"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Haggis : de quel pays est-ce un plat national ?",
+"options": [
+"Islande",
+"Pays-Bas",
+"Royaume-Uni",
+"Danemark"
+]
+},
+"es": {
+"question": "Haggis: ¿de qué país es un plato nacional?",
+"options": [
+"Islandia",
+"Países Bajos",
+"Reino Unido",
+"Dinamarca"
+]
+},
+"pt": {
+"question": "Haggis: é um prato nacional de que país?",
+"options": [
+"Islândia",
+"Países Baixos",
+"Reino Unido",
+"Dinamarca"
+]
+},
+"it": {
+"question": "Haggis: di quale paese è un piatto nazionale?",
+"options": [
+"Islanda",
+"Paesi Bassi",
+"Regno Unito",
+"Danimarca"
+]
+},
+"ru": {
+"question": "Хаггис: национальное блюдо какой страны?",
+"options": [
+"Исландия",
+"Нидерланды",
+"Великобритания",
+"Дания"
+]
+},
+"zh": {
+"question": "哈吉斯羊杂是哪个国家的国菜？",
+"options": [
+"冰岛",
+"荷兰",
+"英国",
+"丹麦"
+]
+},
+"ja": {
+"question": "ハギスはどの国の国民食？",
+"options": [
+"アイスランド",
+"オランダ",
+"イギリス",
+"デンマーク"
+]
+},
+"tr": {
+"question": "Haggis: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"İzlanda",
+"Hollanda",
+"Birleşik Krallık",
+"Danimarka"
+]
+},
+"de": {
+"question": "Haggis: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Island",
+"Niederlande",
+"Vereinigtes Königreich",
+"Dänemark"
+]
+},
+"id": {
+"question": "Haggis: makanan nasional negara mana?",
+"options": [
+"Islandia",
+"Belanda",
+"Inggris Raya",
+"Denmark"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Köttbullar meatballs are a national dish of which country?",
+"options": [
+"Italy",
+"Portugal",
+"Hungary",
+"Sweden"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Boulettes köttbullar : de quel pays est-ce un plat national ?",
+"options": [
+"Italie",
+"Portugal",
+"Hongrie",
+"Suède"
+]
+},
+"es": {
+"question": "Albóndigas köttbullar: ¿de qué país es un plato nacional?",
+"options": [
+"Italia",
+"Portugal",
+"Hungría",
+"Suecia"
+]
+},
+"pt": {
+"question": "Almôndegas köttbullar: é um prato nacional de que país?",
+"options": [
+"Itália",
+"Portugal",
+"Hungria",
+"Suécia"
+]
+},
+"it": {
+"question": "Polpette köttbullar: di quale paese è un piatto nazionale?",
+"options": [
+"Italia",
+"Portogallo",
+"Ungheria",
+"Svezia"
+]
+},
+"ru": {
+"question": "Фрикадельки чёттбуллар: национальное блюдо какой страны?",
+"options": [
+"Италия",
+"Португалия",
+"Венгрия",
+"Швеция"
+]
+},
+"zh": {
+"question": "瑞典肉丸（köttbullar）是哪个国家的国菜？",
+"options": [
+"意大利",
+"葡萄牙",
+"匈牙利",
+"瑞典"
+]
+},
+"ja": {
+"question": "ミートボール「ショットブッラル」はどの国の国民食？",
+"options": [
+"イタリア",
+"ポルトガル",
+"ハンガリー",
+"スウェーデン"
+]
+},
+"tr": {
+"question": "Köttbullar köfteleri: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"İtalya",
+"Portekiz",
+"Macaristan",
+"İsveç"
+]
+},
+"de": {
+"question": "Köttbullar: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Italien",
+"Portugal",
+"Ungarn",
+"Schweden"
+]
+},
+"id": {
+"question": "Bakso köttbullar: makanan nasional negara mana?",
+"options": [
+"Italia",
+"Portugal",
+"Hungaria",
+"Swedia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Sauerbraten is a national dish of which country?",
+"options": [
+"Italy",
+"Germany",
+"United Kingdom",
+"Spain"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Sauerbraten : de quel pays est-ce un plat national ?",
+"options": [
+"Italie",
+"Allemagne",
+"Royaume-Uni",
+"Espagne"
+]
+},
+"es": {
+"question": "Sauerbraten: ¿de qué país es un plato nacional?",
+"options": [
+"Italia",
+"Alemania",
+"Reino Unido",
+"España"
+]
+},
+"pt": {
+"question": "Sauerbraten: é um prato nacional de que país?",
+"options": [
+"Itália",
+"Alemanha",
+"Reino Unido",
+"Espanha"
+]
+},
+"it": {
+"question": "Sauerbraten: di quale paese è un piatto nazionale?",
+"options": [
+"Italia",
+"Germania",
+"Regno Unito",
+"Spagna"
+]
+},
+"ru": {
+"question": "Зауэрбратен: национальное блюдо какой страны?",
+"options": [
+"Италия",
+"Германия",
+"Великобритания",
+"Испания"
+]
+},
+"zh": {
+"question": "醋焖牛肉（Sauerbraten）是哪个国家的国菜？",
+"options": [
+"意大利",
+"德国",
+"英国",
+"西班牙"
+]
+},
+"ja": {
+"question": "ザワーブラーテンはどの国の国民食？",
+"options": [
+"イタリア",
+"ドイツ",
+"イギリス",
+"スペイン"
+]
+},
+"tr": {
+"question": "Sauerbraten: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"İtalya",
+"Almanya",
+"Birleşik Krallık",
+"İspanya"
+]
+},
+"de": {
+"question": "Sauerbraten: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Italien",
+"Deutschland",
+"Vereinigtes Königreich",
+"Spanien"
+]
+},
+"id": {
+"question": "Sauerbraten: makanan nasional negara mana?",
+"options": [
+"Italia",
+"Jerman",
+"Inggris Raya",
+"Spanyol"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Pot-au-feu is a national dish of which country?",
+"options": [
+"France",
+"Poland",
+"Norway",
+"Greece"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Pot-au-feu : de quel pays est-ce un plat national ?",
+"options": [
+"France",
+"Pologne",
+"Norvège",
+"Grèce"
+]
+},
+"es": {
+"question": "Pot-au-feu: ¿de qué país es un plato nacional?",
+"options": [
+"Francia",
+"Polonia",
+"Noruega",
+"Grecia"
+]
+},
+"pt": {
+"question": "Pot-au-feu: é um prato nacional de que país?",
+"options": [
+"França",
+"Polônia",
+"Noruega",
+"Grécia"
+]
+},
+"it": {
+"question": "Pot-au-feu: di quale paese è un piatto nazionale?",
+"options": [
+"Francia",
+"Polonia",
+"Norvegia",
+"Grecia"
+]
+},
+"ru": {
+"question": "Пот-о-фё: национальное блюдо какой страны?",
+"options": [
+"Франция",
+"Польша",
+"Норвегия",
+"Греция"
+]
+},
+"zh": {
+"question": "法式炖牛肉（pot-au-feu）是哪个国家的国菜？",
+"options": [
+"法国",
+"波兰",
+"挪威",
+"希腊"
+]
+},
+"ja": {
+"question": "ポトフはどの国の国民食？",
+"options": [
+"フランス",
+"ポーランド",
+"ノルウェー",
+"ギリシャ"
+]
+},
+"tr": {
+"question": "Pot-au-feu: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Fransa",
+"Polonya",
+"Norveç",
+"Yunanistan"
+]
+},
+"de": {
+"question": "Pot-au-feu: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Frankreich",
+"Polen",
+"Norwegen",
+"Griechenland"
+]
+},
+"id": {
+"question": "Pot-au-feu: makanan nasional negara mana?",
+"options": [
+"Prancis",
+"Polandia",
+"Norwegia",
+"Yunani"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Mole poblano is a national dish of which country?",
+"options": [
+"Spain",
+"Peru",
+"Mexico",
+"Chile"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Mole poblano : de quel pays est-ce un plat national ?",
+"options": [
+"Espagne",
+"Pérou",
+"Mexique",
+"Chili"
+]
+},
+"es": {
+"question": "Mole poblano: ¿de qué país es un plato nacional?",
+"options": [
+"España",
+"Perú",
+"México",
+"Chile"
+]
+},
+"pt": {
+"question": "Mole poblano: é um prato nacional de que país?",
+"options": [
+"Espanha",
+"Peru",
+"México",
+"Chile"
+]
+},
+"it": {
+"question": "Mole poblano: di quale paese è un piatto nazionale?",
+"options": [
+"Spagna",
+"Perù",
+"Messico",
+"Cile"
+]
+},
+"ru": {
+"question": "Моле поблано: национальное блюдо какой страны?",
+"options": [
+"Испания",
+"Перу",
+"Мексика",
+"Чили"
+]
+},
+"zh": {
+"question": "墨西哥巧克力辣酱（mole）是哪个国家的国菜？",
+"options": [
+"西班牙",
+"秘鲁",
+"墨西哥",
+"智利"
+]
+},
+"ja": {
+"question": "モーレ・ポブラーノはどの国の国民食？",
+"options": [
+"スペイン",
+"ペルー",
+"メキシコ",
+"チリ"
+]
+},
+"tr": {
+"question": "Mole poblano: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"İspanya",
+"Peru",
+"Meksika",
+"Şili"
+]
+},
+"de": {
+"question": "Mole poblano: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Spanien",
+"Peru",
+"Mexiko",
+"Chile"
+]
+},
+"id": {
+"question": "Mole poblano: makanan nasional negara mana?",
+"options": [
+"Spanyol",
+"Peru",
+"Meksiko",
+"Cile"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Raclette is a national dish of which country?",
+"options": [
+"Hungary",
+"Sweden",
+"Portugal",
+"Switzerland"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Raclette : de quel pays est-ce un plat national ?",
+"options": [
+"Hongrie",
+"Suède",
+"Portugal",
+"Suisse"
+]
+},
+"es": {
+"question": "Raclette: ¿de qué país es un plato nacional?",
+"options": [
+"Hungría",
+"Suecia",
+"Portugal",
+"Suiza"
+]
+},
+"pt": {
+"question": "Raclette: é um prato nacional de que país?",
+"options": [
+"Hungria",
+"Suécia",
+"Portugal",
+"Suíça"
+]
+},
+"it": {
+"question": "Raclette: di quale paese è un piatto nazionale?",
+"options": [
+"Ungheria",
+"Svezia",
+"Portogallo",
+"Svizzera"
+]
+},
+"ru": {
+"question": "Раклет: национальное блюдо какой страны?",
+"options": [
+"Венгрия",
+"Швеция",
+"Португалия",
+"Швейцария"
+]
+},
+"zh": {
+"question": "拉可雷特奶酪是哪个国家的国菜？",
+"options": [
+"匈牙利",
+"瑞典",
+"葡萄牙",
+"瑞士"
+]
+},
+"ja": {
+"question": "ラクレットはどの国の国民食？",
+"options": [
+"ハンガリー",
+"スウェーデン",
+"ポルトガル",
+"スイス"
+]
+},
+"tr": {
+"question": "Raclette: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Macaristan",
+"İsveç",
+"Portekiz",
+"İsviçre"
+]
+},
+"de": {
+"question": "Raclette: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Ungarn",
+"Schweden",
+"Portugal",
+"Schweiz"
+]
+},
+"id": {
+"question": "Raclette: makanan nasional negara mana?",
+"options": [
+"Hungaria",
+"Swedia",
+"Portugal",
+"Swiss"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Bulgogi is a national dish of which country?",
+"options": [
+"Thailand",
+"South Korea",
+"Mongolia",
+"Vietnam"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Bulgogi : de quel pays est-ce un plat national ?",
+"options": [
+"Thaïlande",
+"Corée du Sud",
+"Mongolie",
+"Viêt Nam"
+]
+},
+"es": {
+"question": "Bulgogi: ¿de qué país es un plato nacional?",
+"options": [
+"Tailandia",
+"Corea del Sur",
+"Mongolia",
+"Vietnam"
+]
+},
+"pt": {
+"question": "Bulgogi: é um prato nacional de que país?",
+"options": [
+"Tailândia",
+"Coreia do Sul",
+"Mongólia",
+"Vietnã"
+]
+},
+"it": {
+"question": "Bulgogi: di quale paese è un piatto nazionale?",
+"options": [
+"Thailandia",
+"Corea del Sud",
+"Mongolia",
+"Vietnam"
+]
+},
+"ru": {
+"question": "Пулькоги: национальное блюдо какой страны?",
+"options": [
+"Таиланд",
+"Южная Корея",
+"Монголия",
+"Вьетнам"
+]
+},
+"zh": {
+"question": "韩式烤肉（bulgogi）是哪个国家的国菜？",
+"options": [
+"泰国",
+"韩国",
+"蒙古",
+"越南"
+]
+},
+"ja": {
+"question": "プルコギはどの国の国民食？",
+"options": [
+"タイ",
+"韓国",
+"モンゴル",
+"ベトナム"
+]
+},
+"tr": {
+"question": "Bulgogi: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Tayland",
+"Güney Kore",
+"Moğolistan",
+"Vietnam"
+]
+},
+"de": {
+"question": "Bulgogi: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Thailand",
+"Südkorea",
+"Mongolei",
+"Vietnam"
+]
+},
+"id": {
+"question": "Bulgogi: makanan nasional negara mana?",
+"options": [
+"Thailand",
+"Korea Selatan",
+"Mongolia",
+"Vietnam"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Khachapuri is a national dish of which country?",
+"options": [
+"Georgia",
+"Turkey",
+"Greece",
+"Bulgaria"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Khatchapouri : de quel pays est-ce un plat national ?",
+"options": [
+"Géorgie",
+"Turquie",
+"Grèce",
+"Bulgarie"
+]
+},
+"es": {
+"question": "Jachapuri: ¿de qué país es un plato nacional?",
+"options": [
+"Georgia",
+"Turquía",
+"Grecia",
+"Bulgaria"
+]
+},
+"pt": {
+"question": "Khachapuri: é um prato nacional de que país?",
+"options": [
+"Geórgia",
+"Turquia",
+"Grécia",
+"Bulgária"
+]
+},
+"it": {
+"question": "Khachapuri: di quale paese è un piatto nazionale?",
+"options": [
+"Georgia",
+"Turchia",
+"Grecia",
+"Bulgaria"
+]
+},
+"ru": {
+"question": "Хачапури: национальное блюдо какой страны?",
+"options": [
+"Грузия",
+"Турция",
+"Греция",
+"Болгария"
+]
+},
+"zh": {
+"question": "哈恰普里奶酪面包是哪个国家的国菜？",
+"options": [
+"格鲁吉亚",
+"土耳其",
+"希腊",
+"保加利亚"
+]
+},
+"ja": {
+"question": "ハチャプリはどの国の国民食？",
+"options": [
+"ジョージア",
+"トルコ",
+"ギリシャ",
+"ブルガリア"
+]
+},
+"tr": {
+"question": "Haçapuri: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Gürcistan",
+"Türkiye",
+"Yunanistan",
+"Bulgaristan"
+]
+},
+"de": {
+"question": "Chatschapuri: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Georgien",
+"Türkei",
+"Griechenland",
+"Bulgarien"
+]
+},
+"id": {
+"question": "Khachapuri: makanan nasional negara mana?",
+"options": [
+"Georgia",
+"Turki",
+"Yunani",
+"Bulgaria"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Bigos is a national dish of which country?",
+"options": [
+"France",
+"Sweden",
+"Poland",
+"Italy"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Bigos : de quel pays est-ce un plat national ?",
+"options": [
+"France",
+"Suède",
+"Pologne",
+"Italie"
+]
+},
+"es": {
+"question": "Bigos: ¿de qué país es un plato nacional?",
+"options": [
+"Francia",
+"Suecia",
+"Polonia",
+"Italia"
+]
+},
+"pt": {
+"question": "Bigos: é um prato nacional de que país?",
+"options": [
+"França",
+"Suécia",
+"Polônia",
+"Itália"
+]
+},
+"it": {
+"question": "Bigos: di quale paese è un piatto nazionale?",
+"options": [
+"Francia",
+"Svezia",
+"Polonia",
+"Italia"
+]
+},
+"ru": {
+"question": "Бигос: национальное блюдо какой страны?",
+"options": [
+"Франция",
+"Швеция",
+"Польша",
+"Италия"
+]
+},
+"zh": {
+"question": "波兰酸菜炖肉（bigos）是哪个国家的国菜？",
+"options": [
+"法国",
+"瑞典",
+"波兰",
+"意大利"
+]
+},
+"ja": {
+"question": "ビゴスはどの国の国民食？",
+"options": [
+"フランス",
+"スウェーデン",
+"ポーランド",
+"イタリア"
+]
+},
+"tr": {
+"question": "Bigos: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Fransa",
+"İsveç",
+"Polonya",
+"İtalya"
+]
+},
+"de": {
+"question": "Bigos: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Frankreich",
+"Schweden",
+"Polen",
+"Italien"
+]
+},
+"id": {
+"question": "Bigos: makanan nasional negara mana?",
+"options": [
+"Prancis",
+"Swedia",
+"Polandia",
+"Italia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Bandeja paisa is a national dish of which country?",
+"options": [
+"Argentina",
+"Dominican Republic",
+"Guatemala",
+"Colombia"
+],
+"answer": 3,
+"level": 3,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Bandeja paisa : de quel pays est-ce un plat national ?",
+"options": [
+"Argentine",
+"République dominicaine",
+"Guatemala",
+"Colombie"
+]
+},
+"es": {
+"question": "Bandeja paisa: ¿de qué país es un plato nacional?",
+"options": [
+"Argentina",
+"República Dominicana",
+"Guatemala",
+"Colombia"
+]
+},
+"pt": {
+"question": "Bandeja paisa: é um prato nacional de que país?",
+"options": [
+"Argentina",
+"República Dominicana",
+"Guatemala",
+"Colômbia"
+]
+},
+"it": {
+"question": "Bandeja paisa: di quale paese è un piatto nazionale?",
+"options": [
+"Argentina",
+"Repubblica Dominicana",
+"Guatemala",
+"Colombia"
+]
+},
+"ru": {
+"question": "Бандеха пайса: национальное блюдо какой страны?",
+"options": [
+"Аргентина",
+"Доминиканская Республика",
+"Гватемала",
+"Колумбия"
+]
+},
+"zh": {
+"question": "派萨拼盘（bandeja paisa）是哪个国家的国菜？",
+"options": [
+"阿根廷",
+"多米尼加共和国",
+"危地马拉",
+"哥伦比亚"
+]
+},
+"ja": {
+"question": "バンデハ・パイサはどの国の国民食？",
+"options": [
+"アルゼンチン",
+"ドミニカ共和国",
+"グアテマラ",
+"コロンビア"
+]
+},
+"tr": {
+"question": "Bandeja paisa: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Arjantin",
+"Dominik Cumhuriyeti",
+"Guatemala",
+"Kolombiya"
+]
+},
+"de": {
+"question": "Bandeja paisa: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Argentinien",
+"Dominikanische Republik",
+"Guatemala",
+"Kolumbien"
+]
+},
+"id": {
+"question": "Bandeja paisa: makanan nasional negara mana?",
+"options": [
+"Argentina",
+"Republik Dominika",
+"Guatemala",
+"Kolombia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Larb is a national dish of which country?",
+"options": [
+"Philippines",
+"Laos",
+"Indonesia",
+"Japan"
+],
+"answer": 1,
+"level": 3,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Larb : de quel pays est-ce un plat national ?",
+"options": [
+"Philippines",
+"Laos",
+"Indonésie",
+"Japon"
+]
+},
+"es": {
+"question": "Larb: ¿de qué país es un plato nacional?",
+"options": [
+"Filipinas",
+"Laos",
+"Indonesia",
+"Japón"
+]
+},
+"pt": {
+"question": "Larb: é um prato nacional de que país?",
+"options": [
+"Filipinas",
+"Laos",
+"Indonésia",
+"Japão"
+]
+},
+"it": {
+"question": "Larb: di quale paese è un piatto nazionale?",
+"options": [
+"Filippine",
+"Laos",
+"Indonesia",
+"Giappone"
+]
+},
+"ru": {
+"question": "Ларб: национальное блюдо какой страны?",
+"options": [
+"Филиппины",
+"Лаос",
+"Индонезия",
+"Япония"
+]
+},
+"zh": {
+"question": "拉帕肉末沙拉（larb）是哪个国家的国菜？",
+"options": [
+"菲律宾",
+"老挝",
+"印度尼西亚",
+"日本"
+]
+},
+"ja": {
+"question": "ラープはどの国の国民食？",
+"options": [
+"フィリピン",
+"ラオス",
+"インドネシア",
+"日本"
+]
+},
+"tr": {
+"question": "Larb: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Filipinler",
+"Laos",
+"Endonezya",
+"Japonya"
+]
+},
+"de": {
+"question": "Larb: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Philippinen",
+"Laos",
+"Indonesien",
+"Japan"
+]
+},
+"id": {
+"question": "Larb: makanan nasional negara mana?",
+"options": [
+"Filipina",
+"Laos",
+"Indonesia",
+"Jepang"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Fish amok is a national dish of which country?",
+"options": [
+"Cambodia",
+"India",
+"Indonesia",
+"Philippines"
+],
+"answer": 0,
+"level": 3,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Amok de poisson : de quel pays est-ce un plat national ?",
+"options": [
+"Cambodge",
+"Inde",
+"Indonésie",
+"Philippines"
+]
+},
+"es": {
+"question": "Amok de pescado: ¿de qué país es un plato nacional?",
+"options": [
+"Camboya",
+"India",
+"Indonesia",
+"Filipinas"
+]
+},
+"pt": {
+"question": "Amok de peixe: é um prato nacional de que país?",
+"options": [
+"Camboja",
+"Índia",
+"Indonésia",
+"Filipinas"
+]
+},
+"it": {
+"question": "Amok di pesce: di quale paese è un piatto nazionale?",
+"options": [
+"Cambogia",
+"India",
+"Indonesia",
+"Filippine"
+]
+},
+"ru": {
+"question": "Амок из рыбы: национальное блюдо какой страны?",
+"options": [
+"Камбоджа",
+"Индия",
+"Индонезия",
+"Филиппины"
+]
+},
+"zh": {
+"question": "阿莫克鱼是哪个国家的国菜？",
+"options": [
+"柬埔寨",
+"印度",
+"印度尼西亚",
+"菲律宾"
+]
+},
+"ja": {
+"question": "アモック（魚の蒸し料理）はどの国の国民食？",
+"options": [
+"カンボジア",
+"インド",
+"インドネシア",
+"フィリピン"
+]
+},
+"tr": {
+"question": "Balık amok: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Kamboçya",
+"Hindistan",
+"Endonezya",
+"Filipinler"
+]
+},
+"de": {
+"question": "Fisch-Amok: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Kambodscha",
+"Indien",
+"Indonesien",
+"Philippinen"
+]
+},
+"id": {
+"question": "Amok ikan: makanan nasional negara mana?",
+"options": [
+"Kamboja",
+"India",
+"Indonesia",
+"Filipina"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Hákarl (fermented shark) is a national dish of which country?",
+"options": [
+"Norway",
+"Sweden",
+"Iceland",
+"Finland"
+],
+"answer": 2,
+"level": 3,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Hákarl (requin fermenté) : de quel pays est-ce un plat national ?",
+"options": [
+"Norvège",
+"Suède",
+"Islande",
+"Finlande"
+]
+},
+"es": {
+"question": "Hákarl (tiburón fermentado): ¿de qué país es un plato nacional?",
+"options": [
+"Noruega",
+"Suecia",
+"Islandia",
+"Finlandia"
+]
+},
+"pt": {
+"question": "Hákarl (tubarão fermentado): é um prato nacional de que país?",
+"options": [
+"Noruega",
+"Suécia",
+"Islândia",
+"Finlândia"
+]
+},
+"it": {
+"question": "Hákarl (squalo fermentato): di quale paese è un piatto nazionale?",
+"options": [
+"Norvegia",
+"Svezia",
+"Islanda",
+"Finlandia"
+]
+},
+"ru": {
+"question": "Хаукарль (ферментированная акула): национальное блюдо какой страны?",
+"options": [
+"Норвегия",
+"Швеция",
+"Исландия",
+"Финляндия"
+]
+},
+"zh": {
+"question": "发酵鲨鱼肉（hákarl）是哪个国家的国菜？",
+"options": [
+"挪威",
+"瑞典",
+"冰岛",
+"芬兰"
+]
+},
+"ja": {
+"question": "ハカール（発酵サメ肉）はどの国の国民食？",
+"options": [
+"ノルウェー",
+"スウェーデン",
+"アイスランド",
+"フィンランド"
+]
+},
+"tr": {
+"question": "Hákarl (fermente köpekbalığı): Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Norveç",
+"İsveç",
+"İzlanda",
+"Finlandiya"
+]
+},
+"de": {
+"question": "Hákarl (fermentierter Hai): Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Norwegen",
+"Schweden",
+"Island",
+"Finnland"
+]
+},
+"id": {
+"question": "Hákarl (hiu fermentasi): makanan nasional negara mana?",
+"options": [
+"Norwegia",
+"Swedia",
+"Islandia",
+"Finlandia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Fårikål (lamb and cabbage) is a national dish of which country?",
+"options": [
+"Finland",
+"Netherlands",
+"Ireland",
+"Norway"
+],
+"answer": 3,
+"level": 3,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Fårikål (agneau et chou) : de quel pays est-ce un plat national ?",
+"options": [
+"Finlande",
+"Pays-Bas",
+"Irlande",
+"Norvège"
+]
+},
+"es": {
+"question": "Fårikål (cordero con col): ¿de qué país es un plato nacional?",
+"options": [
+"Finlandia",
+"Países Bajos",
+"Irlanda",
+"Noruega"
+]
+},
+"pt": {
+"question": "Fårikål (cordeiro com repolho): é um prato nacional de que país?",
+"options": [
+"Finlândia",
+"Países Baixos",
+"Irlanda",
+"Noruega"
+]
+},
+"it": {
+"question": "Fårikål (agnello e cavolo): di quale paese è un piatto nazionale?",
+"options": [
+"Finlandia",
+"Paesi Bassi",
+"Irlanda",
+"Norvegia"
+]
+},
+"ru": {
+"question": "Форикол (баранина с капустой): национальное блюдо какой страны?",
+"options": [
+"Финляндия",
+"Нидерланды",
+"Ирландия",
+"Норвегия"
+]
+},
+"zh": {
+"question": "羊肉炖卷心菜（fårikål）是哪个国家的国菜？",
+"options": [
+"芬兰",
+"荷兰",
+"爱尔兰",
+"挪威"
+]
+},
+"ja": {
+"question": "フォーリコール（羊肉とキャベツ）はどの国の国民食？",
+"options": [
+"フィンランド",
+"オランダ",
+"アイルランド",
+"ノルウェー"
+]
+},
+"tr": {
+"question": "Fårikål (kuzu ve lahana): Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Finlandiya",
+"Hollanda",
+"İrlanda",
+"Norveç"
+]
+},
+"de": {
+"question": "Fårikål (Lamm mit Kohl): Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Finnland",
+"Niederlande",
+"Irland",
+"Norwegen"
+]
+},
+"id": {
+"question": "Fårikål (domba dan kol): makanan nasional negara mana?",
+"options": [
+"Finlandia",
+"Belanda",
+"Irlandia",
+"Norwegia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Stamppot is a national dish of which country?",
+"options": [
+"Denmark",
+"Netherlands",
+"Austria",
+"Czechia"
+],
+"answer": 1,
+"level": 3,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Stamppot : de quel pays est-ce un plat national ?",
+"options": [
+"Danemark",
+"Pays-Bas",
+"Autriche",
+"Tchéquie"
+]
+},
+"es": {
+"question": "Stamppot: ¿de qué país es un plato nacional?",
+"options": [
+"Dinamarca",
+"Países Bajos",
+"Austria",
+"Chequia"
+]
+},
+"pt": {
+"question": "Stamppot: é um prato nacional de que país?",
+"options": [
+"Dinamarca",
+"Países Baixos",
+"Áustria",
+"Tchéquia"
+]
+},
+"it": {
+"question": "Stamppot: di quale paese è un piatto nazionale?",
+"options": [
+"Danimarca",
+"Paesi Bassi",
+"Austria",
+"Cechia"
+]
+},
+"ru": {
+"question": "Стамппот: национальное блюдо какой страны?",
+"options": [
+"Дания",
+"Нидерланды",
+"Австрия",
+"Чехия"
+]
+},
+"zh": {
+"question": "荷兰土豆泥拌菜（stamppot）是哪个国家的国菜？",
+"options": [
+"丹麦",
+"荷兰",
+"奥地利",
+"捷克"
+]
+},
+"ja": {
+"question": "スタンポットはどの国の国民食？",
+"options": [
+"デンマーク",
+"オランダ",
+"オーストリア",
+"チェコ"
+]
+},
+"tr": {
+"question": "Stamppot: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Danimarka",
+"Hollanda",
+"Avusturya",
+"Çekya"
+]
+},
+"de": {
+"question": "Stamppot: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Dänemark",
+"Niederlande",
+"Österreich",
+"Tschechien"
+]
+},
+"id": {
+"question": "Stamppot: makanan nasional negara mana?",
+"options": [
+"Denmark",
+"Belanda",
+"Austria",
+"Ceko"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Bobotie is a national dish of which country?",
+"options": [
+"South Africa",
+"Kenya",
+"Nigeria",
+"Australia"
+],
+"answer": 0,
+"level": 3,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Bobotie : de quel pays est-ce un plat national ?",
+"options": [
+"Afrique du Sud",
+"Kenya",
+"Nigeria",
+"Australie"
+]
+},
+"es": {
+"question": "Bobotie: ¿de qué país es un plato nacional?",
+"options": [
+"Sudáfrica",
+"Kenia",
+"Nigeria",
+"Australia"
+]
+},
+"pt": {
+"question": "Bobotie: é um prato nacional de que país?",
+"options": [
+"África do Sul",
+"Quênia",
+"Nigéria",
+"Austrália"
+]
+},
+"it": {
+"question": "Bobotie: di quale paese è un piatto nazionale?",
+"options": [
+"Sudafrica",
+"Kenya",
+"Nigeria",
+"Australia"
+]
+},
+"ru": {
+"question": "Боботи: национальное блюдо какой страны?",
+"options": [
+"Южно-Африканская Республика",
+"Кения",
+"Нигерия",
+"Австралия"
+]
+},
+"zh": {
+"question": "南非咖喱肉饼（bobotie）是哪个国家的国菜？",
+"options": [
+"南非",
+"肯尼亚",
+"尼日利亚",
+"澳大利亚"
+]
+},
+"ja": {
+"question": "ボボティはどの国の国民食？",
+"options": [
+"南アフリカ",
+"ケニア",
+"ナイジェリア",
+"オーストラリア"
+]
+},
+"tr": {
+"question": "Bobotie: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Güney Afrika",
+"Kenya",
+"Nijerya",
+"Avustralya"
+]
+},
+"de": {
+"question": "Bobotie: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Südafrika",
+"Kenia",
+"Nigeria",
+"Australien"
+]
+},
+"id": {
+"question": "Bobotie: makanan nasional negara mana?",
+"options": [
+"Afrika Selatan",
+"Kenya",
+"Nigeria",
+"Australia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Cachupa is a national dish of which country?",
+"options": [
+"Morocco",
+"Nigeria",
+"Cape Verde",
+"Kenya"
+],
+"answer": 2,
+"level": 3,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Cachupa : de quel pays est-ce un plat national ?",
+"options": [
+"Maroc",
+"Nigeria",
+"Cap-Vert",
+"Kenya"
+]
+},
+"es": {
+"question": "Cachupa: ¿de qué país es un plato nacional?",
+"options": [
+"Marruecos",
+"Nigeria",
+"Cabo Verde",
+"Kenia"
+]
+},
+"pt": {
+"question": "Cachupa: é um prato nacional de que país?",
+"options": [
+"Marrocos",
+"Nigéria",
+"Cabo Verde",
+"Quênia"
+]
+},
+"it": {
+"question": "Cachupa: di quale paese è un piatto nazionale?",
+"options": [
+"Marocco",
+"Nigeria",
+"Capo Verde",
+"Kenya"
+]
+},
+"ru": {
+"question": "Качупа: национальное блюдо какой страны?",
+"options": [
+"Марокко",
+"Нигерия",
+"Кабо-Верде",
+"Кения"
+]
+},
+"zh": {
+"question": "卡丘帕炖菜是哪个国家的国菜？",
+"options": [
+"摩洛哥",
+"尼日利亚",
+"佛得角",
+"肯尼亚"
+]
+},
+"ja": {
+"question": "カチューパはどの国の国民食？",
+"options": [
+"モロッコ",
+"ナイジェリア",
+"カーボベルデ",
+"ケニア"
+]
+},
+"tr": {
+"question": "Cachupa: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Fas",
+"Nijerya",
+"Cabo Verde",
+"Kenya"
+]
+},
+"de": {
+"question": "Cachupa: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Marokko",
+"Nigeria",
+"Cabo Verde",
+"Kenia"
+]
+},
+"id": {
+"question": "Cachupa: makanan nasional negara mana?",
+"options": [
+"Maroko",
+"Nigeria",
+"Tanjung Verde",
+"Kenya"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "Pastel de choclo is a national dish of which country?",
+"options": [
+"Mexico",
+"Brazil",
+"Costa Rica",
+"Chile"
+],
+"answer": 3,
+"level": 3,
+"source": "Wikipedia, National dish",
+"i18n": {
+"fr": {
+"question": "Pastel de choclo : de quel pays est-ce un plat national ?",
+"options": [
+"Mexique",
+"Brésil",
+"Costa Rica",
+"Chili"
+]
+},
+"es": {
+"question": "Pastel de choclo: ¿de qué país es un plato nacional?",
+"options": [
+"México",
+"Brasil",
+"Costa Rica",
+"Chile"
+]
+},
+"pt": {
+"question": "Pastel de choclo: é um prato nacional de que país?",
+"options": [
+"México",
+"Brasil",
+"Costa Rica",
+"Chile"
+]
+},
+"it": {
+"question": "Pastel de choclo: di quale paese è un piatto nazionale?",
+"options": [
+"Messico",
+"Brasile",
+"Costa Rica",
+"Cile"
+]
+},
+"ru": {
+"question": "Пастель-де-чокло: национальное блюдо какой страны?",
+"options": [
+"Мексика",
+"Бразилия",
+"Коста-Рика",
+"Чили"
+]
+},
+"zh": {
+"question": "玉米肉馅派（pastel de choclo）是哪个国家的国菜？",
+"options": [
+"墨西哥",
+"巴西",
+"哥斯达黎加",
+"智利"
+]
+},
+"ja": {
+"question": "パステル・デ・チョクロはどの国の国民食？",
+"options": [
+"メキシコ",
+"ブラジル",
+"コスタリカ",
+"チリ"
+]
+},
+"tr": {
+"question": "Pastel de choclo: Hangi ülkenin ulusal yemeğidir?",
+"options": [
+"Meksika",
+"Brezilya",
+"Kosta Rika",
+"Şili"
+]
+},
+"de": {
+"question": "Pastel de choclo: Von welchem Land ist das ein Nationalgericht?",
+"options": [
+"Mexiko",
+"Brasilien",
+"Costa Rica",
+"Chile"
+]
+},
+"id": {
+"question": "Pastel de choclo: makanan nasional negara mana?",
+"options": [
+"Meksiko",
+"Brasil",
+"Kosta Rika",
+"Cile"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Schwarzwälder Schinken”. Which country is this ham from?",
+"options": [
+"France",
+"Germany",
+"Spain",
+"Denmark"
+],
+"answer": 1,
+"level": 1,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Schwarzwälder Schinken ». De quel pays vient ce jambon ?",
+"options": [
+"France",
+"Allemagne",
+"Espagne",
+"Danemark"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Schwarzwälder Schinken». ¿De qué país es este jamón?",
+"options": [
+"Francia",
+"Alemania",
+"España",
+"Dinamarca"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Schwarzwälder Schinken”. De que país vem este presunto?",
+"options": [
+"França",
+"Alemanha",
+"Espanha",
+"Dinamarca"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Schwarzwälder Schinken”. Da quale paese viene questo prosciutto?",
+"options": [
+"Francia",
+"Germania",
+"Spagna",
+"Danimarca"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Schwarzwälder Schinken». Из какой страны эта ветчина?",
+"options": [
+"Франция",
+"Германия",
+"Испания",
+"Дания"
+]
+},
+"zh": {
+"question": "欧盟保护“Schwarzwälder Schinken”这一名称。这种火腿来自哪个国家？",
+"options": [
+"法国",
+"德国",
+"西班牙",
+"丹麦"
+]
+},
+"ja": {
+"question": "EUは「Schwarzwälder Schinken」という名称を保護しています。このハムはどの国のもの？",
+"options": [
+"フランス",
+"ドイツ",
+"スペイン",
+"デンマーク"
+]
+},
+"tr": {
+"question": "AB “Schwarzwälder Schinken” adını koruyor. Bu jambon hangi ülkeden?",
+"options": [
+"Fransa",
+"Almanya",
+"İspanya",
+"Danimarka"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Schwarzwälder Schinken“. Aus welchem Land kommt dieser Schinken?",
+"options": [
+"Frankreich",
+"Deutschland",
+"Spanien",
+"Dänemark"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Schwarzwälder Schinken”. Dari negara mana ham ini?",
+"options": [
+"Prancis",
+"Jerman",
+"Spanyol",
+"Denmark"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Jamón de Teruel”. Which country is this ham from?",
+"options": [
+"Spain",
+"Italy",
+"Portugal",
+"France"
+],
+"answer": 0,
+"level": 2,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Jamón de Teruel ». De quel pays vient ce jambon ?",
+"options": [
+"Espagne",
+"Italie",
+"Portugal",
+"France"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Jamón de Teruel». ¿De qué país es este jamón?",
+"options": [
+"España",
+"Italia",
+"Portugal",
+"Francia"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Jamón de Teruel”. De que país vem este presunto?",
+"options": [
+"Espanha",
+"Itália",
+"Portugal",
+"França"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Jamón de Teruel”. Da quale paese viene questo prosciutto?",
+"options": [
+"Spagna",
+"Italia",
+"Portogallo",
+"Francia"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Jamón de Teruel». Из какой страны эта ветчина?",
+"options": [
+"Испания",
+"Италия",
+"Португалия",
+"Франция"
+]
+},
+"zh": {
+"question": "欧盟保护“Jamón de Teruel”这一名称。这种火腿来自哪个国家？",
+"options": [
+"西班牙",
+"意大利",
+"葡萄牙",
+"法国"
+]
+},
+"ja": {
+"question": "EUは「Jamón de Teruel」という名称を保護しています。このハムはどの国のもの？",
+"options": [
+"スペイン",
+"イタリア",
+"ポルトガル",
+"フランス"
+]
+},
+"tr": {
+"question": "AB “Jamón de Teruel” adını koruyor. Bu jambon hangi ülkeden?",
+"options": [
+"İspanya",
+"İtalya",
+"Portekiz",
+"Fransa"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Jamón de Teruel“. Aus welchem Land kommt dieser Schinken?",
+"options": [
+"Spanien",
+"Italien",
+"Portugal",
+"Frankreich"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Jamón de Teruel”. Dari negara mana ham ini?",
+"options": [
+"Spanyol",
+"Italia",
+"Portugal",
+"Prancis"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Vinagre de Jerez”. Which country is this vinegar from?",
+"options": [
+"Italy",
+"Greece",
+"Spain",
+"Portugal"
+],
+"answer": 2,
+"level": 2,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Vinagre de Jerez ». De quel pays vient ce vinaigre ?",
+"options": [
+"Italie",
+"Grèce",
+"Espagne",
+"Portugal"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Vinagre de Jerez». ¿De qué país es este vinagre?",
+"options": [
+"Italia",
+"Grecia",
+"España",
+"Portugal"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Vinagre de Jerez”. De que país vem este vinagre?",
+"options": [
+"Itália",
+"Grécia",
+"Espanha",
+"Portugal"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Vinagre de Jerez”. Da quale paese viene questo aceto?",
+"options": [
+"Italia",
+"Grecia",
+"Spagna",
+"Portogallo"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Vinagre de Jerez». Из какой страны этот уксус?",
+"options": [
+"Италия",
+"Греция",
+"Испания",
+"Португалия"
+]
+},
+"zh": {
+"question": "欧盟保护“Vinagre de Jerez”这一名称。这种醋来自哪个国家？",
+"options": [
+"意大利",
+"希腊",
+"西班牙",
+"葡萄牙"
+]
+},
+"ja": {
+"question": "EUは「Vinagre de Jerez」という名称を保護しています。この酢はどの国のもの？",
+"options": [
+"イタリア",
+"ギリシャ",
+"スペイン",
+"ポルトガル"
+]
+},
+"tr": {
+"question": "AB “Vinagre de Jerez” adını koruyor. Bu sirke hangi ülkeden?",
+"options": [
+"İtalya",
+"Yunanistan",
+"İspanya",
+"Portekiz"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Vinagre de Jerez“. Aus welchem Land kommt dieser Essig?",
+"options": [
+"Italien",
+"Griechenland",
+"Spanien",
+"Portugal"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Vinagre de Jerez”. Dari negara mana cuka ini?",
+"options": [
+"Italia",
+"Yunani",
+"Spanyol",
+"Portugal"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Azafrán de la Mancha”. Which country is this saffron from?",
+"options": [
+"Greece",
+"Italy",
+"France",
+"Spain"
+],
+"answer": 3,
+"level": 2,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Azafrán de la Mancha ». De quel pays vient ce safran ?",
+"options": [
+"Grèce",
+"Italie",
+"France",
+"Espagne"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Azafrán de la Mancha». ¿De qué país es este azafrán?",
+"options": [
+"Grecia",
+"Italia",
+"Francia",
+"España"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Azafrán de la Mancha”. De que país vem este açafrão?",
+"options": [
+"Grécia",
+"Itália",
+"França",
+"Espanha"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Azafrán de la Mancha”. Da quale paese viene questo zafferano?",
+"options": [
+"Grecia",
+"Italia",
+"Francia",
+"Spagna"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Azafrán de la Mancha». Из какой страны этот шафран?",
+"options": [
+"Греция",
+"Италия",
+"Франция",
+"Испания"
+]
+},
+"zh": {
+"question": "欧盟保护“Azafrán de la Mancha”这一名称。这种藏红花来自哪个国家？",
+"options": [
+"希腊",
+"意大利",
+"法国",
+"西班牙"
+]
+},
+"ja": {
+"question": "EUは「Azafrán de la Mancha」という名称を保護しています。このサフランはどの国のもの？",
+"options": [
+"ギリシャ",
+"イタリア",
+"フランス",
+"スペイン"
+]
+},
+"tr": {
+"question": "AB “Azafrán de la Mancha” adını koruyor. Bu safran hangi ülkeden?",
+"options": [
+"Yunanistan",
+"İtalya",
+"Fransa",
+"İspanya"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Azafrán de la Mancha“. Aus welchem Land kommt dieser Safran?",
+"options": [
+"Griechenland",
+"Italien",
+"Frankreich",
+"Spanien"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Azafrán de la Mancha”. Dari negara mana safron ini?",
+"options": [
+"Yunani",
+"Italia",
+"Prancis",
+"Spanyol"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Queijo Serra da Estrela”. Which country is this cheese from?",
+"options": [
+"Spain",
+"Portugal",
+"Italy",
+"France"
+],
+"answer": 1,
+"level": 2,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Queijo Serra da Estrela ». De quel pays vient ce fromage ?",
+"options": [
+"Espagne",
+"Portugal",
+"Italie",
+"France"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Queijo Serra da Estrela». ¿De qué país es este queso?",
+"options": [
+"España",
+"Portugal",
+"Italia",
+"Francia"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Queijo Serra da Estrela”. De que país vem este queijo?",
+"options": [
+"Espanha",
+"Portugal",
+"Itália",
+"França"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Queijo Serra da Estrela”. Da quale paese viene questo formaggio?",
+"options": [
+"Spagna",
+"Portogallo",
+"Italia",
+"Francia"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Queijo Serra da Estrela». Из какой страны этот сыр?",
+"options": [
+"Испания",
+"Португалия",
+"Италия",
+"Франция"
+]
+},
+"zh": {
+"question": "欧盟保护“Queijo Serra da Estrela”这一名称。这种奶酪来自哪个国家？",
+"options": [
+"西班牙",
+"葡萄牙",
+"意大利",
+"法国"
+]
+},
+"ja": {
+"question": "EUは「Queijo Serra da Estrela」という名称を保護しています。このチーズはどの国のもの？",
+"options": [
+"スペイン",
+"ポルトガル",
+"イタリア",
+"フランス"
+]
+},
+"tr": {
+"question": "AB “Queijo Serra da Estrela” adını koruyor. Bu peynir hangi ülkeden?",
+"options": [
+"İspanya",
+"Portekiz",
+"İtalya",
+"Fransa"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Queijo Serra da Estrela“. Aus welchem Land kommt dieser Käse?",
+"options": [
+"Spanien",
+"Portugal",
+"Italien",
+"Frankreich"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Queijo Serra da Estrela”. Dari negara mana keju ini?",
+"options": [
+"Spanyol",
+"Portugal",
+"Italia",
+"Prancis"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Vorarlberger Bergkäse”. Which country is this cheese from?",
+"options": [
+"Austria",
+"Germany",
+"Italy",
+"Slovenia"
+],
+"answer": 0,
+"level": 2,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Vorarlberger Bergkäse ». De quel pays vient ce fromage ?",
+"options": [
+"Autriche",
+"Allemagne",
+"Italie",
+"Slovénie"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Vorarlberger Bergkäse». ¿De qué país es este queso?",
+"options": [
+"Austria",
+"Alemania",
+"Italia",
+"Eslovenia"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Vorarlberger Bergkäse”. De que país vem este queijo?",
+"options": [
+"Áustria",
+"Alemanha",
+"Itália",
+"Eslovênia"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Vorarlberger Bergkäse”. Da quale paese viene questo formaggio?",
+"options": [
+"Austria",
+"Germania",
+"Italia",
+"Slovenia"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Vorarlberger Bergkäse». Из какой страны этот сыр?",
+"options": [
+"Австрия",
+"Германия",
+"Италия",
+"Словения"
+]
+},
+"zh": {
+"question": "欧盟保护“Vorarlberger Bergkäse”这一名称。这种奶酪来自哪个国家？",
+"options": [
+"奥地利",
+"德国",
+"意大利",
+"斯洛文尼亚"
+]
+},
+"ja": {
+"question": "EUは「Vorarlberger Bergkäse」という名称を保護しています。このチーズはどの国のもの？",
+"options": [
+"オーストリア",
+"ドイツ",
+"イタリア",
+"スロベニア"
+]
+},
+"tr": {
+"question": "AB “Vorarlberger Bergkäse” adını koruyor. Bu peynir hangi ülkeden?",
+"options": [
+"Avusturya",
+"Almanya",
+"İtalya",
+"Slovenya"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Vorarlberger Bergkäse“. Aus welchem Land kommt dieser Käse?",
+"options": [
+"Österreich",
+"Deutschland",
+"Italien",
+"Slowenien"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Vorarlberger Bergkäse”. Dari negara mana keju ini?",
+"options": [
+"Austria",
+"Jerman",
+"Italia",
+"Slovenia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Gyulai kolbász”. Which country is this sausage from?",
+"options": [
+"Poland",
+"Czechia",
+"Hungary",
+"Romania"
+],
+"answer": 2,
+"level": 2,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Gyulai kolbász ». De quel pays vient cette saucisse ?",
+"options": [
+"Pologne",
+"Tchéquie",
+"Hongrie",
+"Roumanie"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Gyulai kolbász». ¿De qué país es esta salchicha?",
+"options": [
+"Polonia",
+"Chequia",
+"Hungría",
+"Rumanía"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Gyulai kolbász”. De que país vem esta salsicha?",
+"options": [
+"Polônia",
+"Tchéquia",
+"Hungria",
+"Romênia"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Gyulai kolbász”. Da quale paese viene questa salsiccia?",
+"options": [
+"Polonia",
+"Cechia",
+"Ungheria",
+"Romania"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Gyulai kolbász». Из какой страны эта колбаса?",
+"options": [
+"Польша",
+"Чехия",
+"Венгрия",
+"Румыния"
+]
+},
+"zh": {
+"question": "欧盟保护“Gyulai kolbász”这一名称。这种香肠来自哪个国家？",
+"options": [
+"波兰",
+"捷克",
+"匈牙利",
+"罗马尼亚"
+]
+},
+"ja": {
+"question": "EUは「Gyulai kolbász」という名称を保護しています。このソーセージはどの国のもの？",
+"options": [
+"ポーランド",
+"チェコ",
+"ハンガリー",
+"ルーマニア"
+]
+},
+"tr": {
+"question": "AB “Gyulai kolbász” adını koruyor. Bu sosis hangi ülkeden?",
+"options": [
+"Polonya",
+"Çekya",
+"Macaristan",
+"Romanya"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Gyulai kolbász“. Aus welchem Land kommt diese Wurst?",
+"options": [
+"Polen",
+"Tschechien",
+"Ungarn",
+"Rumänien"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Gyulai kolbász”. Dari negara mana sosis ini?",
+"options": [
+"Polandia",
+"Ceko",
+"Hungaria",
+"Rumania"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Mahón-Menorca”. Which country is this cheese from?",
+"options": [
+"Greece",
+"Italy",
+"Portugal",
+"Spain"
+],
+"answer": 3,
+"level": 3,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Mahón-Menorca ». De quel pays vient ce fromage ?",
+"options": [
+"Grèce",
+"Italie",
+"Portugal",
+"Espagne"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Mahón-Menorca». ¿De qué país es este queso?",
+"options": [
+"Grecia",
+"Italia",
+"Portugal",
+"España"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Mahón-Menorca”. De que país vem este queijo?",
+"options": [
+"Grécia",
+"Itália",
+"Portugal",
+"Espanha"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Mahón-Menorca”. Da quale paese viene questo formaggio?",
+"options": [
+"Grecia",
+"Italia",
+"Portogallo",
+"Spagna"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Mahón-Menorca». Из какой страны этот сыр?",
+"options": [
+"Греция",
+"Италия",
+"Португалия",
+"Испания"
+]
+},
+"zh": {
+"question": "欧盟保护“Mahón-Menorca”这一名称。这种奶酪来自哪个国家？",
+"options": [
+"希腊",
+"意大利",
+"葡萄牙",
+"西班牙"
+]
+},
+"ja": {
+"question": "EUは「Mahón-Menorca」という名称を保護しています。このチーズはどの国のもの？",
+"options": [
+"ギリシャ",
+"イタリア",
+"ポルトガル",
+"スペイン"
+]
+},
+"tr": {
+"question": "AB “Mahón-Menorca” adını koruyor. Bu peynir hangi ülkeden?",
+"options": [
+"Yunanistan",
+"İtalya",
+"Portekiz",
+"İspanya"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Mahón-Menorca“. Aus welchem Land kommt dieser Käse?",
+"options": [
+"Griechenland",
+"Italien",
+"Portugal",
+"Spanien"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Mahón-Menorca”. Dari negara mana keju ini?",
+"options": [
+"Yunani",
+"Italia",
+"Portugal",
+"Spanyol"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Pimentón de la Vera”. Which country is this paprika from?",
+"options": [
+"Portugal",
+"Spain",
+"Hungary",
+"Italy"
+],
+"answer": 1,
+"level": 3,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Pimentón de la Vera ». De quel pays vient ce paprika ?",
+"options": [
+"Portugal",
+"Espagne",
+"Hongrie",
+"Italie"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Pimentón de la Vera». ¿De qué país es este pimentón?",
+"options": [
+"Portugal",
+"España",
+"Hungría",
+"Italia"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Pimentón de la Vera”. De que país vem esta páprica?",
+"options": [
+"Portugal",
+"Espanha",
+"Hungria",
+"Itália"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Pimentón de la Vera”. Da quale paese viene questa paprika?",
+"options": [
+"Portogallo",
+"Spagna",
+"Ungheria",
+"Italia"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Pimentón de la Vera». Из какой страны эта паприка?",
+"options": [
+"Португалия",
+"Испания",
+"Венгрия",
+"Италия"
+]
+},
+"zh": {
+"question": "欧盟保护“Pimentón de la Vera”这一名称。这种红椒粉来自哪个国家？",
+"options": [
+"葡萄牙",
+"西班牙",
+"匈牙利",
+"意大利"
+]
+},
+"ja": {
+"question": "EUは「Pimentón de la Vera」という名称を保護しています。このパプリカはどの国のもの？",
+"options": [
+"ポルトガル",
+"スペイン",
+"ハンガリー",
+"イタリア"
+]
+},
+"tr": {
+"question": "AB “Pimentón de la Vera” adını koruyor. Bu kırmızı toz biber hangi ülkeden?",
+"options": [
+"Portekiz",
+"İspanya",
+"Macaristan",
+"İtalya"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Pimentón de la Vera“. Aus welchem Land kommt dieses Paprikapulver?",
+"options": [
+"Portugal",
+"Spanien",
+"Ungarn",
+"Italien"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Pimentón de la Vera”. Dari negara mana paprika ini?",
+"options": [
+"Portugal",
+"Spanyol",
+"Hungaria",
+"Italia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Kalocsai fűszerpaprika-őrlemény”. Which country is this paprika from?",
+"options": [
+"Hungary",
+"Spain",
+"Romania",
+"Bulgaria"
+],
+"answer": 0,
+"level": 3,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Kalocsai fűszerpaprika-őrlemény ». De quel pays vient ce paprika ?",
+"options": [
+"Hongrie",
+"Espagne",
+"Roumanie",
+"Bulgarie"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Kalocsai fűszerpaprika-őrlemény». ¿De qué país es este pimentón?",
+"options": [
+"Hungría",
+"España",
+"Rumanía",
+"Bulgaria"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Kalocsai fűszerpaprika-őrlemény”. De que país vem esta páprica?",
+"options": [
+"Hungria",
+"Espanha",
+"Romênia",
+"Bulgária"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Kalocsai fűszerpaprika-őrlemény”. Da quale paese viene questa paprika?",
+"options": [
+"Ungheria",
+"Spagna",
+"Romania",
+"Bulgaria"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Kalocsai fűszerpaprika-őrlemény». Из какой страны эта паприка?",
+"options": [
+"Венгрия",
+"Испания",
+"Румыния",
+"Болгария"
+]
+},
+"zh": {
+"question": "欧盟保护“Kalocsai fűszerpaprika-őrlemény”这一名称。这种红椒粉来自哪个国家？",
+"options": [
+"匈牙利",
+"西班牙",
+"罗马尼亚",
+"保加利亚"
+]
+},
+"ja": {
+"question": "EUは「Kalocsai fűszerpaprika-őrlemény」という名称を保護しています。このパプリカはどの国のもの？",
+"options": [
+"ハンガリー",
+"スペイン",
+"ルーマニア",
+"ブルガリア"
+]
+},
+"tr": {
+"question": "AB “Kalocsai fűszerpaprika-őrlemény” adını koruyor. Bu kırmızı toz biber hangi ülkeden?",
+"options": [
+"Macaristan",
+"İspanya",
+"Romanya",
+"Bulgaristan"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Kalocsai fűszerpaprika-őrlemény“. Aus welchem Land kommt dieses Paprikapulver?",
+"options": [
+"Ungarn",
+"Spanien",
+"Rumänien",
+"Bulgarien"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Kalocsai fűszerpaprika-őrlemény”. Dari negara mana paprika ini?",
+"options": [
+"Hungaria",
+"Spanyol",
+"Rumania",
+"Bulgaria"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Dalmatinski pršut”. Which country is this ham from?",
+"options": [
+"Italy",
+"Slovenia",
+"Croatia",
+"Hungary"
+],
+"answer": 2,
+"level": 3,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Dalmatinski pršut ». De quel pays vient ce jambon ?",
+"options": [
+"Italie",
+"Slovénie",
+"Croatie",
+"Hongrie"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Dalmatinski pršut». ¿De qué país es este jamón?",
+"options": [
+"Italia",
+"Eslovenia",
+"Croacia",
+"Hungría"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Dalmatinski pršut”. De que país vem este presunto?",
+"options": [
+"Itália",
+"Eslovênia",
+"Croácia",
+"Hungria"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Dalmatinski pršut”. Da quale paese viene questo prosciutto?",
+"options": [
+"Italia",
+"Slovenia",
+"Croazia",
+"Ungheria"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Dalmatinski pršut». Из какой страны эта ветчина?",
+"options": [
+"Италия",
+"Словения",
+"Хорватия",
+"Венгрия"
+]
+},
+"zh": {
+"question": "欧盟保护“Dalmatinski pršut”这一名称。这种火腿来自哪个国家？",
+"options": [
+"意大利",
+"斯洛文尼亚",
+"克罗地亚",
+"匈牙利"
+]
+},
+"ja": {
+"question": "EUは「Dalmatinski pršut」という名称を保護しています。このハムはどの国のもの？",
+"options": [
+"イタリア",
+"スロベニア",
+"クロアチア",
+"ハンガリー"
+]
+},
+"tr": {
+"question": "AB “Dalmatinski pršut” adını koruyor. Bu jambon hangi ülkeden?",
+"options": [
+"İtalya",
+"Slovenya",
+"Hırvatistan",
+"Macaristan"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Dalmatinski pršut“. Aus welchem Land kommt dieser Schinken?",
+"options": [
+"Italien",
+"Slowenien",
+"Kroatien",
+"Ungarn"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Dalmatinski pršut”. Dari negara mana ham ini?",
+"options": [
+"Italia",
+"Slovenia",
+"Kroasia",
+"Hungaria"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Slavonski kulen”. Which country is this sausage from?",
+"options": [
+"Slovenia",
+"Hungary",
+"Czechia",
+"Croatia"
+],
+"answer": 3,
+"level": 3,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Slavonski kulen ». De quel pays vient cette saucisse ?",
+"options": [
+"Slovénie",
+"Hongrie",
+"Tchéquie",
+"Croatie"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Slavonski kulen». ¿De qué país es esta salchicha?",
+"options": [
+"Eslovenia",
+"Hungría",
+"Chequia",
+"Croacia"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Slavonski kulen”. De que país vem esta salsicha?",
+"options": [
+"Eslovênia",
+"Hungria",
+"Tchéquia",
+"Croácia"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Slavonski kulen”. Da quale paese viene questa salsiccia?",
+"options": [
+"Slovenia",
+"Ungheria",
+"Cechia",
+"Croazia"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Slavonski kulen». Из какой страны эта колбаса?",
+"options": [
+"Словения",
+"Венгрия",
+"Чехия",
+"Хорватия"
+]
+},
+"zh": {
+"question": "欧盟保护“Slavonski kulen”这一名称。这种香肠来自哪个国家？",
+"options": [
+"斯洛文尼亚",
+"匈牙利",
+"捷克",
+"克罗地亚"
+]
+},
+"ja": {
+"question": "EUは「Slavonski kulen」という名称を保護しています。このソーセージはどの国のもの？",
+"options": [
+"スロベニア",
+"ハンガリー",
+"チェコ",
+"クロアチア"
+]
+},
+"tr": {
+"question": "AB “Slavonski kulen” adını koruyor. Bu sosis hangi ülkeden?",
+"options": [
+"Slovenya",
+"Macaristan",
+"Çekya",
+"Hırvatistan"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Slavonski kulen“. Aus welchem Land kommt diese Wurst?",
+"options": [
+"Slowenien",
+"Ungarn",
+"Tschechien",
+"Kroatien"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Slavonski kulen”. Dari negara mana sosis ini?",
+"options": [
+"Slovenia",
+"Hungaria",
+"Ceko",
+"Kroasia"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Telemea de Ibănești”. Which country is this cheese from?",
+"options": [
+"Bulgaria",
+"Romania",
+"Greece",
+"Hungary"
+],
+"answer": 1,
+"level": 3,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Telemea de Ibănești ». De quel pays vient ce fromage ?",
+"options": [
+"Bulgarie",
+"Roumanie",
+"Grèce",
+"Hongrie"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Telemea de Ibănești». ¿De qué país es este queso?",
+"options": [
+"Bulgaria",
+"Rumanía",
+"Grecia",
+"Hungría"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Telemea de Ibănești”. De que país vem este queijo?",
+"options": [
+"Bulgária",
+"Romênia",
+"Grécia",
+"Hungria"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Telemea de Ibănești”. Da quale paese viene questo formaggio?",
+"options": [
+"Bulgaria",
+"Romania",
+"Grecia",
+"Ungheria"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Telemea de Ibănești». Из какой страны этот сыр?",
+"options": [
+"Болгария",
+"Румыния",
+"Греция",
+"Венгрия"
+]
+},
+"zh": {
+"question": "欧盟保护“Telemea de Ibănești”这一名称。这种奶酪来自哪个国家？",
+"options": [
+"保加利亚",
+"罗马尼亚",
+"希腊",
+"匈牙利"
+]
+},
+"ja": {
+"question": "EUは「Telemea de Ibănești」という名称を保護しています。このチーズはどの国のもの？",
+"options": [
+"ブルガリア",
+"ルーマニア",
+"ギリシャ",
+"ハンガリー"
+]
+},
+"tr": {
+"question": "AB “Telemea de Ibănești” adını koruyor. Bu peynir hangi ülkeden?",
+"options": [
+"Bulgaristan",
+"Romanya",
+"Yunanistan",
+"Macaristan"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Telemea de Ibănești“. Aus welchem Land kommt dieser Käse?",
+"options": [
+"Bulgarien",
+"Rumänien",
+"Griechenland",
+"Ungarn"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Telemea de Ibănești”. Dari negara mana keju ini?",
+"options": [
+"Bulgaria",
+"Rumania",
+"Yunani",
+"Hungaria"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Krokos Kozanis”. Which country is this saffron from?",
+"options": [
+"Greece",
+"Spain",
+"Italy",
+"Cyprus"
+],
+"answer": 0,
+"level": 3,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Krokos Kozanis ». De quel pays vient ce safran ?",
+"options": [
+"Grèce",
+"Espagne",
+"Italie",
+"Chypre"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Krokos Kozanis». ¿De qué país es este azafrán?",
+"options": [
+"Grecia",
+"España",
+"Italia",
+"Chipre"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Krokos Kozanis”. De que país vem este açafrão?",
+"options": [
+"Grécia",
+"Espanha",
+"Itália",
+"Chipre"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Krokos Kozanis”. Da quale paese viene questo zafferano?",
+"options": [
+"Grecia",
+"Spagna",
+"Italia",
+"Cipro"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Krokos Kozanis». Из какой страны этот шафран?",
+"options": [
+"Греция",
+"Испания",
+"Италия",
+"Кипр"
+]
+},
+"zh": {
+"question": "欧盟保护“Krokos Kozanis”这一名称。这种藏红花来自哪个国家？",
+"options": [
+"希腊",
+"西班牙",
+"意大利",
+"塞浦路斯"
+]
+},
+"ja": {
+"question": "EUは「Krokos Kozanis」という名称を保護しています。このサフランはどの国のもの？",
+"options": [
+"ギリシャ",
+"スペイン",
+"イタリア",
+"キプロス"
+]
+},
+"tr": {
+"question": "AB “Krokos Kozanis” adını koruyor. Bu safran hangi ülkeden?",
+"options": [
+"Yunanistan",
+"İspanya",
+"İtalya",
+"Kıbrıs"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Krokos Kozanis“. Aus welchem Land kommt dieser Safran?",
+"options": [
+"Griechenland",
+"Spanien",
+"Italien",
+"Zypern"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Krokos Kozanis”. Dari negara mana safron ini?",
+"options": [
+"Yunani",
+"Spanyol",
+"Italia",
+"Siprus"
+]
+}
+}
+},
+{
+"theme": "food",
+"question": "The EU protects the name “Pêra Rocha do Oeste”. Which country is this pear from?",
+"options": [
+"Spain",
+"France",
+"Portugal",
+"Italy"
+],
+"answer": 2,
+"level": 3,
+"source": "EU protected food names (PDO, PGI)",
+"i18n": {
+"fr": {
+"question": "L’UE protège le nom « Pêra Rocha do Oeste ». De quel pays vient cette poire ?",
+"options": [
+"Espagne",
+"France",
+"Portugal",
+"Italie"
+]
+},
+"es": {
+"question": "La UE protege el nombre «Pêra Rocha do Oeste». ¿De qué país es esta pera?",
+"options": [
+"España",
+"Francia",
+"Portugal",
+"Italia"
+]
+},
+"pt": {
+"question": "A UE protege o nome “Pêra Rocha do Oeste”. De que país vem esta pera?",
+"options": [
+"Espanha",
+"França",
+"Portugal",
+"Itália"
+]
+},
+"it": {
+"question": "L’UE protegge il nome “Pêra Rocha do Oeste”. Da quale paese viene questa pera?",
+"options": [
+"Spagna",
+"Francia",
+"Portogallo",
+"Italia"
+]
+},
+"ru": {
+"question": "ЕС охраняет название «Pêra Rocha do Oeste». Из какой страны эта груша?",
+"options": [
+"Испания",
+"Франция",
+"Португалия",
+"Италия"
+]
+},
+"zh": {
+"question": "欧盟保护“Pêra Rocha do Oeste”这一名称。这种梨来自哪个国家？",
+"options": [
+"西班牙",
+"法国",
+"葡萄牙",
+"意大利"
+]
+},
+"ja": {
+"question": "EUは「Pêra Rocha do Oeste」という名称を保護しています。この洋梨はどの国のもの？",
+"options": [
+"スペイン",
+"フランス",
+"ポルトガル",
+"イタリア"
+]
+},
+"tr": {
+"question": "AB “Pêra Rocha do Oeste” adını koruyor. Bu armut hangi ülkeden?",
+"options": [
+"İspanya",
+"Fransa",
+"Portekiz",
+"İtalya"
+]
+},
+"de": {
+"question": "Die EU schützt den Namen „Pêra Rocha do Oeste“. Aus welchem Land kommt diese Birne?",
+"options": [
+"Spanien",
+"Frankreich",
+"Portugal",
+"Italien"
+]
+},
+"id": {
+"question": "Uni Eropa melindungi nama “Pêra Rocha do Oeste”. Dari negara mana pir ini?",
+"options": [
+"Spanyol",
+"Prancis",
+"Portugal",
+"Italia"
+]
+}
+}
+}
+]

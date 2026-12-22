@@ -1,0 +1,7667 @@
+[
+{
+"theme": "history",
+"question": "In which country is Machu Picchu?",
+"options": [
+"Mexico",
+"Bolivia",
+"Chile",
+"Peru"
+],
+"answer": 3,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Machu Picchu : dans quel pays se trouve ce site ?",
+"options": [
+"Mexique",
+"Bolivie",
+"Chili",
+"Pérou"
+]
+},
+"es": {
+"question": "Machu Picchu: ¿en qué país está este lugar?",
+"options": [
+"México",
+"Bolivia",
+"Chile",
+"Perú"
+]
+},
+"pt": {
+"question": "Machu Picchu: em que país fica este lugar?",
+"options": [
+"México",
+"Bolívia",
+"Chile",
+"Peru"
+]
+},
+"it": {
+"question": "Machu Picchu: in quale paese si trova questo sito?",
+"options": [
+"Messico",
+"Bolivia",
+"Cile",
+"Perù"
+]
+},
+"ru": {
+"question": "Мачу-Пикчу: в какой стране находится это место?",
+"options": [
+"Мексика",
+"Боливия",
+"Чили",
+"Перу"
+]
+},
+"zh": {
+"question": "马丘比丘位于哪个国家？",
+"options": [
+"墨西哥",
+"玻利维亚",
+"智利",
+"秘鲁"
+]
+},
+"ja": {
+"question": "マチュ・ピチュはどの国にある？",
+"options": [
+"メキシコ",
+"ボリビア",
+"チリ",
+"ペルー"
+]
+},
+"tr": {
+"question": "Machu Picchu: Burası hangi ülkededir?",
+"options": [
+"Meksika",
+"Bolivya",
+"Şili",
+"Peru"
+]
+},
+"de": {
+"question": "Machu Picchu: In welchem Land liegt dieser Ort?",
+"options": [
+"Mexiko",
+"Bolivien",
+"Chile",
+"Peru"
+]
+},
+"id": {
+"question": "Machu Picchu: di negara mana tempat ini berada?",
+"options": [
+"Meksiko",
+"Bolivia",
+"Cile",
+"Peru"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Petra?",
+"options": [
+"Egypt",
+"Jordan",
+"Saudi Arabia",
+"Oman"
+],
+"answer": 1,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Pétra : dans quel pays se trouve ce site ?",
+"options": [
+"Égypte",
+"Jordanie",
+"Arabie saoudite",
+"Oman"
+]
+},
+"es": {
+"question": "Petra: ¿en qué país está este lugar?",
+"options": [
+"Egipto",
+"Jordania",
+"Arabia Saudí",
+"Omán"
+]
+},
+"pt": {
+"question": "Petra: em que país fica este lugar?",
+"options": [
+"Egito",
+"Jordânia",
+"Arábia Saudita",
+"Omã"
+]
+},
+"it": {
+"question": "Petra: in quale paese si trova questo sito?",
+"options": [
+"Egitto",
+"Giordania",
+"Arabia Saudita",
+"Oman"
+]
+},
+"ru": {
+"question": "Петра: в какой стране находится это место?",
+"options": [
+"Египет",
+"Иордания",
+"Саудовская Аравия",
+"Оман"
+]
+},
+"zh": {
+"question": "佩特拉古城位于哪个国家？",
+"options": [
+"埃及",
+"约旦",
+"沙特阿拉伯",
+"阿曼"
+]
+},
+"ja": {
+"question": "ペトラ遺跡はどの国にある？",
+"options": [
+"エジプト",
+"ヨルダン",
+"サウジアラビア",
+"オマーン"
+]
+},
+"tr": {
+"question": "Petra: Burası hangi ülkededir?",
+"options": [
+"Mısır",
+"Ürdün",
+"Suudi Arabistan",
+"Umman"
+]
+},
+"de": {
+"question": "Petra: In welchem Land liegt dieser Ort?",
+"options": [
+"Ägypten",
+"Jordanien",
+"Saudi-Arabien",
+"Oman"
+]
+},
+"id": {
+"question": "Petra: di negara mana tempat ini berada?",
+"options": [
+"Mesir",
+"Yordania",
+"Arab Saudi",
+"Oman"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Angkor Wat?",
+"options": [
+"Cambodia",
+"Thailand",
+"Vietnam",
+"Indonesia"
+],
+"answer": 0,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Angkor Vat : dans quel pays se trouve ce site ?",
+"options": [
+"Cambodge",
+"Thaïlande",
+"Viêt Nam",
+"Indonésie"
+]
+},
+"es": {
+"question": "Angkor Wat: ¿en qué país está este lugar?",
+"options": [
+"Camboya",
+"Tailandia",
+"Vietnam",
+"Indonesia"
+]
+},
+"pt": {
+"question": "Angkor Wat: em que país fica este lugar?",
+"options": [
+"Camboja",
+"Tailândia",
+"Vietnã",
+"Indonésia"
+]
+},
+"it": {
+"question": "Angkor Wat: in quale paese si trova questo sito?",
+"options": [
+"Cambogia",
+"Thailandia",
+"Vietnam",
+"Indonesia"
+]
+},
+"ru": {
+"question": "Ангкор-Ват: в какой стране находится это место?",
+"options": [
+"Камбоджа",
+"Таиланд",
+"Вьетнам",
+"Индонезия"
+]
+},
+"zh": {
+"question": "吴哥窟位于哪个国家？",
+"options": [
+"柬埔寨",
+"泰国",
+"越南",
+"印度尼西亚"
+]
+},
+"ja": {
+"question": "アンコール・ワットはどの国にある？",
+"options": [
+"カンボジア",
+"タイ",
+"ベトナム",
+"インドネシア"
+]
+},
+"tr": {
+"question": "Angkor Vat: Burası hangi ülkededir?",
+"options": [
+"Kamboçya",
+"Tayland",
+"Vietnam",
+"Endonezya"
+]
+},
+"de": {
+"question": "Angkor Wat: In welchem Land liegt dieser Ort?",
+"options": [
+"Kambodscha",
+"Thailand",
+"Vietnam",
+"Indonesien"
+]
+},
+"id": {
+"question": "Angkor Wat: di negara mana tempat ini berada?",
+"options": [
+"Kamboja",
+"Thailand",
+"Vietnam",
+"Indonesia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Taj Mahal?",
+"options": [
+"Iran",
+"Nepal",
+"India",
+"Turkey"
+],
+"answer": 2,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Taj Mahal : dans quel pays se trouve ce site ?",
+"options": [
+"Iran",
+"Népal",
+"Inde",
+"Turquie"
+]
+},
+"es": {
+"question": "Taj Mahal: ¿en qué país está este lugar?",
+"options": [
+"Irán",
+"Nepal",
+"India",
+"Turquía"
+]
+},
+"pt": {
+"question": "Taj Mahal: em que país fica este lugar?",
+"options": [
+"Irã",
+"Nepal",
+"Índia",
+"Turquia"
+]
+},
+"it": {
+"question": "Taj Mahal: in quale paese si trova questo sito?",
+"options": [
+"Iran",
+"Nepal",
+"India",
+"Turchia"
+]
+},
+"ru": {
+"question": "Тадж-Махал: в какой стране находится это место?",
+"options": [
+"Иран",
+"Непал",
+"Индия",
+"Турция"
+]
+},
+"zh": {
+"question": "泰姬陵位于哪个国家？",
+"options": [
+"伊朗",
+"尼泊尔",
+"印度",
+"土耳其"
+]
+},
+"ja": {
+"question": "タージ・マハルはどの国にある？",
+"options": [
+"イラン",
+"ネパール",
+"インド",
+"トルコ"
+]
+},
+"tr": {
+"question": "Tac Mahal: Burası hangi ülkededir?",
+"options": [
+"İran",
+"Nepal",
+"Hindistan",
+"Türkiye"
+]
+},
+"de": {
+"question": "Taj Mahal: In welchem Land liegt dieser Ort?",
+"options": [
+"Iran",
+"Nepal",
+"Indien",
+"Türkei"
+]
+},
+"id": {
+"question": "Taj Mahal: di negara mana tempat ini berada?",
+"options": [
+"Iran",
+"Nepal",
+"India",
+"Turki"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Colosseum?",
+"options": [
+"Greece",
+"Spain",
+"Tunisia",
+"Italy"
+],
+"answer": 3,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Colisée : dans quel pays se trouve ce site ?",
+"options": [
+"Grèce",
+"Espagne",
+"Tunisie",
+"Italie"
+]
+},
+"es": {
+"question": "Coliseo: ¿en qué país está este lugar?",
+"options": [
+"Grecia",
+"España",
+"Túnez",
+"Italia"
+]
+},
+"pt": {
+"question": "Coliseu: em que país fica este lugar?",
+"options": [
+"Grécia",
+"Espanha",
+"Tunísia",
+"Itália"
+]
+},
+"it": {
+"question": "Colosseo: in quale paese si trova questo sito?",
+"options": [
+"Grecia",
+"Spagna",
+"Tunisia",
+"Italia"
+]
+},
+"ru": {
+"question": "Колизей: в какой стране находится это место?",
+"options": [
+"Греция",
+"Испания",
+"Тунис",
+"Италия"
+]
+},
+"zh": {
+"question": "罗马斗兽场位于哪个国家？",
+"options": [
+"希腊",
+"西班牙",
+"突尼斯",
+"意大利"
+]
+},
+"ja": {
+"question": "コロッセオはどの国にある？",
+"options": [
+"ギリシャ",
+"スペイン",
+"チュニジア",
+"イタリア"
+]
+},
+"tr": {
+"question": "Kolezyum: Burası hangi ülkededir?",
+"options": [
+"Yunanistan",
+"İspanya",
+"Tunus",
+"İtalya"
+]
+},
+"de": {
+"question": "Kolosseum: In welchem Land liegt dieser Ort?",
+"options": [
+"Griechenland",
+"Spanien",
+"Tunesien",
+"Italien"
+]
+},
+"id": {
+"question": "Koloseum: di negara mana tempat ini berada?",
+"options": [
+"Yunani",
+"Spanyol",
+"Tunisia",
+"Italia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Stonehenge?",
+"options": [
+"France",
+"United Kingdom",
+"Ireland",
+"Denmark"
+],
+"answer": 1,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Stonehenge : dans quel pays se trouve ce site ?",
+"options": [
+"France",
+"Royaume-Uni",
+"Irlande",
+"Danemark"
+]
+},
+"es": {
+"question": "Stonehenge: ¿en qué país está este lugar?",
+"options": [
+"Francia",
+"Reino Unido",
+"Irlanda",
+"Dinamarca"
+]
+},
+"pt": {
+"question": "Stonehenge: em que país fica este lugar?",
+"options": [
+"França",
+"Reino Unido",
+"Irlanda",
+"Dinamarca"
+]
+},
+"it": {
+"question": "Stonehenge: in quale paese si trova questo sito?",
+"options": [
+"Francia",
+"Regno Unito",
+"Irlanda",
+"Danimarca"
+]
+},
+"ru": {
+"question": "Стоунхендж: в какой стране находится это место?",
+"options": [
+"Франция",
+"Великобритания",
+"Ирландия",
+"Дания"
+]
+},
+"zh": {
+"question": "巨石阵位于哪个国家？",
+"options": [
+"法国",
+"英国",
+"爱尔兰",
+"丹麦"
+]
+},
+"ja": {
+"question": "ストーンヘンジはどの国にある？",
+"options": [
+"フランス",
+"イギリス",
+"アイルランド",
+"デンマーク"
+]
+},
+"tr": {
+"question": "Stonehenge: Burası hangi ülkededir?",
+"options": [
+"Fransa",
+"Birleşik Krallık",
+"İrlanda",
+"Danimarka"
+]
+},
+"de": {
+"question": "Stonehenge: In welchem Land liegt dieser Ort?",
+"options": [
+"Frankreich",
+"Vereinigtes Königreich",
+"Irland",
+"Dänemark"
+]
+},
+"id": {
+"question": "Stonehenge: di negara mana tempat ini berada?",
+"options": [
+"Prancis",
+"Inggris Raya",
+"Irlandia",
+"Denmark"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Chichén Itzá?",
+"options": [
+"Mexico",
+"Peru",
+"Guatemala",
+"Colombia"
+],
+"answer": 0,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Chichén Itzá : dans quel pays se trouve ce site ?",
+"options": [
+"Mexique",
+"Pérou",
+"Guatemala",
+"Colombie"
+]
+},
+"es": {
+"question": "Chichén Itzá: ¿en qué país está este lugar?",
+"options": [
+"México",
+"Perú",
+"Guatemala",
+"Colombia"
+]
+},
+"pt": {
+"question": "Chichén Itzá: em que país fica este lugar?",
+"options": [
+"México",
+"Peru",
+"Guatemala",
+"Colômbia"
+]
+},
+"it": {
+"question": "Chichén Itzá: in quale paese si trova questo sito?",
+"options": [
+"Messico",
+"Perù",
+"Guatemala",
+"Colombia"
+]
+},
+"ru": {
+"question": "Чичен-Ица: в какой стране находится это место?",
+"options": [
+"Мексика",
+"Перу",
+"Гватемала",
+"Колумбия"
+]
+},
+"zh": {
+"question": "奇琴伊察位于哪个国家？",
+"options": [
+"墨西哥",
+"秘鲁",
+"危地马拉",
+"哥伦比亚"
+]
+},
+"ja": {
+"question": "チチェン・イッツァはどの国にある？",
+"options": [
+"メキシコ",
+"ペルー",
+"グアテマラ",
+"コロンビア"
+]
+},
+"tr": {
+"question": "Chichén Itzá: Burası hangi ülkededir?",
+"options": [
+"Meksika",
+"Peru",
+"Guatemala",
+"Kolombiya"
+]
+},
+"de": {
+"question": "Chichén Itzá: In welchem Land liegt dieser Ort?",
+"options": [
+"Mexiko",
+"Peru",
+"Guatemala",
+"Kolumbien"
+]
+},
+"id": {
+"question": "Chichén Itzá: di negara mana tempat ini berada?",
+"options": [
+"Meksiko",
+"Peru",
+"Guatemala",
+"Kolombia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Great Pyramid of Giza?",
+"options": [
+"Sudan",
+"Libya",
+"Egypt",
+"Jordan"
+],
+"answer": 2,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Grande Pyramide de Gizeh : dans quel pays se trouve ce site ?",
+"options": [
+"Soudan",
+"Libye",
+"Égypte",
+"Jordanie"
+]
+},
+"es": {
+"question": "Gran Pirámide de Guiza: ¿en qué país está este lugar?",
+"options": [
+"Sudán",
+"Libia",
+"Egipto",
+"Jordania"
+]
+},
+"pt": {
+"question": "Grande Pirâmide de Gizé: em que país fica este lugar?",
+"options": [
+"Sudão",
+"Líbia",
+"Egito",
+"Jordânia"
+]
+},
+"it": {
+"question": "Grande Piramide di Giza: in quale paese si trova questo sito?",
+"options": [
+"Sudan",
+"Libia",
+"Egitto",
+"Giordania"
+]
+},
+"ru": {
+"question": "Великая пирамида в Гизе: в какой стране находится это место?",
+"options": [
+"Судан",
+"Ливия",
+"Египет",
+"Иордания"
+]
+},
+"zh": {
+"question": "吉萨大金字塔位于哪个国家？",
+"options": [
+"苏丹",
+"利比亚",
+"埃及",
+"约旦"
+]
+},
+"ja": {
+"question": "ギザの大ピラミッドはどの国にある？",
+"options": [
+"スーダン",
+"リビア",
+"エジプト",
+"ヨルダン"
+]
+},
+"tr": {
+"question": "Büyük Gize Piramidi: Burası hangi ülkededir?",
+"options": [
+"Sudan",
+"Libya",
+"Mısır",
+"Ürdün"
+]
+},
+"de": {
+"question": "Cheops-Pyramide von Gizeh: In welchem Land liegt dieser Ort?",
+"options": [
+"Sudan",
+"Libyen",
+"Ägypten",
+"Jordanien"
+]
+},
+"id": {
+"question": "Piramida Agung Giza: di negara mana tempat ini berada?",
+"options": [
+"Sudan",
+"Libya",
+"Mesir",
+"Yordania"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Sagrada Família?",
+"options": [
+"Italy",
+"Portugal",
+"France",
+"Spain"
+],
+"answer": 3,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Sagrada Família : dans quel pays se trouve ce site ?",
+"options": [
+"Italie",
+"Portugal",
+"France",
+"Espagne"
+]
+},
+"es": {
+"question": "Sagrada Familia: ¿en qué país está este lugar?",
+"options": [
+"Italia",
+"Portugal",
+"Francia",
+"España"
+]
+},
+"pt": {
+"question": "Sagrada Família: em que país fica este lugar?",
+"options": [
+"Itália",
+"Portugal",
+"França",
+"Espanha"
+]
+},
+"it": {
+"question": "Sagrada Família: in quale paese si trova questo sito?",
+"options": [
+"Italia",
+"Portogallo",
+"Francia",
+"Spagna"
+]
+},
+"ru": {
+"question": "Саграда-Фамилия: в какой стране находится это место?",
+"options": [
+"Италия",
+"Португалия",
+"Франция",
+"Испания"
+]
+},
+"zh": {
+"question": "圣家堂位于哪个国家？",
+"options": [
+"意大利",
+"葡萄牙",
+"法国",
+"西班牙"
+]
+},
+"ja": {
+"question": "サグラダ・ファミリアはどの国にある？",
+"options": [
+"イタリア",
+"ポルトガル",
+"フランス",
+"スペイン"
+]
+},
+"tr": {
+"question": "Sagrada Familia: Burası hangi ülkededir?",
+"options": [
+"İtalya",
+"Portekiz",
+"Fransa",
+"İspanya"
+]
+},
+"de": {
+"question": "Sagrada Família: In welchem Land liegt dieser Ort?",
+"options": [
+"Italien",
+"Portugal",
+"Frankreich",
+"Spanien"
+]
+},
+"id": {
+"question": "Sagrada Família: di negara mana tempat ini berada?",
+"options": [
+"Italia",
+"Portugal",
+"Prancis",
+"Spanyol"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Mont-Saint-Michel?",
+"options": [
+"Belgium",
+"France",
+"United Kingdom",
+"Portugal"
+],
+"answer": 1,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Mont-Saint-Michel : dans quel pays se trouve ce site ?",
+"options": [
+"Belgique",
+"France",
+"Royaume-Uni",
+"Portugal"
+]
+},
+"es": {
+"question": "Mont Saint-Michel: ¿en qué país está este lugar?",
+"options": [
+"Bélgica",
+"Francia",
+"Reino Unido",
+"Portugal"
+]
+},
+"pt": {
+"question": "Monte Saint-Michel: em que país fica este lugar?",
+"options": [
+"Bélgica",
+"França",
+"Reino Unido",
+"Portugal"
+]
+},
+"it": {
+"question": "Mont-Saint-Michel: in quale paese si trova questo sito?",
+"options": [
+"Belgio",
+"Francia",
+"Regno Unito",
+"Portogallo"
+]
+},
+"ru": {
+"question": "Мон-Сен-Мишель: в какой стране находится это место?",
+"options": [
+"Бельгия",
+"Франция",
+"Великобритания",
+"Португалия"
+]
+},
+"zh": {
+"question": "圣米歇尔山位于哪个国家？",
+"options": [
+"比利时",
+"法国",
+"英国",
+"葡萄牙"
+]
+},
+"ja": {
+"question": "モン・サン＝ミシェルはどの国にある？",
+"options": [
+"ベルギー",
+"フランス",
+"イギリス",
+"ポルトガル"
+]
+},
+"tr": {
+"question": "Mont Saint-Michel: Burası hangi ülkededir?",
+"options": [
+"Belçika",
+"Fransa",
+"Birleşik Krallık",
+"Portekiz"
+]
+},
+"de": {
+"question": "Mont-Saint-Michel: In welchem Land liegt dieser Ort?",
+"options": [
+"Belgien",
+"Frankreich",
+"Vereinigtes Königreich",
+"Portugal"
+]
+},
+"id": {
+"question": "Mont-Saint-Michel: di negara mana tempat ini berada?",
+"options": [
+"Belgia",
+"Prancis",
+"Inggris Raya",
+"Portugal"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Eiffel Tower?",
+"options": [
+"France",
+"Switzerland",
+"Italy",
+"Belgium"
+],
+"answer": 0,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Tour Eiffel : dans quel pays se trouve ce site ?",
+"options": [
+"France",
+"Suisse",
+"Italie",
+"Belgique"
+]
+},
+"es": {
+"question": "Torre Eiffel: ¿en qué país está este lugar?",
+"options": [
+"Francia",
+"Suiza",
+"Italia",
+"Bélgica"
+]
+},
+"pt": {
+"question": "Torre Eiffel: em que país fica este lugar?",
+"options": [
+"França",
+"Suíça",
+"Itália",
+"Bélgica"
+]
+},
+"it": {
+"question": "Torre Eiffel: in quale paese si trova questo sito?",
+"options": [
+"Francia",
+"Svizzera",
+"Italia",
+"Belgio"
+]
+},
+"ru": {
+"question": "Эйфелева башня: в какой стране находится это место?",
+"options": [
+"Франция",
+"Швейцария",
+"Италия",
+"Бельгия"
+]
+},
+"zh": {
+"question": "埃菲尔铁塔位于哪个国家？",
+"options": [
+"法国",
+"瑞士",
+"意大利",
+"比利时"
+]
+},
+"ja": {
+"question": "エッフェル塔はどの国にある？",
+"options": [
+"フランス",
+"スイス",
+"イタリア",
+"ベルギー"
+]
+},
+"tr": {
+"question": "Eyfel Kulesi: Burası hangi ülkededir?",
+"options": [
+"Fransa",
+"İsviçre",
+"İtalya",
+"Belçika"
+]
+},
+"de": {
+"question": "Eiffelturm: In welchem Land liegt dieser Ort?",
+"options": [
+"Frankreich",
+"Schweiz",
+"Italien",
+"Belgien"
+]
+},
+"id": {
+"question": "Menara Eiffel: di negara mana tempat ini berada?",
+"options": [
+"Prancis",
+"Swiss",
+"Italia",
+"Belgia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Statue of Liberty?",
+"options": [
+"United Kingdom",
+"France",
+"United States",
+"Canada"
+],
+"answer": 2,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Statue de la Liberté : dans quel pays se trouve ce site ?",
+"options": [
+"Royaume-Uni",
+"France",
+"États-Unis",
+"Canada"
+]
+},
+"es": {
+"question": "Estatua de la Libertad: ¿en qué país está este lugar?",
+"options": [
+"Reino Unido",
+"Francia",
+"Estados Unidos",
+"Canadá"
+]
+},
+"pt": {
+"question": "Estátua da Liberdade: em que país fica este lugar?",
+"options": [
+"Reino Unido",
+"França",
+"Estados Unidos",
+"Canadá"
+]
+},
+"it": {
+"question": "Statua della Libertà: in quale paese si trova questo sito?",
+"options": [
+"Regno Unito",
+"Francia",
+"Stati Uniti",
+"Canada"
+]
+},
+"ru": {
+"question": "Статуя Свободы: в какой стране находится это место?",
+"options": [
+"Великобритания",
+"Франция",
+"США",
+"Канада"
+]
+},
+"zh": {
+"question": "自由女神像位于哪个国家？",
+"options": [
+"英国",
+"法国",
+"美国",
+"加拿大"
+]
+},
+"ja": {
+"question": "自由の女神像はどの国にある？",
+"options": [
+"イギリス",
+"フランス",
+"アメリカ合衆国",
+"カナダ"
+]
+},
+"tr": {
+"question": "Özgürlük Heykeli: Burası hangi ülkededir?",
+"options": [
+"Birleşik Krallık",
+"Fransa",
+"Amerika Birleşik Devletleri",
+"Kanada"
+]
+},
+"de": {
+"question": "Freiheitsstatue: In welchem Land liegt dieser Ort?",
+"options": [
+"Vereinigtes Königreich",
+"Frankreich",
+"Vereinigte Staaten",
+"Kanada"
+]
+},
+"id": {
+"question": "Patung Liberty: di negara mana tempat ini berada?",
+"options": [
+"Inggris Raya",
+"Prancis",
+"Amerika Serikat",
+"Kanada"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the ruins of Pompeii?",
+"options": [
+"Greece",
+"Croatia",
+"Turkey",
+"Italy"
+],
+"answer": 3,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Ruines de Pompéi : dans quel pays se trouve ce site ?",
+"options": [
+"Grèce",
+"Croatie",
+"Turquie",
+"Italie"
+]
+},
+"es": {
+"question": "Ruinas de Pompeya: ¿en qué país está este lugar?",
+"options": [
+"Grecia",
+"Croacia",
+"Turquía",
+"Italia"
+]
+},
+"pt": {
+"question": "Ruínas de Pompeia: em que país fica este lugar?",
+"options": [
+"Grécia",
+"Croácia",
+"Turquia",
+"Itália"
+]
+},
+"it": {
+"question": "Rovine di Pompei: in quale paese si trova questo sito?",
+"options": [
+"Grecia",
+"Croazia",
+"Turchia",
+"Italia"
+]
+},
+"ru": {
+"question": "Руины Помпеев: в какой стране находится это место?",
+"options": [
+"Греция",
+"Хорватия",
+"Турция",
+"Италия"
+]
+},
+"zh": {
+"question": "庞贝古城遗址位于哪个国家？",
+"options": [
+"希腊",
+"克罗地亚",
+"土耳其",
+"意大利"
+]
+},
+"ja": {
+"question": "ポンペイ遺跡はどの国にある？",
+"options": [
+"ギリシャ",
+"クロアチア",
+"トルコ",
+"イタリア"
+]
+},
+"tr": {
+"question": "Pompeii kalıntıları: Burası hangi ülkededir?",
+"options": [
+"Yunanistan",
+"Hırvatistan",
+"Türkiye",
+"İtalya"
+]
+},
+"de": {
+"question": "Ruinen von Pompeji: In welchem Land liegt dieser Ort?",
+"options": [
+"Griechenland",
+"Kroatien",
+"Türkei",
+"Italien"
+]
+},
+"id": {
+"question": "Reruntuhan Pompeii: di negara mana tempat ini berada?",
+"options": [
+"Yunani",
+"Kroasia",
+"Turki",
+"Italia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Teotihuacan?",
+"options": [
+"Peru",
+"Mexico",
+"Bolivia",
+"Honduras"
+],
+"answer": 1,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Teotihuacan : dans quel pays se trouve ce site ?",
+"options": [
+"Pérou",
+"Mexique",
+"Bolivie",
+"Honduras"
+]
+},
+"es": {
+"question": "Teotihuacán: ¿en qué país está este lugar?",
+"options": [
+"Perú",
+"México",
+"Bolivia",
+"Honduras"
+]
+},
+"pt": {
+"question": "Teotihuacan: em que país fica este lugar?",
+"options": [
+"Peru",
+"México",
+"Bolívia",
+"Honduras"
+]
+},
+"it": {
+"question": "Teotihuacan: in quale paese si trova questo sito?",
+"options": [
+"Perù",
+"Messico",
+"Bolivia",
+"Honduras"
+]
+},
+"ru": {
+"question": "Теотиуакан: в какой стране находится это место?",
+"options": [
+"Перу",
+"Мексика",
+"Боливия",
+"Гондурас"
+]
+},
+"zh": {
+"question": "特奥蒂瓦坎古城位于哪个国家？",
+"options": [
+"秘鲁",
+"墨西哥",
+"玻利维亚",
+"洪都拉斯"
+]
+},
+"ja": {
+"question": "テオティワカンはどの国にある？",
+"options": [
+"ペルー",
+"メキシコ",
+"ボリビア",
+"ホンジュラス"
+]
+},
+"tr": {
+"question": "Teotihuacan: Burası hangi ülkededir?",
+"options": [
+"Peru",
+"Meksika",
+"Bolivya",
+"Honduras"
+]
+},
+"de": {
+"question": "Teotihuacán: In welchem Land liegt dieser Ort?",
+"options": [
+"Peru",
+"Mexiko",
+"Bolivien",
+"Honduras"
+]
+},
+"id": {
+"question": "Teotihuacan: di negara mana tempat ini berada?",
+"options": [
+"Peru",
+"Meksiko",
+"Bolivia",
+"Honduras"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Borobudur?",
+"options": [
+"Indonesia",
+"Thailand",
+"Myanmar",
+"Cambodia"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Borobudur : dans quel pays se trouve ce site ?",
+"options": [
+"Indonésie",
+"Thaïlande",
+"Myanmar (Birmanie)",
+"Cambodge"
+]
+},
+"es": {
+"question": "Borobudur: ¿en qué país está este lugar?",
+"options": [
+"Indonesia",
+"Tailandia",
+"Myanmar (Birmania)",
+"Camboya"
+]
+},
+"pt": {
+"question": "Borobudur: em que país fica este lugar?",
+"options": [
+"Indonésia",
+"Tailândia",
+"Mianmar (Birmânia)",
+"Camboja"
+]
+},
+"it": {
+"question": "Borobudur: in quale paese si trova questo sito?",
+"options": [
+"Indonesia",
+"Thailandia",
+"Myanmar (Birmania)",
+"Cambogia"
+]
+},
+"ru": {
+"question": "Боробудур: в какой стране находится это место?",
+"options": [
+"Индонезия",
+"Таиланд",
+"Мьянма (Бирма)",
+"Камбоджа"
+]
+},
+"zh": {
+"question": "婆罗浮屠位于哪个国家？",
+"options": [
+"印度尼西亚",
+"泰国",
+"缅甸",
+"柬埔寨"
+]
+},
+"ja": {
+"question": "ボロブドゥール寺院はどの国にある？",
+"options": [
+"インドネシア",
+"タイ",
+"ミャンマー (ビルマ)",
+"カンボジア"
+]
+},
+"tr": {
+"question": "Borobudur: Burası hangi ülkededir?",
+"options": [
+"Endonezya",
+"Tayland",
+"Myanmar (Burma)",
+"Kamboçya"
+]
+},
+"de": {
+"question": "Borobudur: In welchem Land liegt dieser Ort?",
+"options": [
+"Indonesien",
+"Thailand",
+"Myanmar",
+"Kambodscha"
+]
+},
+"id": {
+"question": "Candi Borobudur: di negara mana tempat ini berada?",
+"options": [
+"Indonesia",
+"Thailand",
+"Myanmar (Burma)",
+"Kamboja"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Cappadocia?",
+"options": [
+"Greece",
+"Iran",
+"Turkey",
+"Bulgaria"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Cappadoce : dans quel pays se trouve ce site ?",
+"options": [
+"Grèce",
+"Iran",
+"Turquie",
+"Bulgarie"
+]
+},
+"es": {
+"question": "Capadocia: ¿en qué país está este lugar?",
+"options": [
+"Grecia",
+"Irán",
+"Turquía",
+"Bulgaria"
+]
+},
+"pt": {
+"question": "Capadócia: em que país fica este lugar?",
+"options": [
+"Grécia",
+"Irã",
+"Turquia",
+"Bulgária"
+]
+},
+"it": {
+"question": "Cappadocia: in quale paese si trova questo sito?",
+"options": [
+"Grecia",
+"Iran",
+"Turchia",
+"Bulgaria"
+]
+},
+"ru": {
+"question": "Каппадокия: в какой стране находится это место?",
+"options": [
+"Греция",
+"Иран",
+"Турция",
+"Болгария"
+]
+},
+"zh": {
+"question": "卡帕多西亚位于哪个国家？",
+"options": [
+"希腊",
+"伊朗",
+"土耳其",
+"保加利亚"
+]
+},
+"ja": {
+"question": "カッパドキアはどの国にある？",
+"options": [
+"ギリシャ",
+"イラン",
+"トルコ",
+"ブルガリア"
+]
+},
+"tr": {
+"question": "Kapadokya: Burası hangi ülkededir?",
+"options": [
+"Yunanistan",
+"İran",
+"Türkiye",
+"Bulgaristan"
+]
+},
+"de": {
+"question": "Kappadokien: In welchem Land liegt dieser Ort?",
+"options": [
+"Griechenland",
+"Iran",
+"Türkei",
+"Bulgarien"
+]
+},
+"id": {
+"question": "Kapadokia: di negara mana tempat ini berada?",
+"options": [
+"Yunani",
+"Iran",
+"Turki",
+"Bulgaria"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the old town of Hoi An?",
+"options": [
+"China",
+"Thailand",
+"Laos",
+"Vietnam"
+],
+"answer": 3,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Vieille ville de Hoi An : dans quel pays se trouve ce site ?",
+"options": [
+"Chine",
+"Thaïlande",
+"Laos",
+"Viêt Nam"
+]
+},
+"es": {
+"question": "Ciudad vieja de Hoi An: ¿en qué país está este lugar?",
+"options": [
+"China",
+"Tailandia",
+"Laos",
+"Vietnam"
+]
+},
+"pt": {
+"question": "Cidade antiga de Hoi An: em que país fica este lugar?",
+"options": [
+"China",
+"Tailândia",
+"Laos",
+"Vietnã"
+]
+},
+"it": {
+"question": "Città antica di Hoi An: in quale paese si trova questo sito?",
+"options": [
+"Cina",
+"Thailandia",
+"Laos",
+"Vietnam"
+]
+},
+"ru": {
+"question": "Старый город Хойан: в какой стране находится это место?",
+"options": [
+"Китай",
+"Таиланд",
+"Лаос",
+"Вьетнам"
+]
+},
+"zh": {
+"question": "会安古镇位于哪个国家？",
+"options": [
+"中国",
+"泰国",
+"老挝",
+"越南"
+]
+},
+"ja": {
+"question": "ホイアンの古い町並みはどの国にある？",
+"options": [
+"中国",
+"タイ",
+"ラオス",
+"ベトナム"
+]
+},
+"tr": {
+"question": "Hoi An eski kenti: Burası hangi ülkededir?",
+"options": [
+"Çin",
+"Tayland",
+"Laos",
+"Vietnam"
+]
+},
+"de": {
+"question": "Altstadt von Hoi An: In welchem Land liegt dieser Ort?",
+"options": [
+"China",
+"Thailand",
+"Laos",
+"Vietnam"
+]
+},
+"id": {
+"question": "Kota tua Hoi An: di negara mana tempat ini berada?",
+"options": [
+"Tiongkok",
+"Thailand",
+"Laos",
+"Vietnam"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the medina of Fez?",
+"options": [
+"Tunisia",
+"Morocco",
+"Senegal",
+"Turkey"
+],
+"answer": 1,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Médina de Fès : dans quel pays se trouve ce site ?",
+"options": [
+"Tunisie",
+"Maroc",
+"Sénégal",
+"Turquie"
+]
+},
+"es": {
+"question": "Medina de Fez: ¿en qué país está este lugar?",
+"options": [
+"Túnez",
+"Marruecos",
+"Senegal",
+"Turquía"
+]
+},
+"pt": {
+"question": "Medina de Fez: em que país fica este lugar?",
+"options": [
+"Tunísia",
+"Marrocos",
+"Senegal",
+"Turquia"
+]
+},
+"it": {
+"question": "Medina di Fès: in quale paese si trova questo sito?",
+"options": [
+"Tunisia",
+"Marocco",
+"Senegal",
+"Turchia"
+]
+},
+"ru": {
+"question": "Медина Феса: в какой стране находится это место?",
+"options": [
+"Тунис",
+"Марокко",
+"Сенегал",
+"Турция"
+]
+},
+"zh": {
+"question": "非斯老城位于哪个国家？",
+"options": [
+"突尼斯",
+"摩洛哥",
+"塞内加尔",
+"土耳其"
+]
+},
+"ja": {
+"question": "フェズ旧市街はどの国にある？",
+"options": [
+"チュニジア",
+"モロッコ",
+"セネガル",
+"トルコ"
+]
+},
+"tr": {
+"question": "Fes Medinası: Burası hangi ülkededir?",
+"options": [
+"Tunus",
+"Fas",
+"Senegal",
+"Türkiye"
+]
+},
+"de": {
+"question": "Medina von Fès: In welchem Land liegt dieser Ort?",
+"options": [
+"Tunesien",
+"Marokko",
+"Senegal",
+"Türkei"
+]
+},
+"id": {
+"question": "Medina Fes: di negara mana tempat ini berada?",
+"options": [
+"Tunisia",
+"Maroko",
+"Senegal",
+"Turki"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Þingvellir?",
+"options": [
+"Iceland",
+"Norway",
+"Ireland",
+"Finland"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Þingvellir (Thingvellir) : dans quel pays se trouve ce site ?",
+"options": [
+"Islande",
+"Norvège",
+"Irlande",
+"Finlande"
+]
+},
+"es": {
+"question": "Þingvellir (Thingvellir): ¿en qué país está este lugar?",
+"options": [
+"Islandia",
+"Noruega",
+"Irlanda",
+"Finlandia"
+]
+},
+"pt": {
+"question": "Þingvellir (Thingvellir): em que país fica este lugar?",
+"options": [
+"Islândia",
+"Noruega",
+"Irlanda",
+"Finlândia"
+]
+},
+"it": {
+"question": "Þingvellir (Thingvellir): in quale paese si trova questo sito?",
+"options": [
+"Islanda",
+"Norvegia",
+"Irlanda",
+"Finlandia"
+]
+},
+"ru": {
+"question": "Тингведлир: в какой стране находится это место?",
+"options": [
+"Исландия",
+"Норвегия",
+"Ирландия",
+"Финляндия"
+]
+},
+"zh": {
+"question": "辛格韦德利位于哪个国家？",
+"options": [
+"冰岛",
+"挪威",
+"爱尔兰",
+"芬兰"
+]
+},
+"ja": {
+"question": "シンクヴェトリルはどの国にある？",
+"options": [
+"アイスランド",
+"ノルウェー",
+"アイルランド",
+"フィンランド"
+]
+},
+"tr": {
+"question": "Þingvellir (Thingvellir): Burası hangi ülkededir?",
+"options": [
+"İzlanda",
+"Norveç",
+"İrlanda",
+"Finlandiya"
+]
+},
+"de": {
+"question": "Þingvellir (Thingvellir): In welchem Land liegt dieser Ort?",
+"options": [
+"Island",
+"Norwegen",
+"Irland",
+"Finnland"
+]
+},
+"id": {
+"question": "Þingvellir (Thingvellir): di negara mana tempat ini berada?",
+"options": [
+"Islandia",
+"Norwegia",
+"Irlandia",
+"Finlandia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Itsukushima shrine?",
+"options": [
+"China",
+"South Korea",
+"Japan",
+"Vietnam"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Sanctuaire d’Itsukushima : dans quel pays se trouve ce site ?",
+"options": [
+"Chine",
+"Corée du Sud",
+"Japon",
+"Viêt Nam"
+]
+},
+"es": {
+"question": "Santuario de Itsukushima: ¿en qué país está este lugar?",
+"options": [
+"China",
+"Corea del Sur",
+"Japón",
+"Vietnam"
+]
+},
+"pt": {
+"question": "Santuário de Itsukushima: em que país fica este lugar?",
+"options": [
+"China",
+"Coreia do Sul",
+"Japão",
+"Vietnã"
+]
+},
+"it": {
+"question": "Santuario di Itsukushima: in quale paese si trova questo sito?",
+"options": [
+"Cina",
+"Corea del Sud",
+"Giappone",
+"Vietnam"
+]
+},
+"ru": {
+"question": "Святилище Ицукусима: в какой стране находится это место?",
+"options": [
+"Китай",
+"Южная Корея",
+"Япония",
+"Вьетнам"
+]
+},
+"zh": {
+"question": "严岛神社位于哪个国家？",
+"options": [
+"中国",
+"韩国",
+"日本",
+"越南"
+]
+},
+"ja": {
+"question": "厳島神社はどの国にある？",
+"options": [
+"中国",
+"韓国",
+"日本",
+"ベトナム"
+]
+},
+"tr": {
+"question": "Itsukuşima Tapınağı: Burası hangi ülkededir?",
+"options": [
+"Çin",
+"Güney Kore",
+"Japonya",
+"Vietnam"
+]
+},
+"de": {
+"question": "Itsukushima-Schrein: In welchem Land liegt dieser Ort?",
+"options": [
+"China",
+"Südkorea",
+"Japan",
+"Vietnam"
+]
+},
+"id": {
+"question": "Kuil Itsukushima: di negara mana tempat ini berada?",
+"options": [
+"Tiongkok",
+"Korea Selatan",
+"Jepang",
+"Vietnam"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Karnak temple?",
+"options": [
+"Libya",
+"Sudan",
+"Jordan",
+"Egypt"
+],
+"answer": 3,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Temple de Karnak : dans quel pays se trouve ce site ?",
+"options": [
+"Libye",
+"Soudan",
+"Jordanie",
+"Égypte"
+]
+},
+"es": {
+"question": "Templo de Karnak: ¿en qué país está este lugar?",
+"options": [
+"Libia",
+"Sudán",
+"Jordania",
+"Egipto"
+]
+},
+"pt": {
+"question": "Templo de Carnaque: em que país fica este lugar?",
+"options": [
+"Líbia",
+"Sudão",
+"Jordânia",
+"Egito"
+]
+},
+"it": {
+"question": "Tempio di Karnak: in quale paese si trova questo sito?",
+"options": [
+"Libia",
+"Sudan",
+"Giordania",
+"Egitto"
+]
+},
+"ru": {
+"question": "Карнакский храм: в какой стране находится это место?",
+"options": [
+"Ливия",
+"Судан",
+"Иордания",
+"Египет"
+]
+},
+"zh": {
+"question": "卡纳克神庙位于哪个国家？",
+"options": [
+"利比亚",
+"苏丹",
+"约旦",
+"埃及"
+]
+},
+"ja": {
+"question": "カルナック神殿はどの国にある？",
+"options": [
+"リビア",
+"スーダン",
+"ヨルダン",
+"エジプト"
+]
+},
+"tr": {
+"question": "Karnak Tapınağı: Burası hangi ülkededir?",
+"options": [
+"Libya",
+"Sudan",
+"Ürdün",
+"Mısır"
+]
+},
+"de": {
+"question": "Karnak-Tempel: In welchem Land liegt dieser Ort?",
+"options": [
+"Libyen",
+"Sudan",
+"Jordanien",
+"Ägypten"
+]
+},
+"id": {
+"question": "Kuil Karnak: di negara mana tempat ini berada?",
+"options": [
+"Libya",
+"Sudan",
+"Yordania",
+"Mesir"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Bamiyan valley?",
+"options": [
+"Iran",
+"Afghanistan",
+"India",
+"Nepal"
+],
+"answer": 1,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Vallée de Bamiyan : dans quel pays se trouve ce site ?",
+"options": [
+"Iran",
+"Afghanistan",
+"Inde",
+"Népal"
+]
+},
+"es": {
+"question": "Valle de Bamiyán: ¿en qué país está este lugar?",
+"options": [
+"Irán",
+"Afganistán",
+"India",
+"Nepal"
+]
+},
+"pt": {
+"question": "Vale de Bamiyan: em que país fica este lugar?",
+"options": [
+"Irã",
+"Afeganistão",
+"Índia",
+"Nepal"
+]
+},
+"it": {
+"question": "Valle di Bamiyan: in quale paese si trova questo sito?",
+"options": [
+"Iran",
+"Afghanistan",
+"India",
+"Nepal"
+]
+},
+"ru": {
+"question": "Долина Бамиан: в какой стране находится это место?",
+"options": [
+"Иран",
+"Афганистан",
+"Индия",
+"Непал"
+]
+},
+"zh": {
+"question": "巴米扬山谷位于哪个国家？",
+"options": [
+"伊朗",
+"阿富汗",
+"印度",
+"尼泊尔"
+]
+},
+"ja": {
+"question": "バーミヤン渓谷はどの国にある？",
+"options": [
+"イラン",
+"アフガニスタン",
+"インド",
+"ネパール"
+]
+},
+"tr": {
+"question": "Bamyan Vadisi: Burası hangi ülkededir?",
+"options": [
+"İran",
+"Afganistan",
+"Hindistan",
+"Nepal"
+]
+},
+"de": {
+"question": "Bamiyan-Tal: In welchem Land liegt dieser Ort?",
+"options": [
+"Iran",
+"Afghanistan",
+"Indien",
+"Nepal"
+]
+},
+"id": {
+"question": "Lembah Bamiyan: di negara mana tempat ini berada?",
+"options": [
+"Iran",
+"Afganistan",
+"India",
+"Nepal"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the ruins of Palmyra?",
+"options": [
+"Syria",
+"Egypt",
+"Tunisia",
+"Saudi Arabia"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Ruines de Palmyre : dans quel pays se trouve ce site ?",
+"options": [
+"Syrie",
+"Égypte",
+"Tunisie",
+"Arabie saoudite"
+]
+},
+"es": {
+"question": "Ruinas de Palmira: ¿en qué país está este lugar?",
+"options": [
+"Siria",
+"Egipto",
+"Túnez",
+"Arabia Saudí"
+]
+},
+"pt": {
+"question": "Ruínas de Palmira: em que país fica este lugar?",
+"options": [
+"Síria",
+"Egito",
+"Tunísia",
+"Arábia Saudita"
+]
+},
+"it": {
+"question": "Rovine di Palmira: in quale paese si trova questo sito?",
+"options": [
+"Siria",
+"Egitto",
+"Tunisia",
+"Arabia Saudita"
+]
+},
+"ru": {
+"question": "Руины Пальмиры: в какой стране находится это место?",
+"options": [
+"Сирия",
+"Египет",
+"Тунис",
+"Саудовская Аравия"
+]
+},
+"zh": {
+"question": "巴尔米拉古城遗址位于哪个国家？",
+"options": [
+"叙利亚",
+"埃及",
+"突尼斯",
+"沙特阿拉伯"
+]
+},
+"ja": {
+"question": "パルミラ遺跡はどの国にある？",
+"options": [
+"シリア",
+"エジプト",
+"チュニジア",
+"サウジアラビア"
+]
+},
+"tr": {
+"question": "Palmira kalıntıları: Burası hangi ülkededir?",
+"options": [
+"Suriye",
+"Mısır",
+"Tunus",
+"Suudi Arabistan"
+]
+},
+"de": {
+"question": "Ruinen von Palmyra: In welchem Land liegt dieser Ort?",
+"options": [
+"Syrien",
+"Ägypten",
+"Tunesien",
+"Saudi-Arabien"
+]
+},
+"id": {
+"question": "Reruntuhan Palmyra: di negara mana tempat ini berada?",
+"options": [
+"Suriah",
+"Mesir",
+"Tunisia",
+"Arab Saudi"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Kathmandu Valley?",
+"options": [
+"India",
+"Bhutan",
+"Nepal",
+"Sri Lanka"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Vallée de Katmandou : dans quel pays se trouve ce site ?",
+"options": [
+"Inde",
+"Bhoutan",
+"Népal",
+"Sri Lanka"
+]
+},
+"es": {
+"question": "Valle de Katmandú: ¿en qué país está este lugar?",
+"options": [
+"India",
+"Bután",
+"Nepal",
+"Sri Lanka"
+]
+},
+"pt": {
+"question": "Vale de Catmandu: em que país fica este lugar?",
+"options": [
+"Índia",
+"Butão",
+"Nepal",
+"Sri Lanka"
+]
+},
+"it": {
+"question": "Valle di Kathmandu: in quale paese si trova questo sito?",
+"options": [
+"India",
+"Bhutan",
+"Nepal",
+"Sri Lanka"
+]
+},
+"ru": {
+"question": "Долина Катманду: в какой стране находится это место?",
+"options": [
+"Индия",
+"Бутан",
+"Непал",
+"Шри-Ланка"
+]
+},
+"zh": {
+"question": "加德满都谷地位于哪个国家？",
+"options": [
+"印度",
+"不丹",
+"尼泊尔",
+"斯里兰卡"
+]
+},
+"ja": {
+"question": "カトマンズの谷はどの国にある？",
+"options": [
+"インド",
+"ブータン",
+"ネパール",
+"スリランカ"
+]
+},
+"tr": {
+"question": "Katmandu Vadisi: Burası hangi ülkededir?",
+"options": [
+"Hindistan",
+"Butan",
+"Nepal",
+"Sri Lanka"
+]
+},
+"de": {
+"question": "Kathmandutal: In welchem Land liegt dieser Ort?",
+"options": [
+"Indien",
+"Bhutan",
+"Nepal",
+"Sri Lanka"
+]
+},
+"id": {
+"question": "Lembah Kathmandu: di negara mana tempat ini berada?",
+"options": [
+"India",
+"Bhutan",
+"Nepal",
+"Sri Lanka"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the rock-hewn churches of Lalibela?",
+"options": [
+"Kenya",
+"Sudan",
+"Nigeria",
+"Ethiopia"
+],
+"answer": 3,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Églises rupestres de Lalibela : dans quel pays se trouve ce site ?",
+"options": [
+"Kenya",
+"Soudan",
+"Nigeria",
+"Éthiopie"
+]
+},
+"es": {
+"question": "Iglesias excavadas de Lalibela: ¿en qué país está este lugar?",
+"options": [
+"Kenia",
+"Sudán",
+"Nigeria",
+"Etiopía"
+]
+},
+"pt": {
+"question": "Igrejas escavadas de Lalibela: em que país fica este lugar?",
+"options": [
+"Quênia",
+"Sudão",
+"Nigéria",
+"Etiópia"
+]
+},
+"it": {
+"question": "Chiese rupestri di Lalibela: in quale paese si trova questo sito?",
+"options": [
+"Kenya",
+"Sudan",
+"Nigeria",
+"Etiopia"
+]
+},
+"ru": {
+"question": "Скальные церкви Лалибэлы: в какой стране находится это место?",
+"options": [
+"Кения",
+"Судан",
+"Нигерия",
+"Эфиопия"
+]
+},
+"zh": {
+"question": "拉利贝拉岩石教堂位于哪个国家？",
+"options": [
+"肯尼亚",
+"苏丹",
+"尼日利亚",
+"埃塞俄比亚"
+]
+},
+"ja": {
+"question": "ラリベラの岩窟教会群はどの国にある？",
+"options": [
+"ケニア",
+"スーダン",
+"ナイジェリア",
+"エチオピア"
+]
+},
+"tr": {
+"question": "Lalibela kaya kiliseleri: Burası hangi ülkededir?",
+"options": [
+"Kenya",
+"Sudan",
+"Nijerya",
+"Etiyopya"
+]
+},
+"de": {
+"question": "Felsenkirchen von Lalibela: In welchem Land liegt dieser Ort?",
+"options": [
+"Kenia",
+"Sudan",
+"Nigeria",
+"Äthiopien"
+]
+},
+"id": {
+"question": "Gereja batu Lalibela: di negara mana tempat ini berada?",
+"options": [
+"Kenya",
+"Sudan",
+"Nigeria",
+"Etiopia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Djenné?",
+"options": [
+"Senegal",
+"Mali",
+"Ghana",
+"Nigeria"
+],
+"answer": 1,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Djenné : dans quel pays se trouve ce site ?",
+"options": [
+"Sénégal",
+"Mali",
+"Ghana",
+"Nigeria"
+]
+},
+"es": {
+"question": "Djenné: ¿en qué país está este lugar?",
+"options": [
+"Senegal",
+"Mali",
+"Ghana",
+"Nigeria"
+]
+},
+"pt": {
+"question": "Djenné: em que país fica este lugar?",
+"options": [
+"Senegal",
+"Mali",
+"Gana",
+"Nigéria"
+]
+},
+"it": {
+"question": "Djenné: in quale paese si trova questo sito?",
+"options": [
+"Senegal",
+"Mali",
+"Ghana",
+"Nigeria"
+]
+},
+"ru": {
+"question": "Дженне: в какой стране находится это место?",
+"options": [
+"Сенегал",
+"Мали",
+"Гана",
+"Нигерия"
+]
+},
+"zh": {
+"question": "杰内古城位于哪个国家？",
+"options": [
+"塞内加尔",
+"马里",
+"加纳",
+"尼日利亚"
+]
+},
+"ja": {
+"question": "ジェンネ旧市街はどの国にある？",
+"options": [
+"セネガル",
+"マリ",
+"ガーナ",
+"ナイジェリア"
+]
+},
+"tr": {
+"question": "Djenné: Burası hangi ülkededir?",
+"options": [
+"Senegal",
+"Mali",
+"Gana",
+"Nijerya"
+]
+},
+"de": {
+"question": "Djenné: In welchem Land liegt dieser Ort?",
+"options": [
+"Senegal",
+"Mali",
+"Ghana",
+"Nigeria"
+]
+},
+"id": {
+"question": "Djenné: di negara mana tempat ini berada?",
+"options": [
+"Senegal",
+"Mali",
+"Ghana",
+"Nigeria"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the monasteries of Meteora?",
+"options": [
+"Greece",
+"Italy",
+"Bulgaria",
+"Romania"
+],
+"answer": 0,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Monastères des Météores : dans quel pays se trouve ce site ?",
+"options": [
+"Grèce",
+"Italie",
+"Bulgarie",
+"Roumanie"
+]
+},
+"es": {
+"question": "Monasterios de Meteora: ¿en qué país está este lugar?",
+"options": [
+"Grecia",
+"Italia",
+"Bulgaria",
+"Rumanía"
+]
+},
+"pt": {
+"question": "Mosteiros de Meteora: em que país fica este lugar?",
+"options": [
+"Grécia",
+"Itália",
+"Bulgária",
+"Romênia"
+]
+},
+"it": {
+"question": "Monasteri delle Meteore: in quale paese si trova questo sito?",
+"options": [
+"Grecia",
+"Italia",
+"Bulgaria",
+"Romania"
+]
+},
+"ru": {
+"question": "Монастыри Метеоры: в какой стране находится это место?",
+"options": [
+"Греция",
+"Италия",
+"Болгария",
+"Румыния"
+]
+},
+"zh": {
+"question": "迈泰奥拉修道院位于哪个国家？",
+"options": [
+"希腊",
+"意大利",
+"保加利亚",
+"罗马尼亚"
+]
+},
+"ja": {
+"question": "メテオラの修道院群はどの国にある？",
+"options": [
+"ギリシャ",
+"イタリア",
+"ブルガリア",
+"ルーマニア"
+]
+},
+"tr": {
+"question": "Meteora manastırları: Burası hangi ülkededir?",
+"options": [
+"Yunanistan",
+"İtalya",
+"Bulgaristan",
+"Romanya"
+]
+},
+"de": {
+"question": "Meteora-Klöster: In welchem Land liegt dieser Ort?",
+"options": [
+"Griechenland",
+"Italien",
+"Bulgarien",
+"Rumänien"
+]
+},
+"id": {
+"question": "Biara Meteora: di negara mana tempat ini berada?",
+"options": [
+"Yunani",
+"Italia",
+"Bulgaria",
+"Rumania"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Sintra?",
+"options": [
+"Spain",
+"Italy",
+"Portugal",
+"France"
+],
+"answer": 2,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Sintra : dans quel pays se trouve ce site ?",
+"options": [
+"Espagne",
+"Italie",
+"Portugal",
+"France"
+]
+},
+"es": {
+"question": "Sintra: ¿en qué país está este lugar?",
+"options": [
+"España",
+"Italia",
+"Portugal",
+"Francia"
+]
+},
+"pt": {
+"question": "Sintra: em que país fica este lugar?",
+"options": [
+"Espanha",
+"Itália",
+"Portugal",
+"França"
+]
+},
+"it": {
+"question": "Sintra: in quale paese si trova questo sito?",
+"options": [
+"Spagna",
+"Italia",
+"Portogallo",
+"Francia"
+]
+},
+"ru": {
+"question": "Синтра: в какой стране находится это место?",
+"options": [
+"Испания",
+"Италия",
+"Португалия",
+"Франция"
+]
+},
+"zh": {
+"question": "辛特拉位于哪个国家？",
+"options": [
+"西班牙",
+"意大利",
+"葡萄牙",
+"法国"
+]
+},
+"ja": {
+"question": "シントラはどの国にある？",
+"options": [
+"スペイン",
+"イタリア",
+"ポルトガル",
+"フランス"
+]
+},
+"tr": {
+"question": "Sintra: Burası hangi ülkededir?",
+"options": [
+"İspanya",
+"İtalya",
+"Portekiz",
+"Fransa"
+]
+},
+"de": {
+"question": "Sintra: In welchem Land liegt dieser Ort?",
+"options": [
+"Spanien",
+"Italien",
+"Portugal",
+"Frankreich"
+]
+},
+"id": {
+"question": "Sintra: di negara mana tempat ini berada?",
+"options": [
+"Spanyol",
+"Italia",
+"Portugal",
+"Prancis"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Khiva?",
+"options": [
+"Iran",
+"Mongolia",
+"Kazakhstan",
+"Uzbekistan"
+],
+"answer": 3,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Khiva : dans quel pays se trouve ce site ?",
+"options": [
+"Iran",
+"Mongolie",
+"Kazakhstan",
+"Ouzbékistan"
+]
+},
+"es": {
+"question": "Jiva: ¿en qué país está este lugar?",
+"options": [
+"Irán",
+"Mongolia",
+"Kazajistán",
+"Uzbekistán"
+]
+},
+"pt": {
+"question": "Khiva: em que país fica este lugar?",
+"options": [
+"Irã",
+"Mongólia",
+"Cazaquistão",
+"Uzbequistão"
+]
+},
+"it": {
+"question": "Khiva: in quale paese si trova questo sito?",
+"options": [
+"Iran",
+"Mongolia",
+"Kazakistan",
+"Uzbekistan"
+]
+},
+"ru": {
+"question": "Хива: в какой стране находится это место?",
+"options": [
+"Иран",
+"Монголия",
+"Казахстан",
+"Узбекистан"
+]
+},
+"zh": {
+"question": "希瓦古城位于哪个国家？",
+"options": [
+"伊朗",
+"蒙古",
+"哈萨克斯坦",
+"乌兹别克斯坦"
+]
+},
+"ja": {
+"question": "ヒヴァはどの国にある？",
+"options": [
+"イラン",
+"モンゴル",
+"カザフスタン",
+"ウズベキスタン"
+]
+},
+"tr": {
+"question": "Hive: Burası hangi ülkededir?",
+"options": [
+"İran",
+"Moğolistan",
+"Kazakistan",
+"Özbekistan"
+]
+},
+"de": {
+"question": "Chiwa: In welchem Land liegt dieser Ort?",
+"options": [
+"Iran",
+"Mongolei",
+"Kasachstan",
+"Usbekistan"
+]
+},
+"id": {
+"question": "Khiva: di negara mana tempat ini berada?",
+"options": [
+"Iran",
+"Mongolia",
+"Kazakhstan",
+"Uzbekistan"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Bryggen wharf?",
+"options": [
+"Sweden",
+"Norway",
+"Denmark",
+"Netherlands"
+],
+"answer": 1,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Quai de Bryggen : dans quel pays se trouve ce site ?",
+"options": [
+"Suède",
+"Norvège",
+"Danemark",
+"Pays-Bas"
+]
+},
+"es": {
+"question": "Muelle de Bryggen: ¿en qué país está este lugar?",
+"options": [
+"Suecia",
+"Noruega",
+"Dinamarca",
+"Países Bajos"
+]
+},
+"pt": {
+"question": "Cais de Bryggen: em que país fica este lugar?",
+"options": [
+"Suécia",
+"Noruega",
+"Dinamarca",
+"Países Baixos"
+]
+},
+"it": {
+"question": "Molo di Bryggen: in quale paese si trova questo sito?",
+"options": [
+"Svezia",
+"Norvegia",
+"Danimarca",
+"Paesi Bassi"
+]
+},
+"ru": {
+"question": "Набережная Брюгген: в какой стране находится это место?",
+"options": [
+"Швеция",
+"Норвегия",
+"Дания",
+"Нидерланды"
+]
+},
+"zh": {
+"question": "布吕根码头位于哪个国家？",
+"options": [
+"瑞典",
+"挪威",
+"丹麦",
+"荷兰"
+]
+},
+"ja": {
+"question": "ブリッゲン地区はどの国にある？",
+"options": [
+"スウェーデン",
+"ノルウェー",
+"デンマーク",
+"オランダ"
+]
+},
+"tr": {
+"question": "Bryggen rıhtımı: Burası hangi ülkededir?",
+"options": [
+"İsveç",
+"Norveç",
+"Danimarka",
+"Hollanda"
+]
+},
+"de": {
+"question": "Hanseviertel Bryggen: In welchem Land liegt dieser Ort?",
+"options": [
+"Schweden",
+"Norwegen",
+"Dänemark",
+"Niederlande"
+]
+},
+"id": {
+"question": "Dermaga Bryggen: di negara mana tempat ini berada?",
+"options": [
+"Swedia",
+"Norwegia",
+"Denmark",
+"Belanda"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the pyramids of Meroë?",
+"options": [
+"Sudan",
+"Ethiopia",
+"Libya",
+"Somalia"
+],
+"answer": 0,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Pyramides de Méroé : dans quel pays se trouve ce site ?",
+"options": [
+"Soudan",
+"Éthiopie",
+"Libye",
+"Somalie"
+]
+},
+"es": {
+"question": "Pirámides de Meroe: ¿en qué país está este lugar?",
+"options": [
+"Sudán",
+"Etiopía",
+"Libia",
+"Somalia"
+]
+},
+"pt": {
+"question": "Pirâmides de Meroé: em que país fica este lugar?",
+"options": [
+"Sudão",
+"Etiópia",
+"Líbia",
+"Somália"
+]
+},
+"it": {
+"question": "Piramidi di Meroe: in quale paese si trova questo sito?",
+"options": [
+"Sudan",
+"Etiopia",
+"Libia",
+"Somalia"
+]
+},
+"ru": {
+"question": "Пирамиды Мероэ: в какой стране находится это место?",
+"options": [
+"Судан",
+"Эфиопия",
+"Ливия",
+"Сомали"
+]
+},
+"zh": {
+"question": "麦罗埃金字塔位于哪个国家？",
+"options": [
+"苏丹",
+"埃塞俄比亚",
+"利比亚",
+"索马里"
+]
+},
+"ja": {
+"question": "メロエのピラミッド群はどの国にある？",
+"options": [
+"スーダン",
+"エチオピア",
+"リビア",
+"ソマリア"
+]
+},
+"tr": {
+"question": "Meroe piramitleri: Burası hangi ülkededir?",
+"options": [
+"Sudan",
+"Etiyopya",
+"Libya",
+"Somali"
+]
+},
+"de": {
+"question": "Pyramiden von Meroe: In welchem Land liegt dieser Ort?",
+"options": [
+"Sudan",
+"Äthiopien",
+"Libyen",
+"Somalia"
+]
+},
+"id": {
+"question": "Piramida Meroe: di negara mana tempat ini berada?",
+"options": [
+"Sudan",
+"Etiopia",
+"Libya",
+"Somalia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Skellig Michael?",
+"options": [
+"United Kingdom",
+"Iceland",
+"Ireland",
+"Norway"
+],
+"answer": 2,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Skellig Michael : dans quel pays se trouve ce site ?",
+"options": [
+"Royaume-Uni",
+"Islande",
+"Irlande",
+"Norvège"
+]
+},
+"es": {
+"question": "Skellig Michael: ¿en qué país está este lugar?",
+"options": [
+"Reino Unido",
+"Islandia",
+"Irlanda",
+"Noruega"
+]
+},
+"pt": {
+"question": "Skellig Michael: em que país fica este lugar?",
+"options": [
+"Reino Unido",
+"Islândia",
+"Irlanda",
+"Noruega"
+]
+},
+"it": {
+"question": "Skellig Michael: in quale paese si trova questo sito?",
+"options": [
+"Regno Unito",
+"Islanda",
+"Irlanda",
+"Norvegia"
+]
+},
+"ru": {
+"question": "Скеллиг-Майкл: в какой стране находится это место?",
+"options": [
+"Великобритания",
+"Исландия",
+"Ирландия",
+"Норвегия"
+]
+},
+"zh": {
+"question": "斯凯利格·迈克尔岛位于哪个国家？",
+"options": [
+"英国",
+"冰岛",
+"爱尔兰",
+"挪威"
+]
+},
+"ja": {
+"question": "スケリッグ・マイケルはどの国にある？",
+"options": [
+"イギリス",
+"アイスランド",
+"アイルランド",
+"ノルウェー"
+]
+},
+"tr": {
+"question": "Skellig Michael: Burası hangi ülkededir?",
+"options": [
+"Birleşik Krallık",
+"İzlanda",
+"İrlanda",
+"Norveç"
+]
+},
+"de": {
+"question": "Skellig Michael: In welchem Land liegt dieser Ort?",
+"options": [
+"Vereinigtes Königreich",
+"Island",
+"Irland",
+"Norwegen"
+]
+},
+"id": {
+"question": "Skellig Michael: di negara mana tempat ini berada?",
+"options": [
+"Inggris Raya",
+"Islandia",
+"Irlandia",
+"Norwegia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Spiš Castle?",
+"options": [
+"Poland",
+"Hungary",
+"Austria",
+"Slovakia"
+],
+"answer": 3,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Château de Spiš : dans quel pays se trouve ce site ?",
+"options": [
+"Pologne",
+"Hongrie",
+"Autriche",
+"Slovaquie"
+]
+},
+"es": {
+"question": "Castillo de Spiš: ¿en qué país está este lugar?",
+"options": [
+"Polonia",
+"Hungría",
+"Austria",
+"Eslovaquia"
+]
+},
+"pt": {
+"question": "Castelo de Spiš: em que país fica este lugar?",
+"options": [
+"Polônia",
+"Hungria",
+"Áustria",
+"Eslováquia"
+]
+},
+"it": {
+"question": "Castello di Spiš: in quale paese si trova questo sito?",
+"options": [
+"Polonia",
+"Ungheria",
+"Austria",
+"Slovacchia"
+]
+},
+"ru": {
+"question": "Спишский Град: в какой стране находится это место?",
+"options": [
+"Польша",
+"Венгрия",
+"Австрия",
+"Словакия"
+]
+},
+"zh": {
+"question": "斯皮什城堡位于哪个国家？",
+"options": [
+"波兰",
+"匈牙利",
+"奥地利",
+"斯洛伐克"
+]
+},
+"ja": {
+"question": "スピシュ城はどの国にある？",
+"options": [
+"ポーランド",
+"ハンガリー",
+"オーストリア",
+"スロバキア"
+]
+},
+"tr": {
+"question": "Spiš Kalesi: Burası hangi ülkededir?",
+"options": [
+"Polonya",
+"Macaristan",
+"Avusturya",
+"Slovakya"
+]
+},
+"de": {
+"question": "Zipser Burg: In welchem Land liegt dieser Ort?",
+"options": [
+"Polen",
+"Ungarn",
+"Österreich",
+"Slowakei"
+]
+},
+"id": {
+"question": "Kastil Spiš: di negara mana tempat ini berada?",
+"options": [
+"Polandia",
+"Hungaria",
+"Austria",
+"Slovakia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Orkhon Valley?",
+"options": [
+"Kazakhstan",
+"Mongolia",
+"China",
+"Kyrgyzstan"
+],
+"answer": 1,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Vallée de l’Orkhon : dans quel pays se trouve ce site ?",
+"options": [
+"Kazakhstan",
+"Mongolie",
+"Chine",
+"Kirghizstan"
+]
+},
+"es": {
+"question": "Valle del Orjón: ¿en qué país está este lugar?",
+"options": [
+"Kazajistán",
+"Mongolia",
+"China",
+"Kirguistán"
+]
+},
+"pt": {
+"question": "Vale do Orkhon: em que país fica este lugar?",
+"options": [
+"Cazaquistão",
+"Mongólia",
+"China",
+"Quirguistão"
+]
+},
+"it": {
+"question": "Valle dell’Orkhon: in quale paese si trova questo sito?",
+"options": [
+"Kazakistan",
+"Mongolia",
+"Cina",
+"Kirghizistan"
+]
+},
+"ru": {
+"question": "Долина Орхона: в какой стране находится это место?",
+"options": [
+"Казахстан",
+"Монголия",
+"Китай",
+"Киргизия"
+]
+},
+"zh": {
+"question": "鄂尔浑峡谷位于哪个国家？",
+"options": [
+"哈萨克斯坦",
+"蒙古",
+"中国",
+"吉尔吉斯斯坦"
+]
+},
+"ja": {
+"question": "オルホン渓谷はどの国にある？",
+"options": [
+"カザフスタン",
+"モンゴル",
+"中国",
+"キルギス"
+]
+},
+"tr": {
+"question": "Orhun Vadisi: Burası hangi ülkededir?",
+"options": [
+"Kazakistan",
+"Moğolistan",
+"Çin",
+"Kırgızistan"
+]
+},
+"de": {
+"question": "Orchon-Tal: In welchem Land liegt dieser Ort?",
+"options": [
+"Kasachstan",
+"Mongolei",
+"China",
+"Kirgisistan"
+]
+},
+"id": {
+"question": "Lembah Orkhon: di negara mana tempat ini berada?",
+"options": [
+"Kazakhstan",
+"Mongolia",
+"Tiongkok",
+"Kirgizstan"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Mesa Verde?",
+"options": [
+"United States",
+"Mexico",
+"Canada",
+"Peru"
+],
+"answer": 0,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Mesa Verde : dans quel pays se trouve ce site ?",
+"options": [
+"États-Unis",
+"Mexique",
+"Canada",
+"Pérou"
+]
+},
+"es": {
+"question": "Mesa Verde: ¿en qué país está este lugar?",
+"options": [
+"Estados Unidos",
+"México",
+"Canadá",
+"Perú"
+]
+},
+"pt": {
+"question": "Mesa Verde: em que país fica este lugar?",
+"options": [
+"Estados Unidos",
+"México",
+"Canadá",
+"Peru"
+]
+},
+"it": {
+"question": "Mesa Verde: in quale paese si trova questo sito?",
+"options": [
+"Stati Uniti",
+"Messico",
+"Canada",
+"Perù"
+]
+},
+"ru": {
+"question": "Меса-Верде: в какой стране находится это место?",
+"options": [
+"США",
+"Мексика",
+"Канада",
+"Перу"
+]
+},
+"zh": {
+"question": "梅萨维德位于哪个国家？",
+"options": [
+"美国",
+"墨西哥",
+"加拿大",
+"秘鲁"
+]
+},
+"ja": {
+"question": "メサ・ヴェルデはどの国にある？",
+"options": [
+"アメリカ合衆国",
+"メキシコ",
+"カナダ",
+"ペルー"
+]
+},
+"tr": {
+"question": "Mesa Verde: Burası hangi ülkededir?",
+"options": [
+"Amerika Birleşik Devletleri",
+"Meksika",
+"Kanada",
+"Peru"
+]
+},
+"de": {
+"question": "Mesa Verde: In welchem Land liegt dieser Ort?",
+"options": [
+"Vereinigte Staaten",
+"Mexiko",
+"Kanada",
+"Peru"
+]
+},
+"id": {
+"question": "Mesa Verde: di negara mana tempat ini berada?",
+"options": [
+"Amerika Serikat",
+"Meksiko",
+"Kanada",
+"Peru"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the trulli of Alberobello?",
+"options": [
+"Spain",
+"Greece",
+"Italy",
+"Malta"
+],
+"answer": 2,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Trulli d’Alberobello : dans quel pays se trouve ce site ?",
+"options": [
+"Espagne",
+"Grèce",
+"Italie",
+"Malte"
+]
+},
+"es": {
+"question": "Trulli de Alberobello: ¿en qué país está este lugar?",
+"options": [
+"España",
+"Grecia",
+"Italia",
+"Malta"
+]
+},
+"pt": {
+"question": "Trulli de Alberobello: em que país fica este lugar?",
+"options": [
+"Espanha",
+"Grécia",
+"Itália",
+"Malta"
+]
+},
+"it": {
+"question": "Trulli di Alberobello: in quale paese si trova questo sito?",
+"options": [
+"Spagna",
+"Grecia",
+"Italia",
+"Malta"
+]
+},
+"ru": {
+"question": "Трулли Альберобелло: в какой стране находится это место?",
+"options": [
+"Испания",
+"Греция",
+"Италия",
+"Мальта"
+]
+},
+"zh": {
+"question": "阿尔贝罗贝洛的特鲁利圆顶屋位于哪个国家？",
+"options": [
+"西班牙",
+"希腊",
+"意大利",
+"马耳他"
+]
+},
+"ja": {
+"question": "アルベロベッロのトゥルッリはどの国にある？",
+"options": [
+"スペイン",
+"ギリシャ",
+"イタリア",
+"マルタ"
+]
+},
+"tr": {
+"question": "Alberobello trulloları: Burası hangi ülkededir?",
+"options": [
+"İspanya",
+"Yunanistan",
+"İtalya",
+"Malta"
+]
+},
+"de": {
+"question": "Trulli von Alberobello: In welchem Land liegt dieser Ort?",
+"options": [
+"Spanien",
+"Griechenland",
+"Italien",
+"Malta"
+]
+},
+"id": {
+"question": "Trulli Alberobello: di negara mana tempat ini berada?",
+"options": [
+"Spanyol",
+"Yunani",
+"Italia",
+"Malta"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Cleopatra is a historical figure of which country?",
+"options": [
+"Greece",
+"Iran",
+"Italy",
+"Egypt"
+],
+"answer": 3,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Cléopâtre : de quel pays est-ce une figure historique ?",
+"options": [
+"Grèce",
+"Iran",
+"Italie",
+"Égypte"
+]
+},
+"es": {
+"question": "Cleopatra: ¿de qué país es una figura histórica?",
+"options": [
+"Grecia",
+"Irán",
+"Italia",
+"Egipto"
+]
+},
+"pt": {
+"question": "Cleópatra: é uma figura histórica de que país?",
+"options": [
+"Grécia",
+"Irã",
+"Itália",
+"Egito"
+]
+},
+"it": {
+"question": "Cleopatra: di quale paese è una figura storica?",
+"options": [
+"Grecia",
+"Iran",
+"Italia",
+"Egitto"
+]
+},
+"ru": {
+"question": "Клеопатра: историческая личность какой страны?",
+"options": [
+"Греция",
+"Иран",
+"Италия",
+"Египет"
+]
+},
+"zh": {
+"question": "克利奥帕特拉（埃及艳后）是哪个国家的历史人物？",
+"options": [
+"希腊",
+"伊朗",
+"意大利",
+"埃及"
+]
+},
+"ja": {
+"question": "クレオパトラはどの国の歴史的人物？",
+"options": [
+"ギリシャ",
+"イラン",
+"イタリア",
+"エジプト"
+]
+},
+"tr": {
+"question": "Kleopatra: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Yunanistan",
+"İran",
+"İtalya",
+"Mısır"
+]
+},
+"de": {
+"question": "Kleopatra: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Griechenland",
+"Iran",
+"Italien",
+"Ägypten"
+]
+},
+"id": {
+"question": "Cleopatra: tokoh sejarah negara mana?",
+"options": [
+"Yunani",
+"Iran",
+"Italia",
+"Mesir"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Ramesses II is a historical figure of which country?",
+"options": [
+"Iran",
+"Egypt",
+"Iraq",
+"Greece"
+],
+"answer": 1,
+"level": 1,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Ramsès II : de quel pays est-ce une figure historique ?",
+"options": [
+"Iran",
+"Égypte",
+"Irak",
+"Grèce"
+]
+},
+"es": {
+"question": "Ramsés II: ¿de qué país es una figura histórica?",
+"options": [
+"Irán",
+"Egipto",
+"Irak",
+"Grecia"
+]
+},
+"pt": {
+"question": "Ramsés II: é uma figura histórica de que país?",
+"options": [
+"Irã",
+"Egito",
+"Iraque",
+"Grécia"
+]
+},
+"it": {
+"question": "Ramses II: di quale paese è una figura storica?",
+"options": [
+"Iran",
+"Egitto",
+"Iraq",
+"Grecia"
+]
+},
+"ru": {
+"question": "Рамсес II: историческая личность какой страны?",
+"options": [
+"Иран",
+"Египет",
+"Ирак",
+"Греция"
+]
+},
+"zh": {
+"question": "拉美西斯二世是哪个国家的历史人物？",
+"options": [
+"伊朗",
+"埃及",
+"伊拉克",
+"希腊"
+]
+},
+"ja": {
+"question": "ラムセス2世はどの国の歴史的人物？",
+"options": [
+"イラン",
+"エジプト",
+"イラク",
+"ギリシャ"
+]
+},
+"tr": {
+"question": "II. Ramses: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"İran",
+"Mısır",
+"Irak",
+"Yunanistan"
+]
+},
+"de": {
+"question": "Ramses II.: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Iran",
+"Ägypten",
+"Irak",
+"Griechenland"
+]
+},
+"id": {
+"question": "Ramses II: tokoh sejarah negara mana?",
+"options": [
+"Iran",
+"Mesir",
+"Irak",
+"Yunani"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Joan of Arc is a historical figure of which country?",
+"options": [
+"France",
+"United Kingdom",
+"Spain",
+"Germany"
+],
+"answer": 0,
+"level": 1,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Jeanne d’Arc : de quel pays est-ce une figure historique ?",
+"options": [
+"France",
+"Royaume-Uni",
+"Espagne",
+"Allemagne"
+]
+},
+"es": {
+"question": "Juana de Arco: ¿de qué país es una figura histórica?",
+"options": [
+"Francia",
+"Reino Unido",
+"España",
+"Alemania"
+]
+},
+"pt": {
+"question": "Joana d’Arc: é uma figura histórica de que país?",
+"options": [
+"França",
+"Reino Unido",
+"Espanha",
+"Alemanha"
+]
+},
+"it": {
+"question": "Giovanna d’Arco: di quale paese è una figura storica?",
+"options": [
+"Francia",
+"Regno Unito",
+"Spagna",
+"Germania"
+]
+},
+"ru": {
+"question": "Жанна д’Арк: историческая личность какой страны?",
+"options": [
+"Франция",
+"Великобритания",
+"Испания",
+"Германия"
+]
+},
+"zh": {
+"question": "圣女贞德是哪个国家的历史人物？",
+"options": [
+"法国",
+"英国",
+"西班牙",
+"德国"
+]
+},
+"ja": {
+"question": "ジャンヌ・ダルクはどの国の歴史的人物？",
+"options": [
+"フランス",
+"イギリス",
+"スペイン",
+"ドイツ"
+]
+},
+"tr": {
+"question": "Jeanne d’Arc: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Fransa",
+"Birleşik Krallık",
+"İspanya",
+"Almanya"
+]
+},
+"de": {
+"question": "Jeanne d’Arc: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Frankreich",
+"Vereinigtes Königreich",
+"Spanien",
+"Deutschland"
+]
+},
+"id": {
+"question": "Jeanne d’Arc: tokoh sejarah negara mana?",
+"options": [
+"Prancis",
+"Inggris Raya",
+"Spanyol",
+"Jerman"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Napoleon Bonaparte is a historical figure of which country?",
+"options": [
+"Italy",
+"Austria",
+"France",
+"Russia"
+],
+"answer": 2,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Napoléon Bonaparte : de quel pays est-ce une figure historique ?",
+"options": [
+"Italie",
+"Autriche",
+"France",
+"Russie"
+]
+},
+"es": {
+"question": "Napoleón Bonaparte: ¿de qué país es una figura histórica?",
+"options": [
+"Italia",
+"Austria",
+"Francia",
+"Rusia"
+]
+},
+"pt": {
+"question": "Napoleão Bonaparte: é uma figura histórica de que país?",
+"options": [
+"Itália",
+"Áustria",
+"França",
+"Rússia"
+]
+},
+"it": {
+"question": "Napoleone Bonaparte: di quale paese è una figura storica?",
+"options": [
+"Italia",
+"Austria",
+"Francia",
+"Russia"
+]
+},
+"ru": {
+"question": "Наполеон Бонапарт: историческая личность какой страны?",
+"options": [
+"Италия",
+"Австрия",
+"Франция",
+"Россия"
+]
+},
+"zh": {
+"question": "拿破仑·波拿巴是哪个国家的历史人物？",
+"options": [
+"意大利",
+"奥地利",
+"法国",
+"俄罗斯"
+]
+},
+"ja": {
+"question": "ナポレオン・ボナパルトはどの国の歴史的人物？",
+"options": [
+"イタリア",
+"オーストリア",
+"フランス",
+"ロシア"
+]
+},
+"tr": {
+"question": "Napolyon Bonapart: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"İtalya",
+"Avusturya",
+"Fransa",
+"Rusya"
+]
+},
+"de": {
+"question": "Napoleon Bonaparte: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Italien",
+"Österreich",
+"Frankreich",
+"Russland"
+]
+},
+"id": {
+"question": "Napoleon Bonaparte: tokoh sejarah negara mana?",
+"options": [
+"Italia",
+"Austria",
+"Prancis",
+"Rusia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Charles de Gaulle is a historical figure of which country?",
+"options": [
+"Belgium",
+"Germany",
+"United Kingdom",
+"France"
+],
+"answer": 3,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Charles de Gaulle : de quel pays est-ce une figure historique ?",
+"options": [
+"Belgique",
+"Allemagne",
+"Royaume-Uni",
+"France"
+]
+},
+"es": {
+"question": "Charles de Gaulle: ¿de qué país es una figura histórica?",
+"options": [
+"Bélgica",
+"Alemania",
+"Reino Unido",
+"Francia"
+]
+},
+"pt": {
+"question": "Charles de Gaulle: é uma figura histórica de que país?",
+"options": [
+"Bélgica",
+"Alemanha",
+"Reino Unido",
+"França"
+]
+},
+"it": {
+"question": "Charles de Gaulle: di quale paese è una figura storica?",
+"options": [
+"Belgio",
+"Germania",
+"Regno Unito",
+"Francia"
+]
+},
+"ru": {
+"question": "Шарль де Голль: историческая личность какой страны?",
+"options": [
+"Бельгия",
+"Германия",
+"Великобритания",
+"Франция"
+]
+},
+"zh": {
+"question": "夏尔·戴高乐是哪个国家的历史人物？",
+"options": [
+"比利时",
+"德国",
+"英国",
+"法国"
+]
+},
+"ja": {
+"question": "シャルル・ド・ゴールはどの国の歴史的人物？",
+"options": [
+"ベルギー",
+"ドイツ",
+"イギリス",
+"フランス"
+]
+},
+"tr": {
+"question": "Charles de Gaulle: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Belçika",
+"Almanya",
+"Birleşik Krallık",
+"Fransa"
+]
+},
+"de": {
+"question": "Charles de Gaulle: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Belgien",
+"Deutschland",
+"Vereinigtes Königreich",
+"Frankreich"
+]
+},
+"id": {
+"question": "Charles de Gaulle: tokoh sejarah negara mana?",
+"options": [
+"Belgia",
+"Jerman",
+"Inggris Raya",
+"Prancis"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Abraham Lincoln is a historical figure of which country?",
+"options": [
+"United Kingdom",
+"United States",
+"Canada",
+"France"
+],
+"answer": 1,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Abraham Lincoln : de quel pays est-ce une figure historique ?",
+"options": [
+"Royaume-Uni",
+"États-Unis",
+"Canada",
+"France"
+]
+},
+"es": {
+"question": "Abraham Lincoln: ¿de qué país es una figura histórica?",
+"options": [
+"Reino Unido",
+"Estados Unidos",
+"Canadá",
+"Francia"
+]
+},
+"pt": {
+"question": "Abraham Lincoln: é uma figura histórica de que país?",
+"options": [
+"Reino Unido",
+"Estados Unidos",
+"Canadá",
+"França"
+]
+},
+"it": {
+"question": "Abraham Lincoln: di quale paese è una figura storica?",
+"options": [
+"Regno Unito",
+"Stati Uniti",
+"Canada",
+"Francia"
+]
+},
+"ru": {
+"question": "Авраам Линкольн: историческая личность какой страны?",
+"options": [
+"Великобритания",
+"США",
+"Канада",
+"Франция"
+]
+},
+"zh": {
+"question": "亚伯拉罕·林肯是哪个国家的历史人物？",
+"options": [
+"英国",
+"美国",
+"加拿大",
+"法国"
+]
+},
+"ja": {
+"question": "エイブラハム・リンカーンはどの国の歴史的人物？",
+"options": [
+"イギリス",
+"アメリカ合衆国",
+"カナダ",
+"フランス"
+]
+},
+"tr": {
+"question": "Abraham Lincoln: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Birleşik Krallık",
+"Amerika Birleşik Devletleri",
+"Kanada",
+"Fransa"
+]
+},
+"de": {
+"question": "Abraham Lincoln: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Vereinigtes Königreich",
+"Vereinigte Staaten",
+"Kanada",
+"Frankreich"
+]
+},
+"id": {
+"question": "Abraham Lincoln: tokoh sejarah negara mana?",
+"options": [
+"Inggris Raya",
+"Amerika Serikat",
+"Kanada",
+"Prancis"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "George Washington is a historical figure of which country?",
+"options": [
+"United States",
+"United Kingdom",
+"Ireland",
+"Australia"
+],
+"answer": 0,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "George Washington : de quel pays est-ce une figure historique ?",
+"options": [
+"États-Unis",
+"Royaume-Uni",
+"Irlande",
+"Australie"
+]
+},
+"es": {
+"question": "George Washington: ¿de qué país es una figura histórica?",
+"options": [
+"Estados Unidos",
+"Reino Unido",
+"Irlanda",
+"Australia"
+]
+},
+"pt": {
+"question": "George Washington: é uma figura histórica de que país?",
+"options": [
+"Estados Unidos",
+"Reino Unido",
+"Irlanda",
+"Austrália"
+]
+},
+"it": {
+"question": "George Washington: di quale paese è una figura storica?",
+"options": [
+"Stati Uniti",
+"Regno Unito",
+"Irlanda",
+"Australia"
+]
+},
+"ru": {
+"question": "Джордж Вашингтон: историческая личность какой страны?",
+"options": [
+"США",
+"Великобритания",
+"Ирландия",
+"Австралия"
+]
+},
+"zh": {
+"question": "乔治·华盛顿是哪个国家的历史人物？",
+"options": [
+"美国",
+"英国",
+"爱尔兰",
+"澳大利亚"
+]
+},
+"ja": {
+"question": "ジョージ・ワシントンはどの国の歴史的人物？",
+"options": [
+"アメリカ合衆国",
+"イギリス",
+"アイルランド",
+"オーストラリア"
+]
+},
+"tr": {
+"question": "George Washington: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Amerika Birleşik Devletleri",
+"Birleşik Krallık",
+"İrlanda",
+"Avustralya"
+]
+},
+"de": {
+"question": "George Washington: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Vereinigte Staaten",
+"Vereinigtes Königreich",
+"Irland",
+"Australien"
+]
+},
+"id": {
+"question": "George Washington: tokoh sejarah negara mana?",
+"options": [
+"Amerika Serikat",
+"Inggris Raya",
+"Irlandia",
+"Australia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Mahatma Gandhi is a historical figure of which country?",
+"options": [
+"Pakistan",
+"Sri Lanka",
+"India",
+"Nepal"
+],
+"answer": 2,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Mahatma Gandhi : de quel pays est-ce une figure historique ?",
+"options": [
+"Pakistan",
+"Sri Lanka",
+"Inde",
+"Népal"
+]
+},
+"es": {
+"question": "Mahatma Gandhi: ¿de qué país es una figura histórica?",
+"options": [
+"Pakistán",
+"Sri Lanka",
+"India",
+"Nepal"
+]
+},
+"pt": {
+"question": "Mahatma Gandhi: é uma figura histórica de que país?",
+"options": [
+"Paquistão",
+"Sri Lanka",
+"Índia",
+"Nepal"
+]
+},
+"it": {
+"question": "Mahatma Gandhi: di quale paese è una figura storica?",
+"options": [
+"Pakistan",
+"Sri Lanka",
+"India",
+"Nepal"
+]
+},
+"ru": {
+"question": "Махатма Ганди: историческая личность какой страны?",
+"options": [
+"Пакистан",
+"Шри-Ланка",
+"Индия",
+"Непал"
+]
+},
+"zh": {
+"question": "圣雄甘地是哪个国家的历史人物？",
+"options": [
+"巴基斯坦",
+"斯里兰卡",
+"印度",
+"尼泊尔"
+]
+},
+"ja": {
+"question": "マハトマ・ガンディーはどの国の歴史的人物？",
+"options": [
+"パキスタン",
+"スリランカ",
+"インド",
+"ネパール"
+]
+},
+"tr": {
+"question": "Mahatma Gandhi: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Pakistan",
+"Sri Lanka",
+"Hindistan",
+"Nepal"
+]
+},
+"de": {
+"question": "Mahatma Gandhi: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Pakistan",
+"Sri Lanka",
+"Indien",
+"Nepal"
+]
+},
+"id": {
+"question": "Mahatma Gandhi: tokoh sejarah negara mana?",
+"options": [
+"Pakistan",
+"Sri Lanka",
+"India",
+"Nepal"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Nelson Mandela is a historical figure of which country?",
+"options": [
+"Kenya",
+"Ghana",
+"Nigeria",
+"South Africa"
+],
+"answer": 3,
+"level": 1,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Nelson Mandela : de quel pays est-ce une figure historique ?",
+"options": [
+"Kenya",
+"Ghana",
+"Nigeria",
+"Afrique du Sud"
+]
+},
+"es": {
+"question": "Nelson Mandela: ¿de qué país es una figura histórica?",
+"options": [
+"Kenia",
+"Ghana",
+"Nigeria",
+"Sudáfrica"
+]
+},
+"pt": {
+"question": "Nelson Mandela: é uma figura histórica de que país?",
+"options": [
+"Quênia",
+"Gana",
+"Nigéria",
+"África do Sul"
+]
+},
+"it": {
+"question": "Nelson Mandela: di quale paese è una figura storica?",
+"options": [
+"Kenya",
+"Ghana",
+"Nigeria",
+"Sudafrica"
+]
+},
+"ru": {
+"question": "Нельсон Мандела: историческая личность какой страны?",
+"options": [
+"Кения",
+"Гана",
+"Нигерия",
+"Южно-Африканская Республика"
+]
+},
+"zh": {
+"question": "纳尔逊·曼德拉是哪个国家的历史人物？",
+"options": [
+"肯尼亚",
+"加纳",
+"尼日利亚",
+"南非"
+]
+},
+"ja": {
+"question": "ネルソン・マンデラはどの国の歴史的人物？",
+"options": [
+"ケニア",
+"ガーナ",
+"ナイジェリア",
+"南アフリカ"
+]
+},
+"tr": {
+"question": "Nelson Mandela: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Kenya",
+"Gana",
+"Nijerya",
+"Güney Afrika"
+]
+},
+"de": {
+"question": "Nelson Mandela: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Kenia",
+"Ghana",
+"Nigeria",
+"Südafrika"
+]
+},
+"id": {
+"question": "Nelson Mandela: tokoh sejarah negara mana?",
+"options": [
+"Kenya",
+"Ghana",
+"Nigeria",
+"Afrika Selatan"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Winston Churchill is a historical figure of which country?",
+"options": [
+"United States",
+"United Kingdom",
+"Canada",
+"Australia"
+],
+"answer": 1,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Winston Churchill : de quel pays est-ce une figure historique ?",
+"options": [
+"États-Unis",
+"Royaume-Uni",
+"Canada",
+"Australie"
+]
+},
+"es": {
+"question": "Winston Churchill: ¿de qué país es una figura histórica?",
+"options": [
+"Estados Unidos",
+"Reino Unido",
+"Canadá",
+"Australia"
+]
+},
+"pt": {
+"question": "Winston Churchill: é uma figura histórica de que país?",
+"options": [
+"Estados Unidos",
+"Reino Unido",
+"Canadá",
+"Austrália"
+]
+},
+"it": {
+"question": "Winston Churchill: di quale paese è una figura storica?",
+"options": [
+"Stati Uniti",
+"Regno Unito",
+"Canada",
+"Australia"
+]
+},
+"ru": {
+"question": "Уинстон Черчилль: историческая личность какой страны?",
+"options": [
+"США",
+"Великобритания",
+"Канада",
+"Австралия"
+]
+},
+"zh": {
+"question": "温斯顿·丘吉尔是哪个国家的历史人物？",
+"options": [
+"美国",
+"英国",
+"加拿大",
+"澳大利亚"
+]
+},
+"ja": {
+"question": "ウィンストン・チャーチルはどの国の歴史的人物？",
+"options": [
+"アメリカ合衆国",
+"イギリス",
+"カナダ",
+"オーストラリア"
+]
+},
+"tr": {
+"question": "Winston Churchill: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Amerika Birleşik Devletleri",
+"Birleşik Krallık",
+"Kanada",
+"Avustralya"
+]
+},
+"de": {
+"question": "Winston Churchill: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Vereinigte Staaten",
+"Vereinigtes Königreich",
+"Kanada",
+"Australien"
+]
+},
+"id": {
+"question": "Winston Churchill: tokoh sejarah negara mana?",
+"options": [
+"Amerika Serikat",
+"Inggris Raya",
+"Kanada",
+"Australia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Queen Victoria is a historical figure of which country?",
+"options": [
+"United Kingdom",
+"Germany",
+"Netherlands",
+"Denmark"
+],
+"answer": 0,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Reine Victoria : de quel pays est-ce une figure historique ?",
+"options": [
+"Royaume-Uni",
+"Allemagne",
+"Pays-Bas",
+"Danemark"
+]
+},
+"es": {
+"question": "Reina Victoria: ¿de qué país es una figura histórica?",
+"options": [
+"Reino Unido",
+"Alemania",
+"Países Bajos",
+"Dinamarca"
+]
+},
+"pt": {
+"question": "Rainha Vitória: é uma figura histórica de que país?",
+"options": [
+"Reino Unido",
+"Alemanha",
+"Países Baixos",
+"Dinamarca"
+]
+},
+"it": {
+"question": "Regina Vittoria: di quale paese è una figura storica?",
+"options": [
+"Regno Unito",
+"Germania",
+"Paesi Bassi",
+"Danimarca"
+]
+},
+"ru": {
+"question": "Королева Виктория: историческая личность какой страны?",
+"options": [
+"Великобритания",
+"Германия",
+"Нидерланды",
+"Дания"
+]
+},
+"zh": {
+"question": "维多利亚女王是哪个国家的历史人物？",
+"options": [
+"英国",
+"德国",
+"荷兰",
+"丹麦"
+]
+},
+"ja": {
+"question": "ヴィクトリア女王はどの国の歴史的人物？",
+"options": [
+"イギリス",
+"ドイツ",
+"オランダ",
+"デンマーク"
+]
+},
+"tr": {
+"question": "Kraliçe Victoria: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Birleşik Krallık",
+"Almanya",
+"Hollanda",
+"Danimarka"
+]
+},
+"de": {
+"question": "Königin Victoria: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Vereinigtes Königreich",
+"Deutschland",
+"Niederlande",
+"Dänemark"
+]
+},
+"id": {
+"question": "Ratu Victoria: tokoh sejarah negara mana?",
+"options": [
+"Inggris Raya",
+"Jerman",
+"Belanda",
+"Denmark"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Henry VIII is a historical figure of which country?",
+"options": [
+"France",
+"Spain",
+"United Kingdom",
+"Netherlands"
+],
+"answer": 2,
+"level": 1,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Henri VIII : de quel pays est-ce une figure historique ?",
+"options": [
+"France",
+"Espagne",
+"Royaume-Uni",
+"Pays-Bas"
+]
+},
+"es": {
+"question": "Enrique VIII: ¿de qué país es una figura histórica?",
+"options": [
+"Francia",
+"España",
+"Reino Unido",
+"Países Bajos"
+]
+},
+"pt": {
+"question": "Henrique VIII: é uma figura histórica de que país?",
+"options": [
+"França",
+"Espanha",
+"Reino Unido",
+"Países Baixos"
+]
+},
+"it": {
+"question": "Enrico VIII: di quale paese è una figura storica?",
+"options": [
+"Francia",
+"Spagna",
+"Regno Unito",
+"Paesi Bassi"
+]
+},
+"ru": {
+"question": "Генрих VIII: историческая личность какой страны?",
+"options": [
+"Франция",
+"Испания",
+"Великобритания",
+"Нидерланды"
+]
+},
+"zh": {
+"question": "亨利八世是哪个国家的历史人物？",
+"options": [
+"法国",
+"西班牙",
+"英国",
+"荷兰"
+]
+},
+"ja": {
+"question": "ヘンリー8世はどの国の歴史的人物？",
+"options": [
+"フランス",
+"スペイン",
+"イギリス",
+"オランダ"
+]
+},
+"tr": {
+"question": "VIII. Henry: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Fransa",
+"İspanya",
+"Birleşik Krallık",
+"Hollanda"
+]
+},
+"de": {
+"question": "Heinrich VIII.: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Frankreich",
+"Spanien",
+"Vereinigtes Königreich",
+"Niederlande"
+]
+},
+"id": {
+"question": "Henry VIII: tokoh sejarah negara mana?",
+"options": [
+"Prancis",
+"Spanyol",
+"Inggris Raya",
+"Belanda"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Margaret Thatcher is a historical figure of which country?",
+"options": [
+"United States",
+"Ireland",
+"New Zealand",
+"United Kingdom"
+],
+"answer": 3,
+"level": 1,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Margaret Thatcher : de quel pays est-ce une figure historique ?",
+"options": [
+"États-Unis",
+"Irlande",
+"Nouvelle-Zélande",
+"Royaume-Uni"
+]
+},
+"es": {
+"question": "Margaret Thatcher: ¿de qué país es una figura histórica?",
+"options": [
+"Estados Unidos",
+"Irlanda",
+"Nueva Zelanda",
+"Reino Unido"
+]
+},
+"pt": {
+"question": "Margaret Thatcher: é uma figura histórica de que país?",
+"options": [
+"Estados Unidos",
+"Irlanda",
+"Nova Zelândia",
+"Reino Unido"
+]
+},
+"it": {
+"question": "Margaret Thatcher: di quale paese è una figura storica?",
+"options": [
+"Stati Uniti",
+"Irlanda",
+"Nuova Zelanda",
+"Regno Unito"
+]
+},
+"ru": {
+"question": "Маргарет Тэтчер: историческая личность какой страны?",
+"options": [
+"США",
+"Ирландия",
+"Новая Зеландия",
+"Великобритания"
+]
+},
+"zh": {
+"question": "玛格丽特·撒切尔是哪个国家的历史人物？",
+"options": [
+"美国",
+"爱尔兰",
+"新西兰",
+"英国"
+]
+},
+"ja": {
+"question": "マーガレット・サッチャーはどの国の歴史的人物？",
+"options": [
+"アメリカ合衆国",
+"アイルランド",
+"ニュージーランド",
+"イギリス"
+]
+},
+"tr": {
+"question": "Margaret Thatcher: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Amerika Birleşik Devletleri",
+"İrlanda",
+"Yeni Zelanda",
+"Birleşik Krallık"
+]
+},
+"de": {
+"question": "Margaret Thatcher: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Vereinigte Staaten",
+"Irland",
+"Neuseeland",
+"Vereinigtes Königreich"
+]
+},
+"id": {
+"question": "Margaret Thatcher: tokoh sejarah negara mana?",
+"options": [
+"Amerika Serikat",
+"Irlandia",
+"Selandia Baru",
+"Inggris Raya"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Genghis Khan is a historical figure of which country?",
+"options": [
+"South Korea",
+"Mongolia",
+"Japan",
+"Iran"
+],
+"answer": 1,
+"level": 1,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Gengis Khan : de quel pays est-ce une figure historique ?",
+"options": [
+"Corée du Sud",
+"Mongolie",
+"Japon",
+"Iran"
+]
+},
+"es": {
+"question": "Gengis Kan: ¿de qué país es una figura histórica?",
+"options": [
+"Corea del Sur",
+"Mongolia",
+"Japón",
+"Irán"
+]
+},
+"pt": {
+"question": "Gengis Khan: é uma figura histórica de que país?",
+"options": [
+"Coreia do Sul",
+"Mongólia",
+"Japão",
+"Irã"
+]
+},
+"it": {
+"question": "Gengis Khan: di quale paese è una figura storica?",
+"options": [
+"Corea del Sud",
+"Mongolia",
+"Giappone",
+"Iran"
+]
+},
+"ru": {
+"question": "Чингисхан: историческая личность какой страны?",
+"options": [
+"Южная Корея",
+"Монголия",
+"Япония",
+"Иран"
+]
+},
+"zh": {
+"question": "成吉思汗是哪个国家的历史人物？",
+"options": [
+"韩国",
+"蒙古",
+"日本",
+"伊朗"
+]
+},
+"ja": {
+"question": "チンギス・ハンはどの国の歴史的人物？",
+"options": [
+"韓国",
+"モンゴル",
+"日本",
+"イラン"
+]
+},
+"tr": {
+"question": "Cengiz Han: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Güney Kore",
+"Moğolistan",
+"Japonya",
+"İran"
+]
+},
+"de": {
+"question": "Dschingis Khan: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Südkorea",
+"Mongolei",
+"Japan",
+"Iran"
+]
+},
+"id": {
+"question": "Jenghis Khan: tokoh sejarah negara mana?",
+"options": [
+"Korea Selatan",
+"Mongolia",
+"Jepang",
+"Iran"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Catherine the Great is a historical figure of which country?",
+"options": [
+"Russia",
+"Poland",
+"Sweden",
+"Austria"
+],
+"answer": 0,
+"level": 1,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Catherine la Grande : de quel pays est-ce une figure historique ?",
+"options": [
+"Russie",
+"Pologne",
+"Suède",
+"Autriche"
+]
+},
+"es": {
+"question": "Catalina la Grande: ¿de qué país es una figura histórica?",
+"options": [
+"Rusia",
+"Polonia",
+"Suecia",
+"Austria"
+]
+},
+"pt": {
+"question": "Catarina, a Grande: é uma figura histórica de que país?",
+"options": [
+"Rússia",
+"Polônia",
+"Suécia",
+"Áustria"
+]
+},
+"it": {
+"question": "Caterina la Grande: di quale paese è una figura storica?",
+"options": [
+"Russia",
+"Polonia",
+"Svezia",
+"Austria"
+]
+},
+"ru": {
+"question": "Екатерина Великая: историческая личность какой страны?",
+"options": [
+"Россия",
+"Польша",
+"Швеция",
+"Австрия"
+]
+},
+"zh": {
+"question": "叶卡捷琳娜大帝是哪个国家的历史人物？",
+"options": [
+"俄罗斯",
+"波兰",
+"瑞典",
+"奥地利"
+]
+},
+"ja": {
+"question": "エカチェリーナ2世はどの国の歴史的人物？",
+"options": [
+"ロシア",
+"ポーランド",
+"スウェーデン",
+"オーストリア"
+]
+},
+"tr": {
+"question": "Büyük Katerina: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Rusya",
+"Polonya",
+"İsveç",
+"Avusturya"
+]
+},
+"de": {
+"question": "Katharina die Große: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Russland",
+"Polen",
+"Schweden",
+"Österreich"
+]
+},
+"id": {
+"question": "Yekaterina yang Agung: tokoh sejarah negara mana?",
+"options": [
+"Rusia",
+"Polandia",
+"Swedia",
+"Austria"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Mustafa Kemal Atatürk is a historical figure of which country?",
+"options": [
+"Greece",
+"Iran",
+"Turkey",
+"Egypt"
+],
+"answer": 2,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Mustafa Kemal Atatürk : de quel pays est-ce une figure historique ?",
+"options": [
+"Grèce",
+"Iran",
+"Turquie",
+"Égypte"
+]
+},
+"es": {
+"question": "Mustafa Kemal Atatürk: ¿de qué país es una figura histórica?",
+"options": [
+"Grecia",
+"Irán",
+"Turquía",
+"Egipto"
+]
+},
+"pt": {
+"question": "Mustafa Kemal Atatürk: é uma figura histórica de que país?",
+"options": [
+"Grécia",
+"Irã",
+"Turquia",
+"Egito"
+]
+},
+"it": {
+"question": "Mustafa Kemal Atatürk: di quale paese è una figura storica?",
+"options": [
+"Grecia",
+"Iran",
+"Turchia",
+"Egitto"
+]
+},
+"ru": {
+"question": "Мустафа Кемаль Ататюрк: историческая личность какой страны?",
+"options": [
+"Греция",
+"Иран",
+"Турция",
+"Египет"
+]
+},
+"zh": {
+"question": "穆斯塔法·凯末尔·阿塔图尔克是哪个国家的历史人物？",
+"options": [
+"希腊",
+"伊朗",
+"土耳其",
+"埃及"
+]
+},
+"ja": {
+"question": "ムスタファ・ケマル・アタテュルクはどの国の歴史的人物？",
+"options": [
+"ギリシャ",
+"イラン",
+"トルコ",
+"エジプト"
+]
+},
+"tr": {
+"question": "Mustafa Kemal Atatürk: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Yunanistan",
+"İran",
+"Türkiye",
+"Mısır"
+]
+},
+"de": {
+"question": "Mustafa Kemal Atatürk: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Griechenland",
+"Iran",
+"Türkei",
+"Ägypten"
+]
+},
+"id": {
+"question": "Mustafa Kemal Atatürk: tokoh sejarah negara mana?",
+"options": [
+"Yunani",
+"Iran",
+"Turki",
+"Mesir"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Franklin D. Roosevelt is a historical figure of which country?",
+"options": [
+"United Kingdom",
+"Canada",
+"Netherlands",
+"United States"
+],
+"answer": 3,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Franklin D. Roosevelt : de quel pays est-ce une figure historique ?",
+"options": [
+"Royaume-Uni",
+"Canada",
+"Pays-Bas",
+"États-Unis"
+]
+},
+"es": {
+"question": "Franklin D. Roosevelt: ¿de qué país es una figura histórica?",
+"options": [
+"Reino Unido",
+"Canadá",
+"Países Bajos",
+"Estados Unidos"
+]
+},
+"pt": {
+"question": "Franklin D. Roosevelt: é uma figura histórica de que país?",
+"options": [
+"Reino Unido",
+"Canadá",
+"Países Baixos",
+"Estados Unidos"
+]
+},
+"it": {
+"question": "Franklin D. Roosevelt: di quale paese è una figura storica?",
+"options": [
+"Regno Unito",
+"Canada",
+"Paesi Bassi",
+"Stati Uniti"
+]
+},
+"ru": {
+"question": "Франклин Д. Рузвельт: историческая личность какой страны?",
+"options": [
+"Великобритания",
+"Канада",
+"Нидерланды",
+"США"
+]
+},
+"zh": {
+"question": "富兰克林·D·罗斯福是哪个国家的历史人物？",
+"options": [
+"英国",
+"加拿大",
+"荷兰",
+"美国"
+]
+},
+"ja": {
+"question": "フランクリン・ルーズベルトはどの国の歴史的人物？",
+"options": [
+"イギリス",
+"カナダ",
+"オランダ",
+"アメリカ合衆国"
+]
+},
+"tr": {
+"question": "Franklin D. Roosevelt: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Birleşik Krallık",
+"Kanada",
+"Hollanda",
+"Amerika Birleşik Devletleri"
+]
+},
+"de": {
+"question": "Franklin D. Roosevelt: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Vereinigtes Königreich",
+"Kanada",
+"Niederlande",
+"Vereinigte Staaten"
+]
+},
+"id": {
+"question": "Franklin D. Roosevelt: tokoh sejarah negara mana?",
+"options": [
+"Inggris Raya",
+"Kanada",
+"Belanda",
+"Amerika Serikat"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Simón Bolívar is a historical figure of which country?",
+"options": [
+"Argentina",
+"Venezuela",
+"Chile",
+"Mexico"
+],
+"answer": 1,
+"level": 1,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Simón Bolívar : de quel pays est-ce une figure historique ?",
+"options": [
+"Argentine",
+"Venezuela",
+"Chili",
+"Mexique"
+]
+},
+"es": {
+"question": "Simón Bolívar: ¿de qué país es una figura histórica?",
+"options": [
+"Argentina",
+"Venezuela",
+"Chile",
+"México"
+]
+},
+"pt": {
+"question": "Simón Bolívar: é uma figura histórica de que país?",
+"options": [
+"Argentina",
+"Venezuela",
+"Chile",
+"México"
+]
+},
+"it": {
+"question": "Simón Bolívar: di quale paese è una figura storica?",
+"options": [
+"Argentina",
+"Venezuela",
+"Cile",
+"Messico"
+]
+},
+"ru": {
+"question": "Симон Боливар: историческая личность какой страны?",
+"options": [
+"Аргентина",
+"Венесуэла",
+"Чили",
+"Мексика"
+]
+},
+"zh": {
+"question": "西蒙·玻利瓦尔是哪个国家的历史人物？",
+"options": [
+"阿根廷",
+"委内瑞拉",
+"智利",
+"墨西哥"
+]
+},
+"ja": {
+"question": "シモン・ボリバルはどの国の歴史的人物？",
+"options": [
+"アルゼンチン",
+"ベネズエラ",
+"チリ",
+"メキシコ"
+]
+},
+"tr": {
+"question": "Simón Bolívar: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Arjantin",
+"Venezuela",
+"Şili",
+"Meksika"
+]
+},
+"de": {
+"question": "Simón Bolívar: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Argentinien",
+"Venezuela",
+"Chile",
+"Mexiko"
+]
+},
+"id": {
+"question": "Simón Bolívar: tokoh sejarah negara mana?",
+"options": [
+"Argentina",
+"Venezuela",
+"Cile",
+"Meksiko"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Otto von Bismarck is a historical figure of which country?",
+"options": [
+"Germany",
+"Austria",
+"Netherlands",
+"Poland"
+],
+"answer": 0,
+"level": 2,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Otto von Bismarck : de quel pays est-ce une figure historique ?",
+"options": [
+"Allemagne",
+"Autriche",
+"Pays-Bas",
+"Pologne"
+]
+},
+"es": {
+"question": "Otto von Bismarck: ¿de qué país es una figura histórica?",
+"options": [
+"Alemania",
+"Austria",
+"Países Bajos",
+"Polonia"
+]
+},
+"pt": {
+"question": "Otto von Bismarck: é uma figura histórica de que país?",
+"options": [
+"Alemanha",
+"Áustria",
+"Países Baixos",
+"Polônia"
+]
+},
+"it": {
+"question": "Otto von Bismarck: di quale paese è una figura storica?",
+"options": [
+"Germania",
+"Austria",
+"Paesi Bassi",
+"Polonia"
+]
+},
+"ru": {
+"question": "Отто фон Бисмарк: историческая личность какой страны?",
+"options": [
+"Германия",
+"Австрия",
+"Нидерланды",
+"Польша"
+]
+},
+"zh": {
+"question": "奥托·冯·俾斯麦是哪个国家的历史人物？",
+"options": [
+"德国",
+"奥地利",
+"荷兰",
+"波兰"
+]
+},
+"ja": {
+"question": "オットー・フォン・ビスマルクはどの国の歴史的人物？",
+"options": [
+"ドイツ",
+"オーストリア",
+"オランダ",
+"ポーランド"
+]
+},
+"tr": {
+"question": "Otto von Bismarck: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Almanya",
+"Avusturya",
+"Hollanda",
+"Polonya"
+]
+},
+"de": {
+"question": "Otto von Bismarck: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Deutschland",
+"Österreich",
+"Niederlande",
+"Polen"
+]
+},
+"id": {
+"question": "Otto von Bismarck: tokoh sejarah negara mana?",
+"options": [
+"Jerman",
+"Austria",
+"Belanda",
+"Polandia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Giuseppe Garibaldi is a historical figure of which country?",
+"options": [
+"Spain",
+"Greece",
+"Italy",
+"Portugal"
+],
+"answer": 2,
+"level": 2,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Giuseppe Garibaldi : de quel pays est-ce une figure historique ?",
+"options": [
+"Espagne",
+"Grèce",
+"Italie",
+"Portugal"
+]
+},
+"es": {
+"question": "Giuseppe Garibaldi: ¿de qué país es una figura histórica?",
+"options": [
+"España",
+"Grecia",
+"Italia",
+"Portugal"
+]
+},
+"pt": {
+"question": "Giuseppe Garibaldi: é uma figura histórica de que país?",
+"options": [
+"Espanha",
+"Grécia",
+"Itália",
+"Portugal"
+]
+},
+"it": {
+"question": "Giuseppe Garibaldi: di quale paese è una figura storica?",
+"options": [
+"Spagna",
+"Grecia",
+"Italia",
+"Portogallo"
+]
+},
+"ru": {
+"question": "Джузеппе Гарибальди: историческая личность какой страны?",
+"options": [
+"Испания",
+"Греция",
+"Италия",
+"Португалия"
+]
+},
+"zh": {
+"question": "朱塞佩·加里波第是哪个国家的历史人物？",
+"options": [
+"西班牙",
+"希腊",
+"意大利",
+"葡萄牙"
+]
+},
+"ja": {
+"question": "ジュゼッペ・ガリバルディはどの国の歴史的人物？",
+"options": [
+"スペイン",
+"ギリシャ",
+"イタリア",
+"ポルトガル"
+]
+},
+"tr": {
+"question": "Giuseppe Garibaldi: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"İspanya",
+"Yunanistan",
+"İtalya",
+"Portekiz"
+]
+},
+"de": {
+"question": "Giuseppe Garibaldi: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Spanien",
+"Griechenland",
+"Italien",
+"Portugal"
+]
+},
+"id": {
+"question": "Giuseppe Garibaldi: tokoh sejarah negara mana?",
+"options": [
+"Spanyol",
+"Yunani",
+"Italia",
+"Portugal"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Shaka Zulu is a historical figure of which country?",
+"options": [
+"Kenya",
+"Nigeria",
+"Ethiopia",
+"South Africa"
+],
+"answer": 3,
+"level": 2,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Chaka Zoulou : de quel pays est-ce une figure historique ?",
+"options": [
+"Kenya",
+"Nigeria",
+"Éthiopie",
+"Afrique du Sud"
+]
+},
+"es": {
+"question": "Shaka Zulú: ¿de qué país es una figura histórica?",
+"options": [
+"Kenia",
+"Nigeria",
+"Etiopía",
+"Sudáfrica"
+]
+},
+"pt": {
+"question": "Shaka Zulu: é uma figura histórica de que país?",
+"options": [
+"Quênia",
+"Nigéria",
+"Etiópia",
+"África do Sul"
+]
+},
+"it": {
+"question": "Shaka Zulu: di quale paese è una figura storica?",
+"options": [
+"Kenya",
+"Nigeria",
+"Etiopia",
+"Sudafrica"
+]
+},
+"ru": {
+"question": "Чака Зулу: историческая личность какой страны?",
+"options": [
+"Кения",
+"Нигерия",
+"Эфиопия",
+"Южно-Африканская Республика"
+]
+},
+"zh": {
+"question": "祖鲁王恰卡是哪个国家的历史人物？",
+"options": [
+"肯尼亚",
+"尼日利亚",
+"埃塞俄比亚",
+"南非"
+]
+},
+"ja": {
+"question": "シャカ・ズールーはどの国の歴史的人物？",
+"options": [
+"ケニア",
+"ナイジェリア",
+"エチオピア",
+"南アフリカ"
+]
+},
+"tr": {
+"question": "Şaka Zulu: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Kenya",
+"Nijerya",
+"Etiyopya",
+"Güney Afrika"
+]
+},
+"de": {
+"question": "Shaka Zulu: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Kenia",
+"Nigeria",
+"Äthiopien",
+"Südafrika"
+]
+},
+"id": {
+"question": "Shaka Zulu: tokoh sejarah negara mana?",
+"options": [
+"Kenya",
+"Nigeria",
+"Etiopia",
+"Afrika Selatan"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Indira Gandhi is a historical figure of which country?",
+"options": [
+"Bangladesh",
+"India",
+"Sri Lanka",
+"Malaysia"
+],
+"answer": 1,
+"level": 2,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Indira Gandhi : de quel pays est-ce une figure historique ?",
+"options": [
+"Bangladesh",
+"Inde",
+"Sri Lanka",
+"Malaisie"
+]
+},
+"es": {
+"question": "Indira Gandhi: ¿de qué país es una figura histórica?",
+"options": [
+"Bangladés",
+"India",
+"Sri Lanka",
+"Malasia"
+]
+},
+"pt": {
+"question": "Indira Gandhi: é uma figura histórica de que país?",
+"options": [
+"Bangladesh",
+"Índia",
+"Sri Lanka",
+"Malásia"
+]
+},
+"it": {
+"question": "Indira Gandhi: di quale paese è una figura storica?",
+"options": [
+"Bangladesh",
+"India",
+"Sri Lanka",
+"Malaysia"
+]
+},
+"ru": {
+"question": "Индира Ганди: историческая личность какой страны?",
+"options": [
+"Бангладеш",
+"Индия",
+"Шри-Ланка",
+"Малайзия"
+]
+},
+"zh": {
+"question": "英迪拉·甘地是哪个国家的历史人物？",
+"options": [
+"孟加拉国",
+"印度",
+"斯里兰卡",
+"马来西亚"
+]
+},
+"ja": {
+"question": "インディラ・ガンディーはどの国の歴史的人物？",
+"options": [
+"バングラデシュ",
+"インド",
+"スリランカ",
+"マレーシア"
+]
+},
+"tr": {
+"question": "İndira Gandhi: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Bangladeş",
+"Hindistan",
+"Sri Lanka",
+"Malezya"
+]
+},
+"de": {
+"question": "Indira Gandhi: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Bangladesch",
+"Indien",
+"Sri Lanka",
+"Malaysia"
+]
+},
+"id": {
+"question": "Indira Gandhi: tokoh sejarah negara mana?",
+"options": [
+"Bangladesh",
+"India",
+"Sri Lanka",
+"Malaysia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Jawaharlal Nehru is a historical figure of which country?",
+"options": [
+"India",
+"Nepal",
+"Indonesia",
+"Thailand"
+],
+"answer": 0,
+"level": 2,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Jawaharlal Nehru : de quel pays est-ce une figure historique ?",
+"options": [
+"Inde",
+"Népal",
+"Indonésie",
+"Thaïlande"
+]
+},
+"es": {
+"question": "Jawaharlal Nehru: ¿de qué país es una figura histórica?",
+"options": [
+"India",
+"Nepal",
+"Indonesia",
+"Tailandia"
+]
+},
+"pt": {
+"question": "Jawaharlal Nehru: é uma figura histórica de que país?",
+"options": [
+"Índia",
+"Nepal",
+"Indonésia",
+"Tailândia"
+]
+},
+"it": {
+"question": "Jawaharlal Nehru: di quale paese è una figura storica?",
+"options": [
+"India",
+"Nepal",
+"Indonesia",
+"Thailandia"
+]
+},
+"ru": {
+"question": "Джавахарлал Неру: историческая личность какой страны?",
+"options": [
+"Индия",
+"Непал",
+"Индонезия",
+"Таиланд"
+]
+},
+"zh": {
+"question": "贾瓦哈拉尔·尼赫鲁是哪个国家的历史人物？",
+"options": [
+"印度",
+"尼泊尔",
+"印度尼西亚",
+"泰国"
+]
+},
+"ja": {
+"question": "ジャワハルラール・ネルーはどの国の歴史的人物？",
+"options": [
+"インド",
+"ネパール",
+"インドネシア",
+"タイ"
+]
+},
+"tr": {
+"question": "Cevahirlal Nehru: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Hindistan",
+"Nepal",
+"Endonezya",
+"Tayland"
+]
+},
+"de": {
+"question": "Jawaharlal Nehru: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Indien",
+"Nepal",
+"Indonesien",
+"Thailand"
+]
+},
+"id": {
+"question": "Jawaharlal Nehru: tokoh sejarah negara mana?",
+"options": [
+"India",
+"Nepal",
+"Indonesia",
+"Thailand"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Qin Shi Huang is a historical figure of which country?",
+"options": [
+"South Korea",
+"Japan",
+"China",
+"Vietnam"
+],
+"answer": 2,
+"level": 2,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Qin Shi Huang : de quel pays est-ce une figure historique ?",
+"options": [
+"Corée du Sud",
+"Japon",
+"Chine",
+"Viêt Nam"
+]
+},
+"es": {
+"question": "Qin Shi Huang: ¿de qué país es una figura histórica?",
+"options": [
+"Corea del Sur",
+"Japón",
+"China",
+"Vietnam"
+]
+},
+"pt": {
+"question": "Qin Shi Huang: é uma figura histórica de que país?",
+"options": [
+"Coreia do Sul",
+"Japão",
+"China",
+"Vietnã"
+]
+},
+"it": {
+"question": "Qin Shi Huang: di quale paese è una figura storica?",
+"options": [
+"Corea del Sud",
+"Giappone",
+"Cina",
+"Vietnam"
+]
+},
+"ru": {
+"question": "Цинь Шихуанди: историческая личность какой страны?",
+"options": [
+"Южная Корея",
+"Япония",
+"Китай",
+"Вьетнам"
+]
+},
+"zh": {
+"question": "秦始皇是哪个国家的历史人物？",
+"options": [
+"韩国",
+"日本",
+"中国",
+"越南"
+]
+},
+"ja": {
+"question": "始皇帝はどの国の歴史的人物？",
+"options": [
+"韓国",
+"日本",
+"中国",
+"ベトナム"
+]
+},
+"tr": {
+"question": "Qin Shi Huang: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Güney Kore",
+"Japonya",
+"Çin",
+"Vietnam"
+]
+},
+"de": {
+"question": "Qin Shihuangdi: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Südkorea",
+"Japan",
+"China",
+"Vietnam"
+]
+},
+"id": {
+"question": "Qin Shi Huang: tokoh sejarah negara mana?",
+"options": [
+"Korea Selatan",
+"Jepang",
+"Tiongkok",
+"Vietnam"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Elizabeth I is a historical figure of which country?",
+"options": [
+"Netherlands",
+"France",
+"Sweden",
+"United Kingdom"
+],
+"answer": 3,
+"level": 2,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Élisabeth Ire : de quel pays est-ce une figure historique ?",
+"options": [
+"Pays-Bas",
+"France",
+"Suède",
+"Royaume-Uni"
+]
+},
+"es": {
+"question": "Isabel I (Elizabeth I): ¿de qué país es una figura histórica?",
+"options": [
+"Países Bajos",
+"Francia",
+"Suecia",
+"Reino Unido"
+]
+},
+"pt": {
+"question": "Elizabeth I: é uma figura histórica de que país?",
+"options": [
+"Países Baixos",
+"França",
+"Suécia",
+"Reino Unido"
+]
+},
+"it": {
+"question": "Elisabetta I: di quale paese è una figura storica?",
+"options": [
+"Paesi Bassi",
+"Francia",
+"Svezia",
+"Regno Unito"
+]
+},
+"ru": {
+"question": "Елизавета I: историческая личность какой страны?",
+"options": [
+"Нидерланды",
+"Франция",
+"Швеция",
+"Великобритания"
+]
+},
+"zh": {
+"question": "伊丽莎白一世是哪个国家的历史人物？",
+"options": [
+"荷兰",
+"法国",
+"瑞典",
+"英国"
+]
+},
+"ja": {
+"question": "エリザベス1世はどの国の歴史的人物？",
+"options": [
+"オランダ",
+"フランス",
+"スウェーデン",
+"イギリス"
+]
+},
+"tr": {
+"question": "I. Elizabeth: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Hollanda",
+"Fransa",
+"İsveç",
+"Birleşik Krallık"
+]
+},
+"de": {
+"question": "Elisabeth I.: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Niederlande",
+"Frankreich",
+"Schweden",
+"Vereinigtes Königreich"
+]
+},
+"id": {
+"question": "Elizabeth I: tokoh sejarah negara mana?",
+"options": [
+"Belanda",
+"Prancis",
+"Swedia",
+"Inggris Raya"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Tsar Nicholas II is a historical figure of which country?",
+"options": [
+"Germany",
+"Russia",
+"Poland",
+"Finland"
+],
+"answer": 1,
+"level": 2,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Tsar Nicolas II : de quel pays est-ce une figure historique ?",
+"options": [
+"Allemagne",
+"Russie",
+"Pologne",
+"Finlande"
+]
+},
+"es": {
+"question": "Zar Nicolás II: ¿de qué país es una figura histórica?",
+"options": [
+"Alemania",
+"Rusia",
+"Polonia",
+"Finlandia"
+]
+},
+"pt": {
+"question": "Czar Nicolau II: é uma figura histórica de que país?",
+"options": [
+"Alemanha",
+"Rússia",
+"Polônia",
+"Finlândia"
+]
+},
+"it": {
+"question": "Zar Nicola II: di quale paese è una figura storica?",
+"options": [
+"Germania",
+"Russia",
+"Polonia",
+"Finlandia"
+]
+},
+"ru": {
+"question": "Царь Николай II: историческая личность какой страны?",
+"options": [
+"Германия",
+"Россия",
+"Польша",
+"Финляндия"
+]
+},
+"zh": {
+"question": "沙皇尼古拉二世是哪个国家的历史人物？",
+"options": [
+"德国",
+"俄罗斯",
+"波兰",
+"芬兰"
+]
+},
+"ja": {
+"question": "皇帝ニコライ2世はどの国の歴史的人物？",
+"options": [
+"ドイツ",
+"ロシア",
+"ポーランド",
+"フィンランド"
+]
+},
+"tr": {
+"question": "Çar II. Nikolay: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Almanya",
+"Rusya",
+"Polonya",
+"Finlandiya"
+]
+},
+"de": {
+"question": "Zar Nikolaus II.: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Deutschland",
+"Russland",
+"Polen",
+"Finnland"
+]
+},
+"id": {
+"question": "Tsar Nikolai II: tokoh sejarah negara mana?",
+"options": [
+"Jerman",
+"Rusia",
+"Polandia",
+"Finlandia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Pericles is a historical figure of which country?",
+"options": [
+"Greece",
+"Italy",
+"Turkey",
+"Egypt"
+],
+"answer": 0,
+"level": 2,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Périclès : de quel pays est-ce une figure historique ?",
+"options": [
+"Grèce",
+"Italie",
+"Turquie",
+"Égypte"
+]
+},
+"es": {
+"question": "Pericles: ¿de qué país es una figura histórica?",
+"options": [
+"Grecia",
+"Italia",
+"Turquía",
+"Egipto"
+]
+},
+"pt": {
+"question": "Péricles: é uma figura histórica de que país?",
+"options": [
+"Grécia",
+"Itália",
+"Turquia",
+"Egito"
+]
+},
+"it": {
+"question": "Pericle: di quale paese è una figura storica?",
+"options": [
+"Grecia",
+"Italia",
+"Turchia",
+"Egitto"
+]
+},
+"ru": {
+"question": "Перикл: историческая личность какой страны?",
+"options": [
+"Греция",
+"Италия",
+"Турция",
+"Египет"
+]
+},
+"zh": {
+"question": "伯里克利是哪个国家的历史人物？",
+"options": [
+"希腊",
+"意大利",
+"土耳其",
+"埃及"
+]
+},
+"ja": {
+"question": "ペリクレスはどの国の歴史的人物？",
+"options": [
+"ギリシャ",
+"イタリア",
+"トルコ",
+"エジプト"
+]
+},
+"tr": {
+"question": "Perikles: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Yunanistan",
+"İtalya",
+"Türkiye",
+"Mısır"
+]
+},
+"de": {
+"question": "Perikles: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Griechenland",
+"Italien",
+"Türkei",
+"Ägypten"
+]
+},
+"id": {
+"question": "Perikles: tokoh sejarah negara mana?",
+"options": [
+"Yunani",
+"Italia",
+"Turki",
+"Mesir"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Cyrus the Great is a historical figure of which country?",
+"options": [
+"India",
+"Greece",
+"Iran",
+"Egypt"
+],
+"answer": 2,
+"level": 2,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Cyrus le Grand : de quel pays est-ce une figure historique ?",
+"options": [
+"Inde",
+"Grèce",
+"Iran",
+"Égypte"
+]
+},
+"es": {
+"question": "Ciro el Grande: ¿de qué país es una figura histórica?",
+"options": [
+"India",
+"Grecia",
+"Irán",
+"Egipto"
+]
+},
+"pt": {
+"question": "Ciro, o Grande: é uma figura histórica de que país?",
+"options": [
+"Índia",
+"Grécia",
+"Irã",
+"Egito"
+]
+},
+"it": {
+"question": "Ciro il Grande: di quale paese è una figura storica?",
+"options": [
+"India",
+"Grecia",
+"Iran",
+"Egitto"
+]
+},
+"ru": {
+"question": "Кир Великий: историческая личность какой страны?",
+"options": [
+"Индия",
+"Греция",
+"Иран",
+"Египет"
+]
+},
+"zh": {
+"question": "居鲁士大帝是哪个国家的历史人物？",
+"options": [
+"印度",
+"希腊",
+"伊朗",
+"埃及"
+]
+},
+"ja": {
+"question": "キュロス大王はどの国の歴史的人物？",
+"options": [
+"インド",
+"ギリシャ",
+"イラン",
+"エジプト"
+]
+},
+"tr": {
+"question": "Büyük Kiros: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Hindistan",
+"Yunanistan",
+"İran",
+"Mısır"
+]
+},
+"de": {
+"question": "Kyros der Große: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Indien",
+"Griechenland",
+"Iran",
+"Ägypten"
+]
+},
+"id": {
+"question": "Koresh yang Agung: tokoh sejarah negara mana?",
+"options": [
+"India",
+"Yunani",
+"Iran",
+"Mesir"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Hatshepsut is a historical figure of which country?",
+"options": [
+"Sudan",
+"Greece",
+"Ethiopia",
+"Egypt"
+],
+"answer": 3,
+"level": 2,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Hatchepsout : de quel pays est-ce une figure historique ?",
+"options": [
+"Soudan",
+"Grèce",
+"Éthiopie",
+"Égypte"
+]
+},
+"es": {
+"question": "Hatshepsut: ¿de qué país es una figura histórica?",
+"options": [
+"Sudán",
+"Grecia",
+"Etiopía",
+"Egipto"
+]
+},
+"pt": {
+"question": "Hatshepsut: é uma figura histórica de que país?",
+"options": [
+"Sudão",
+"Grécia",
+"Etiópia",
+"Egito"
+]
+},
+"it": {
+"question": "Hatshepsut: di quale paese è una figura storica?",
+"options": [
+"Sudan",
+"Grecia",
+"Etiopia",
+"Egitto"
+]
+},
+"ru": {
+"question": "Хатшепсут: историческая личность какой страны?",
+"options": [
+"Судан",
+"Греция",
+"Эфиопия",
+"Египет"
+]
+},
+"zh": {
+"question": "哈特谢普苏特是哪个国家的历史人物？",
+"options": [
+"苏丹",
+"希腊",
+"埃塞俄比亚",
+"埃及"
+]
+},
+"ja": {
+"question": "ハトシェプストはどの国の歴史的人物？",
+"options": [
+"スーダン",
+"ギリシャ",
+"エチオピア",
+"エジプト"
+]
+},
+"tr": {
+"question": "Hatşepsut: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Sudan",
+"Yunanistan",
+"Etiyopya",
+"Mısır"
+]
+},
+"de": {
+"question": "Hatschepsut: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Sudan",
+"Griechenland",
+"Äthiopien",
+"Ägypten"
+]
+},
+"id": {
+"question": "Hatshepsut: tokoh sejarah negara mana?",
+"options": [
+"Sudan",
+"Yunani",
+"Etiopia",
+"Mesir"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Ho Chi Minh is a historical figure of which country?",
+"options": [
+"Thailand",
+"Vietnam",
+"South Korea",
+"Philippines"
+],
+"answer": 1,
+"level": 2,
+"source": "The Britannica Guide to the World’s Most Influential People",
+"i18n": {
+"fr": {
+"question": "Hô Chi Minh : de quel pays est-ce une figure historique ?",
+"options": [
+"Thaïlande",
+"Viêt Nam",
+"Corée du Sud",
+"Philippines"
+]
+},
+"es": {
+"question": "Ho Chi Minh: ¿de qué país es una figura histórica?",
+"options": [
+"Tailandia",
+"Vietnam",
+"Corea del Sur",
+"Filipinas"
+]
+},
+"pt": {
+"question": "Ho Chi Minh: é uma figura histórica de que país?",
+"options": [
+"Tailândia",
+"Vietnã",
+"Coreia do Sul",
+"Filipinas"
+]
+},
+"it": {
+"question": "Ho Chi Minh: di quale paese è una figura storica?",
+"options": [
+"Thailandia",
+"Vietnam",
+"Corea del Sud",
+"Filippine"
+]
+},
+"ru": {
+"question": "Хо Ши Мин: историческая личность какой страны?",
+"options": [
+"Таиланд",
+"Вьетнам",
+"Южная Корея",
+"Филиппины"
+]
+},
+"zh": {
+"question": "胡志明是哪个国家的历史人物？",
+"options": [
+"泰国",
+"越南",
+"韩国",
+"菲律宾"
+]
+},
+"ja": {
+"question": "ホー・チ・ミンはどの国の歴史的人物？",
+"options": [
+"タイ",
+"ベトナム",
+"韓国",
+"フィリピン"
+]
+},
+"tr": {
+"question": "Ho Şi Minh: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Tayland",
+"Vietnam",
+"Güney Kore",
+"Filipinler"
+]
+},
+"de": {
+"question": "Ho Chi Minh: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Thailand",
+"Vietnam",
+"Südkorea",
+"Philippinen"
+]
+},
+"id": {
+"question": "Ho Chi Minh: tokoh sejarah negara mana?",
+"options": [
+"Thailand",
+"Vietnam",
+"Korea Selatan",
+"Filipina"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "José de San Martín is a historical figure of which country?",
+"options": [
+"Argentina",
+"Mexico",
+"Venezuela",
+"Brazil"
+],
+"answer": 0,
+"level": 2,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "José de San Martín : de quel pays est-ce une figure historique ?",
+"options": [
+"Argentine",
+"Mexique",
+"Venezuela",
+"Brésil"
+]
+},
+"es": {
+"question": "José de San Martín: ¿de qué país es una figura histórica?",
+"options": [
+"Argentina",
+"México",
+"Venezuela",
+"Brasil"
+]
+},
+"pt": {
+"question": "José de San Martín: é uma figura histórica de que país?",
+"options": [
+"Argentina",
+"México",
+"Venezuela",
+"Brasil"
+]
+},
+"it": {
+"question": "José de San Martín: di quale paese è una figura storica?",
+"options": [
+"Argentina",
+"Messico",
+"Venezuela",
+"Brasile"
+]
+},
+"ru": {
+"question": "Хосе де Сан-Мартин: историческая личность какой страны?",
+"options": [
+"Аргентина",
+"Мексика",
+"Венесуэла",
+"Бразилия"
+]
+},
+"zh": {
+"question": "何塞·德·圣马丁是哪个国家的历史人物？",
+"options": [
+"阿根廷",
+"墨西哥",
+"委内瑞拉",
+"巴西"
+]
+},
+"ja": {
+"question": "ホセ・デ・サン＝マルティンはどの国の歴史的人物？",
+"options": [
+"アルゼンチン",
+"メキシコ",
+"ベネズエラ",
+"ブラジル"
+]
+},
+"tr": {
+"question": "José de San Martín: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Arjantin",
+"Meksika",
+"Venezuela",
+"Brezilya"
+]
+},
+"de": {
+"question": "José de San Martín: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Argentinien",
+"Mexiko",
+"Venezuela",
+"Brasilien"
+]
+},
+"id": {
+"question": "José de San Martín: tokoh sejarah negara mana?",
+"options": [
+"Argentina",
+"Meksiko",
+"Venezuela",
+"Brasil"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Emperor Ashoka is a historical figure of which country?",
+"options": [
+"Iran",
+"Sri Lanka",
+"India",
+"Myanmar"
+],
+"answer": 2,
+"level": 3,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Empereur Ashoka : de quel pays est-ce une figure historique ?",
+"options": [
+"Iran",
+"Sri Lanka",
+"Inde",
+"Myanmar (Birmanie)"
+]
+},
+"es": {
+"question": "Emperador Ashoka: ¿de qué país es una figura histórica?",
+"options": [
+"Irán",
+"Sri Lanka",
+"India",
+"Myanmar (Birmania)"
+]
+},
+"pt": {
+"question": "Imperador Ashoka: é uma figura histórica de que país?",
+"options": [
+"Irã",
+"Sri Lanka",
+"Índia",
+"Mianmar (Birmânia)"
+]
+},
+"it": {
+"question": "Imperatore Ashoka: di quale paese è una figura storica?",
+"options": [
+"Iran",
+"Sri Lanka",
+"India",
+"Myanmar (Birmania)"
+]
+},
+"ru": {
+"question": "Император Ашока: историческая личность какой страны?",
+"options": [
+"Иран",
+"Шри-Ланка",
+"Индия",
+"Мьянма (Бирма)"
+]
+},
+"zh": {
+"question": "阿育王是哪个国家的历史人物？",
+"options": [
+"伊朗",
+"斯里兰卡",
+"印度",
+"缅甸"
+]
+},
+"ja": {
+"question": "アショーカ王はどの国の歴史的人物？",
+"options": [
+"イラン",
+"スリランカ",
+"インド",
+"ミャンマー (ビルマ)"
+]
+},
+"tr": {
+"question": "İmparator Aşoka: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"İran",
+"Sri Lanka",
+"Hindistan",
+"Myanmar (Burma)"
+]
+},
+"de": {
+"question": "Kaiser Ashoka: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Iran",
+"Sri Lanka",
+"Indien",
+"Myanmar"
+]
+},
+"id": {
+"question": "Kaisar Ashoka: tokoh sejarah negara mana?",
+"options": [
+"Iran",
+"Sri Lanka",
+"India",
+"Myanmar (Burma)"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Kwame Nkrumah is a historical figure of which country?",
+"options": [
+"Nigeria",
+"Kenya",
+"Senegal",
+"Ghana"
+],
+"answer": 3,
+"level": 3,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Kwame Nkrumah : de quel pays est-ce une figure historique ?",
+"options": [
+"Nigeria",
+"Kenya",
+"Sénégal",
+"Ghana"
+]
+},
+"es": {
+"question": "Kwame Nkrumah: ¿de qué país es una figura histórica?",
+"options": [
+"Nigeria",
+"Kenia",
+"Senegal",
+"Ghana"
+]
+},
+"pt": {
+"question": "Kwame Nkrumah: é uma figura histórica de que país?",
+"options": [
+"Nigéria",
+"Quênia",
+"Senegal",
+"Gana"
+]
+},
+"it": {
+"question": "Kwame Nkrumah: di quale paese è una figura storica?",
+"options": [
+"Nigeria",
+"Kenya",
+"Senegal",
+"Ghana"
+]
+},
+"ru": {
+"question": "Кваме Нкрума: историческая личность какой страны?",
+"options": [
+"Нигерия",
+"Кения",
+"Сенегал",
+"Гана"
+]
+},
+"zh": {
+"question": "克瓦米·恩克鲁玛是哪个国家的历史人物？",
+"options": [
+"尼日利亚",
+"肯尼亚",
+"塞内加尔",
+"加纳"
+]
+},
+"ja": {
+"question": "クワメ・エンクルマはどの国の歴史的人物？",
+"options": [
+"ナイジェリア",
+"ケニア",
+"セネガル",
+"ガーナ"
+]
+},
+"tr": {
+"question": "Kwame Nkrumah: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Nijerya",
+"Kenya",
+"Senegal",
+"Gana"
+]
+},
+"de": {
+"question": "Kwame Nkrumah: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Nigeria",
+"Kenia",
+"Senegal",
+"Ghana"
+]
+},
+"id": {
+"question": "Kwame Nkrumah: tokoh sejarah negara mana?",
+"options": [
+"Nigeria",
+"Kenya",
+"Senegal",
+"Ghana"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Yaa Asantewaa is a historical figure of which country?",
+"options": [
+"Ethiopia",
+"Ghana",
+"South Africa",
+"Angola"
+],
+"answer": 1,
+"level": 3,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Yaa Asantewaa : de quel pays est-ce une figure historique ?",
+"options": [
+"Éthiopie",
+"Ghana",
+"Afrique du Sud",
+"Angola"
+]
+},
+"es": {
+"question": "Yaa Asantewaa: ¿de qué país es una figura histórica?",
+"options": [
+"Etiopía",
+"Ghana",
+"Sudáfrica",
+"Angola"
+]
+},
+"pt": {
+"question": "Yaa Asantewaa: é uma figura histórica de que país?",
+"options": [
+"Etiópia",
+"Gana",
+"África do Sul",
+"Angola"
+]
+},
+"it": {
+"question": "Yaa Asantewaa: di quale paese è una figura storica?",
+"options": [
+"Etiopia",
+"Ghana",
+"Sudafrica",
+"Angola"
+]
+},
+"ru": {
+"question": "Яа Асантева: историческая личность какой страны?",
+"options": [
+"Эфиопия",
+"Гана",
+"Южно-Африканская Республика",
+"Ангола"
+]
+},
+"zh": {
+"question": "雅阿·阿散蒂娃是哪个国家的历史人物？",
+"options": [
+"埃塞俄比亚",
+"加纳",
+"南非",
+"安哥拉"
+]
+},
+"ja": {
+"question": "ヤァ・アサンテワァはどの国の歴史的人物？",
+"options": [
+"エチオピア",
+"ガーナ",
+"南アフリカ",
+"アンゴラ"
+]
+},
+"tr": {
+"question": "Yaa Asantewaa: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Etiyopya",
+"Gana",
+"Güney Afrika",
+"Angola"
+]
+},
+"de": {
+"question": "Yaa Asantewaa: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Äthiopien",
+"Ghana",
+"Südafrika",
+"Angola"
+]
+},
+"id": {
+"question": "Yaa Asantewaa: tokoh sejarah negara mana?",
+"options": [
+"Etiopia",
+"Ghana",
+"Afrika Selatan",
+"Angola"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Mansa Musa is a historical figure of which country?",
+"options": [
+"Mali",
+"Morocco",
+"Nigeria",
+"Ethiopia"
+],
+"answer": 0,
+"level": 3,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Mansa Moussa : de quel pays est-ce une figure historique ?",
+"options": [
+"Mali",
+"Maroc",
+"Nigeria",
+"Éthiopie"
+]
+},
+"es": {
+"question": "Mansa Musa: ¿de qué país es una figura histórica?",
+"options": [
+"Mali",
+"Marruecos",
+"Nigeria",
+"Etiopía"
+]
+},
+"pt": {
+"question": "Mansa Musa: é uma figura histórica de que país?",
+"options": [
+"Mali",
+"Marrocos",
+"Nigéria",
+"Etiópia"
+]
+},
+"it": {
+"question": "Mansa Musa: di quale paese è una figura storica?",
+"options": [
+"Mali",
+"Marocco",
+"Nigeria",
+"Etiopia"
+]
+},
+"ru": {
+"question": "Манса Муса: историческая личность какой страны?",
+"options": [
+"Мали",
+"Марокко",
+"Нигерия",
+"Эфиопия"
+]
+},
+"zh": {
+"question": "曼萨·穆萨是哪个国家的历史人物？",
+"options": [
+"马里",
+"摩洛哥",
+"尼日利亚",
+"埃塞俄比亚"
+]
+},
+"ja": {
+"question": "マンサ・ムーサはどの国の歴史的人物？",
+"options": [
+"マリ",
+"モロッコ",
+"ナイジェリア",
+"エチオピア"
+]
+},
+"tr": {
+"question": "Mansa Musa: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Mali",
+"Fas",
+"Nijerya",
+"Etiyopya"
+]
+},
+"de": {
+"question": "Mansa Musa: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Mali",
+"Marokko",
+"Nigeria",
+"Äthiopien"
+]
+},
+"id": {
+"question": "Mansa Musa: tokoh sejarah negara mana?",
+"options": [
+"Mali",
+"Maroko",
+"Nigeria",
+"Etiopia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Queen Njinga is a historical figure of which country?",
+"options": [
+"Ghana",
+"Ethiopia",
+"Angola",
+"Senegal"
+],
+"answer": 2,
+"level": 3,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Reine Njinga : de quel pays est-ce une figure historique ?",
+"options": [
+"Ghana",
+"Éthiopie",
+"Angola",
+"Sénégal"
+]
+},
+"es": {
+"question": "Reina Nzinga: ¿de qué país es una figura histórica?",
+"options": [
+"Ghana",
+"Etiopía",
+"Angola",
+"Senegal"
+]
+},
+"pt": {
+"question": "Rainha Njinga: é uma figura histórica de que país?",
+"options": [
+"Gana",
+"Etiópia",
+"Angola",
+"Senegal"
+]
+},
+"it": {
+"question": "Regina Nzinga: di quale paese è una figura storica?",
+"options": [
+"Ghana",
+"Etiopia",
+"Angola",
+"Senegal"
+]
+},
+"ru": {
+"question": "Королева Нзинга: историческая личность какой страны?",
+"options": [
+"Гана",
+"Эфиопия",
+"Ангола",
+"Сенегал"
+]
+},
+"zh": {
+"question": "恩津加女王是哪个国家的历史人物？",
+"options": [
+"加纳",
+"埃塞俄比亚",
+"安哥拉",
+"塞内加尔"
+]
+},
+"ja": {
+"question": "女王ンジンガはどの国の歴史的人物？",
+"options": [
+"ガーナ",
+"エチオピア",
+"アンゴラ",
+"セネガル"
+]
+},
+"tr": {
+"question": "Kraliçe Njinga: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Gana",
+"Etiyopya",
+"Angola",
+"Senegal"
+]
+},
+"de": {
+"question": "Königin Njinga: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Ghana",
+"Äthiopien",
+"Angola",
+"Senegal"
+]
+},
+"id": {
+"question": "Ratu Njinga: tokoh sejarah negara mana?",
+"options": [
+"Ghana",
+"Etiopia",
+"Angola",
+"Senegal"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Sirimavo Bandaranaike is a historical figure of which country?",
+"options": [
+"India",
+"Bangladesh",
+"Nepal",
+"Sri Lanka"
+],
+"answer": 3,
+"level": 3,
+"source": "We Are Teachers, 65 world leaders",
+"i18n": {
+"fr": {
+"question": "Sirimavo Bandaranaike : de quel pays est-ce une figure historique ?",
+"options": [
+"Inde",
+"Bangladesh",
+"Népal",
+"Sri Lanka"
+]
+},
+"es": {
+"question": "Sirimavo Bandaranaike: ¿de qué país es una figura histórica?",
+"options": [
+"India",
+"Bangladés",
+"Nepal",
+"Sri Lanka"
+]
+},
+"pt": {
+"question": "Sirimavo Bandaranaike: é uma figura histórica de que país?",
+"options": [
+"Índia",
+"Bangladesh",
+"Nepal",
+"Sri Lanka"
+]
+},
+"it": {
+"question": "Sirimavo Bandaranaike: di quale paese è una figura storica?",
+"options": [
+"India",
+"Bangladesh",
+"Nepal",
+"Sri Lanka"
+]
+},
+"ru": {
+"question": "Сиримаво Бандаранаике: историческая личность какой страны?",
+"options": [
+"Индия",
+"Бангладеш",
+"Непал",
+"Шри-Ланка"
+]
+},
+"zh": {
+"question": "西丽玛沃·班达拉奈克是哪个国家的历史人物？",
+"options": [
+"印度",
+"孟加拉国",
+"尼泊尔",
+"斯里兰卡"
+]
+},
+"ja": {
+"question": "シリマヴォ・バンダラナイケはどの国の歴史的人物？",
+"options": [
+"インド",
+"バングラデシュ",
+"ネパール",
+"スリランカ"
+]
+},
+"tr": {
+"question": "Sirimavo Bandaranaike: Hangi ülkenin tarihî şahsiyetidir?",
+"options": [
+"Hindistan",
+"Bangladeş",
+"Nepal",
+"Sri Lanka"
+]
+},
+"de": {
+"question": "Sirimavo Bandaranaike: Zu welchem Land gehört diese historische Persönlichkeit?",
+"options": [
+"Indien",
+"Bangladesch",
+"Nepal",
+"Sri Lanka"
+]
+},
+"id": {
+"question": "Sirimavo Bandaranaike: tokoh sejarah negara mana?",
+"options": [
+"India",
+"Bangladesh",
+"Nepal",
+"Sri Lanka"
+]
+}
+}
+}
+]
