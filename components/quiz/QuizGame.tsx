@@ -303,7 +303,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
               {t.playText}
             </p>
             <div className="mt-4 flex flex-wrap gap-2.5">
-              <button type="button" onClick={() => setSignIn(true)} className={primary}>{t.play}</button>
+              <button type="button" onClick={() => setSignIn(true)} className={primary} data-testid="open-signup">{t.play}</button>
               <a href="#ranking" className={secondary + ' h-12'}>{t.seeRanking}</a>
             </div>
           </div>

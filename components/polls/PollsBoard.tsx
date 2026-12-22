@@ -7,6 +7,7 @@ import { browserClient } from '@/lib/supabase-browser';
 import { AGE_BANDS, USERNAME_RE, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
 import { formatValue, unitLabel } from '@/lib/format';
 import { X_URL } from '@/lib/site';
+import RobotCheck, { ROBOT_CHECK_ON, type RobotCheckHandle } from '@/components/ui/RobotCheck';
 
 // Page /polls : voter, s'inscrire par lien reçu par e-mail, puis voir la réponse et les résultats.
 // La page est préparée à l'avance (comme tout le site) ; tout ce qui dépend du lecteur se passe ici, dans le navigateur.
@@ -698,6 +699,8 @@ export function ProfileForm({ countries, defaults, initialError, onSave, onSignO
 function ConfirmEmailPanel({ email, sb }: { email: string; sb: SupabaseClient | null }) {
   const [state, setState] = useState<'idle' | 'busy' | 'sent'>('idle');
   const [error, setError] = useState('');
+  const [robot, setRobot] = useState('');
+  const robotRef = useRef<RobotCheckHandle>(null);
   return (
     <div role="status" className="mb-4 rounded-xl border border-borderStrong bg-panel p-4 sm:p-5">
       <h2 className="font-serif text-[20px] font-semibold">Confirm your email to vote</h2>
@@ -707,17 +710,21 @@ function ConfirmEmailPanel({ email, sb }: { email: string; sb: SupabaseClient | 
         <>
           <p className="mt-1.5 text-[14.5px] text-textSecondary">Playing the quiz needs no confirmation, but a vote does: one reader, one vote. We email a link to <strong className="font-semibold text-text">{email}</strong>, once. Your choice is kept in the meantime.</p>
           {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
+          <RobotCheck ref={robotRef} onToken={setRobot} />
           <button
             type="button"
             disabled={state === 'busy'}
             className={`mt-3 ${primary}`}
             onClick={async () => {
               if (!sb) return;
+              if (ROBOT_CHECK_ON && !robot) return setError(READER_UI.en.eCheck);
               setState('busy');
               setError('');
-              const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/polls`, shouldCreateUser: false } });
+              const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}/polls`, shouldCreateUser: false, captchaToken: ROBOT_CHECK_ON ? robot : undefined } });
+              robotRef.current?.reset();
               if (error) {
                 setState('idle');
+                if (/captcha/i.test(error.message)) return setError(READER_UI.en.eCheck);
                 return setError(error.status === 429 || /rate limit|security purposes/i.test(error.message) ? 'Too many emails were requested. Wait a few minutes, then try again.' : 'The email could not be sent. Try again in a moment.');
               }
               setState('sent');
@@ -764,6 +771,10 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
   const [useLink, setUseLink] = useState(false);
   const [showPassword, setShowPassword] = useState(false);
   const settings = useAuthSettings();
+  // Test anti-robot : un jeton par essai, redemandé après chaque envoi (il ne sert qu'une fois).
+  const [robot, setRobot] = useState('');
+  const [robotDown, setRobotDown] = useState(false);
+  const robotRef = useRef<RobotCheckHandle>(null);
   const canPassword = allowPassword && settings.password;
   const withPassword = canPassword && !useLink;
 
@@ -803,28 +814,34 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
           if (typeof values === 'string') return setError(values);
           data = { ...values, consent: true };
         }
+        if (ROBOT_CHECK_ON && !robot) return setError(robotDown ? r.eCheckLoad : r.eCheck);
+        const captchaToken = ROBOT_CHECK_ON ? robot : undefined;
         setBusy(true);
         setError('');
         if (withPassword) {
           const res = mode === 'new'
-            ? await sb.auth.signUp({ email, password, options: { data, emailRedirectTo: `${window.location.origin}${redirectPath}` } })
-            : await sb.auth.signInWithPassword({ email, password });
+            ? await sb.auth.signUp({ email, password, options: { data, emailRedirectTo: `${window.location.origin}${redirectPath}`, captchaToken } })
+            : await sb.auth.signInWithPassword({ email, password, options: { captchaToken } });
           setBusy(false);
+          robotRef.current?.reset();
           if (!res.error) {
             // Compte créé sans session : Supabase attend encore une confirmation par e-mail.
             if (!res.data.session) setSentTo(email);
             return;
           }
           const msg = res.error.message;
+          if (/captcha/i.test(msg)) return setError(r.eCheck);
           if (/already registered/i.test(msg)) return setError(r.eExists);
           if (/invalid login credentials/i.test(msg)) return setError(r.eWrong);
           if (res.error.status === 429 || /rate limit|security purposes/i.test(msg)) return setError(r.eTooMany);
           if (/password/i.test(msg)) return setError(r.ePwRejected);
           return setError(mode === 'new' ? r.eCreate : r.eSignIn);
         }
-        const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}${redirectPath}`, shouldCreateUser: mode === 'new', data } });
+        const { error } = await sb.auth.signInWithOtp({ email, options: { emailRedirectTo: `${window.location.origin}${redirectPath}`, shouldCreateUser: mode === 'new', data, captchaToken } });
         setBusy(false);
+        robotRef.current?.reset();
         if (!error) return setSentTo(email);
+        if (/captcha/i.test(error.message)) return setError(r.eCheck);
         if (mode === 'returning' && /signups? not allowed/i.test(error.message)) return setError(r.eNoAccount);
         if (error.status === 429 || /rate limit|security purposes/i.test(error.message)) return setError(r.eTooManyEmails);
         setError(r.eSend);
@@ -886,9 +903,10 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
         {mode === 'new' && <ProfileFields countries={countries} idPrefix="signup" lang={lang} />}
       </div>
       {mode === 'new' && <ConsentBox lang={lang} />}
+      <RobotCheck ref={robotRef} lang={lang} onToken={(tk) => { setRobot(tk); if (tk) setRobotDown(false); }} onFail={() => setRobotDown(true)} />
       {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
       <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
-        <button disabled={busy} className={primary}>{busy ? (withPassword ? r.moment : r.sending) : withPassword ? (mode === 'new' ? r.create : r.signIn) : r.emailLink}</button>
+        <button disabled={busy} className={primary} data-testid="auth-submit">{busy ? (withPassword ? r.moment : r.sending) : withPassword ? (mode === 'new' ? r.create : r.signIn) : r.emailLink}</button>
         {canPassword && (
           <button type="button" onClick={() => { setUseLink((v) => !v); setError(''); }} className="inline-flex h-11 items-center text-[14px] font-medium text-accent hover:underline">
             {useLink ? r.usePassword : r.useLink}

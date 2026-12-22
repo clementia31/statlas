@@ -10,7 +10,7 @@ export type ReaderUi = {
   username: string; nationality: string; chooseNationality: string; residence: string; preferNot: string; age: string; ages: string[];
   consent: string; create: string; signIn: string; emailLink: string; moment: string; sending: string; usePassword: string; useLink: string; voteNote: string;
   inboxTitle: string; inbox: string; inboxVote: string; anotherEmail: string;
-  eOauth: string; eEmail: string; ePwNew: string; ePwEnter: string; eExists: string; eWrong: string; eTooMany: string; ePwRejected: string;
+  eOauth: string; eEmail: string; ePwNew: string; ePwEnter: string; eExists: string; eWrong: string; eTooMany: string; ePwRejected: string; eCheck: string; eCheckLoad: string;
   eCreate: string; eSignIn: string; eNoAccount: string; eTooManyEmails: string; eSend: string; eUsername: string; eNationality: string; eConsent: string;
   profileTitle: string; profileLead: string; saving: string; save: string; signOut: string;
 };
@@ -35,6 +35,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: 'Choose a password of at least 8 characters.', ePwEnter: 'Enter your password.',
     eExists: 'An account already uses this email. Choose “I have an account”.',
     eWrong: 'Wrong email or password. If you signed up with an emailed link, Google or Apple, use that instead.',
+    eCheck: 'Please wait for the “I am not a robot” check just above the button, then try again.', eCheckLoad: 'The anti-robot check could not load. Reload the page, or turn off your ad blocker for this site.',
     eTooMany: 'Too many attempts. Wait a few minutes, then try again.', ePwRejected: 'This password is not accepted. Choose a longer one.',
     eCreate: 'Your account could not be created. Try again in a moment.', eSignIn: 'You could not be signed in. Try again in a moment.',
     eNoAccount: 'No reader account uses this email yet. Choose “Create an account”.',
@@ -62,6 +63,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: 'Choisissez un mot de passe d’au moins 8 caractères.', ePwEnter: 'Saisissez votre mot de passe.',
     eExists: 'Un compte utilise déjà cet e-mail. Choisissez « J’ai un compte ».',
     eWrong: 'E-mail ou mot de passe incorrect. Si vous vous êtes inscrit avec un lien reçu par e-mail, Google ou Apple, utilisez ce moyen.',
+    eCheck: 'Attendez la fin du test « je ne suis pas un robot », juste au-dessus du bouton, puis réessayez.', eCheckLoad: 'Le test anti-robot n’a pas pu se charger. Rechargez la page, ou désactivez votre bloqueur de publicité pour ce site.',
     eTooMany: 'Trop de tentatives. Patientez quelques minutes, puis réessayez.', ePwRejected: 'Ce mot de passe n’est pas accepté. Choisissez-en un plus long.',
     eCreate: 'Votre compte n’a pas pu être créé. Réessayez dans un instant.', eSignIn: 'La connexion a échoué. Réessayez dans un instant.',
     eNoAccount: 'Aucun compte lecteur n’utilise encore cet e-mail. Choisissez « Créer un compte ».',
@@ -89,6 +91,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: 'Elige una contraseña de al menos 8 caracteres.', ePwEnter: 'Escribe tu contraseña.',
     eExists: 'Ya existe una cuenta con este correo. Elige «Ya tengo cuenta».',
     eWrong: 'Correo o contraseña incorrectos. Si te registraste con un enlace por correo, Google o Apple, usa ese método.',
+    eCheck: 'Espera a que termine la comprobación «no soy un robot», justo encima del botón, y vuelve a intentarlo.', eCheckLoad: 'La comprobación antirrobots no se ha podido cargar. Recarga la página o desactiva tu bloqueador de anuncios en este sitio.',
     eTooMany: 'Demasiados intentos. Espera unos minutos y vuelve a intentarlo.', ePwRejected: 'Esta contraseña no se acepta. Elige una más larga.',
     eCreate: 'No se pudo crear tu cuenta. Inténtalo de nuevo en un momento.', eSignIn: 'No se pudo iniciar sesión. Inténtalo de nuevo en un momento.',
     eNoAccount: 'Ninguna cuenta de lector usa este correo todavía. Elige «Crear una cuenta».',
@@ -116,6 +119,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: 'Escolha uma senha com pelo menos 8 caracteres.', ePwEnter: 'Digite sua senha.',
     eExists: 'Já existe uma conta com este e-mail. Escolha “Já tenho conta”.',
     eWrong: 'E-mail ou senha incorretos. Se você se cadastrou com um link por e-mail, Google ou Apple, use esse método.',
+    eCheck: 'Aguarde a verificação “não sou um robô”, logo acima do botão, e tente de novo.', eCheckLoad: 'A verificação antirrobô não pôde ser carregada. Recarregue a página ou desative o bloqueador de anúncios neste site.',
     eTooMany: 'Muitas tentativas. Aguarde alguns minutos e tente de novo.', ePwRejected: 'Esta senha não é aceita. Escolha uma mais longa.',
     eCreate: 'Não foi possível criar sua conta. Tente de novo em instantes.', eSignIn: 'Não foi possível entrar. Tente de novo em instantes.',
     eNoAccount: 'Nenhuma conta de leitor usa este e-mail ainda. Escolha “Criar uma conta”.',
@@ -143,6 +147,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: 'Scegli una password di almeno 8 caratteri.', ePwEnter: 'Inserisci la tua password.',
     eExists: 'Esiste già un account con questa email. Scegli «Ho già un account».',
     eWrong: 'Email o password errate. Se ti sei registrato con un link via email, Google o Apple, usa quel metodo.',
+    eCheck: 'Attendi la verifica «non sono un robot», appena sopra il pulsante, poi riprova.', eCheckLoad: 'La verifica anti-robot non è stata caricata. Ricarica la pagina o disattiva il blocco degli annunci per questo sito.',
     eTooMany: 'Troppi tentativi. Attendi qualche minuto e riprova.', ePwRejected: 'Questa password non è accettata. Scegline una più lunga.',
     eCreate: 'Non è stato possibile creare il tuo account. Riprova tra un momento.', eSignIn: 'Non è stato possibile accedere. Riprova tra un momento.',
     eNoAccount: 'Nessun account lettore usa ancora questa email. Scegli «Crea un account».',
@@ -170,6 +175,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: 'Придумайте пароль не короче 8 символов.', ePwEnter: 'Введите пароль.',
     eExists: 'Аккаунт с этой почтой уже существует. Выберите «У меня есть аккаунт».',
     eWrong: 'Неверная почта или пароль. Если вы регистрировались по ссылке из письма, через Google или Apple, войдите тем же способом.',
+    eCheck: 'Дождитесь проверки «я не робот» прямо над кнопкой и попробуйте снова.', eCheckLoad: 'Проверка «я не робот» не загрузилась. Обновите страницу или отключите блокировщик рекламы для этого сайта.',
     eTooMany: 'Слишком много попыток. Подождите несколько минут и попробуйте снова.', ePwRejected: 'Этот пароль не подходит. Выберите более длинный.',
     eCreate: 'Не удалось создать аккаунт. Попробуйте ещё раз чуть позже.', eSignIn: 'Не удалось войти. Попробуйте ещё раз чуть позже.',
     eNoAccount: 'Аккаунта читателя с этой почтой пока нет. Выберите «Создать аккаунт».',
@@ -197,6 +203,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: '请设置至少 8 个字符的密码。', ePwEnter: '请输入密码。',
     eExists: '此邮箱已注册账号，请选择“我已有账号”。',
     eWrong: '邮箱或密码错误。如果您是通过邮件链接、Google 或 Apple 注册的，请使用相同方式登录。',
+    eCheck: '请等待按钮上方的“我不是机器人”验证完成，然后重试。', eCheckLoad: '人机验证未能加载。请刷新页面，或为本站关闭广告拦截器。',
     eTooMany: '尝试次数过多，请等待几分钟后再试。', ePwRejected: '此密码不符合要求，请设置更长的密码。',
     eCreate: '账号创建失败，请稍后再试。', eSignIn: '登录失败，请稍后再试。',
     eNoAccount: '此邮箱尚未注册读者账号，请选择“创建账号”。',
@@ -224,6 +231,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: '8文字以上のパスワードを設定してください。', ePwEnter: 'パスワードを入力してください。',
     eExists: 'このメールアドレスは既に登録されています。「アカウントをお持ちの方」を選択してください。',
     eWrong: 'メールアドレスまたはパスワードが正しくありません。メールのリンク、Google、Apple で登録した場合は、その方法でログインしてください。',
+    eCheck: 'ボタンのすぐ上の「ロボットではありません」の確認が終わるのを待ってから、もう一度お試しください。', eCheckLoad: 'ロボット確認を読み込めませんでした。ページを再読み込みするか、このサイトで広告ブロッカーをオフにしてください。',
     eTooMany: '試行回数が多すぎます。数分待ってからもう一度お試しください。', ePwRejected: 'このパスワードは使用できません。もっと長いものを設定してください。',
     eCreate: 'アカウントを作成できませんでした。しばらくしてからもう一度お試しください。', eSignIn: 'ログインできませんでした。しばらくしてからもう一度お試しください。',
     eNoAccount: 'このメールアドレスの読者アカウントはまだありません。「アカウントを作成」を選択してください。',
@@ -251,6 +259,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: 'En az 8 karakterli bir şifre belirle.', ePwEnter: 'Şifreni gir.',
     eExists: 'Bu e-postayla zaten bir hesap var. “Hesabım var” seçeneğini seç.',
     eWrong: 'E-posta veya şifre hatalı. E-posta bağlantısı, Google veya Apple ile kaydolduysan o yöntemi kullan.',
+    eCheck: 'Düğmenin hemen üstündeki “robot değilim” doğrulamasının bitmesini bekle, sonra tekrar dene.', eCheckLoad: 'Robot doğrulaması yüklenemedi. Sayfayı yenile ya da bu site için reklam engelleyicini kapat.',
     eTooMany: 'Çok fazla deneme yapıldı. Birkaç dakika bekleyip tekrar dene.', ePwRejected: 'Bu şifre kabul edilmiyor. Daha uzun bir şifre seç.',
     eCreate: 'Hesabın oluşturulamadı. Birazdan tekrar dene.', eSignIn: 'Giriş yapılamadı. Birazdan tekrar dene.',
     eNoAccount: 'Bu e-postayla henüz bir okur hesabı yok. “Hesap oluştur” seçeneğini seç.',
@@ -278,6 +287,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: 'Wähle ein Passwort mit mindestens 8 Zeichen.', ePwEnter: 'Gib dein Passwort ein.',
     eExists: 'Mit dieser E-Mail-Adresse gibt es bereits ein Konto. Wähle „Ich habe ein Konto“.',
     eWrong: 'E-Mail oder Passwort falsch. Wenn du dich mit einem Link per E-Mail, mit Google oder Apple registriert hast, nutze diesen Weg.',
+    eCheck: 'Warte die Prüfung „Ich bin kein Roboter“ direkt über der Schaltfläche ab und versuche es dann erneut.', eCheckLoad: 'Die Roboter-Prüfung konnte nicht geladen werden. Lade die Seite neu oder schalte deinen Werbeblocker für diese Seite aus.',
     eTooMany: 'Zu viele Versuche. Warte ein paar Minuten und versuche es dann erneut.', ePwRejected: 'Dieses Passwort wird nicht akzeptiert. Wähle ein längeres.',
     eCreate: 'Dein Konto konnte nicht erstellt werden. Versuche es gleich noch einmal.', eSignIn: 'Die Anmeldung ist fehlgeschlagen. Versuche es gleich noch einmal.',
     eNoAccount: 'Mit dieser E-Mail-Adresse gibt es noch kein Leserkonto. Wähle „Konto erstellen“.',
@@ -305,6 +315,7 @@ export const READER_UI: Record<QuizLang, ReaderUi> = {
     ePwNew: 'Pilih kata sandi minimal 8 karakter.', ePwEnter: 'Masukkan kata sandimu.',
     eExists: 'Sudah ada akun dengan email ini. Pilih “Saya sudah punya akun”.',
     eWrong: 'Email atau kata sandi salah. Jika kamu mendaftar dengan tautan lewat email, Google, atau Apple, gunakan cara itu.',
+    eCheck: 'Tunggu pemeriksaan “saya bukan robot” tepat di atas tombol selesai, lalu coba lagi.', eCheckLoad: 'Pemeriksaan anti-robot tidak dapat dimuat. Muat ulang halaman, atau matikan pemblokir iklan untuk situs ini.',
     eTooMany: 'Terlalu banyak percobaan. Tunggu beberapa menit, lalu coba lagi.', ePwRejected: 'Kata sandi ini tidak diterima. Pilih yang lebih panjang.',
     eCreate: 'Akunmu tidak bisa dibuat. Coba lagi sebentar lagi.', eSignIn: 'Kamu tidak bisa masuk. Coba lagi sebentar lagi.',
     eNoAccount: 'Belum ada akun pembaca dengan email ini. Pilih “Buat akun”.',
