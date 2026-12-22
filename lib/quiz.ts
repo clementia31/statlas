@@ -23,6 +23,7 @@ export const QUIZ_THEMES: { id: string | null; label: string }[] = [
   { id: 'economy', label: 'Economy' },
   { id: 'sport', label: 'Sport' },
   { id: 'planet', label: 'Planet' },
+  { id: 'science', label: 'Science' },
 ];
 
 export const THEME_LABEL: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', history: 'History', geography: 'Geography', cinema: 'Movies', food: 'Food', math: 'Maths', shapes: 'Country shapes', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' };
