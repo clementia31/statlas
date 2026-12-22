@@ -71,7 +71,7 @@ body {
   .quiz-play-status + div { margin-top: 4px; padding-top: 8px; }
 }
 /* Petits écrans (iPhone SE, barres du navigateur affichées) : tout se resserre, le nom du site laisse sa place au résultat. */
-@media (max-width: 639px) and (max-height: 600px), (max-height: 500px) {
+@media (max-width: 639px) and (max-height: 650px), (max-height: 500px) {
   .quiz-play > .grid:first-of-type { margin-bottom: 8px; padding-bottom: 6px; }
   .quiz-play > .quiz-play-question { padding: 6px 0 4px; }
   .quiz-play > .quiz-play-shape { min-height: 104px; }
