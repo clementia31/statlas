@@ -6,6 +6,7 @@ import { geoCentroid, geoNaturalEarth1, geoPath } from 'd3-geo';
 import { feature } from 'topojson-client';
 import { isoNumeric } from '@/lib/iso';
 import { QUIZ_UI, countryName, localeOf, optionText, questionText, type QuizI18n, type QuizLang } from '@/lib/quiz-i18n';
+import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import type { QuizDuelEnd, QuizOpponent } from '@/lib/quiz';
 
@@ -90,8 +91,9 @@ export function BrandFooter() {
 type House = { name: string; you: number; them: number; result: 'won' | 'lost' | 'tie' };
 
 // Issue du duel sur l'écran de fin : résultat si l'adversaire avait déjà joué, sinon attente et joueur maison.
-export function DuelOutcome({ lang, duel, gameId, myIso, sb }: { lang: QuizLang; duel: QuizDuelEnd; gameId: string; myIso: string | null; sb: SupabaseClient | null }) {
+export function DuelOutcome({ lang, duel, gameId, myIso, sb, friendly = false }: { lang: QuizLang; duel: QuizDuelEnd; gameId: string; myIso: string | null; sb: SupabaseClient | null; friendly?: boolean }) {
   const d = QUIZ_DUEL_UI[lang];
+  const ft = QUIZ_FRIEND_UI[lang];
   const [house, setHouse] = useState<House | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -103,7 +105,7 @@ export function DuelOutcome({ lang, duel, gameId, myIso, sb }: { lang: QuizLang;
     const lv = duel.bot ? d.levels[duel.level ?? ''] ?? duel.level ?? '' : '';
     return (
       <div className="mt-5 rounded-lg border border-border bg-panel p-4">
-        <h3 className="font-serif text-[22px] font-semibold">{duel.bot ? (won ? d.botWon(lv) : tie ? d.botTie(lv) : d.botLost(lv)) : won ? d.duelWon(c) : tie ? d.duelTie(c) : d.duelLost(c)}</h3>
+        <h3 className="font-serif text-[22px] font-semibold">{duel.bot ? (won ? d.botWon(lv) : tie ? d.botTie(lv) : d.botLost(lv)) : friendly ? (won ? ft.fWon : tie ? ft.fTie : ft.fLost)(duel.opponent.name) : won ? d.duelWon(c) : tie ? d.duelTie(c) : d.duelLost(c)}</h3>
         <div className="mt-3 grid grid-cols-[1fr_auto_1fr] items-center gap-2">
           <div className="text-center">
             <div className={`font-serif text-[42px] font-semibold leading-none ${won ? 'text-green' : 'text-textMuted'}`}>{duel.you}</div>
@@ -118,7 +120,8 @@ export function DuelOutcome({ lang, duel, gameId, myIso, sb }: { lang: QuizLang;
         </div>
         {duel.bot && <p className="mt-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[14px] text-textSecondary">{d.practiceNote}</p>}
         {duel.replay && <p className="mt-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[14px] text-textSecondary">{d.replayNote(duel.opponent.name)}</p>}
-        {!tie && !duel.bot && (
+        {friendly && <p className="mt-3 rounded-lg border border-border bg-panel2/60 px-3 py-2 text-center text-[14px] text-textSecondary" data-testid="friendly-note">{ft.fNote}</p>}
+        {!tie && !duel.bot && !friendly && (
           <p className="mt-3 rounded-lg border px-3 py-2 text-center text-[14.5px] font-semibold" style={{ borderColor: won ? GREEN : RED, color: won ? GREEN : RED, background: won ? '#E8F5EE' : '#FBE9E7' }}>
             {won ? d.plusWin(c) : d.plusLoss(c)}
           </p>

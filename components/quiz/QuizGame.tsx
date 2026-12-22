@@ -14,7 +14,9 @@ import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
 import { QUIZ_FAIR_UI } from '@/lib/quiz-fair-i18n';
 import { MyScore, ScoreCard } from '@/components/quiz/QuizScore';
-import { RematchAfter, RematchInbox } from '@/components/quiz/QuizRematch';
+import { CHALLENGE_KEY, ChallengeInvite, ChallengeReady, RematchAfter, RematchInbox } from '@/components/quiz/QuizRematch';
+import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
+import type { QuizInvite } from '@/lib/quiz';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
 
 // Le jeu : cinq questions, quinze secondes chacune. Tout se joue dans le navigateur avec le compte lecteur ;
@@ -59,6 +61,14 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   const [left, setLeft] = useState(0);
   const [error, setError] = useState('');
   const sending = useRef(false);
+  // Signal anti-triche (migration 079) : nombre de fois où l'écran du jeu a été quitté pendant la question en cours.
+  const away = useRef(0);
+  // Défi entre amis (migration 080) : la partie en cours est-elle un défi que je lance ; l'invitation reçue par un lien.
+  const [challenging, setChallenging] = useState(false);
+  const [invite, setInvite] = useState<QuizInvite | null>(null);
+  const [inviteCode, setInviteCode] = useState<string | null>(null);
+  const [inviteBusy, setInviteBusy] = useState(false);
+  const [inviteError, setInviteError] = useState('');
   const topRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -104,10 +114,11 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   }, [userId]);
 
   // allThemes : une revanche se joue toujours tous thèmes confondus, pour que les deux joueurs aient la même partie.
-  const start = useCallback(async (bot?: unknown, allThemes = false) => {
+  const start = useCallback(async (bot?: unknown, allThemes = false, challenge = false) => {
     const sb = sbRef.current;
     if (!sb) return;
     setError('');
+    setChallenging(challenge);
     setPhase('starting');
     const { data, error: err } = await sb.rpc('quiz_start', typeof bot === 'string' ? { p_theme: theme, p_bot: bot } : { p_theme: allThemes ? null : theme });
     if (err || !data) {
@@ -126,6 +137,35 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     topRef.current?.scrollIntoView({ block: 'start', behavior: 'smooth' });
   }, [theme, lang]);
 
+  const forgetInvite = () => {
+    setInvite(null);
+    setInviteCode(null);
+    try { window.localStorage.removeItem(CHALLENGE_KEY); } catch { /* rien à effacer */ }
+  };
+  // « Défier un ami » : la base note l'intention, puis la partie démarre comme d'habitude (tous thèmes).
+  const challenge = async () => {
+    const sb = sbRef.current;
+    if (!sb || phase === 'starting') return;
+    setError('');
+    const { error: err } = await sb.rpc('quiz_challenge_new');
+    if (err) return setError(err.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_FRIEND_UI[lang].failed);
+    start(undefined, true, true);
+  };
+  // « Relever le défi » : sans compte, on ouvre d'abord l'inscription ; le code attend dans le navigateur.
+  const takeInvite = async () => {
+    const sb = sbRef.current;
+    if (!sb || !inviteCode) return;
+    if (!user) return setSignIn(true);
+    if (!profile) return;
+    setInviteBusy(true);
+    setInviteError('');
+    const { error: err } = await sb.rpc('quiz_challenge_join', { p_code: inviteCode });
+    setInviteBusy(false);
+    if (err) return setInviteError(err.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_FRIEND_UI[lang].failed);
+    forgetInvite();
+    start(undefined, true);
+  };
+
   const answer = useCallback(
     async (choice: number | null) => {
       const sb = sbRef.current;
@@ -133,7 +173,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
       sending.current = true;
       setPicked(choice);
       setPhase('sending');
-      const { data, error: err } = await sb.rpc('quiz_answer', { p_game: game.game_id, p_choice: choice });
+      const { data, error: err } = await sb.rpc('quiz_answer', { p_game: game.game_id, p_choice: choice, p_away: away.current });
       if (err || !data) {
         // Partie interrompue : la base la soldera au prochain départ (les questions restantes comptent comme fausses).
         setPhase('idle');
@@ -146,6 +186,44 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
     },
     [game, lang],
   );
+
+  // Pendant une question, on compte les fois où le joueur quitte l'écran (autre onglet, autre application).
+  useEffect(() => {
+    if (phase !== 'question') return;
+    away.current = 0;
+    const left = () => { if (document.visibilityState === 'hidden') away.current += 1; };
+    const blur = () => { away.current += 1; };
+    document.addEventListener('visibilitychange', left);
+    window.addEventListener('blur', blur);
+    return () => { document.removeEventListener('visibilitychange', left); window.removeEventListener('blur', blur); };
+  }, [phase, step]);
+
+  // Lien de défi (…/quiz#d-CODE) : on garde le code, même si le visiteur doit d'abord créer son compte.
+  useEffect(() => {
+    const read = () => {
+      const m = window.location.hash.match(/^#d-([A-Za-z0-9]{6,20})$/);
+      let code: string | null = m ? m[1] : null;
+      try { if (code) window.localStorage.setItem(CHALLENGE_KEY, code); else code = window.localStorage.getItem(CHALLENGE_KEY); } catch { /* sans stockage : le lien marche tant que la page reste ouverte */ }
+      if (m) window.history.replaceState(null, '', window.location.pathname);
+      setInviteCode(code);
+    };
+    read();
+    // Le lien peut aussi être ouvert dans un onglet où le jeu est déjà affiché : seule la fin de l'adresse change.
+    window.addEventListener('hashchange', read);
+    return () => window.removeEventListener('hashchange', read);
+  }, []);
+  useEffect(() => {
+    const sb = sbRef.current;
+    if (!ready || !sb || !inviteCode) return;
+    let off = false;
+    sb.rpc('quiz_challenge_peek', { p_code: inviteCode }).then(({ data }) => {
+      if (off) return;
+      if (data) setInvite(data as QuizInvite);
+      else forgetInvite();
+    });
+    return () => { off = true; };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [ready, inviteCode, userId]);
 
   // Compte à rebours de la question en cours ; à zéro, la question part sans réponse.
   useEffect(() => {
@@ -208,6 +286,9 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
       {error && <p role="alert" className="mb-4 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14.5px] text-red">{error}</p>}
       {/* Les revanches qu'on demande au joueur s'affichent ici, au-dessus de la carte de départ (MyScore les y dépose). */}
       <div id="quiz-rematch-slot" className="[&>div]:mb-4 [&>div]:mt-0" />
+      {invite && !playing && phase !== 'starting' && (
+        <ChallengeInvite lang={lang} invite={invite} busy={inviteBusy} error={inviteError} onTake={takeInvite} onDismiss={forgetInvite} />
+      )}
 
       {!ready || (user && profile === undefined) ? (
         <div className={`${card} text-[15px] text-textSecondary`} aria-busy="true">{t.loading}</div>
@@ -316,7 +397,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           <BrandFooter />
         </div>
       ) : final && game ? (
-        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={() => start()} onRematch={() => start(undefined, true)} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
+        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={() => start()} onRematch={() => start(undefined, true)} challenging={challenging} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
       ) : (
         <div className={card}>
           <h2 className="font-serif text-[24px] font-semibold">{t.ready(profile.username)}</h2>
@@ -333,6 +414,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           </fieldset>
           <div className="mt-5 flex flex-wrap items-center gap-2.5">
             <button type="button" onClick={() => start()} disabled={phase === 'starting'} className={primary}>{phase === 'starting' ? t.starting : t.start}</button>
+            {games !== null && games >= 3 && <button type="button" onClick={challenge} disabled={phase === 'starting'} className={secondary + ' h-12'} data-testid="challenge-new">{QUIZ_FRIEND_UI[lang].btn}</button>}
             <button type="button" onClick={() => sbRef.current?.auth.signOut()} className={secondary + ' h-12'}>{t.signOut}</button>
           </div>
           <p className="mt-3 text-[13px] text-textMuted" data-testid="fair-play">{QUIZ_FAIR_UI[lang].short}</p>
@@ -358,7 +440,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
   );
 }
 
-function Result({ game, reveals, final, username, onAgain, onRematch, lang, countries, myIso, sb }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void; onRematch: () => void; lang: QuizLang; countries: Country[]; myIso: string | null; sb: SupabaseClient | null }) {
+function Result({ game, reveals, final, username, onAgain, onRematch, challenging, lang, countries, myIso, sb }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void; onRematch: () => void; challenging: boolean; lang: QuizLang; countries: Country[]; myIso: string | null; sb: SupabaseClient | null }) {
   const dt = QUIZ_DUEL_UI[lang];
   const duel = final.duel ?? null;
   const opp = game.duel?.opponent ?? game.bot ?? null;
@@ -411,7 +493,8 @@ function Result({ game, reveals, final, username, onAgain, onRematch, lang, coun
         </div>
       )}
 
-      {duel && <DuelOutcome lang={lang} duel={duel} gameId={game.game_id} myIso={myIso} sb={sb} />}
+      {/* Partie de défi : le lien à envoyer remplace l'attente d'un adversaire inconnu. */}
+      {challenging && duel?.status !== 'done' ? <ChallengeReady lang={lang} code={mine ? mine.rematch?.challenge?.code ?? null : undefined} /> : duel && <DuelOutcome lang={lang} duel={duel} gameId={game.game_id} myIso={myIso} sb={sb} friendly={!!game.duel?.friendly} />}
       <RematchAfter sb={sb} lang={lang} rematch={mine?.rematch} onPlay={onRematch} />
       <RematchInbox sb={sb} lang={lang} rematch={mine?.rematch} onPlay={onRematch} />
       {mine?.me && <ScoreCard lang={lang} score={mine} />}

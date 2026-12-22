@@ -37,7 +37,7 @@ export type QuizDuelEnd =
   | { status: 'done'; id?: string; you: number; them: number; result: 'won' | 'lost' | 'tie'; by_time: boolean; opponent: QuizOpponent; bot?: boolean; level?: string; replay?: boolean };
 // bot : adversaire d'entraînement (annoncé comme tel, avec son niveau) ; practice : rang parmi les trois premières parties du joueur.
 export type QuizBot = QuizOpponent & { level: string };
-export type QuizGame = { game_id: string; seconds: number; questions: QuizQuestion[]; duel?: { opponent: QuizOpponent; replay?: boolean } | null; bot?: QuizBot | null; practice?: { n: number; of: number } | null };
+export type QuizGame = { game_id: string; seconds: number; questions: QuizQuestion[]; duel?: { opponent: QuizOpponent; replay?: boolean; friendly?: boolean } | null; bot?: QuizBot | null; practice?: { n: number; of: number } | null };
 export type QuizCountry = { name: string; iso: string; games: number; pct: number | null; rank: number | null; of: number | null; games_needed: number };
 export type QuizReveal = {
   step: number;
@@ -83,7 +83,11 @@ export type QuizRematch = {
   waiting: { duel: string; name: string; iso: string }[];
   declined: { duel: string; name: string; iso: string }[];
   played: { duel: string; name: string; iso: string; you: number; them: number; result: 'won' | 'lost' | 'tie' }[];
+  // Défi entre amis (migration 080) : le lien né de la partie qui vient de finir, et les amis qui ont relevé mes défis.
+  challenge?: { code: string; until: string } | null;
+  friends?: { duel: string; name: string; iso: string; you: number; them: number; result: 'won' | 'lost' | 'tie' }[];
 };
+export type QuizInvite = { name: string; country: string; iso: string; open: boolean; mine: boolean | null; played: boolean };
 
 // Classement général et par thème, lus avec la page (gardés une heure) : le navigateur ne lit pas la base pour changer de thème.
 export async function loadQuizRankings(db: SupabaseClient): Promise<Record<string, QuizRankRow[]>> {

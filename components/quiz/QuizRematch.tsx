@@ -2,9 +2,10 @@
 
 import { useEffect, useState } from 'react';
 import type { SupabaseClient } from '@supabase/supabase-js';
-import type { QuizRematch } from '@/lib/quiz';
+import type { QuizInvite, QuizRematch } from '@/lib/quiz';
 import { countryName, type QuizLang } from '@/lib/quiz-i18n';
 import { QUIZ_REMATCH_UI } from '@/lib/quiz-rematch-i18n';
+import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
 
 // Revanche (migration 075, maquette validée par Clem le 21 déc. 2026). Toujours en différé : celui qui la demande joue
 // tout de suite cinq nouvelles questions, l'adversaire les reçoit à sa prochaine visite, accepte ou refuse.
@@ -67,7 +68,9 @@ export function RematchInbox({ sb, lang, rematch, onPlay, onChange }: {
   const declined = rematch.declined.filter((r) => !seen.includes(`d:${r.duel}`));
   const played = rematch.played.filter((r) => !seen.includes(`p:${r.duel}`));
   const waiting = rematch.waiting.filter((r) => r.duel !== rematch.after?.duel);
-  if (!incoming.length && !declined.length && !played.length && !waiting.length) return null;
+  const ft = QUIZ_FRIEND_UI[lang];
+  const friends = (rematch.friends ?? []).filter((r) => !seen.includes(`f:${r.duel}`));
+  if (!incoming.length && !declined.length && !played.length && !waiting.length && !friends.length) return null;
   const accept = async (duel: string) => {
     if (!sb || busy) return;
     setBusy(true);
@@ -104,6 +107,12 @@ export function RematchInbox({ sb, lang, rematch, onPlay, onChange }: {
           <button type="button" onClick={() => dismiss(`p:${r.duel}`)} className={secondary}>{t.ok}</button>
         </div>
       ))}
+      {friends.map((r) => (
+        <div key={r.duel} className={note} data-testid="friend-played">
+          <span>{(r.result === 'won' ? ft.pWon : r.result === 'lost' ? ft.pLost : ft.pTie)(r.name, r.you, r.them)}</span>
+          <button type="button" onClick={() => dismiss(`f:${r.duel}`)} className={secondary}>{t.ok}</button>
+        </div>
+      ))}
       {declined.map((r) => (
         <div key={r.duel} className={note} data-testid="rematch-declined">
           <span>{t.declined(r.name)}</span>
@@ -113,6 +122,62 @@ export function RematchInbox({ sb, lang, rematch, onPlay, onChange }: {
       {waiting.map((r) => (
         <p key={r.duel} className="rounded-lg border border-border bg-panel2 px-4 py-2.5 text-[15px] text-textSecondary" data-testid="rematch-waiting">{t.sent(r.name)}</p>
       ))}
+      <p aria-live="polite" className="text-[14px] text-red">{error}</p>
+    </div>
+  );
+}
+
+export const CHALLENGE_KEY = 'statlas-quiz-challenge';
+
+// Lien d'un défi entre amis, sous l'adresse du jeu : …/quiz#d-CODE.
+export function challengeLink(code: string): string {
+  return `${window.location.origin}/quiz#d-${code}`;
+}
+
+// Après la partie du défieur : le lien à envoyer (maquette validée par Clem le 22 déc. 2026).
+export function ChallengeReady({ lang, code }: { lang: QuizLang; code: string | null | undefined }) {
+  const t = QUIZ_FRIEND_UI[lang];
+  const [copied, setCopied] = useState(false);
+  const [canShare, setCanShare] = useState(false);
+  useEffect(() => { setCanShare(typeof navigator !== 'undefined' && typeof navigator.share === 'function'); }, []);
+  // undefined : le bilan n'est pas encore arrivé ; null : la partie n'a pas donné de lien (rien à montrer).
+  if (code === undefined) return <p className="mt-5 rounded-lg border border-border bg-panel2 px-4 py-3 text-[15px] text-textSecondary" data-testid="challenge-preparing">{t.preparing}</p>;
+  if (!code) return null;
+  const link = challengeLink(code);
+  const text = t.shareText(link);
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(link); setCopied(true); } catch { setCopied(false); }
+  };
+  return (
+    <div className="mt-5 rounded-lg border border-accent bg-panel2 px-4 py-3.5" data-testid="challenge-ready">
+      <p className="text-[16px] font-semibold text-text">{t.readyTitle}</p>
+      <p className="mt-2 select-all break-all rounded-md border border-border bg-panel px-3 py-2 font-mono text-[13px] text-text" data-testid="challenge-link">{link}</p>
+      <div className="mt-3 flex flex-wrap gap-2.5">
+        <button type="button" onClick={copy} className={primary} data-testid="challenge-copy">{copied ? t.copied : t.copy}</button>
+        <a href={`https://wa.me/?text=${encodeURIComponent(text)}`} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'} data-testid="challenge-whatsapp">{t.whatsapp}</a>
+        {canShare && <button type="button" onClick={() => { navigator.share({ text }).catch(() => {}); }} className={secondary + ' h-12'}>{t.share}</button>}
+      </div>
+      <p aria-live="polite" className="sr-only">{copied ? t.copied : ''}</p>
+      <p className="mt-2 text-[13.5px] text-textMuted">{t.readyNote}</p>
+    </div>
+  );
+}
+
+// Celui qui ouvre un lien de défi : qui le défie, et le bouton pour le relever. onTake s'occupe de la connexion si besoin.
+export function ChallengeInvite({ lang, invite, busy, error, onTake, onDismiss }: {
+  lang: QuizLang; invite: QuizInvite; busy: boolean; error: string; onTake: () => void; onDismiss: () => void;
+}) {
+  const t = QUIZ_FRIEND_UI[lang];
+  if (invite.played) return null;
+  const closed = !invite.open || invite.mine === true;
+  return (
+    <div className="mb-4 rounded-lg border border-accent bg-panel2 px-4 py-3.5" data-testid="challenge-invite">
+      <p className="text-[15.5px] font-semibold text-text">{invite.mine === true ? t.own : !invite.open ? t.closed : t.invite(invite.name, countryName(invite.iso, lang, invite.country))}</p>
+      {!closed && <p className="mt-1 text-[14px] text-textSecondary">{t.inviteNote}</p>}
+      <div className="mt-3 flex flex-wrap gap-2.5">
+        {!closed && <button type="button" onClick={onTake} disabled={busy} className={primary} data-testid="challenge-take">{t.take}</button>}
+        <button type="button" onClick={onDismiss} className={secondary + ' h-12'} data-testid="challenge-dismiss">{closed ? QUIZ_REMATCH_UI[lang].ok : t.later}</button>
+      </div>
       <p aria-live="polite" className="text-[14px] text-red">{error}</p>
     </div>
   );
