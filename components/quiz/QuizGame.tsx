@@ -9,6 +9,7 @@ import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
 import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal, type QuizScore } from '@/lib/quiz';
 import { useQuizLang } from '@/lib/quiz-lang';
+import { setQuizBoard } from '@/lib/quiz-board-store';
 import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, questionText, type QuizLang, withYear } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
@@ -78,7 +79,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
       setUser(data.session?.user ?? null);
       setReady(true);
     });
-    const { data: sub } = sb.auth.onAuthStateChange((_event, session) => setUser(session?.user ?? null));
+    const { data: sub } = sb.auth.onAuthStateChange((_event, session) => { setUser(session?.user ?? null); if (!session) setQuizBoard(null); });
     return () => sub.subscription.unsubscribe();
   }, []);
 
@@ -458,7 +459,7 @@ function Result({ game, reveals, final, username, onAgain, onRematch, challengin
   useEffect(() => {
     if (!sb) return;
     let off = false;
-    sb.rpc('get_my_quiz_score', { p_game: game.game_id }).then(({ data }) => { if (!off && data) setMine(data as QuizScore); });
+    sb.rpc('get_my_quiz_score', { p_game: game.game_id }).then(({ data }) => { if (!off && data) { setMine(data as QuizScore); setQuizBoard((data as QuizScore).board); } });
     return () => { off = true; };
   }, [sb, game.game_id]);
   const pts = mine?.game && !mine.game.practice ? mine.game : null;
