@@ -12,6 +12,7 @@ import { useQuizLang } from '@/lib/quiz-lang';
 import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, questionText, type QuizLang, withYear } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
+import { QUIZ_FAIR_UI } from '@/lib/quiz-fair-i18n';
 import { MyScore, ScoreCard } from '@/components/quiz/QuizScore';
 import { RematchAfter, RematchInbox } from '@/components/quiz/QuizRematch';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
@@ -334,6 +335,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
             <button type="button" onClick={() => start()} disabled={phase === 'starting'} className={primary}>{phase === 'starting' ? t.starting : t.start}</button>
             <button type="button" onClick={() => sbRef.current?.auth.signOut()} className={secondary + ' h-12'}>{t.signOut}</button>
           </div>
+          <p className="mt-3 text-[13px] text-textMuted" data-testid="fair-play">{QUIZ_FAIR_UI[lang].short}</p>
           {games !== null && games < 3 && <p className="mt-4 rounded-lg border border-border bg-panel2/60 px-3 py-2.5 text-[14px] text-textSecondary">{dt.practiceIntro}</p>}
           {games !== null && games >= 3 && (
             <div className="mt-5 border-t border-border pt-4">
