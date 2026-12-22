@@ -10,7 +10,10 @@ import { formatValue } from '@/lib/format';
 import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal, type QuizScore } from '@/lib/quiz';
 import { useQuizLang } from '@/lib/quiz-lang';
 import { READER_UI } from '@/lib/reader-i18n';
+import ShareImage, { SHARE_SITE } from '@/components/quiz/ShareImage';
 import { setQuizBoard } from '@/lib/quiz-board-store';
+import { QUIZ_RACE_UI } from '@/lib/quiz-race-i18n';
+import type { ShareCard } from '@/lib/share-card';
 import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, questionText, type QuizLang, withYear } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
 import { AnswerChip, BrandFooter, DuelBoard, DuelOutcome, MyDuels } from '@/components/quiz/QuizDuels';
@@ -512,6 +515,15 @@ function Result({ game, reveals, final, username, onAgain, onRematch, challengin
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [c, score, lang]);
 
+  // Carte de victoire : seulement contre un vrai joueur d'un autre pays, et sans son pseudo (il n'a pas demandé à être affiché).
+  const rt = QUIZ_RACE_UI[lang];
+  let winCard: ShareCard | null = null;
+  if (duel?.status === 'done' && duel.result === 'won' && !duel.bot && myIso && duel.opponent.iso.toLowerCase() !== myIso.toLowerCase()) {
+    const oc = countryName(duel.opponent.iso, lang, duel.opponent.country);
+    const mc = countryName(myIso, lang, countries.find((x) => x.iso?.toLowerCase() === myIso.toLowerCase())?.name ?? '');
+    winCard = { type: 'win', title: rt.won(oc), you: { iso: myIso, name: mc, score: nf.format(duel.you) }, them: { iso: duel.opponent.iso, name: oc, score: nf.format(duel.them) }, note: duel.by_time ? dt.byTime : rt.same, site: SHARE_SITE, play: rt.play };
+  }
+
   return (
     <div className={card}>
       <p className="text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">{t.yourGame(username)}</p>
@@ -543,6 +555,7 @@ function Result({ game, reveals, final, username, onAgain, onRematch, challengin
       <div className="mt-5 flex flex-wrap gap-2.5">
         {/* Quand la revanche est proposée, c'est elle le bouton principal : « partie suivante » devient « autre adversaire ». */}
         <button type="button" onClick={onAgain} className={mine?.rematch?.after && !mine.rematch.after.pending ? secondary + ' h-12' : primary} data-testid="next-game">{duel ? dt.nextGame : t.playAgain}</button>
+        {winCard && <ShareImage lang={lang} card={winCard} label={rt.shareImage} className={secondary + ' h-12'} />}
         {shareUrl && <a href={shareUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareX}</a>}
         {fbUrl && <a href={fbUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareFacebook}</a>}
         <a href="#my-duels" className={secondary + ' h-12'}>{dt.seeMap}</a>

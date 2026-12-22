@@ -5,8 +5,6 @@ import type { SupabaseClient } from '@supabase/supabase-js';
 
 export const QUIZ_NAME = 'Know the World';
 export const QUIZ_QUESTIONS = 5;
-// Un pays entre au classement après 1 000 réponses, soit 200 parties (même seuil que dans la base, migration 054).
-export const QUIZ_MIN_GAMES = 200;
 
 // Thèmes proposés au joueur. « science » reste dans le mélange, sans bouton tant que sa banque est mince.
 export const QUIZ_THEMES: { id: string | null; label: string }[] = [
@@ -109,6 +107,19 @@ export async function loadQuizRankings(db: SupabaseClient): Promise<Record<strin
   const ids = ['all', ...QUIZ_THEMES.map((t) => t.id).filter((id): id is string => !!id)];
   const rows = await Promise.all(ids.map((id) => loadQuizRanking(db, id)));
   return Object.fromEntries(ids.map((id, i) => [id, rows[i]]));
+}
+
+// Seuils d'entrée au classement (en réponses) et pays les plus proches d'y entrer, par thème (migration 093). Le seuil n'est écrit que dans la base.
+export type QuizRaceRow = { country: string; slug: string; iso: string; answers: number };
+export type QuizRace = { min_all: number; min_theme: number; next: Record<string, QuizRaceRow[]> };
+
+export async function loadQuizRace(db: SupabaseClient): Promise<QuizRace> {
+  const { data, error } = await db.rpc('get_quiz_race', undefined, { get: true });
+  if (error || !data) {
+    if (error) console.error('loadQuizRace:', error.message);
+    return { min_all: 1000, min_theme: 300, next: {} };
+  }
+  return data as QuizRace;
 }
 
 export async function loadQuizRanking(db: SupabaseClient, theme = 'all'): Promise<QuizRankRow[]> {
