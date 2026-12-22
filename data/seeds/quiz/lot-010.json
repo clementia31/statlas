@@ -1,0 +1,8507 @@
+[
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “The Revenant”?",
+  "options": [
+   "Brad Pitt",
+   "Tom Cruise",
+   "Leonardo DiCaprio",
+   "Tom Hanks"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « The Revenant » ?",
+    "options": [
+     "Brad Pitt",
+     "Tom Cruise",
+     "Leonardo DiCaprio",
+     "Tom Hanks"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «El renacido»?",
+    "options": [
+     "Brad Pitt",
+     "Tom Cruise",
+     "Leonardo DiCaprio",
+     "Tom Hanks"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “O Regresso”?",
+    "options": [
+     "Brad Pitt",
+     "Tom Cruise",
+     "Leonardo DiCaprio",
+     "Tom Hanks"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Revenant - Redivivo”?",
+    "options": [
+     "Brad Pitt",
+     "Tom Cruise",
+     "Leonardo DiCaprio",
+     "Tom Hanks"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Выживший»?",
+    "options": [
+     "Брэд Питт",
+     "Том Круз",
+     "Леонардо Ди Каприо",
+     "Том Хэнкс"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《荒野猎人》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "布拉德·皮特",
+     "汤姆·克鲁斯",
+     "莱昂纳多·迪卡普里奥",
+     "汤姆·汉克斯"
+    ]
+   },
+   "ja": {
+    "question": "『レヴェナント: 蘇えりし者』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "ブラッド・ピット",
+     "トム・クルーズ",
+     "レオナルド・ディカプリオ",
+     "トム・ハンクス"
+    ]
+   },
+   "tr": {
+    "question": "“Diriliş” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Brad Pitt",
+     "Tom Cruise",
+     "Leonardo DiCaprio",
+     "Tom Hanks"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „The Revenant“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Brad Pitt",
+     "Tom Cruise",
+     "Leonardo DiCaprio",
+     "Tom Hanks"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “The Revenant”?",
+    "options": [
+     "Brad Pitt",
+     "Tom Cruise",
+     "Leonardo DiCaprio",
+     "Tom Hanks"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “Joker”?",
+  "options": [
+   "Joaquin Phoenix",
+   "Leonardo DiCaprio",
+   "Brad Pitt",
+   "Jack Nicholson"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Joker » ?",
+    "options": [
+     "Joaquin Phoenix",
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Jack Nicholson"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «Joker»?",
+    "options": [
+     "Joaquin Phoenix",
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Jack Nicholson"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “Coringa”?",
+    "options": [
+     "Joaquin Phoenix",
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Jack Nicholson"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Joker”?",
+    "options": [
+     "Joaquin Phoenix",
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Jack Nicholson"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Джокер»?",
+    "options": [
+     "Хоакин Феникс",
+     "Леонардо Ди Каприо",
+     "Брэд Питт",
+     "Джек Николсон"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《小丑》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "杰昆·菲尼克斯",
+     "莱昂纳多·迪卡普里奥",
+     "布拉德·皮特",
+     "杰克·尼科尔森"
+    ]
+   },
+   "ja": {
+    "question": "『ジョーカー』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "ホアキン・フェニックス",
+     "レオナルド・ディカプリオ",
+     "ブラッド・ピット",
+     "ジャック・ニコルソン"
+    ]
+   },
+   "tr": {
+    "question": "“Joker” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Joaquin Phoenix",
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Jack Nicholson"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Joker“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Joaquin Phoenix",
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Jack Nicholson"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Joker”?",
+    "options": [
+     "Joaquin Phoenix",
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Jack Nicholson"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “Gladiator”?",
+  "options": [
+   "Mel Gibson",
+   "Brad Pitt",
+   "Tom Cruise",
+   "Russell Crowe"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Gladiator » ?",
+    "options": [
+     "Mel Gibson",
+     "Brad Pitt",
+     "Tom Cruise",
+     "Russell Crowe"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «Gladiador»?",
+    "options": [
+     "Mel Gibson",
+     "Brad Pitt",
+     "Tom Cruise",
+     "Russell Crowe"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “Gladiador”?",
+    "options": [
+     "Mel Gibson",
+     "Brad Pitt",
+     "Tom Cruise",
+     "Russell Crowe"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Il gladiatore”?",
+    "options": [
+     "Mel Gibson",
+     "Brad Pitt",
+     "Tom Cruise",
+     "Russell Crowe"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Гладиатор»?",
+    "options": [
+     "Мел Гибсон",
+     "Брэд Питт",
+     "Том Круз",
+     "Рассел Кроу"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《角斗士》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "梅尔·吉布森",
+     "布拉德·皮特",
+     "汤姆·克鲁斯",
+     "罗素·克劳"
+    ]
+   },
+   "ja": {
+    "question": "『グラディエーター』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "メル・ギブソン",
+     "ブラッド・ピット",
+     "トム・クルーズ",
+     "ラッセル・クロウ"
+    ]
+   },
+   "tr": {
+    "question": "“Gladyatör” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Mel Gibson",
+     "Brad Pitt",
+     "Tom Cruise",
+     "Russell Crowe"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Gladiator“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Mel Gibson",
+     "Brad Pitt",
+     "Tom Cruise",
+     "Russell Crowe"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Gladiator”?",
+    "options": [
+     "Mel Gibson",
+     "Brad Pitt",
+     "Tom Cruise",
+     "Russell Crowe"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “Forrest Gump”?",
+  "options": [
+   "Tom Cruise",
+   "Tom Hanks",
+   "Dustin Hoffman",
+   "Nicolas Cage"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Forrest Gump » ?",
+    "options": [
+     "Tom Cruise",
+     "Tom Hanks",
+     "Dustin Hoffman",
+     "Nicolas Cage"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «Forrest Gump»?",
+    "options": [
+     "Tom Cruise",
+     "Tom Hanks",
+     "Dustin Hoffman",
+     "Nicolas Cage"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “Forrest Gump”?",
+    "options": [
+     "Tom Cruise",
+     "Tom Hanks",
+     "Dustin Hoffman",
+     "Nicolas Cage"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Forrest Gump”?",
+    "options": [
+     "Tom Cruise",
+     "Tom Hanks",
+     "Dustin Hoffman",
+     "Nicolas Cage"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Форрест Гамп»?",
+    "options": [
+     "Том Круз",
+     "Том Хэнкс",
+     "Дастин Хоффман",
+     "Николас Кейдж"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《阿甘正传》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "汤姆·克鲁斯",
+     "汤姆·汉克斯",
+     "达斯汀·霍夫曼",
+     "尼古拉斯·凯奇"
+    ]
+   },
+   "ja": {
+    "question": "『フォレスト・ガンプ』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "トム・クルーズ",
+     "トム・ハンクス",
+     "ダスティン・ホフマン",
+     "ニコラス・ケイジ"
+    ]
+   },
+   "tr": {
+    "question": "“Forrest Gump” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Tom Cruise",
+     "Tom Hanks",
+     "Dustin Hoffman",
+     "Nicolas Cage"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Forrest Gump“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Tom Cruise",
+     "Tom Hanks",
+     "Dustin Hoffman",
+     "Nicolas Cage"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Forrest Gump”?",
+    "options": [
+     "Tom Cruise",
+     "Tom Hanks",
+     "Dustin Hoffman",
+     "Nicolas Cage"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “The Silence of the Lambs”?",
+  "options": [
+   "Jack Nicholson",
+   "Gary Oldman",
+   "Anthony Hopkins",
+   "Al Pacino"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Le Silence des agneaux » ?",
+    "options": [
+     "Jack Nicholson",
+     "Gary Oldman",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «El silencio de los corderos»?",
+    "options": [
+     "Jack Nicholson",
+     "Gary Oldman",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “O Silêncio dos Inocentes”?",
+    "options": [
+     "Jack Nicholson",
+     "Gary Oldman",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Il silenzio degli innocenti”?",
+    "options": [
+     "Jack Nicholson",
+     "Gary Oldman",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Молчание ягнят»?",
+    "options": [
+     "Джек Николсон",
+     "Гэри Олдман",
+     "Энтони Хопкинс",
+     "Аль Пачино"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《沉默的羔羊》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "杰克·尼科尔森",
+     "加里·奥德曼",
+     "安东尼·霍普金斯",
+     "阿尔·帕西诺"
+    ]
+   },
+   "ja": {
+    "question": "『羊たちの沈黙』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "ジャック・ニコルソン",
+     "ゲイリー・オールドマン",
+     "アンソニー・ホプキンス",
+     "アル・パチーノ"
+    ]
+   },
+   "tr": {
+    "question": "“Kuzuların Sessizliği” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Jack Nicholson",
+     "Gary Oldman",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Das Schweigen der Lämmer“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Jack Nicholson",
+     "Gary Oldman",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “The Silence of the Lambs”?",
+    "options": [
+     "Jack Nicholson",
+     "Gary Oldman",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “The Godfather”?",
+  "options": [
+   "Marlon Brando",
+   "Robert De Niro",
+   "Jack Nicholson",
+   "Dustin Hoffman"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Le Parrain » ?",
+    "options": [
+     "Marlon Brando",
+     "Robert De Niro",
+     "Jack Nicholson",
+     "Dustin Hoffman"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «El padrino»?",
+    "options": [
+     "Marlon Brando",
+     "Robert De Niro",
+     "Jack Nicholson",
+     "Dustin Hoffman"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “O Poderoso Chefão”?",
+    "options": [
+     "Marlon Brando",
+     "Robert De Niro",
+     "Jack Nicholson",
+     "Dustin Hoffman"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Il padrino”?",
+    "options": [
+     "Marlon Brando",
+     "Robert De Niro",
+     "Jack Nicholson",
+     "Dustin Hoffman"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Крёстный отец»?",
+    "options": [
+     "Марлон Брандо",
+     "Роберт Де Ниро",
+     "Джек Николсон",
+     "Дастин Хоффман"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《教父》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "马龙·白兰度",
+     "罗伯特·德尼罗",
+     "杰克·尼科尔森",
+     "达斯汀·霍夫曼"
+    ]
+   },
+   "ja": {
+    "question": "『ゴッドファーザー』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "マーロン・ブランド",
+     "ロバート・デ・ニーロ",
+     "ジャック・ニコルソン",
+     "ダスティン・ホフマン"
+    ]
+   },
+   "tr": {
+    "question": "“Baba” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Marlon Brando",
+     "Robert De Niro",
+     "Jack Nicholson",
+     "Dustin Hoffman"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Der Pate“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Marlon Brando",
+     "Robert De Niro",
+     "Jack Nicholson",
+     "Dustin Hoffman"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “The Godfather”?",
+    "options": [
+     "Marlon Brando",
+     "Robert De Niro",
+     "Jack Nicholson",
+     "Dustin Hoffman"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “Bohemian Rhapsody”?",
+  "options": [
+   "Eddie Redmayne",
+   "Cillian Murphy",
+   "Colin Firth",
+   "Rami Malek"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Bohemian Rhapsody » ?",
+    "options": [
+     "Eddie Redmayne",
+     "Cillian Murphy",
+     "Colin Firth",
+     "Rami Malek"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «Bohemian Rhapsody»?",
+    "options": [
+     "Eddie Redmayne",
+     "Cillian Murphy",
+     "Colin Firth",
+     "Rami Malek"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “Bohemian Rhapsody”?",
+    "options": [
+     "Eddie Redmayne",
+     "Cillian Murphy",
+     "Colin Firth",
+     "Rami Malek"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Bohemian Rhapsody”?",
+    "options": [
+     "Eddie Redmayne",
+     "Cillian Murphy",
+     "Colin Firth",
+     "Rami Malek"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Богемская рапсодия»?",
+    "options": [
+     "Эдди Редмэйн",
+     "Киллиан Мёрфи",
+     "Колин Фёрт",
+     "Рами Малек"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《波希米亚狂想曲》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "埃迪·雷德梅恩",
+     "基里安·墨菲",
+     "科林·费尔斯",
+     "拉米·马雷克"
+    ]
+   },
+   "ja": {
+    "question": "『ボヘミアン・ラプソディ』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "エディ・レッドメイン",
+     "キリアン・マーフィー",
+     "コリン・ファース",
+     "ラミ・マレック"
+    ]
+   },
+   "tr": {
+    "question": "“Bohemian Rhapsody” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Eddie Redmayne",
+     "Cillian Murphy",
+     "Colin Firth",
+     "Rami Malek"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Bohemian Rhapsody“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Eddie Redmayne",
+     "Cillian Murphy",
+     "Colin Firth",
+     "Rami Malek"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Bohemian Rhapsody”?",
+    "options": [
+     "Eddie Redmayne",
+     "Cillian Murphy",
+     "Colin Firth",
+     "Rami Malek"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “Oppenheimer”?",
+  "options": [
+   "Matthew McConaughey",
+   "Cillian Murphy",
+   "Gary Oldman",
+   "Joaquin Phoenix"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Oppenheimer » ?",
+    "options": [
+     "Matthew McConaughey",
+     "Cillian Murphy",
+     "Gary Oldman",
+     "Joaquin Phoenix"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «Oppenheimer»?",
+    "options": [
+     "Matthew McConaughey",
+     "Cillian Murphy",
+     "Gary Oldman",
+     "Joaquin Phoenix"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “Oppenheimer”?",
+    "options": [
+     "Matthew McConaughey",
+     "Cillian Murphy",
+     "Gary Oldman",
+     "Joaquin Phoenix"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Oppenheimer”?",
+    "options": [
+     "Matthew McConaughey",
+     "Cillian Murphy",
+     "Gary Oldman",
+     "Joaquin Phoenix"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Оппенгеймер»?",
+    "options": [
+     "Мэттью Макконахи",
+     "Киллиан Мёрфи",
+     "Гэри Олдман",
+     "Хоакин Феникс"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《奥本海默》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "马修·麦康纳",
+     "基里安·墨菲",
+     "加里·奥德曼",
+     "杰昆·菲尼克斯"
+    ]
+   },
+   "ja": {
+    "question": "『オッペンハイマー』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "マシュー・マコノヒー",
+     "キリアン・マーフィー",
+     "ゲイリー・オールドマン",
+     "ホアキン・フェニックス"
+    ]
+   },
+   "tr": {
+    "question": "“Oppenheimer” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Matthew McConaughey",
+     "Cillian Murphy",
+     "Gary Oldman",
+     "Joaquin Phoenix"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Oppenheimer“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Matthew McConaughey",
+     "Cillian Murphy",
+     "Gary Oldman",
+     "Joaquin Phoenix"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Oppenheimer”?",
+    "options": [
+     "Matthew McConaughey",
+     "Cillian Murphy",
+     "Gary Oldman",
+     "Joaquin Phoenix"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “The Whale”?",
+  "options": [
+   "Russell Crowe",
+   "Will Smith",
+   "Brendan Fraser",
+   "Nicolas Cage"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « The Whale » ?",
+    "options": [
+     "Russell Crowe",
+     "Will Smith",
+     "Brendan Fraser",
+     "Nicolas Cage"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «La ballena»?",
+    "options": [
+     "Russell Crowe",
+     "Will Smith",
+     "Brendan Fraser",
+     "Nicolas Cage"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “A Baleia”?",
+    "options": [
+     "Russell Crowe",
+     "Will Smith",
+     "Brendan Fraser",
+     "Nicolas Cage"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “The Whale”?",
+    "options": [
+     "Russell Crowe",
+     "Will Smith",
+     "Brendan Fraser",
+     "Nicolas Cage"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Кит»?",
+    "options": [
+     "Рассел Кроу",
+     "Уилл Смит",
+     "Брендан Фрейзер",
+     "Николас Кейдж"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《鲸》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "罗素·克劳",
+     "威尔·史密斯",
+     "布兰登·费舍",
+     "尼古拉斯·凯奇"
+    ]
+   },
+   "ja": {
+    "question": "『ザ・ホエール』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "ラッセル・クロウ",
+     "ウィル・スミス",
+     "ブレンダン・フレイザー",
+     "ニコラス・ケイジ"
+    ]
+   },
+   "tr": {
+    "question": "“Balina” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Russell Crowe",
+     "Will Smith",
+     "Brendan Fraser",
+     "Nicolas Cage"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „The Whale“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Russell Crowe",
+     "Will Smith",
+     "Brendan Fraser",
+     "Nicolas Cage"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “The Whale”?",
+    "options": [
+     "Russell Crowe",
+     "Will Smith",
+     "Brendan Fraser",
+     "Nicolas Cage"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “The King’s Speech”?",
+  "options": [
+   "Colin Firth",
+   "Eddie Redmayne",
+   "Gary Oldman",
+   "Anthony Hopkins"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Le Discours d’un roi » ?",
+    "options": [
+     "Colin Firth",
+     "Eddie Redmayne",
+     "Gary Oldman",
+     "Anthony Hopkins"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «El discurso del rey»?",
+    "options": [
+     "Colin Firth",
+     "Eddie Redmayne",
+     "Gary Oldman",
+     "Anthony Hopkins"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “O Discurso do Rei”?",
+    "options": [
+     "Colin Firth",
+     "Eddie Redmayne",
+     "Gary Oldman",
+     "Anthony Hopkins"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Il discorso del re”?",
+    "options": [
+     "Colin Firth",
+     "Eddie Redmayne",
+     "Gary Oldman",
+     "Anthony Hopkins"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Король говорит!»?",
+    "options": [
+     "Колин Фёрт",
+     "Эдди Редмэйн",
+     "Гэри Олдман",
+     "Энтони Хопкинс"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《国王的演讲》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "科林·费尔斯",
+     "埃迪·雷德梅恩",
+     "加里·奥德曼",
+     "安东尼·霍普金斯"
+    ]
+   },
+   "ja": {
+    "question": "『英国王のスピーチ』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "コリン・ファース",
+     "エディ・レッドメイン",
+     "ゲイリー・オールドマン",
+     "アンソニー・ホプキンス"
+    ]
+   },
+   "tr": {
+    "question": "“Zoraki Kral” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Colin Firth",
+     "Eddie Redmayne",
+     "Gary Oldman",
+     "Anthony Hopkins"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „The King’s Speech“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Colin Firth",
+     "Eddie Redmayne",
+     "Gary Oldman",
+     "Anthony Hopkins"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “The King’s Speech”?",
+    "options": [
+     "Colin Firth",
+     "Eddie Redmayne",
+     "Gary Oldman",
+     "Anthony Hopkins"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “The Pianist”?",
+  "options": [
+   "Jean Dujardin",
+   "Daniel Day-Lewis",
+   "Rami Malek",
+   "Adrien Brody"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Le Pianiste » ?",
+    "options": [
+     "Jean Dujardin",
+     "Daniel Day-Lewis",
+     "Rami Malek",
+     "Adrien Brody"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «El pianista»?",
+    "options": [
+     "Jean Dujardin",
+     "Daniel Day-Lewis",
+     "Rami Malek",
+     "Adrien Brody"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “O Pianista”?",
+    "options": [
+     "Jean Dujardin",
+     "Daniel Day-Lewis",
+     "Rami Malek",
+     "Adrien Brody"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Il pianista”?",
+    "options": [
+     "Jean Dujardin",
+     "Daniel Day-Lewis",
+     "Rami Malek",
+     "Adrien Brody"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Пианист»?",
+    "options": [
+     "Жан Дюжарден",
+     "Дэниел Дэй-Льюис",
+     "Рами Малек",
+     "Эдриен Броуди"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《钢琴家》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "让·杜雅尔丹",
+     "丹尼尔·戴-刘易斯",
+     "拉米·马雷克",
+     "阿德里安·布罗迪"
+    ]
+   },
+   "ja": {
+    "question": "『戦場のピアニスト』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "ジャン・デュジャルダン",
+     "ダニエル・デイ=ルイス",
+     "ラミ・マレック",
+     "エイドリアン・ブロディ"
+    ]
+   },
+   "tr": {
+    "question": "“Piyanist” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Jean Dujardin",
+     "Daniel Day-Lewis",
+     "Rami Malek",
+     "Adrien Brody"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Der Pianist“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Jean Dujardin",
+     "Daniel Day-Lewis",
+     "Rami Malek",
+     "Adrien Brody"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “The Pianist”?",
+    "options": [
+     "Jean Dujardin",
+     "Daniel Day-Lewis",
+     "Rami Malek",
+     "Adrien Brody"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “One Flew Over the Cuckoo’s Nest”?",
+  "options": [
+   "Al Pacino",
+   "Jack Nicholson",
+   "Robert De Niro",
+   "Dustin Hoffman"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Vol au-dessus d’un nid de coucou » ?",
+    "options": [
+     "Al Pacino",
+     "Jack Nicholson",
+     "Robert De Niro",
+     "Dustin Hoffman"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «Alguien voló sobre el nido del cuco»?",
+    "options": [
+     "Al Pacino",
+     "Jack Nicholson",
+     "Robert De Niro",
+     "Dustin Hoffman"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “Um Estranho no Ninho”?",
+    "options": [
+     "Al Pacino",
+     "Jack Nicholson",
+     "Robert De Niro",
+     "Dustin Hoffman"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Qualcuno volò sul nido del cuculo”?",
+    "options": [
+     "Al Pacino",
+     "Jack Nicholson",
+     "Robert De Niro",
+     "Dustin Hoffman"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Пролетая над гнездом кукушки»?",
+    "options": [
+     "Аль Пачино",
+     "Джек Николсон",
+     "Роберт Де Ниро",
+     "Дастин Хоффман"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《飞越疯人院》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "阿尔·帕西诺",
+     "杰克·尼科尔森",
+     "罗伯特·德尼罗",
+     "达斯汀·霍夫曼"
+    ]
+   },
+   "ja": {
+    "question": "『カッコーの巣の上で』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "アル・パチーノ",
+     "ジャック・ニコルソン",
+     "ロバート・デ・ニーロ",
+     "ダスティン・ホフマン"
+    ]
+   },
+   "tr": {
+    "question": "“Guguk Kuşu” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Al Pacino",
+     "Jack Nicholson",
+     "Robert De Niro",
+     "Dustin Hoffman"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Einer flog über das Kuckucksnest“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Al Pacino",
+     "Jack Nicholson",
+     "Robert De Niro",
+     "Dustin Hoffman"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “One Flew Over the Cuckoo’s Nest”?",
+    "options": [
+     "Al Pacino",
+     "Jack Nicholson",
+     "Robert De Niro",
+     "Dustin Hoffman"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “Rain Man”?",
+  "options": [
+   "Tom Cruise",
+   "Robert De Niro",
+   "Dustin Hoffman",
+   "Tom Hanks"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Rain Man » ?",
+    "options": [
+     "Tom Cruise",
+     "Robert De Niro",
+     "Dustin Hoffman",
+     "Tom Hanks"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «Rain Man»?",
+    "options": [
+     "Tom Cruise",
+     "Robert De Niro",
+     "Dustin Hoffman",
+     "Tom Hanks"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “Rain Man”?",
+    "options": [
+     "Tom Cruise",
+     "Robert De Niro",
+     "Dustin Hoffman",
+     "Tom Hanks"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Rain Man”?",
+    "options": [
+     "Tom Cruise",
+     "Robert De Niro",
+     "Dustin Hoffman",
+     "Tom Hanks"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Человек дождя»?",
+    "options": [
+     "Том Круз",
+     "Роберт Де Ниро",
+     "Дастин Хоффман",
+     "Том Хэнкс"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《雨人》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "汤姆·克鲁斯",
+     "罗伯特·德尼罗",
+     "达斯汀·霍夫曼",
+     "汤姆·汉克斯"
+    ]
+   },
+   "ja": {
+    "question": "『レインマン』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "トム・クルーズ",
+     "ロバート・デ・ニーロ",
+     "ダスティン・ホフマン",
+     "トム・ハンクス"
+    ]
+   },
+   "tr": {
+    "question": "“Yağmur Adam” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Tom Cruise",
+     "Robert De Niro",
+     "Dustin Hoffman",
+     "Tom Hanks"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Rain Man“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Tom Cruise",
+     "Robert De Niro",
+     "Dustin Hoffman",
+     "Tom Hanks"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Rain Man”?",
+    "options": [
+     "Tom Cruise",
+     "Robert De Niro",
+     "Dustin Hoffman",
+     "Tom Hanks"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “Darkest Hour”?",
+  "options": [
+   "Gary Oldman",
+   "Colin Firth",
+   "Anthony Hopkins",
+   "Ben Kingsley"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Les Heures sombres » ?",
+    "options": [
+     "Gary Oldman",
+     "Colin Firth",
+     "Anthony Hopkins",
+     "Ben Kingsley"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «El instante más oscuro»?",
+    "options": [
+     "Gary Oldman",
+     "Colin Firth",
+     "Anthony Hopkins",
+     "Ben Kingsley"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “O Destino de uma Nação”?",
+    "options": [
+     "Gary Oldman",
+     "Colin Firth",
+     "Anthony Hopkins",
+     "Ben Kingsley"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “L’ora più buia”?",
+    "options": [
+     "Gary Oldman",
+     "Colin Firth",
+     "Anthony Hopkins",
+     "Ben Kingsley"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Тёмные времена»?",
+    "options": [
+     "Гэри Олдман",
+     "Колин Фёрт",
+     "Энтони Хопкинс",
+     "Бен Кингсли"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《至暗时刻》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "加里·奥德曼",
+     "科林·费尔斯",
+     "安东尼·霍普金斯",
+     "本·金斯利"
+    ]
+   },
+   "ja": {
+    "question": "『ウィンストン・チャーチル/ヒトラーから世界を救った男』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "ゲイリー・オールドマン",
+     "コリン・ファース",
+     "アンソニー・ホプキンス",
+     "ベン・キングズレー"
+    ]
+   },
+   "tr": {
+    "question": "“En Karanlık Saat” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Gary Oldman",
+     "Colin Firth",
+     "Anthony Hopkins",
+     "Ben Kingsley"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Die dunkelste Stunde“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Gary Oldman",
+     "Colin Firth",
+     "Anthony Hopkins",
+     "Ben Kingsley"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Darkest Hour”?",
+    "options": [
+     "Gary Oldman",
+     "Colin Firth",
+     "Anthony Hopkins",
+     "Ben Kingsley"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “The Artist”?",
+  "options": [
+   "Adrien Brody",
+   "Colin Firth",
+   "Daniel Day-Lewis",
+   "Jean Dujardin"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « The Artist » ?",
+    "options": [
+     "Adrien Brody",
+     "Colin Firth",
+     "Daniel Day-Lewis",
+     "Jean Dujardin"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «The Artist»?",
+    "options": [
+     "Adrien Brody",
+     "Colin Firth",
+     "Daniel Day-Lewis",
+     "Jean Dujardin"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “O Artista”?",
+    "options": [
+     "Adrien Brody",
+     "Colin Firth",
+     "Daniel Day-Lewis",
+     "Jean Dujardin"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “The Artist”?",
+    "options": [
+     "Adrien Brody",
+     "Colin Firth",
+     "Daniel Day-Lewis",
+     "Jean Dujardin"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Артист»?",
+    "options": [
+     "Эдриен Броуди",
+     "Колин Фёрт",
+     "Дэниел Дэй-Льюис",
+     "Жан Дюжарден"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《艺术家》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "阿德里安·布罗迪",
+     "科林·费尔斯",
+     "丹尼尔·戴-刘易斯",
+     "让·杜雅尔丹"
+    ]
+   },
+   "ja": {
+    "question": "『アーティスト』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "エイドリアン・ブロディ",
+     "コリン・ファース",
+     "ダニエル・デイ=ルイス",
+     "ジャン・デュジャルダン"
+    ]
+   },
+   "tr": {
+    "question": "“Artist” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Adrien Brody",
+     "Colin Firth",
+     "Daniel Day-Lewis",
+     "Jean Dujardin"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „The Artist“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Adrien Brody",
+     "Colin Firth",
+     "Daniel Day-Lewis",
+     "Jean Dujardin"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “The Artist”?",
+    "options": [
+     "Adrien Brody",
+     "Colin Firth",
+     "Daniel Day-Lewis",
+     "Jean Dujardin"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “Gandhi”?",
+  "options": [
+   "Daniel Day-Lewis",
+   "Ben Kingsley",
+   "Anthony Hopkins",
+   "Al Pacino"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Gandhi » ?",
+    "options": [
+     "Daniel Day-Lewis",
+     "Ben Kingsley",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «Gandhi»?",
+    "options": [
+     "Daniel Day-Lewis",
+     "Ben Kingsley",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “Gandhi”?",
+    "options": [
+     "Daniel Day-Lewis",
+     "Ben Kingsley",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Gandhi”?",
+    "options": [
+     "Daniel Day-Lewis",
+     "Ben Kingsley",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Ганди»?",
+    "options": [
+     "Дэниел Дэй-Льюис",
+     "Бен Кингсли",
+     "Энтони Хопкинс",
+     "Аль Пачино"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《甘地传》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "丹尼尔·戴-刘易斯",
+     "本·金斯利",
+     "安东尼·霍普金斯",
+     "阿尔·帕西诺"
+    ]
+   },
+   "ja": {
+    "question": "『ガンジー』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "ダニエル・デイ=ルイス",
+     "ベン・キングズレー",
+     "アンソニー・ホプキンス",
+     "アル・パチーノ"
+    ]
+   },
+   "tr": {
+    "question": "“Gandi” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Daniel Day-Lewis",
+     "Ben Kingsley",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Gandhi“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Daniel Day-Lewis",
+     "Ben Kingsley",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Gandhi”?",
+    "options": [
+     "Daniel Day-Lewis",
+     "Ben Kingsley",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor for “Philadelphia”?",
+  "options": [
+   "Al Pacino",
+   "Nicolas Cage",
+   "Tom Hanks",
+   "Daniel Day-Lewis"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur pour « Philadelphia » ?",
+    "options": [
+     "Al Pacino",
+     "Nicolas Cage",
+     "Tom Hanks",
+     "Daniel Day-Lewis"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor por «Philadelphia»?",
+    "options": [
+     "Al Pacino",
+     "Nicolas Cage",
+     "Tom Hanks",
+     "Daniel Day-Lewis"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator por “Filadélfia”?",
+    "options": [
+     "Al Pacino",
+     "Nicolas Cage",
+     "Tom Hanks",
+     "Daniel Day-Lewis"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore per “Philadelphia”?",
+    "options": [
+     "Al Pacino",
+     "Nicolas Cage",
+     "Tom Hanks",
+     "Daniel Day-Lewis"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль в фильме «Филадельфия»?",
+    "options": [
+     "Аль Пачино",
+     "Николас Кейдж",
+     "Том Хэнкс",
+     "Дэниел Дэй-Льюис"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《费城故事》获得奥斯卡最佳男主角奖？",
+    "options": [
+     "阿尔·帕西诺",
+     "尼古拉斯·凯奇",
+     "汤姆·汉克斯",
+     "丹尼尔·戴-刘易斯"
+    ]
+   },
+   "ja": {
+    "question": "『フィラデルフィア』でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "アル・パチーノ",
+     "ニコラス・ケイジ",
+     "トム・ハンクス",
+     "ダニエル・デイ=ルイス"
+    ]
+   },
+   "tr": {
+    "question": "“Philadelphia” filmiyle En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Al Pacino",
+     "Nicolas Cage",
+     "Tom Hanks",
+     "Daniel Day-Lewis"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Philadelphia“ den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Al Pacino",
+     "Nicolas Cage",
+     "Tom Hanks",
+     "Daniel Day-Lewis"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Philadelphia”?",
+    "options": [
+     "Al Pacino",
+     "Nicolas Cage",
+     "Tom Hanks",
+     "Daniel Day-Lewis"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Black Swan”?",
+  "options": [
+   "Natalie Portman",
+   "Scarlett Johansson",
+   "Emma Stone",
+   "Angelina Jolie"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Black Swan » ?",
+    "options": [
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone",
+     "Angelina Jolie"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Cisne negro»?",
+    "options": [
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone",
+     "Angelina Jolie"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Cisne Negro”?",
+    "options": [
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone",
+     "Angelina Jolie"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Il cigno nero”?",
+    "options": [
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone",
+     "Angelina Jolie"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Чёрный лебедь»?",
+    "options": [
+     "Натали Портман",
+     "Скарлетт Йоханссон",
+     "Эмма Стоун",
+     "Анджелина Джоли"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《黑天鹅》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "娜塔莉·波特曼",
+     "斯嘉丽·约翰逊",
+     "艾玛·斯通",
+     "安吉丽娜·朱莉"
+    ]
+   },
+   "ja": {
+    "question": "『ブラック・スワン』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "ナタリー・ポートマン",
+     "スカーレット・ヨハンソン",
+     "エマ・ストーン",
+     "アンジェリーナ・ジョリー"
+    ]
+   },
+   "tr": {
+    "question": "“Siyah Kuğu” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone",
+     "Angelina Jolie"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Black Swan“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone",
+     "Angelina Jolie"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Black Swan”?",
+    "options": [
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone",
+     "Angelina Jolie"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “La La Land”?",
+  "options": [
+   "Jennifer Lawrence",
+   "Natalie Portman",
+   "Scarlett Johansson",
+   "Emma Stone"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « La La Land » ?",
+    "options": [
+     "Jennifer Lawrence",
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «La La Land»?",
+    "options": [
+     "Jennifer Lawrence",
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “La La Land”?",
+    "options": [
+     "Jennifer Lawrence",
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “La La Land”?",
+    "options": [
+     "Jennifer Lawrence",
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Ла-Ла Ленд»?",
+    "options": [
+     "Дженнифер Лоуренс",
+     "Натали Портман",
+     "Скарлетт Йоханссон",
+     "Эмма Стоун"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《爱乐之城》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "詹妮弗·劳伦斯",
+     "娜塔莉·波特曼",
+     "斯嘉丽·约翰逊",
+     "艾玛·斯通"
+    ]
+   },
+   "ja": {
+    "question": "『ラ・ラ・ランド』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "ジェニファー・ローレンス",
+     "ナタリー・ポートマン",
+     "スカーレット・ヨハンソン",
+     "エマ・ストーン"
+    ]
+   },
+   "tr": {
+    "question": "“Aşıklar Şehri” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Jennifer Lawrence",
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „La La Land“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Jennifer Lawrence",
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “La La Land”?",
+    "options": [
+     "Jennifer Lawrence",
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Erin Brockovich”?",
+  "options": [
+   "Sandra Bullock",
+   "Julia Roberts",
+   "Nicole Kidman",
+   "Angelina Jolie"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Erin Brockovich » ?",
+    "options": [
+     "Sandra Bullock",
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Angelina Jolie"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Erin Brockovich»?",
+    "options": [
+     "Sandra Bullock",
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Angelina Jolie"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Erin Brockovich”?",
+    "options": [
+     "Sandra Bullock",
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Angelina Jolie"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Erin Brockovich”?",
+    "options": [
+     "Sandra Bullock",
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Angelina Jolie"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Эрин Брокович»?",
+    "options": [
+     "Сандра Буллок",
+     "Джулия Робертс",
+     "Николь Кидман",
+     "Анджелина Джоли"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《永不妥协》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "桑德拉·布洛克",
+     "朱莉娅·罗伯茨",
+     "妮可·基德曼",
+     "安吉丽娜·朱莉"
+    ]
+   },
+   "ja": {
+    "question": "『エリン・ブロコビッチ』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "サンドラ・ブロック",
+     "ジュリア・ロバーツ",
+     "ニコール・キッドマン",
+     "アンジェリーナ・ジョリー"
+    ]
+   },
+   "tr": {
+    "question": "“Tatlı Bela” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Sandra Bullock",
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Angelina Jolie"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Erin Brockovich“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Sandra Bullock",
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Angelina Jolie"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Erin Brockovich”?",
+    "options": [
+     "Sandra Bullock",
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Angelina Jolie"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “La Vie en Rose”?",
+  "options": [
+   "Penélope Cruz",
+   "Kate Winslet",
+   "Marion Cotillard",
+   "Natalie Portman"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « La Môme » ?",
+    "options": [
+     "Penélope Cruz",
+     "Kate Winslet",
+     "Marion Cotillard",
+     "Natalie Portman"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «La vida en rosa»?",
+    "options": [
+     "Penélope Cruz",
+     "Kate Winslet",
+     "Marion Cotillard",
+     "Natalie Portman"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Piaf – Um Hino ao Amor”?",
+    "options": [
+     "Penélope Cruz",
+     "Kate Winslet",
+     "Marion Cotillard",
+     "Natalie Portman"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “La Vie en Rose”?",
+    "options": [
+     "Penélope Cruz",
+     "Kate Winslet",
+     "Marion Cotillard",
+     "Natalie Portman"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Жизнь в розовом цвете»?",
+    "options": [
+     "Пенелопа Крус",
+     "Кейт Уинслет",
+     "Марион Котийяр",
+     "Натали Портман"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《玫瑰人生》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "佩内洛普·克鲁兹",
+     "凯特·温丝莱特",
+     "玛丽昂·歌迪亚",
+     "娜塔莉·波特曼"
+    ]
+   },
+   "ja": {
+    "question": "『エディット・ピアフ〜愛の讃歌〜』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "ペネロペ・クルス",
+     "ケイト・ウィンスレット",
+     "マリオン・コティヤール",
+     "ナタリー・ポートマン"
+    ]
+   },
+   "tr": {
+    "question": "“Kaldırım Serçesi” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Penélope Cruz",
+     "Kate Winslet",
+     "Marion Cotillard",
+     "Natalie Portman"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „La Vie en Rose“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Penélope Cruz",
+     "Kate Winslet",
+     "Marion Cotillard",
+     "Natalie Portman"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “La Vie en Rose”?",
+    "options": [
+     "Penélope Cruz",
+     "Kate Winslet",
+     "Marion Cotillard",
+     "Natalie Portman"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Everything Everywhere All at Once”?",
+  "options": [
+   "Michelle Yeoh",
+   "Frances McDormand",
+   "Sandra Bullock",
+   "Cate Blanchett"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Everything Everywhere All at Once » ?",
+    "options": [
+     "Michelle Yeoh",
+     "Frances McDormand",
+     "Sandra Bullock",
+     "Cate Blanchett"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Todo a la vez en todas partes»?",
+    "options": [
+     "Michelle Yeoh",
+     "Frances McDormand",
+     "Sandra Bullock",
+     "Cate Blanchett"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Tudo em Todo o Lugar ao Mesmo Tempo”?",
+    "options": [
+     "Michelle Yeoh",
+     "Frances McDormand",
+     "Sandra Bullock",
+     "Cate Blanchett"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Everything Everywhere All at Once”?",
+    "options": [
+     "Michelle Yeoh",
+     "Frances McDormand",
+     "Sandra Bullock",
+     "Cate Blanchett"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Всё везде и сразу»?",
+    "options": [
+     "Мишель Йео",
+     "Фрэнсис Макдорманд",
+     "Сандра Буллок",
+     "Кейт Бланшетт"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《瞬息全宇宙》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "杨紫琼",
+     "弗兰西斯·麦克多蒙德",
+     "桑德拉·布洛克",
+     "凯特·布兰切特"
+    ]
+   },
+   "ja": {
+    "question": "『エブリシング・エブリウェア・オール・アット・ワンス』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "ミシェル・ヨー",
+     "フランシス・マクドーマンド",
+     "サンドラ・ブロック",
+     "ケイト・ブランシェット"
+    ]
+   },
+   "tr": {
+    "question": "“Her Şey Her Yerde Aynı Anda” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Michelle Yeoh",
+     "Frances McDormand",
+     "Sandra Bullock",
+     "Cate Blanchett"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Everything Everywhere All at Once“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Michelle Yeoh",
+     "Frances McDormand",
+     "Sandra Bullock",
+     "Cate Blanchett"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Everything Everywhere All at Once”?",
+    "options": [
+     "Michelle Yeoh",
+     "Frances McDormand",
+     "Sandra Bullock",
+     "Cate Blanchett"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “The Queen”?",
+  "options": [
+   "Meryl Streep",
+   "Kate Winslet",
+   "Cate Blanchett",
+   "Helen Mirren"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « The Queen » ?",
+    "options": [
+     "Meryl Streep",
+     "Kate Winslet",
+     "Cate Blanchett",
+     "Helen Mirren"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «La reina»?",
+    "options": [
+     "Meryl Streep",
+     "Kate Winslet",
+     "Cate Blanchett",
+     "Helen Mirren"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “A Rainha”?",
+    "options": [
+     "Meryl Streep",
+     "Kate Winslet",
+     "Cate Blanchett",
+     "Helen Mirren"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “The Queen”?",
+    "options": [
+     "Meryl Streep",
+     "Kate Winslet",
+     "Cate Blanchett",
+     "Helen Mirren"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Королева»?",
+    "options": [
+     "Мерил Стрип",
+     "Кейт Уинслет",
+     "Кейт Бланшетт",
+     "Хелен Миррен"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《女王》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "梅丽尔·斯特里普",
+     "凯特·温丝莱特",
+     "凯特·布兰切特",
+     "海伦·米伦"
+    ]
+   },
+   "ja": {
+    "question": "『クィーン』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "メリル・ストリープ",
+     "ケイト・ウィンスレット",
+     "ケイト・ブランシェット",
+     "ヘレン・ミレン"
+    ]
+   },
+   "tr": {
+    "question": "“Kraliçe” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Meryl Streep",
+     "Kate Winslet",
+     "Cate Blanchett",
+     "Helen Mirren"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Die Queen“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Meryl Streep",
+     "Kate Winslet",
+     "Cate Blanchett",
+     "Helen Mirren"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “The Queen”?",
+    "options": [
+     "Meryl Streep",
+     "Kate Winslet",
+     "Cate Blanchett",
+     "Helen Mirren"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “The Silence of the Lambs”?",
+  "options": [
+   "Julia Roberts",
+   "Jodie Foster",
+   "Kathy Bates",
+   "Nicole Kidman"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Le Silence des agneaux » ?",
+    "options": [
+     "Julia Roberts",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Nicole Kidman"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «El silencio de los corderos»?",
+    "options": [
+     "Julia Roberts",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Nicole Kidman"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “O Silêncio dos Inocentes”?",
+    "options": [
+     "Julia Roberts",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Nicole Kidman"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Il silenzio degli innocenti”?",
+    "options": [
+     "Julia Roberts",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Nicole Kidman"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Молчание ягнят»?",
+    "options": [
+     "Джулия Робертс",
+     "Джоди Фостер",
+     "Кэти Бейтс",
+     "Николь Кидман"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《沉默的羔羊》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "朱莉娅·罗伯茨",
+     "朱迪·福斯特",
+     "凯西·贝茨",
+     "妮可·基德曼"
+    ]
+   },
+   "ja": {
+    "question": "『羊たちの沈黙』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "ジュリア・ロバーツ",
+     "ジョディ・フォスター",
+     "キャシー・ベイツ",
+     "ニコール・キッドマン"
+    ]
+   },
+   "tr": {
+    "question": "“Kuzuların Sessizliği” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Julia Roberts",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Nicole Kidman"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Das Schweigen der Lämmer“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Julia Roberts",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Nicole Kidman"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “The Silence of the Lambs”?",
+    "options": [
+     "Julia Roberts",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Nicole Kidman"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Monster”?",
+  "options": [
+   "Hilary Swank",
+   "Angelina Jolie",
+   "Charlize Theron",
+   "Nicole Kidman"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Monster » ?",
+    "options": [
+     "Hilary Swank",
+     "Angelina Jolie",
+     "Charlize Theron",
+     "Nicole Kidman"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Monster»?",
+    "options": [
+     "Hilary Swank",
+     "Angelina Jolie",
+     "Charlize Theron",
+     "Nicole Kidman"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Monster”?",
+    "options": [
+     "Hilary Swank",
+     "Angelina Jolie",
+     "Charlize Theron",
+     "Nicole Kidman"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Monster”?",
+    "options": [
+     "Hilary Swank",
+     "Angelina Jolie",
+     "Charlize Theron",
+     "Nicole Kidman"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Монстр»?",
+    "options": [
+     "Хилари Суэнк",
+     "Анджелина Джоли",
+     "Шарлиз Терон",
+     "Николь Кидман"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《女魔头》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "希拉里·斯万克",
+     "安吉丽娜·朱莉",
+     "查理兹·塞隆",
+     "妮可·基德曼"
+    ]
+   },
+   "ja": {
+    "question": "『モンスター』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "ヒラリー・スワンク",
+     "アンジェリーナ・ジョリー",
+     "シャーリーズ・セロン",
+     "ニコール・キッドマン"
+    ]
+   },
+   "tr": {
+    "question": "“Cani” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Hilary Swank",
+     "Angelina Jolie",
+     "Charlize Theron",
+     "Nicole Kidman"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Monster“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Hilary Swank",
+     "Angelina Jolie",
+     "Charlize Theron",
+     "Nicole Kidman"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Monster”?",
+    "options": [
+     "Hilary Swank",
+     "Angelina Jolie",
+     "Charlize Theron",
+     "Nicole Kidman"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Misery”?",
+  "options": [
+   "Kathy Bates",
+   "Jodie Foster",
+   "Meryl Streep",
+   "Frances McDormand"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Misery » ?",
+    "options": [
+     "Kathy Bates",
+     "Jodie Foster",
+     "Meryl Streep",
+     "Frances McDormand"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Misery»?",
+    "options": [
+     "Kathy Bates",
+     "Jodie Foster",
+     "Meryl Streep",
+     "Frances McDormand"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Louca Obsessão”?",
+    "options": [
+     "Kathy Bates",
+     "Jodie Foster",
+     "Meryl Streep",
+     "Frances McDormand"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Misery non deve morire”?",
+    "options": [
+     "Kathy Bates",
+     "Jodie Foster",
+     "Meryl Streep",
+     "Frances McDormand"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Мизери»?",
+    "options": [
+     "Кэти Бейтс",
+     "Джоди Фостер",
+     "Мерил Стрип",
+     "Фрэнсис Макдорманд"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《危情十日》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "凯西·贝茨",
+     "朱迪·福斯特",
+     "梅丽尔·斯特里普",
+     "弗兰西斯·麦克多蒙德"
+    ]
+   },
+   "ja": {
+    "question": "『ミザリー』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "キャシー・ベイツ",
+     "ジョディ・フォスター",
+     "メリル・ストリープ",
+     "フランシス・マクドーマンド"
+    ]
+   },
+   "tr": {
+    "question": "“Misery” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Kathy Bates",
+     "Jodie Foster",
+     "Meryl Streep",
+     "Frances McDormand"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Misery“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Kathy Bates",
+     "Jodie Foster",
+     "Meryl Streep",
+     "Frances McDormand"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Misery”?",
+    "options": [
+     "Kathy Bates",
+     "Jodie Foster",
+     "Meryl Streep",
+     "Frances McDormand"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Million Dollar Baby”?",
+  "options": [
+   "Charlize Theron",
+   "Jennifer Lawrence",
+   "Sandra Bullock",
+   "Hilary Swank"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Million Dollar Baby » ?",
+    "options": [
+     "Charlize Theron",
+     "Jennifer Lawrence",
+     "Sandra Bullock",
+     "Hilary Swank"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Million Dollar Baby»?",
+    "options": [
+     "Charlize Theron",
+     "Jennifer Lawrence",
+     "Sandra Bullock",
+     "Hilary Swank"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Menina de Ouro”?",
+    "options": [
+     "Charlize Theron",
+     "Jennifer Lawrence",
+     "Sandra Bullock",
+     "Hilary Swank"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Million Dollar Baby”?",
+    "options": [
+     "Charlize Theron",
+     "Jennifer Lawrence",
+     "Sandra Bullock",
+     "Hilary Swank"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Малышка на миллион»?",
+    "options": [
+     "Шарлиз Терон",
+     "Дженнифер Лоуренс",
+     "Сандра Буллок",
+     "Хилари Суэнк"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《百万美元宝贝》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "查理兹·塞隆",
+     "詹妮弗·劳伦斯",
+     "桑德拉·布洛克",
+     "希拉里·斯万克"
+    ]
+   },
+   "ja": {
+    "question": "『ミリオンダラー・ベイビー』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "シャーリーズ・セロン",
+     "ジェニファー・ローレンス",
+     "サンドラ・ブロック",
+     "ヒラリー・スワンク"
+    ]
+   },
+   "tr": {
+    "question": "“Milyonluk Bebek” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Charlize Theron",
+     "Jennifer Lawrence",
+     "Sandra Bullock",
+     "Hilary Swank"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Million Dollar Baby“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Charlize Theron",
+     "Jennifer Lawrence",
+     "Sandra Bullock",
+     "Hilary Swank"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Million Dollar Baby”?",
+    "options": [
+     "Charlize Theron",
+     "Jennifer Lawrence",
+     "Sandra Bullock",
+     "Hilary Swank"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “The Hours”?",
+  "options": [
+   "Julia Roberts",
+   "Nicole Kidman",
+   "Gwyneth Paltrow",
+   "Charlize Theron"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « The Hours » ?",
+    "options": [
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Gwyneth Paltrow",
+     "Charlize Theron"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Las horas»?",
+    "options": [
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Gwyneth Paltrow",
+     "Charlize Theron"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “As Horas”?",
+    "options": [
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Gwyneth Paltrow",
+     "Charlize Theron"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “The Hours”?",
+    "options": [
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Gwyneth Paltrow",
+     "Charlize Theron"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Часы»?",
+    "options": [
+     "Джулия Робертс",
+     "Николь Кидман",
+     "Гвинет Пэлтроу",
+     "Шарлиз Терон"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《时时刻刻》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "朱莉娅·罗伯茨",
+     "妮可·基德曼",
+     "格温妮斯·帕特洛",
+     "查理兹·塞隆"
+    ]
+   },
+   "ja": {
+    "question": "『めぐりあう時間たち』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "ジュリア・ロバーツ",
+     "ニコール・キッドマン",
+     "グウィネス・パルトロー",
+     "シャーリーズ・セロン"
+    ]
+   },
+   "tr": {
+    "question": "“Saatler” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Gwyneth Paltrow",
+     "Charlize Theron"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „The Hours“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Gwyneth Paltrow",
+     "Charlize Theron"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “The Hours”?",
+    "options": [
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Gwyneth Paltrow",
+     "Charlize Theron"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Shakespeare in Love”?",
+  "options": [
+   "Cate Blanchett",
+   "Kate Winslet",
+   "Gwyneth Paltrow",
+   "Helen Mirren"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Shakespeare in Love » ?",
+    "options": [
+     "Cate Blanchett",
+     "Kate Winslet",
+     "Gwyneth Paltrow",
+     "Helen Mirren"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Shakespeare in Love»?",
+    "options": [
+     "Cate Blanchett",
+     "Kate Winslet",
+     "Gwyneth Paltrow",
+     "Helen Mirren"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Shakespeare Apaixonado”?",
+    "options": [
+     "Cate Blanchett",
+     "Kate Winslet",
+     "Gwyneth Paltrow",
+     "Helen Mirren"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Shakespeare in Love”?",
+    "options": [
+     "Cate Blanchett",
+     "Kate Winslet",
+     "Gwyneth Paltrow",
+     "Helen Mirren"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Влюблённый Шекспир»?",
+    "options": [
+     "Кейт Бланшетт",
+     "Кейт Уинслет",
+     "Гвинет Пэлтроу",
+     "Хелен Миррен"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《莎翁情史》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "凯特·布兰切特",
+     "凯特·温丝莱特",
+     "格温妮斯·帕特洛",
+     "海伦·米伦"
+    ]
+   },
+   "ja": {
+    "question": "『恋におちたシェイクスピア』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "ケイト・ブランシェット",
+     "ケイト・ウィンスレット",
+     "グウィネス・パルトロー",
+     "ヘレン・ミレン"
+    ]
+   },
+   "tr": {
+    "question": "“Âşık Shakespeare” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Cate Blanchett",
+     "Kate Winslet",
+     "Gwyneth Paltrow",
+     "Helen Mirren"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Shakespeare in Love“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Cate Blanchett",
+     "Kate Winslet",
+     "Gwyneth Paltrow",
+     "Helen Mirren"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Shakespeare in Love”?",
+    "options": [
+     "Cate Blanchett",
+     "Kate Winslet",
+     "Gwyneth Paltrow",
+     "Helen Mirren"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Nomadland”?",
+  "options": [
+   "Frances McDormand",
+   "Meryl Streep",
+   "Kathy Bates",
+   "Jodie Foster"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Nomadland » ?",
+    "options": [
+     "Frances McDormand",
+     "Meryl Streep",
+     "Kathy Bates",
+     "Jodie Foster"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Nomadland»?",
+    "options": [
+     "Frances McDormand",
+     "Meryl Streep",
+     "Kathy Bates",
+     "Jodie Foster"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Nomadland”?",
+    "options": [
+     "Frances McDormand",
+     "Meryl Streep",
+     "Kathy Bates",
+     "Jodie Foster"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Nomadland”?",
+    "options": [
+     "Frances McDormand",
+     "Meryl Streep",
+     "Kathy Bates",
+     "Jodie Foster"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Земля кочевников»?",
+    "options": [
+     "Фрэнсис Макдорманд",
+     "Мерил Стрип",
+     "Кэти Бейтс",
+     "Джоди Фостер"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《无依之地》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "弗兰西斯·麦克多蒙德",
+     "梅丽尔·斯特里普",
+     "凯西·贝茨",
+     "朱迪·福斯特"
+    ]
+   },
+   "ja": {
+    "question": "『ノマドランド』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "フランシス・マクドーマンド",
+     "メリル・ストリープ",
+     "キャシー・ベイツ",
+     "ジョディ・フォスター"
+    ]
+   },
+   "tr": {
+    "question": "“Nomadland” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Frances McDormand",
+     "Meryl Streep",
+     "Kathy Bates",
+     "Jodie Foster"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Nomadland“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Frances McDormand",
+     "Meryl Streep",
+     "Kathy Bates",
+     "Jodie Foster"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Nomadland”?",
+    "options": [
+     "Frances McDormand",
+     "Meryl Streep",
+     "Kathy Bates",
+     "Jodie Foster"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Cabaret”?",
+  "options": [
+   "Meryl Streep",
+   "Jodie Foster",
+   "Kathy Bates",
+   "Liza Minnelli"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Cabaret » ?",
+    "options": [
+     "Meryl Streep",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Liza Minnelli"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Cabaret»?",
+    "options": [
+     "Meryl Streep",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Liza Minnelli"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Cabaret”?",
+    "options": [
+     "Meryl Streep",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Liza Minnelli"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Cabaret”?",
+    "options": [
+     "Meryl Streep",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Liza Minnelli"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Кабаре»?",
+    "options": [
+     "Мерил Стрип",
+     "Джоди Фостер",
+     "Кэти Бейтс",
+     "Лайза Миннелли"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《歌厅》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "梅丽尔·斯特里普",
+     "朱迪·福斯特",
+     "凯西·贝茨",
+     "丽莎·明内利"
+    ]
+   },
+   "ja": {
+    "question": "『キャバレー』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "メリル・ストリープ",
+     "ジョディ・フォスター",
+     "キャシー・ベイツ",
+     "ライザ・ミネリ"
+    ]
+   },
+   "tr": {
+    "question": "“Kabare” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Meryl Streep",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Liza Minnelli"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Cabaret“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Meryl Streep",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Liza Minnelli"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Cabaret”?",
+    "options": [
+     "Meryl Streep",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Liza Minnelli"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress for “Fargo”?",
+  "options": [
+   "Hilary Swank",
+   "Frances McDormand",
+   "Jodie Foster",
+   "Gwyneth Paltrow"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice pour « Fargo » ?",
+    "options": [
+     "Hilary Swank",
+     "Frances McDormand",
+     "Jodie Foster",
+     "Gwyneth Paltrow"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz por «Fargo»?",
+    "options": [
+     "Hilary Swank",
+     "Frances McDormand",
+     "Jodie Foster",
+     "Gwyneth Paltrow"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz por “Fargo”?",
+    "options": [
+     "Hilary Swank",
+     "Frances McDormand",
+     "Jodie Foster",
+     "Gwyneth Paltrow"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice per “Fargo”?",
+    "options": [
+     "Hilary Swank",
+     "Frances McDormand",
+     "Jodie Foster",
+     "Gwyneth Paltrow"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль в фильме «Фарго»?",
+    "options": [
+     "Хилари Суэнк",
+     "Фрэнсис Макдорманд",
+     "Джоди Фостер",
+     "Гвинет Пэлтроу"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《冰血暴》获得奥斯卡最佳女主角奖？",
+    "options": [
+     "希拉里·斯万克",
+     "弗兰西斯·麦克多蒙德",
+     "朱迪·福斯特",
+     "格温妮斯·帕特洛"
+    ]
+   },
+   "ja": {
+    "question": "『ファーゴ』でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "ヒラリー・スワンク",
+     "フランシス・マクドーマンド",
+     "ジョディ・フォスター",
+     "グウィネス・パルトロー"
+    ]
+   },
+   "tr": {
+    "question": "“Fargo” filmiyle En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Hilary Swank",
+     "Frances McDormand",
+     "Jodie Foster",
+     "Gwyneth Paltrow"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Fargo“ den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Hilary Swank",
+     "Frances McDormand",
+     "Jodie Foster",
+     "Gwyneth Paltrow"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Fargo”?",
+    "options": [
+     "Hilary Swank",
+     "Frances McDormand",
+     "Jodie Foster",
+     "Gwyneth Paltrow"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Titanic”?",
+  "options": [
+   "Steven Spielberg",
+   "George Lucas",
+   "James Cameron",
+   "Ridley Scott"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Titanic » ?",
+    "options": [
+     "Steven Spielberg",
+     "George Lucas",
+     "James Cameron",
+     "Ridley Scott"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Titanic»?",
+    "options": [
+     "Steven Spielberg",
+     "George Lucas",
+     "James Cameron",
+     "Ridley Scott"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “Titanic”?",
+    "options": [
+     "Steven Spielberg",
+     "George Lucas",
+     "James Cameron",
+     "Ridley Scott"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Titanic”?",
+    "options": [
+     "Steven Spielberg",
+     "George Lucas",
+     "James Cameron",
+     "Ridley Scott"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Титаник»?",
+    "options": [
+     "Стивен Спилберг",
+     "Джордж Лукас",
+     "Джеймс Кэмерон",
+     "Ридли Скотт"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《泰坦尼克号》获得奥斯卡最佳导演奖？",
+    "options": [
+     "史蒂文·斯皮尔伯格",
+     "乔治·卢卡斯",
+     "詹姆斯·卡梅隆",
+     "雷德利·斯科特"
+    ]
+   },
+   "ja": {
+    "question": "『タイタニック』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "スティーヴン・スピルバーグ",
+     "ジョージ・ルーカス",
+     "ジェームズ・キャメロン",
+     "リドリー・スコット"
+    ]
+   },
+   "tr": {
+    "question": "“Titanic” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Steven Spielberg",
+     "George Lucas",
+     "James Cameron",
+     "Ridley Scott"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Titanic“ den Oscar für die beste Regie?",
+    "options": [
+     "Steven Spielberg",
+     "George Lucas",
+     "James Cameron",
+     "Ridley Scott"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Titanic”?",
+    "options": [
+     "Steven Spielberg",
+     "George Lucas",
+     "James Cameron",
+     "Ridley Scott"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Schindler’s List”?",
+  "options": [
+   "Steven Spielberg",
+   "Martin Scorsese",
+   "Stanley Kubrick",
+   "Clint Eastwood"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « La Liste de Schindler » ?",
+    "options": [
+     "Steven Spielberg",
+     "Martin Scorsese",
+     "Stanley Kubrick",
+     "Clint Eastwood"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «La lista de Schindler»?",
+    "options": [
+     "Steven Spielberg",
+     "Martin Scorsese",
+     "Stanley Kubrick",
+     "Clint Eastwood"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “A Lista de Schindler”?",
+    "options": [
+     "Steven Spielberg",
+     "Martin Scorsese",
+     "Stanley Kubrick",
+     "Clint Eastwood"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Schindler’s List”?",
+    "options": [
+     "Steven Spielberg",
+     "Martin Scorsese",
+     "Stanley Kubrick",
+     "Clint Eastwood"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Список Шиндлера»?",
+    "options": [
+     "Стивен Спилберг",
+     "Мартин Скорсезе",
+     "Стэнли Кубрик",
+     "Клинт Иствуд"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《辛德勒的名单》获得奥斯卡最佳导演奖？",
+    "options": [
+     "史蒂文·斯皮尔伯格",
+     "马丁·斯科塞斯",
+     "斯坦利·库布里克",
+     "克林特·伊斯特伍德"
+    ]
+   },
+   "ja": {
+    "question": "『シンドラーのリスト』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "スティーヴン・スピルバーグ",
+     "マーティン・スコセッシ",
+     "スタンリー・キューブリック",
+     "クリント・イーストウッド"
+    ]
+   },
+   "tr": {
+    "question": "“Schindler’in Listesi” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Steven Spielberg",
+     "Martin Scorsese",
+     "Stanley Kubrick",
+     "Clint Eastwood"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Schindlers Liste“ den Oscar für die beste Regie?",
+    "options": [
+     "Steven Spielberg",
+     "Martin Scorsese",
+     "Stanley Kubrick",
+     "Clint Eastwood"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Schindler’s List”?",
+    "options": [
+     "Steven Spielberg",
+     "Martin Scorsese",
+     "Stanley Kubrick",
+     "Clint Eastwood"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “The Lord of the Rings: The Return of the King”?",
+  "options": [
+   "George Lucas",
+   "James Cameron",
+   "Christopher Nolan",
+   "Peter Jackson"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Le Seigneur des anneaux : Le Retour du roi » ?",
+    "options": [
+     "George Lucas",
+     "James Cameron",
+     "Christopher Nolan",
+     "Peter Jackson"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «El Señor de los Anillos: El retorno del Rey»?",
+    "options": [
+     "George Lucas",
+     "James Cameron",
+     "Christopher Nolan",
+     "Peter Jackson"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “O Senhor dos Anéis: O Retorno do Rei”?",
+    "options": [
+     "George Lucas",
+     "James Cameron",
+     "Christopher Nolan",
+     "Peter Jackson"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Il Signore degli Anelli - Il ritorno del re”?",
+    "options": [
+     "George Lucas",
+     "James Cameron",
+     "Christopher Nolan",
+     "Peter Jackson"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Властелин колец: Возвращение короля»?",
+    "options": [
+     "Джордж Лукас",
+     "Джеймс Кэмерон",
+     "Кристофер Нолан",
+     "Питер Джексон"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《指环王：王者归来》获得奥斯卡最佳导演奖？",
+    "options": [
+     "乔治·卢卡斯",
+     "詹姆斯·卡梅隆",
+     "克里斯托弗·诺兰",
+     "彼得·杰克逊"
+    ]
+   },
+   "ja": {
+    "question": "『ロード・オブ・ザ・リング/王の帰還』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "ジョージ・ルーカス",
+     "ジェームズ・キャメロン",
+     "クリストファー・ノーラン",
+     "ピーター・ジャクソン"
+    ]
+   },
+   "tr": {
+    "question": "“Yüzüklerin Efendisi: Kralın Dönüşü” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "George Lucas",
+     "James Cameron",
+     "Christopher Nolan",
+     "Peter Jackson"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Der Herr der Ringe: Die Rückkehr des Königs“ den Oscar für die beste Regie?",
+    "options": [
+     "George Lucas",
+     "James Cameron",
+     "Christopher Nolan",
+     "Peter Jackson"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “The Lord of the Rings: The Return of the King”?",
+    "options": [
+     "George Lucas",
+     "James Cameron",
+     "Christopher Nolan",
+     "Peter Jackson"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Oppenheimer”?",
+  "options": [
+   "Quentin Tarantino",
+   "Christopher Nolan",
+   "Ridley Scott",
+   "Martin Scorsese"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Oppenheimer » ?",
+    "options": [
+     "Quentin Tarantino",
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Oppenheimer»?",
+    "options": [
+     "Quentin Tarantino",
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “Oppenheimer”?",
+    "options": [
+     "Quentin Tarantino",
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Oppenheimer”?",
+    "options": [
+     "Quentin Tarantino",
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Оппенгеймер»?",
+    "options": [
+     "Квентин Тарантино",
+     "Кристофер Нолан",
+     "Ридли Скотт",
+     "Мартин Скорсезе"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《奥本海默》获得奥斯卡最佳导演奖？",
+    "options": [
+     "昆汀·塔伦蒂诺",
+     "克里斯托弗·诺兰",
+     "雷德利·斯科特",
+     "马丁·斯科塞斯"
+    ]
+   },
+   "ja": {
+    "question": "『オッペンハイマー』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "クエンティン・タランティーノ",
+     "クリストファー・ノーラン",
+     "リドリー・スコット",
+     "マーティン・スコセッシ"
+    ]
+   },
+   "tr": {
+    "question": "“Oppenheimer” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Quentin Tarantino",
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Oppenheimer“ den Oscar für die beste Regie?",
+    "options": [
+     "Quentin Tarantino",
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Oppenheimer”?",
+    "options": [
+     "Quentin Tarantino",
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Saving Private Ryan”?",
+  "options": [
+   "Clint Eastwood",
+   "Mel Gibson",
+   "Steven Spielberg",
+   "Ridley Scott"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Il faut sauver le soldat Ryan » ?",
+    "options": [
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Salvar al soldado Ryan»?",
+    "options": [
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “O Resgate do Soldado Ryan”?",
+    "options": [
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Salvate il soldato Ryan”?",
+    "options": [
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Спасти рядового Райана»?",
+    "options": [
+     "Клинт Иствуд",
+     "Мел Гибсон",
+     "Стивен Спилберг",
+     "Ридли Скотт"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《拯救大兵瑞恩》获得奥斯卡最佳导演奖？",
+    "options": [
+     "克林特·伊斯特伍德",
+     "梅尔·吉布森",
+     "史蒂文·斯皮尔伯格",
+     "雷德利·斯科特"
+    ]
+   },
+   "ja": {
+    "question": "『プライベート・ライアン』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "クリント・イーストウッド",
+     "メル・ギブソン",
+     "スティーヴン・スピルバーグ",
+     "リドリー・スコット"
+    ]
+   },
+   "tr": {
+    "question": "“Er Ryan’ı Kurtarmak” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Der Soldat James Ryan“ den Oscar für die beste Regie?",
+    "options": [
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Saving Private Ryan”?",
+    "options": [
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Parasite”?",
+  "options": [
+   "Bong Joon-ho",
+   "Ang Lee",
+   "Quentin Tarantino",
+   "Guillermo del Toro"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Parasite » ?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Quentin Tarantino",
+     "Guillermo del Toro"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Parásitos»?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Quentin Tarantino",
+     "Guillermo del Toro"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “Parasita”?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Quentin Tarantino",
+     "Guillermo del Toro"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Parasite”?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Quentin Tarantino",
+     "Guillermo del Toro"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Паразиты»?",
+    "options": [
+     "Пон Джун Хо",
+     "Энг Ли",
+     "Квентин Тарантино",
+     "Гильермо дель Торо"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《寄生虫》获得奥斯卡最佳导演奖？",
+    "options": [
+     "奉俊昊",
+     "李安",
+     "昆汀·塔伦蒂诺",
+     "吉尔莫·德尔·托罗"
+    ]
+   },
+   "ja": {
+    "question": "『パラサイト 半地下の家族』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "ポン・ジュノ",
+     "アン・リー",
+     "クエンティン・タランティーノ",
+     "ギレルモ・デル・トロ"
+    ]
+   },
+   "tr": {
+    "question": "“Parazit” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Quentin Tarantino",
+     "Guillermo del Toro"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Parasite“ den Oscar für die beste Regie?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Quentin Tarantino",
+     "Guillermo del Toro"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Parasite”?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Quentin Tarantino",
+     "Guillermo del Toro"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Braveheart”?",
+  "options": [
+   "Kevin Costner",
+   "Ridley Scott",
+   "Clint Eastwood",
+   "Mel Gibson"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Braveheart » ?",
+    "options": [
+     "Kevin Costner",
+     "Ridley Scott",
+     "Clint Eastwood",
+     "Mel Gibson"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Braveheart»?",
+    "options": [
+     "Kevin Costner",
+     "Ridley Scott",
+     "Clint Eastwood",
+     "Mel Gibson"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “Coração Valente”?",
+    "options": [
+     "Kevin Costner",
+     "Ridley Scott",
+     "Clint Eastwood",
+     "Mel Gibson"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Braveheart”?",
+    "options": [
+     "Kevin Costner",
+     "Ridley Scott",
+     "Clint Eastwood",
+     "Mel Gibson"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Храброе сердце»?",
+    "options": [
+     "Кевин Костнер",
+     "Ридли Скотт",
+     "Клинт Иствуд",
+     "Мел Гибсон"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《勇敢的心》获得奥斯卡最佳导演奖？",
+    "options": [
+     "凯文·科斯特纳",
+     "雷德利·斯科特",
+     "克林特·伊斯特伍德",
+     "梅尔·吉布森"
+    ]
+   },
+   "ja": {
+    "question": "『ブレイブハート』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "ケビン・コスナー",
+     "リドリー・スコット",
+     "クリント・イーストウッド",
+     "メル・ギブソン"
+    ]
+   },
+   "tr": {
+    "question": "“Cesur Yürek” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Kevin Costner",
+     "Ridley Scott",
+     "Clint Eastwood",
+     "Mel Gibson"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Braveheart“ den Oscar für die beste Regie?",
+    "options": [
+     "Kevin Costner",
+     "Ridley Scott",
+     "Clint Eastwood",
+     "Mel Gibson"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Braveheart”?",
+    "options": [
+     "Kevin Costner",
+     "Ridley Scott",
+     "Clint Eastwood",
+     "Mel Gibson"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Forrest Gump”?",
+  "options": [
+   "Steven Spielberg",
+   "Robert Zemeckis",
+   "James Cameron",
+   "Quentin Tarantino"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Forrest Gump » ?",
+    "options": [
+     "Steven Spielberg",
+     "Robert Zemeckis",
+     "James Cameron",
+     "Quentin Tarantino"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Forrest Gump»?",
+    "options": [
+     "Steven Spielberg",
+     "Robert Zemeckis",
+     "James Cameron",
+     "Quentin Tarantino"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “Forrest Gump”?",
+    "options": [
+     "Steven Spielberg",
+     "Robert Zemeckis",
+     "James Cameron",
+     "Quentin Tarantino"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Forrest Gump”?",
+    "options": [
+     "Steven Spielberg",
+     "Robert Zemeckis",
+     "James Cameron",
+     "Quentin Tarantino"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Форрест Гамп»?",
+    "options": [
+     "Стивен Спилберг",
+     "Роберт Земекис",
+     "Джеймс Кэмерон",
+     "Квентин Тарантино"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《阿甘正传》获得奥斯卡最佳导演奖？",
+    "options": [
+     "史蒂文·斯皮尔伯格",
+     "罗伯特·泽米吉斯",
+     "詹姆斯·卡梅隆",
+     "昆汀·塔伦蒂诺"
+    ]
+   },
+   "ja": {
+    "question": "『フォレスト・ガンプ』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "スティーヴン・スピルバーグ",
+     "ロバート・ゼメキス",
+     "ジェームズ・キャメロン",
+     "クエンティン・タランティーノ"
+    ]
+   },
+   "tr": {
+    "question": "“Forrest Gump” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Steven Spielberg",
+     "Robert Zemeckis",
+     "James Cameron",
+     "Quentin Tarantino"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Forrest Gump“ den Oscar für die beste Regie?",
+    "options": [
+     "Steven Spielberg",
+     "Robert Zemeckis",
+     "James Cameron",
+     "Quentin Tarantino"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Forrest Gump”?",
+    "options": [
+     "Steven Spielberg",
+     "Robert Zemeckis",
+     "James Cameron",
+     "Quentin Tarantino"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “The Departed”?",
+  "options": [
+   "Quentin Tarantino",
+   "Clint Eastwood",
+   "Martin Scorsese",
+   "Christopher Nolan"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Les Infiltrés » ?",
+    "options": [
+     "Quentin Tarantino",
+     "Clint Eastwood",
+     "Martin Scorsese",
+     "Christopher Nolan"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Infiltrados»?",
+    "options": [
+     "Quentin Tarantino",
+     "Clint Eastwood",
+     "Martin Scorsese",
+     "Christopher Nolan"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “Os Infiltrados”?",
+    "options": [
+     "Quentin Tarantino",
+     "Clint Eastwood",
+     "Martin Scorsese",
+     "Christopher Nolan"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “The Departed”?",
+    "options": [
+     "Quentin Tarantino",
+     "Clint Eastwood",
+     "Martin Scorsese",
+     "Christopher Nolan"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Отступники»?",
+    "options": [
+     "Квентин Тарантино",
+     "Клинт Иствуд",
+     "Мартин Скорсезе",
+     "Кристофер Нолан"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《无间道风云》获得奥斯卡最佳导演奖？",
+    "options": [
+     "昆汀·塔伦蒂诺",
+     "克林特·伊斯特伍德",
+     "马丁·斯科塞斯",
+     "克里斯托弗·诺兰"
+    ]
+   },
+   "ja": {
+    "question": "『ディパーテッド』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "クエンティン・タランティーノ",
+     "クリント・イーストウッド",
+     "マーティン・スコセッシ",
+     "クリストファー・ノーラン"
+    ]
+   },
+   "tr": {
+    "question": "“Köstebek” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Quentin Tarantino",
+     "Clint Eastwood",
+     "Martin Scorsese",
+     "Christopher Nolan"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Departed – Unter Feinden“ den Oscar für die beste Regie?",
+    "options": [
+     "Quentin Tarantino",
+     "Clint Eastwood",
+     "Martin Scorsese",
+     "Christopher Nolan"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “The Departed”?",
+    "options": [
+     "Quentin Tarantino",
+     "Clint Eastwood",
+     "Martin Scorsese",
+     "Christopher Nolan"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “The Shape of Water”?",
+  "options": [
+   "Guillermo del Toro",
+   "Alfonso Cuarón",
+   "Peter Jackson",
+   "Damien Chazelle"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « La Forme de l’eau » ?",
+    "options": [
+     "Guillermo del Toro",
+     "Alfonso Cuarón",
+     "Peter Jackson",
+     "Damien Chazelle"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «La forma del agua»?",
+    "options": [
+     "Guillermo del Toro",
+     "Alfonso Cuarón",
+     "Peter Jackson",
+     "Damien Chazelle"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “A Forma da Água”?",
+    "options": [
+     "Guillermo del Toro",
+     "Alfonso Cuarón",
+     "Peter Jackson",
+     "Damien Chazelle"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “La forma dell’acqua”?",
+    "options": [
+     "Guillermo del Toro",
+     "Alfonso Cuarón",
+     "Peter Jackson",
+     "Damien Chazelle"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Форма воды»?",
+    "options": [
+     "Гильермо дель Торо",
+     "Альфонсо Куарон",
+     "Питер Джексон",
+     "Дэмьен Шазелл"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《水形物语》获得奥斯卡最佳导演奖？",
+    "options": [
+     "吉尔莫·德尔·托罗",
+     "阿方索·卡隆",
+     "彼得·杰克逊",
+     "达米恩·查泽雷"
+    ]
+   },
+   "ja": {
+    "question": "『シェイプ・オブ・ウォーター』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "ギレルモ・デル・トロ",
+     "アルフォンソ・キュアロン",
+     "ピーター・ジャクソン",
+     "デイミアン・チャゼル"
+    ]
+   },
+   "tr": {
+    "question": "“Suyun Sesi” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Guillermo del Toro",
+     "Alfonso Cuarón",
+     "Peter Jackson",
+     "Damien Chazelle"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Shape of Water“ den Oscar für die beste Regie?",
+    "options": [
+     "Guillermo del Toro",
+     "Alfonso Cuarón",
+     "Peter Jackson",
+     "Damien Chazelle"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “The Shape of Water”?",
+    "options": [
+     "Guillermo del Toro",
+     "Alfonso Cuarón",
+     "Peter Jackson",
+     "Damien Chazelle"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “La La Land”?",
+  "options": [
+   "Christopher Nolan",
+   "Quentin Tarantino",
+   "Ang Lee",
+   "Damien Chazelle"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « La La Land » ?",
+    "options": [
+     "Christopher Nolan",
+     "Quentin Tarantino",
+     "Ang Lee",
+     "Damien Chazelle"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «La La Land»?",
+    "options": [
+     "Christopher Nolan",
+     "Quentin Tarantino",
+     "Ang Lee",
+     "Damien Chazelle"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “La La Land”?",
+    "options": [
+     "Christopher Nolan",
+     "Quentin Tarantino",
+     "Ang Lee",
+     "Damien Chazelle"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “La La Land”?",
+    "options": [
+     "Christopher Nolan",
+     "Quentin Tarantino",
+     "Ang Lee",
+     "Damien Chazelle"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Ла-Ла Ленд»?",
+    "options": [
+     "Кристофер Нолан",
+     "Квентин Тарантино",
+     "Энг Ли",
+     "Дэмьен Шазелл"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《爱乐之城》获得奥斯卡最佳导演奖？",
+    "options": [
+     "克里斯托弗·诺兰",
+     "昆汀·塔伦蒂诺",
+     "李安",
+     "达米恩·查泽雷"
+    ]
+   },
+   "ja": {
+    "question": "『ラ・ラ・ランド』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "クリストファー・ノーラン",
+     "クエンティン・タランティーノ",
+     "アン・リー",
+     "デイミアン・チャゼル"
+    ]
+   },
+   "tr": {
+    "question": "“Aşıklar Şehri” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Christopher Nolan",
+     "Quentin Tarantino",
+     "Ang Lee",
+     "Damien Chazelle"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „La La Land“ den Oscar für die beste Regie?",
+    "options": [
+     "Christopher Nolan",
+     "Quentin Tarantino",
+     "Ang Lee",
+     "Damien Chazelle"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “La La Land”?",
+    "options": [
+     "Christopher Nolan",
+     "Quentin Tarantino",
+     "Ang Lee",
+     "Damien Chazelle"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Life of Pi”?",
+  "options": [
+   "Bong Joon-ho",
+   "Ang Lee",
+   "Peter Jackson",
+   "James Cameron"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « L’Odyssée de Pi » ?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Peter Jackson",
+     "James Cameron"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «La vida de Pi»?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Peter Jackson",
+     "James Cameron"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “As Aventuras de Pi”?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Peter Jackson",
+     "James Cameron"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Vita di Pi”?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Peter Jackson",
+     "James Cameron"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Жизнь Пи»?",
+    "options": [
+     "Пон Джун Хо",
+     "Энг Ли",
+     "Питер Джексон",
+     "Джеймс Кэмерон"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《少年派的奇幻漂流》获得奥斯卡最佳导演奖？",
+    "options": [
+     "奉俊昊",
+     "李安",
+     "彼得·杰克逊",
+     "詹姆斯·卡梅隆"
+    ]
+   },
+   "ja": {
+    "question": "『ライフ・オブ・パイ/トラと漂流した227日』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "ポン・ジュノ",
+     "アン・リー",
+     "ピーター・ジャクソン",
+     "ジェームズ・キャメロン"
+    ]
+   },
+   "tr": {
+    "question": "“Pi’nin Yaşamı” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Peter Jackson",
+     "James Cameron"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Life of Pi“ den Oscar für die beste Regie?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Peter Jackson",
+     "James Cameron"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Life of Pi”?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Peter Jackson",
+     "James Cameron"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Gravity”?",
+  "options": [
+   "Christopher Nolan",
+   "Ridley Scott",
+   "Alfonso Cuarón",
+   "James Cameron"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Gravity » ?",
+    "options": [
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Alfonso Cuarón",
+     "James Cameron"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Gravity»?",
+    "options": [
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Alfonso Cuarón",
+     "James Cameron"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “Gravidade”?",
+    "options": [
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Alfonso Cuarón",
+     "James Cameron"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Gravity”?",
+    "options": [
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Alfonso Cuarón",
+     "James Cameron"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Гравитация»?",
+    "options": [
+     "Кристофер Нолан",
+     "Ридли Скотт",
+     "Альфонсо Куарон",
+     "Джеймс Кэмерон"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《地心引力》获得奥斯卡最佳导演奖？",
+    "options": [
+     "克里斯托弗·诺兰",
+     "雷德利·斯科特",
+     "阿方索·卡隆",
+     "詹姆斯·卡梅隆"
+    ]
+   },
+   "ja": {
+    "question": "『ゼロ・グラビティ』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "クリストファー・ノーラン",
+     "リドリー・スコット",
+     "アルフォンソ・キュアロン",
+     "ジェームズ・キャメロン"
+    ]
+   },
+   "tr": {
+    "question": "“Yerçekimi” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Alfonso Cuarón",
+     "James Cameron"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Gravity“ den Oscar für die beste Regie?",
+    "options": [
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Alfonso Cuarón",
+     "James Cameron"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Gravity”?",
+    "options": [
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Alfonso Cuarón",
+     "James Cameron"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Dances with Wolves”?",
+  "options": [
+   "Kevin Costner",
+   "Clint Eastwood",
+   "Mel Gibson",
+   "Martin Scorsese"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Danse avec les loups » ?",
+    "options": [
+     "Kevin Costner",
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Martin Scorsese"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Bailando con lobos»?",
+    "options": [
+     "Kevin Costner",
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Martin Scorsese"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “Dança com Lobos”?",
+    "options": [
+     "Kevin Costner",
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Martin Scorsese"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Balla coi lupi”?",
+    "options": [
+     "Kevin Costner",
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Martin Scorsese"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Танцующий с волками»?",
+    "options": [
+     "Кевин Костнер",
+     "Клинт Иствуд",
+     "Мел Гибсон",
+     "Мартин Скорсезе"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《与狼共舞》获得奥斯卡最佳导演奖？",
+    "options": [
+     "凯文·科斯特纳",
+     "克林特·伊斯特伍德",
+     "梅尔·吉布森",
+     "马丁·斯科塞斯"
+    ]
+   },
+   "ja": {
+    "question": "『ダンス・ウィズ・ウルブズ』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "ケビン・コスナー",
+     "クリント・イーストウッド",
+     "メル・ギブソン",
+     "マーティン・スコセッシ"
+    ]
+   },
+   "tr": {
+    "question": "“Kurtlarla Dans” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Kevin Costner",
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Martin Scorsese"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Der mit dem Wolf tanzt“ den Oscar für die beste Regie?",
+    "options": [
+     "Kevin Costner",
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Martin Scorsese"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Dances with Wolves”?",
+    "options": [
+     "Kevin Costner",
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Martin Scorsese"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Director for “Million Dollar Baby”?",
+  "options": [
+   "Martin Scorsese",
+   "Kevin Costner",
+   "Robert Zemeckis",
+   "Clint Eastwood"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Academy Awards, Best Director winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur réalisateur pour « Million Dollar Baby » ?",
+    "options": [
+     "Martin Scorsese",
+     "Kevin Costner",
+     "Robert Zemeckis",
+     "Clint Eastwood"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor director por «Million Dollar Baby»?",
+    "options": [
+     "Martin Scorsese",
+     "Kevin Costner",
+     "Robert Zemeckis",
+     "Clint Eastwood"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor diretor por “Menina de Ouro”?",
+    "options": [
+     "Martin Scorsese",
+     "Kevin Costner",
+     "Robert Zemeckis",
+     "Clint Eastwood"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar per la miglior regia con “Million Dollar Baby”?",
+    "options": [
+     "Martin Scorsese",
+     "Kevin Costner",
+     "Robert Zemeckis",
+     "Clint Eastwood"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую режиссуру фильма «Малышка на миллион»?",
+    "options": [
+     "Мартин Скорсезе",
+     "Кевин Костнер",
+     "Роберт Земекис",
+     "Клинт Иствуд"
+    ]
+   },
+   "zh": {
+    "question": "谁凭借《百万美元宝贝》获得奥斯卡最佳导演奖？",
+    "options": [
+     "马丁·斯科塞斯",
+     "凯文·科斯特纳",
+     "罗伯特·泽米吉斯",
+     "克林特·伊斯特伍德"
+    ]
+   },
+   "ja": {
+    "question": "『ミリオンダラー・ベイビー』でアカデミー監督賞を受賞したのは誰？",
+    "options": [
+     "マーティン・スコセッシ",
+     "ケビン・コスナー",
+     "ロバート・ゼメキス",
+     "クリント・イーストウッド"
+    ]
+   },
+   "tr": {
+    "question": "“Milyonluk Bebek” filmiyle En İyi Yönetmen Oscar’ını kim kazandı?",
+    "options": [
+     "Martin Scorsese",
+     "Kevin Costner",
+     "Robert Zemeckis",
+     "Clint Eastwood"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann für „Million Dollar Baby“ den Oscar für die beste Regie?",
+    "options": [
+     "Martin Scorsese",
+     "Kevin Costner",
+     "Robert Zemeckis",
+     "Clint Eastwood"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Million Dollar Baby”?",
+    "options": [
+     "Martin Scorsese",
+     "Kevin Costner",
+     "Robert Zemeckis",
+     "Clint Eastwood"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 1998 ceremony?",
+  "options": [
+   "Forrest Gump",
+   "Titanic",
+   "Gladiator",
+   "Braveheart"
+  ],
+  "answer": 1,
+  "level": 1,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 1998 ?",
+    "options": [
+     "Forrest Gump",
+     "Titanic",
+     "Gladiator",
+     "Braveheart"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 1998?",
+    "options": [
+     "Forrest Gump",
+     "Titanic",
+     "Gladiador",
+     "Braveheart"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 1998?",
+    "options": [
+     "Forrest Gump",
+     "Titanic",
+     "Gladiador",
+     "Coração Valente"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 1998?",
+    "options": [
+     "Forrest Gump",
+     "Titanic",
+     "Il gladiatore",
+     "Braveheart"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 1998 года?",
+    "options": [
+     "Форрест Гамп",
+     "Титаник",
+     "Гладиатор",
+     "Храброе сердце"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1998年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "阿甘正传",
+     "泰坦尼克号",
+     "角斗士",
+     "勇敢的心"
+    ]
+   },
+   "ja": {
+    "question": "1998年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "フォレスト・ガンプ",
+     "タイタニック",
+     "グラディエーター",
+     "ブレイブハート"
+    ]
+   },
+   "tr": {
+    "question": "1998 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Forrest Gump",
+     "Titanic",
+     "Gladyatör",
+     "Cesur Yürek"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1998 den Oscar als bester Film?",
+    "options": [
+     "Forrest Gump",
+     "Titanic",
+     "Gladiator",
+     "Braveheart"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 1998?",
+    "options": [
+     "Forrest Gump",
+     "Titanic",
+     "Gladiator",
+     "Braveheart"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2004 ceremony?",
+  "options": [
+   "Gladiator",
+   "Titanic",
+   "The Lord of the Rings: The Return of the King",
+   "Chicago"
+  ],
+  "answer": 2,
+  "level": 1,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2004 ?",
+    "options": [
+     "Gladiator",
+     "Titanic",
+     "Le Seigneur des anneaux : Le Retour du roi",
+     "Chicago"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2004?",
+    "options": [
+     "Gladiador",
+     "Titanic",
+     "El Señor de los Anillos: El retorno del Rey",
+     "Chicago"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2004?",
+    "options": [
+     "Gladiador",
+     "Titanic",
+     "O Senhor dos Anéis: O Retorno do Rei",
+     "Chicago"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2004?",
+    "options": [
+     "Il gladiatore",
+     "Titanic",
+     "Il Signore degli Anelli - Il ritorno del re",
+     "Chicago"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2004 года?",
+    "options": [
+     "Гладиатор",
+     "Титаник",
+     "Властелин колец: Возвращение короля",
+     "Чикаго"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2004年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "角斗士",
+     "泰坦尼克号",
+     "指环王：王者归来",
+     "芝加哥"
+    ]
+   },
+   "ja": {
+    "question": "2004年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "グラディエーター",
+     "タイタニック",
+     "ロード・オブ・ザ・リング/王の帰還",
+     "シカゴ"
+    ]
+   },
+   "tr": {
+    "question": "2004 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Gladyatör",
+     "Titanic",
+     "Yüzüklerin Efendisi: Kralın Dönüşü",
+     "Chicago"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2004 den Oscar als bester Film?",
+    "options": [
+     "Gladiator",
+     "Titanic",
+     "Der Herr der Ringe: Die Rückkehr des Königs",
+     "Chicago"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2004?",
+    "options": [
+     "Gladiator",
+     "Titanic",
+     "The Lord of the Rings: The Return of the King",
+     "Chicago"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2020 ceremony?",
+  "options": [
+   "Parasite",
+   "Green Book",
+   "Nomadland",
+   "Moonlight"
+  ],
+  "answer": 0,
+  "level": 1,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2020 ?",
+    "options": [
+     "Parasite",
+     "Green Book",
+     "Nomadland",
+     "Moonlight"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2020?",
+    "options": [
+     "Parásitos",
+     "Green Book",
+     "Nomadland",
+     "Moonlight"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2020?",
+    "options": [
+     "Parasita",
+     "Green Book",
+     "Nomadland",
+     "Moonlight"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2020?",
+    "options": [
+     "Parasite",
+     "Green Book",
+     "Nomadland",
+     "Moonlight"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2020 года?",
+    "options": [
+     "Паразиты",
+     "Зелёная книга",
+     "Земля кочевников",
+     "Лунный свет"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2020年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "寄生虫",
+     "绿皮书",
+     "无依之地",
+     "月光男孩"
+    ]
+   },
+   "ja": {
+    "question": "2020年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "パラサイト 半地下の家族",
+     "グリーンブック",
+     "ノマドランド",
+     "ムーンライト"
+    ]
+   },
+   "tr": {
+    "question": "2020 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Parazit",
+     "Yeşil Rehber",
+     "Nomadland",
+     "Ay Işığı"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2020 den Oscar als bester Film?",
+    "options": [
+     "Parasite",
+     "Green Book",
+     "Nomadland",
+     "Moonlight"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2020?",
+    "options": [
+     "Parasite",
+     "Green Book",
+     "Nomadland",
+     "Moonlight"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2024 ceremony?",
+  "options": [
+   "Anora",
+   "Everything Everywhere All at Once",
+   "CODA",
+   "Oppenheimer"
+  ],
+  "answer": 3,
+  "level": 1,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2024 ?",
+    "options": [
+     "Anora",
+     "Everything Everywhere All at Once",
+     "CODA",
+     "Oppenheimer"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2024?",
+    "options": [
+     "Anora",
+     "Todo a la vez en todas partes",
+     "CODA",
+     "Oppenheimer"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2024?",
+    "options": [
+     "Anora",
+     "Tudo em Todo o Lugar ao Mesmo Tempo",
+     "No Ritmo do Coração",
+     "Oppenheimer"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2024?",
+    "options": [
+     "Anora",
+     "Everything Everywhere All at Once",
+     "CODA - I segni del cuore",
+     "Oppenheimer"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2024 года?",
+    "options": [
+     "Анора",
+     "Всё везде и сразу",
+     "CODA: Ребёнок глухих родителей",
+     "Оппенгеймер"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2024年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "阿诺拉",
+     "瞬息全宇宙",
+     "健听女孩",
+     "奥本海默"
+    ]
+   },
+   "ja": {
+    "question": "2024年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "アノーラ",
+     "エブリシング・エブリウェア・オール・アット・ワンス",
+     "コーダ あいのうた",
+     "オッペンハイマー"
+    ]
+   },
+   "tr": {
+    "question": "2024 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Anora",
+     "Her Şey Her Yerde Aynı Anda",
+     "CODA",
+     "Oppenheimer"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2024 den Oscar als bester Film?",
+    "options": [
+     "Anora",
+     "Everything Everywhere All at Once",
+     "CODA",
+     "Oppenheimer"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2024?",
+    "options": [
+     "Anora",
+     "Everything Everywhere All at Once",
+     "CODA",
+     "Oppenheimer"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 1994 ceremony?",
+  "options": [
+   "Rain Man",
+   "Schindler’s List",
+   "Titanic",
+   "American Beauty"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 1994 ?",
+    "options": [
+     "Rain Man",
+     "La Liste de Schindler",
+     "Titanic",
+     "American Beauty"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 1994?",
+    "options": [
+     "Rain Man",
+     "La lista de Schindler",
+     "Titanic",
+     "American Beauty"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 1994?",
+    "options": [
+     "Rain Man",
+     "A Lista de Schindler",
+     "Titanic",
+     "Beleza Americana"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 1994?",
+    "options": [
+     "Rain Man",
+     "Schindler’s List",
+     "Titanic",
+     "American Beauty"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 1994 года?",
+    "options": [
+     "Человек дождя",
+     "Список Шиндлера",
+     "Титаник",
+     "Красота по-американски"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1994年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "雨人",
+     "辛德勒的名单",
+     "泰坦尼克号",
+     "美国丽人"
+    ]
+   },
+   "ja": {
+    "question": "1994年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "レインマン",
+     "シンドラーのリスト",
+     "タイタニック",
+     "アメリカン・ビューティー"
+    ]
+   },
+   "tr": {
+    "question": "1994 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Yağmur Adam",
+     "Schindler’in Listesi",
+     "Titanic",
+     "Amerikan Güzeli"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1994 den Oscar als bester Film?",
+    "options": [
+     "Rain Man",
+     "Schindlers Liste",
+     "Titanic",
+     "American Beauty"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 1994?",
+    "options": [
+     "Rain Man",
+     "Schindler’s List",
+     "Titanic",
+     "American Beauty"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 1995 ceremony?",
+  "options": [
+   "The Silence of the Lambs",
+   "Titanic",
+   "Forrest Gump",
+   "Dances with Wolves"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 1995 ?",
+    "options": [
+     "Le Silence des agneaux",
+     "Titanic",
+     "Forrest Gump",
+     "Danse avec les loups"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 1995?",
+    "options": [
+     "El silencio de los corderos",
+     "Titanic",
+     "Forrest Gump",
+     "Bailando con lobos"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 1995?",
+    "options": [
+     "O Silêncio dos Inocentes",
+     "Titanic",
+     "Forrest Gump",
+     "Dança com Lobos"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 1995?",
+    "options": [
+     "Il silenzio degli innocenti",
+     "Titanic",
+     "Forrest Gump",
+     "Balla coi lupi"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 1995 года?",
+    "options": [
+     "Молчание ягнят",
+     "Титаник",
+     "Форрест Гамп",
+     "Танцующий с волками"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1995年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "沉默的羔羊",
+     "泰坦尼克号",
+     "阿甘正传",
+     "与狼共舞"
+    ]
+   },
+   "ja": {
+    "question": "1995年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "羊たちの沈黙",
+     "タイタニック",
+     "フォレスト・ガンプ",
+     "ダンス・ウィズ・ウルブズ"
+    ]
+   },
+   "tr": {
+    "question": "1995 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Kuzuların Sessizliği",
+     "Titanic",
+     "Forrest Gump",
+     "Kurtlarla Dans"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1995 den Oscar als bester Film?",
+    "options": [
+     "Das Schweigen der Lämmer",
+     "Titanic",
+     "Forrest Gump",
+     "Der mit dem Wolf tanzt"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 1995?",
+    "options": [
+     "The Silence of the Lambs",
+     "Titanic",
+     "Forrest Gump",
+     "Dances with Wolves"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2001 ceremony?",
+  "options": [
+   "Gladiator",
+   "A Beautiful Mind",
+   "Braveheart",
+   "Titanic"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2001 ?",
+    "options": [
+     "Gladiator",
+     "Un homme d’exception",
+     "Braveheart",
+     "Titanic"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2001?",
+    "options": [
+     "Gladiador",
+     "Una mente maravillosa",
+     "Braveheart",
+     "Titanic"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2001?",
+    "options": [
+     "Gladiador",
+     "Uma Mente Brilhante",
+     "Coração Valente",
+     "Titanic"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2001?",
+    "options": [
+     "Il gladiatore",
+     "A Beautiful Mind",
+     "Braveheart",
+     "Titanic"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2001 года?",
+    "options": [
+     "Гладиатор",
+     "Игры разума",
+     "Храброе сердце",
+     "Титаник"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2001年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "角斗士",
+     "美丽心灵",
+     "勇敢的心",
+     "泰坦尼克号"
+    ]
+   },
+   "ja": {
+    "question": "2001年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "グラディエーター",
+     "ビューティフル・マインド",
+     "ブレイブハート",
+     "タイタニック"
+    ]
+   },
+   "tr": {
+    "question": "2001 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Gladyatör",
+     "Akıl Oyunları",
+     "Cesur Yürek",
+     "Titanic"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2001 den Oscar als bester Film?",
+    "options": [
+     "Gladiator",
+     "A Beautiful Mind",
+     "Braveheart",
+     "Titanic"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2001?",
+    "options": [
+     "Gladiator",
+     "A Beautiful Mind",
+     "Braveheart",
+     "Titanic"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 1992 ceremony?",
+  "options": [
+   "Schindler’s List",
+   "Rain Man",
+   "Platoon",
+   "The Silence of the Lambs"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 1992 ?",
+    "options": [
+     "La Liste de Schindler",
+     "Rain Man",
+     "Platoon",
+     "Le Silence des agneaux"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 1992?",
+    "options": [
+     "La lista de Schindler",
+     "Rain Man",
+     "Platoon",
+     "El silencio de los corderos"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 1992?",
+    "options": [
+     "A Lista de Schindler",
+     "Rain Man",
+     "Platoon",
+     "O Silêncio dos Inocentes"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 1992?",
+    "options": [
+     "Schindler’s List",
+     "Rain Man",
+     "Platoon",
+     "Il silenzio degli innocenti"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 1992 года?",
+    "options": [
+     "Список Шиндлера",
+     "Человек дождя",
+     "Взвод",
+     "Молчание ягнят"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1992年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "辛德勒的名单",
+     "雨人",
+     "野战排",
+     "沉默的羔羊"
+    ]
+   },
+   "ja": {
+    "question": "1992年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "シンドラーのリスト",
+     "レインマン",
+     "プラトーン",
+     "羊たちの沈黙"
+    ]
+   },
+   "tr": {
+    "question": "1992 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Schindler’in Listesi",
+     "Yağmur Adam",
+     "Müfreze",
+     "Kuzuların Sessizliği"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1992 den Oscar als bester Film?",
+    "options": [
+     "Schindlers Liste",
+     "Rain Man",
+     "Platoon",
+     "Das Schweigen der Lämmer"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 1992?",
+    "options": [
+     "Schindler’s List",
+     "Rain Man",
+     "Platoon",
+     "The Silence of the Lambs"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2026 ceremony?",
+  "options": [
+   "Anora",
+   "One Battle After Another",
+   "Oppenheimer",
+   "Everything Everywhere All at Once"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2026 ?",
+    "options": [
+     "Anora",
+     "Une bataille après l’autre",
+     "Oppenheimer",
+     "Everything Everywhere All at Once"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2026?",
+    "options": [
+     "Anora",
+     "Una batalla tras otra",
+     "Oppenheimer",
+     "Todo a la vez en todas partes"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2026?",
+    "options": [
+     "Anora",
+     "Uma Batalha Após a Outra",
+     "Oppenheimer",
+     "Tudo em Todo o Lugar ao Mesmo Tempo"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2026?",
+    "options": [
+     "Anora",
+     "Una battaglia dopo l’altra",
+     "Oppenheimer",
+     "Everything Everywhere All at Once"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2026 года?",
+    "options": [
+     "Анора",
+     "Битва за битвой",
+     "Оппенгеймер",
+     "Всё везде и сразу"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2026年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "阿诺拉",
+     "一战再战",
+     "奥本海默",
+     "瞬息全宇宙"
+    ]
+   },
+   "ja": {
+    "question": "2026年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "アノーラ",
+     "ワン・バトル・アフター・アナザー",
+     "オッペンハイマー",
+     "エブリシング・エブリウェア・オール・アット・ワンス"
+    ]
+   },
+   "tr": {
+    "question": "2026 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Anora",
+     "Savaş Üstüne Savaş",
+     "Oppenheimer",
+     "Her Şey Her Yerde Aynı Anda"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2026 den Oscar als bester Film?",
+    "options": [
+     "Anora",
+     "One Battle After Another",
+     "Oppenheimer",
+     "Everything Everywhere All at Once"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2026?",
+    "options": [
+     "Anora",
+     "One Battle After Another",
+     "Oppenheimer",
+     "Everything Everywhere All at Once"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2025 ceremony?",
+  "options": [
+   "Oppenheimer",
+   "Everything Everywhere All at Once",
+   "Anora",
+   "CODA"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2025 ?",
+    "options": [
+     "Oppenheimer",
+     "Everything Everywhere All at Once",
+     "Anora",
+     "CODA"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2025?",
+    "options": [
+     "Oppenheimer",
+     "Todo a la vez en todas partes",
+     "Anora",
+     "CODA"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2025?",
+    "options": [
+     "Oppenheimer",
+     "Tudo em Todo o Lugar ao Mesmo Tempo",
+     "Anora",
+     "No Ritmo do Coração"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2025?",
+    "options": [
+     "Oppenheimer",
+     "Everything Everywhere All at Once",
+     "Anora",
+     "CODA - I segni del cuore"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2025 года?",
+    "options": [
+     "Оппенгеймер",
+     "Всё везде и сразу",
+     "Анора",
+     "CODA: Ребёнок глухих родителей"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2025年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "奥本海默",
+     "瞬息全宇宙",
+     "阿诺拉",
+     "健听女孩"
+    ]
+   },
+   "ja": {
+    "question": "2025年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "オッペンハイマー",
+     "エブリシング・エブリウェア・オール・アット・ワンス",
+     "アノーラ",
+     "コーダ あいのうた"
+    ]
+   },
+   "tr": {
+    "question": "2025 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Oppenheimer",
+     "Her Şey Her Yerde Aynı Anda",
+     "Anora",
+     "CODA"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2025 den Oscar als bester Film?",
+    "options": [
+     "Oppenheimer",
+     "Everything Everywhere All at Once",
+     "Anora",
+     "CODA"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2025?",
+    "options": [
+     "Oppenheimer",
+     "Everything Everywhere All at Once",
+     "Anora",
+     "CODA"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2023 ceremony?",
+  "options": [
+   "Everything Everywhere All at Once",
+   "Nomadland",
+   "Oppenheimer",
+   "Parasite"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2023 ?",
+    "options": [
+     "Everything Everywhere All at Once",
+     "Nomadland",
+     "Oppenheimer",
+     "Parasite"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2023?",
+    "options": [
+     "Todo a la vez en todas partes",
+     "Nomadland",
+     "Oppenheimer",
+     "Parásitos"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2023?",
+    "options": [
+     "Tudo em Todo o Lugar ao Mesmo Tempo",
+     "Nomadland",
+     "Oppenheimer",
+     "Parasita"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2023?",
+    "options": [
+     "Everything Everywhere All at Once",
+     "Nomadland",
+     "Oppenheimer",
+     "Parasite"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2023 года?",
+    "options": [
+     "Всё везде и сразу",
+     "Земля кочевников",
+     "Оппенгеймер",
+     "Паразиты"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2023年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "瞬息全宇宙",
+     "无依之地",
+     "奥本海默",
+     "寄生虫"
+    ]
+   },
+   "ja": {
+    "question": "2023年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "エブリシング・エブリウェア・オール・アット・ワンス",
+     "ノマドランド",
+     "オッペンハイマー",
+     "パラサイト 半地下の家族"
+    ]
+   },
+   "tr": {
+    "question": "2023 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Her Şey Her Yerde Aynı Anda",
+     "Nomadland",
+     "Oppenheimer",
+     "Parazit"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2023 den Oscar als bester Film?",
+    "options": [
+     "Everything Everywhere All at Once",
+     "Nomadland",
+     "Oppenheimer",
+     "Parasite"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2023?",
+    "options": [
+     "Everything Everywhere All at Once",
+     "Nomadland",
+     "Oppenheimer",
+     "Parasite"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2009 ceremony?",
+  "options": [
+   "The Departed",
+   "The King’s Speech",
+   "The Artist",
+   "Slumdog Millionaire"
+  ],
+  "answer": 3,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2009 ?",
+    "options": [
+     "Les Infiltrés",
+     "Le Discours d’un roi",
+     "The Artist",
+     "Slumdog Millionaire"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2009?",
+    "options": [
+     "Infiltrados",
+     "El discurso del rey",
+     "The Artist",
+     "Slumdog Millionaire"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2009?",
+    "options": [
+     "Os Infiltrados",
+     "O Discurso do Rei",
+     "O Artista",
+     "Quem Quer Ser um Milionário?"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2009?",
+    "options": [
+     "The Departed",
+     "Il discorso del re",
+     "The Artist",
+     "The Millionaire"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2009 года?",
+    "options": [
+     "Отступники",
+     "Король говорит!",
+     "Артист",
+     "Миллионер из трущоб"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2009年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "无间道风云",
+     "国王的演讲",
+     "艺术家",
+     "贫民窟的百万富翁"
+    ]
+   },
+   "ja": {
+    "question": "2009年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "ディパーテッド",
+     "英国王のスピーチ",
+     "アーティスト",
+     "スラムドッグ$ミリオネア"
+    ]
+   },
+   "tr": {
+    "question": "2009 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Köstebek",
+     "Zoraki Kral",
+     "Artist",
+     "Slumdog Millionaire"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2009 den Oscar als bester Film?",
+    "options": [
+     "Departed – Unter Feinden",
+     "The King’s Speech",
+     "The Artist",
+     "Slumdog Millionär"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2009?",
+    "options": [
+     "The Departed",
+     "The King’s Speech",
+     "The Artist",
+     "Slumdog Millionaire"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2012 ceremony?",
+  "options": [
+   "Argo",
+   "The Artist",
+   "The King’s Speech",
+   "Birdman"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2012 ?",
+    "options": [
+     "Argo",
+     "The Artist",
+     "Le Discours d’un roi",
+     "Birdman"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2012?",
+    "options": [
+     "Argo",
+     "The Artist",
+     "El discurso del rey",
+     "Birdman"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2012?",
+    "options": [
+     "Argo",
+     "O Artista",
+     "O Discurso do Rei",
+     "Birdman"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2012?",
+    "options": [
+     "Argo",
+     "The Artist",
+     "Il discorso del re",
+     "Birdman"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2012 года?",
+    "options": [
+     "Арго",
+     "Артист",
+     "Король говорит!",
+     "Бёрдмэн"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2012年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "逃离德黑兰",
+     "艺术家",
+     "国王的演讲",
+     "鸟人"
+    ]
+   },
+   "ja": {
+    "question": "2012年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "アルゴ",
+     "アーティスト",
+     "英国王のスピーチ",
+     "バードマン"
+    ]
+   },
+   "tr": {
+    "question": "2012 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Argo",
+     "Artist",
+     "Zoraki Kral",
+     "Birdman"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2012 den Oscar als bester Film?",
+    "options": [
+     "Argo",
+     "The Artist",
+     "The King’s Speech",
+     "Birdman"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2012?",
+    "options": [
+     "Argo",
+     "The Artist",
+     "The King’s Speech",
+     "Birdman"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 1973 ceremony?",
+  "options": [
+   "Rocky",
+   "One Flew Over the Cuckoo’s Nest",
+   "The Godfather",
+   "Amadeus"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 1973 ?",
+    "options": [
+     "Rocky",
+     "Vol au-dessus d’un nid de coucou",
+     "Le Parrain",
+     "Amadeus"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 1973?",
+    "options": [
+     "Rocky",
+     "Alguien voló sobre el nido del cuco",
+     "El padrino",
+     "Amadeus"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 1973?",
+    "options": [
+     "Rocky",
+     "Um Estranho no Ninho",
+     "O Poderoso Chefão",
+     "Amadeus"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 1973?",
+    "options": [
+     "Rocky",
+     "Qualcuno volò sul nido del cuculo",
+     "Il padrino",
+     "Amadeus"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 1973 года?",
+    "options": [
+     "Рокки",
+     "Пролетая над гнездом кукушки",
+     "Крёстный отец",
+     "Амадей"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1973年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "洛奇",
+     "飞越疯人院",
+     "教父",
+     "莫扎特传"
+    ]
+   },
+   "ja": {
+    "question": "1973年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "ロッキー",
+     "カッコーの巣の上で",
+     "ゴッドファーザー",
+     "アマデウス"
+    ]
+   },
+   "tr": {
+    "question": "1973 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Rocky",
+     "Guguk Kuşu",
+     "Baba",
+     "Amadeus"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1973 den Oscar als bester Film?",
+    "options": [
+     "Rocky",
+     "Einer flog über das Kuckucksnest",
+     "Der Pate",
+     "Amadeus"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 1973?",
+    "options": [
+     "Rocky",
+     "One Flew Over the Cuckoo’s Nest",
+     "The Godfather",
+     "Amadeus"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 1977 ceremony?",
+  "options": [
+   "Rocky",
+   "The Godfather",
+   "One Flew Over the Cuckoo’s Nest",
+   "Gandhi"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 1977 ?",
+    "options": [
+     "Rocky",
+     "Le Parrain",
+     "Vol au-dessus d’un nid de coucou",
+     "Gandhi"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 1977?",
+    "options": [
+     "Rocky",
+     "El padrino",
+     "Alguien voló sobre el nido del cuco",
+     "Gandhi"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 1977?",
+    "options": [
+     "Rocky",
+     "O Poderoso Chefão",
+     "Um Estranho no Ninho",
+     "Gandhi"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 1977?",
+    "options": [
+     "Rocky",
+     "Il padrino",
+     "Qualcuno volò sul nido del cuculo",
+     "Gandhi"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 1977 года?",
+    "options": [
+     "Рокки",
+     "Крёстный отец",
+     "Пролетая над гнездом кукушки",
+     "Ганди"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1977年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "洛奇",
+     "教父",
+     "飞越疯人院",
+     "甘地传"
+    ]
+   },
+   "ja": {
+    "question": "1977年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "ロッキー",
+     "ゴッドファーザー",
+     "カッコーの巣の上で",
+     "ガンジー"
+    ]
+   },
+   "tr": {
+    "question": "1977 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Rocky",
+     "Baba",
+     "Guguk Kuşu",
+     "Gandi"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1977 den Oscar als bester Film?",
+    "options": [
+     "Rocky",
+     "Der Pate",
+     "Einer flog über das Kuckucksnest",
+     "Gandhi"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 1977?",
+    "options": [
+     "Rocky",
+     "The Godfather",
+     "One Flew Over the Cuckoo’s Nest",
+     "Gandhi"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2000 ceremony?",
+  "options": [
+   "Shakespeare in Love",
+   "A Beautiful Mind",
+   "Chicago",
+   "American Beauty"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2000 ?",
+    "options": [
+     "Shakespeare in Love",
+     "Un homme d’exception",
+     "Chicago",
+     "American Beauty"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2000?",
+    "options": [
+     "Shakespeare in Love",
+     "Una mente maravillosa",
+     "Chicago",
+     "American Beauty"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2000?",
+    "options": [
+     "Shakespeare Apaixonado",
+     "Uma Mente Brilhante",
+     "Chicago",
+     "Beleza Americana"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2000?",
+    "options": [
+     "Shakespeare in Love",
+     "A Beautiful Mind",
+     "Chicago",
+     "American Beauty"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2000 года?",
+    "options": [
+     "Влюблённый Шекспир",
+     "Игры разума",
+     "Чикаго",
+     "Красота по-американски"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2000年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "莎翁情史",
+     "美丽心灵",
+     "芝加哥",
+     "美国丽人"
+    ]
+   },
+   "ja": {
+    "question": "2000年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "恋におちたシェイクスピア",
+     "ビューティフル・マインド",
+     "シカゴ",
+     "アメリカン・ビューティー"
+    ]
+   },
+   "tr": {
+    "question": "2000 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Âşık Shakespeare",
+     "Akıl Oyunları",
+     "Chicago",
+     "Amerikan Güzeli"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2000 den Oscar als bester Film?",
+    "options": [
+     "Shakespeare in Love",
+     "A Beautiful Mind",
+     "Chicago",
+     "American Beauty"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2000?",
+    "options": [
+     "Shakespeare in Love",
+     "A Beautiful Mind",
+     "Chicago",
+     "American Beauty"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2002 ceremony?",
+  "options": [
+   "Chicago",
+   "A Beautiful Mind",
+   "American Beauty",
+   "Shakespeare in Love"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2002 ?",
+    "options": [
+     "Chicago",
+     "Un homme d’exception",
+     "American Beauty",
+     "Shakespeare in Love"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2002?",
+    "options": [
+     "Chicago",
+     "Una mente maravillosa",
+     "American Beauty",
+     "Shakespeare in Love"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2002?",
+    "options": [
+     "Chicago",
+     "Uma Mente Brilhante",
+     "Beleza Americana",
+     "Shakespeare Apaixonado"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2002?",
+    "options": [
+     "Chicago",
+     "A Beautiful Mind",
+     "American Beauty",
+     "Shakespeare in Love"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2002 года?",
+    "options": [
+     "Чикаго",
+     "Игры разума",
+     "Красота по-американски",
+     "Влюблённый Шекспир"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2002年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "芝加哥",
+     "美丽心灵",
+     "美国丽人",
+     "莎翁情史"
+    ]
+   },
+   "ja": {
+    "question": "2002年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "シカゴ",
+     "ビューティフル・マインド",
+     "アメリカン・ビューティー",
+     "恋におちたシェイクスピア"
+    ]
+   },
+   "tr": {
+    "question": "2002 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Chicago",
+     "Akıl Oyunları",
+     "Amerikan Güzeli",
+     "Âşık Shakespeare"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2002 den Oscar als bester Film?",
+    "options": [
+     "Chicago",
+     "A Beautiful Mind",
+     "American Beauty",
+     "Shakespeare in Love"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2002?",
+    "options": [
+     "Chicago",
+     "A Beautiful Mind",
+     "American Beauty",
+     "Shakespeare in Love"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2007 ceremony?",
+  "options": [
+   "No Country for Old Men",
+   "Million Dollar Baby",
+   "The Departed",
+   "Slumdog Millionaire"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2007 ?",
+    "options": [
+     "No Country for Old Men",
+     "Million Dollar Baby",
+     "Les Infiltrés",
+     "Slumdog Millionaire"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2007?",
+    "options": [
+     "No es país para viejos",
+     "Million Dollar Baby",
+     "Infiltrados",
+     "Slumdog Millionaire"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2007?",
+    "options": [
+     "Onde os Fracos Não Têm Vez",
+     "Menina de Ouro",
+     "Os Infiltrados",
+     "Quem Quer Ser um Milionário?"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2007?",
+    "options": [
+     "Non è un paese per vecchi",
+     "Million Dollar Baby",
+     "The Departed",
+     "The Millionaire"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2007 года?",
+    "options": [
+     "Старикам тут не место",
+     "Малышка на миллион",
+     "Отступники",
+     "Миллионер из трущоб"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2007年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "老无所依",
+     "百万美元宝贝",
+     "无间道风云",
+     "贫民窟的百万富翁"
+    ]
+   },
+   "ja": {
+    "question": "2007年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "ノーカントリー",
+     "ミリオンダラー・ベイビー",
+     "ディパーテッド",
+     "スラムドッグ$ミリオネア"
+    ]
+   },
+   "tr": {
+    "question": "2007 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "İhtiyarlara Yer Yok",
+     "Milyonluk Bebek",
+     "Köstebek",
+     "Slumdog Millionaire"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2007 den Oscar als bester Film?",
+    "options": [
+     "No Country for Old Men",
+     "Million Dollar Baby",
+     "Departed – Unter Feinden",
+     "Slumdog Millionär"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2007?",
+    "options": [
+     "No Country for Old Men",
+     "Million Dollar Baby",
+     "The Departed",
+     "Slumdog Millionaire"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2013 ceremony?",
+  "options": [
+   "Argo",
+   "12 Years a Slave",
+   "The King’s Speech",
+   "Spotlight"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2013 ?",
+    "options": [
+     "Argo",
+     "12 Years a Slave",
+     "Le Discours d’un roi",
+     "Spotlight"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2013?",
+    "options": [
+     "Argo",
+     "12 años de esclavitud",
+     "El discurso del rey",
+     "Spotlight"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2013?",
+    "options": [
+     "Argo",
+     "12 Anos de Escravidão",
+     "O Discurso do Rei",
+     "Spotlight"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2013?",
+    "options": [
+     "Argo",
+     "12 anni schiavo",
+     "Il discorso del re",
+     "Il caso Spotlight"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2013 года?",
+    "options": [
+     "Арго",
+     "12 лет рабства",
+     "Король говорит!",
+     "В центре внимания"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2013年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "逃离德黑兰",
+     "为奴十二年",
+     "国王的演讲",
+     "聚焦"
+    ]
+   },
+   "ja": {
+    "question": "2013年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "アルゴ",
+     "それでも夜は明ける",
+     "英国王のスピーチ",
+     "スポットライト 世紀のスクープ"
+    ]
+   },
+   "tr": {
+    "question": "2013 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Argo",
+     "12 Yıllık Esaret",
+     "Zoraki Kral",
+     "Spotlight"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2013 den Oscar als bester Film?",
+    "options": [
+     "Argo",
+     "12 Years a Slave",
+     "The King’s Speech",
+     "Spotlight"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2013?",
+    "options": [
+     "Argo",
+     "12 Years a Slave",
+     "The King’s Speech",
+     "Spotlight"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2016 ceremony?",
+  "options": [
+   "Moonlight",
+   "Birdman",
+   "Green Book",
+   "Spotlight"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2016 ?",
+    "options": [
+     "Moonlight",
+     "Birdman",
+     "Green Book",
+     "Spotlight"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2016?",
+    "options": [
+     "Moonlight",
+     "Birdman",
+     "Green Book",
+     "Spotlight"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2016?",
+    "options": [
+     "Moonlight",
+     "Birdman",
+     "Green Book",
+     "Spotlight"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2016?",
+    "options": [
+     "Moonlight",
+     "Birdman",
+     "Green Book",
+     "Il caso Spotlight"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2016 года?",
+    "options": [
+     "Лунный свет",
+     "Бёрдмэн",
+     "Зелёная книга",
+     "В центре внимания"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2016年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "月光男孩",
+     "鸟人",
+     "绿皮书",
+     "聚焦"
+    ]
+   },
+   "ja": {
+    "question": "2016年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "ムーンライト",
+     "バードマン",
+     "グリーンブック",
+     "スポットライト 世紀のスクープ"
+    ]
+   },
+   "tr": {
+    "question": "2016 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Ay Işığı",
+     "Birdman",
+     "Yeşil Rehber",
+     "Spotlight"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2016 den Oscar als bester Film?",
+    "options": [
+     "Moonlight",
+     "Birdman",
+     "Green Book",
+     "Spotlight"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2016?",
+    "options": [
+     "Moonlight",
+     "Birdman",
+     "Green Book",
+     "Spotlight"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 2018 ceremony?",
+  "options": [
+   "Moonlight",
+   "The Shape of Water",
+   "Green Book",
+   "Birdman"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 2018 ?",
+    "options": [
+     "Moonlight",
+     "La Forme de l’eau",
+     "Green Book",
+     "Birdman"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 2018?",
+    "options": [
+     "Moonlight",
+     "La forma del agua",
+     "Green Book",
+     "Birdman"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 2018?",
+    "options": [
+     "Moonlight",
+     "A Forma da Água",
+     "Green Book",
+     "Birdman"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 2018?",
+    "options": [
+     "Moonlight",
+     "La forma dell’acqua",
+     "Green Book",
+     "Birdman"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 2018 года?",
+    "options": [
+     "Лунный свет",
+     "Форма воды",
+     "Зелёная книга",
+     "Бёрдмэн"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2018年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "月光男孩",
+     "水形物语",
+     "绿皮书",
+     "鸟人"
+    ]
+   },
+   "ja": {
+    "question": "2018年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "ムーンライト",
+     "シェイプ・オブ・ウォーター",
+     "グリーンブック",
+     "バードマン"
+    ]
+   },
+   "tr": {
+    "question": "2018 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Ay Işığı",
+     "Suyun Sesi",
+     "Yeşil Rehber",
+     "Birdman"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2018 den Oscar als bester Film?",
+    "options": [
+     "Moonlight",
+     "Shape of Water",
+     "Green Book",
+     "Birdman"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 2018?",
+    "options": [
+     "Moonlight",
+     "The Shape of Water",
+     "Green Book",
+     "Birdman"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won the Oscar for Best Picture at the 1985 ceremony?",
+  "options": [
+   "Gandhi",
+   "Platoon",
+   "Amadeus",
+   "Rain Man"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "Academy Awards, Best Picture winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté l’Oscar du meilleur film à la cérémonie de 1985 ?",
+    "options": [
+     "Gandhi",
+     "Platoon",
+     "Amadeus",
+     "Rain Man"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el Óscar a la mejor película en la ceremonia de 1985?",
+    "options": [
+     "Gandhi",
+     "Platoon",
+     "Amadeus",
+     "Rain Man"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o Oscar de melhor filme na cerimônia de 1985?",
+    "options": [
+     "Gandhi",
+     "Platoon",
+     "Amadeus",
+     "Rain Man"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto l’Oscar per il miglior film alla cerimonia del 1985?",
+    "options": [
+     "Gandhi",
+     "Platoon",
+     "Amadeus",
+     "Rain Man"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил «Оскар» как лучший фильм на церемонии 1985 года?",
+    "options": [
+     "Ганди",
+     "Взвод",
+     "Амадей",
+     "Человек дождя"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1985年的颁奖礼上获得奥斯卡最佳影片奖？",
+    "options": [
+     "甘地传",
+     "野战排",
+     "莫扎特传",
+     "雨人"
+    ]
+   },
+   "ja": {
+    "question": "1985年の授賞式でアカデミー作品賞を受賞した映画はどれ？",
+    "options": [
+     "ガンジー",
+     "プラトーン",
+     "アマデウス",
+     "レインマン"
+    ]
+   },
+   "tr": {
+    "question": "1985 yılındaki törende En İyi Film Oscar’ını hangi film kazandı?",
+    "options": [
+     "Gandi",
+     "Müfreze",
+     "Amadeus",
+     "Yağmur Adam"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1985 den Oscar als bester Film?",
+    "options": [
+     "Gandhi",
+     "Platoon",
+     "Amadeus",
+     "Rain Man"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan Oscar Film Terbaik pada upacara tahun 1985?",
+    "options": [
+     "Gandhi",
+     "Platoon",
+     "Amadeus",
+     "Rain Man"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actor at the 2026 ceremony?",
+  "options": [
+   "Michael B. Jordan",
+   "Leonardo DiCaprio",
+   "Adrien Brody",
+   "Cillian Murphy"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "Academy Awards, Best Actor winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar du meilleur acteur à la cérémonie de 2026 ?",
+    "options": [
+     "Michael B. Jordan",
+     "Leonardo DiCaprio",
+     "Adrien Brody",
+     "Cillian Murphy"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar al mejor actor en la ceremonia de 2026?",
+    "options": [
+     "Michael B. Jordan",
+     "Leonardo DiCaprio",
+     "Adrien Brody",
+     "Cillian Murphy"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor ator na cerimônia de 2026?",
+    "options": [
+     "Michael B. Jordan",
+     "Leonardo DiCaprio",
+     "Adrien Brody",
+     "Cillian Murphy"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attore alla cerimonia del 2026?",
+    "options": [
+     "Michael B. Jordan",
+     "Leonardo DiCaprio",
+     "Adrien Brody",
+     "Cillian Murphy"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую мужскую роль на церемонии 2026 года?",
+    "options": [
+     "Майкл Б. Джордан",
+     "Леонардо Ди Каприо",
+     "Эдриен Броуди",
+     "Киллиан Мёрфи"
+    ]
+   },
+   "zh": {
+    "question": "谁在2026年的颁奖礼上获得奥斯卡最佳男主角奖？",
+    "options": [
+     "迈克尔·B·乔丹",
+     "莱昂纳多·迪卡普里奥",
+     "阿德里安·布罗迪",
+     "基里安·墨菲"
+    ]
+   },
+   "ja": {
+    "question": "2026年の授賞式でアカデミー主演男優賞を受賞したのは誰？",
+    "options": [
+     "マイケル・B・ジョーダン",
+     "レオナルド・ディカプリオ",
+     "エイドリアン・ブロディ",
+     "キリアン・マーフィー"
+    ]
+   },
+   "tr": {
+    "question": "2026 yılındaki törende En İyi Erkek Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Michael B. Jordan",
+     "Leonardo DiCaprio",
+     "Adrien Brody",
+     "Cillian Murphy"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann bei der Verleihung 2026 den Oscar als bester Hauptdarsteller?",
+    "options": [
+     "Michael B. Jordan",
+     "Leonardo DiCaprio",
+     "Adrien Brody",
+     "Cillian Murphy"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktor Terbaik pada upacara tahun 2026?",
+    "options": [
+     "Michael B. Jordan",
+     "Leonardo DiCaprio",
+     "Adrien Brody",
+     "Cillian Murphy"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Who won the Oscar for Best Actress at the 2026 ceremony?",
+  "options": [
+   "Emma Stone",
+   "Michelle Yeoh",
+   "Jennifer Lawrence",
+   "Jessie Buckley"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "Academy Awards, Best Actress winners",
+  "i18n": {
+   "fr": {
+    "question": "Qui a remporté l’Oscar de la meilleure actrice à la cérémonie de 2026 ?",
+    "options": [
+     "Emma Stone",
+     "Michelle Yeoh",
+     "Jennifer Lawrence",
+     "Jessie Buckley"
+    ]
+   },
+   "es": {
+    "question": "¿Quién ganó el Óscar a la mejor actriz en la ceremonia de 2026?",
+    "options": [
+     "Emma Stone",
+     "Michelle Yeoh",
+     "Jennifer Lawrence",
+     "Jessie Buckley"
+    ]
+   },
+   "pt": {
+    "question": "Quem ganhou o Oscar de melhor atriz na cerimônia de 2026?",
+    "options": [
+     "Emma Stone",
+     "Michelle Yeoh",
+     "Jennifer Lawrence",
+     "Jessie Buckley"
+    ]
+   },
+   "it": {
+    "question": "Chi ha vinto l’Oscar come miglior attrice alla cerimonia del 2026?",
+    "options": [
+     "Emma Stone",
+     "Michelle Yeoh",
+     "Jennifer Lawrence",
+     "Jessie Buckley"
+    ]
+   },
+   "ru": {
+    "question": "Кто получил «Оскар» за лучшую женскую роль на церемонии 2026 года?",
+    "options": [
+     "Эмма Стоун",
+     "Мишель Йео",
+     "Дженнифер Лоуренс",
+     "Джесси Бакли"
+    ]
+   },
+   "zh": {
+    "question": "谁在2026年的颁奖礼上获得奥斯卡最佳女主角奖？",
+    "options": [
+     "艾玛·斯通",
+     "杨紫琼",
+     "詹妮弗·劳伦斯",
+     "杰西·巴克利"
+    ]
+   },
+   "ja": {
+    "question": "2026年の授賞式でアカデミー主演女優賞を受賞したのは誰？",
+    "options": [
+     "エマ・ストーン",
+     "ミシェル・ヨー",
+     "ジェニファー・ローレンス",
+     "ジェシー・バックリー"
+    ]
+   },
+   "tr": {
+    "question": "2026 yılındaki törende En İyi Kadın Oyuncu Oscar’ını kim kazandı?",
+    "options": [
+     "Emma Stone",
+     "Michelle Yeoh",
+     "Jennifer Lawrence",
+     "Jessie Buckley"
+    ]
+   },
+   "de": {
+    "question": "Wer gewann bei der Verleihung 2026 den Oscar als beste Hauptdarstellerin?",
+    "options": [
+     "Emma Stone",
+     "Michelle Yeoh",
+     "Jennifer Lawrence",
+     "Jessie Buckley"
+    ]
+   },
+   "id": {
+    "question": "Siapa yang memenangkan Oscar Aktris Terbaik pada upacara tahun 2026?",
+    "options": [
+     "Emma Stone",
+     "Michelle Yeoh",
+     "Jennifer Lawrence",
+     "Jessie Buckley"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 2002 ceremony?",
+  "options": [
+   "Cyrano de Bergerac",
+   "Amélie",
+   "The Pianist",
+   "Amour"
+  ],
+  "answer": 1,
+  "level": 2,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 2002 ?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Le Fabuleux Destin d’Amélie Poulain",
+     "Le Pianiste",
+     "Amour"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 2002?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Amélie",
+     "El pianista",
+     "Amor"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 2002?",
+    "options": [
+     "Cyrano de Bergerac",
+     "O Fabuloso Destino de Amélie Poulain",
+     "O Pianista",
+     "Amor"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 2002?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Il favoloso mondo di Amélie",
+     "Il pianista",
+     "Amour"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 2002 года?",
+    "options": [
+     "Сирано де Бержерак",
+     "Амели",
+     "Пианист",
+     "Любовь"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2002年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "大鼻子情圣",
+     "天使爱美丽",
+     "钢琴家",
+     "爱"
+    ]
+   },
+   "ja": {
+    "question": "2002年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "シラノ・ド・ベルジュラック",
+     "アメリ",
+     "戦場のピアニスト",
+     "愛、アムール"
+    ]
+   },
+   "tr": {
+    "question": "2002 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Amélie",
+     "Piyanist",
+     "Aşk"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2002 den französischen César als bester Film?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Die fabelhafte Welt der Amélie",
+     "Der Pianist",
+     "Liebe"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 2002?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Amélie",
+     "The Pianist",
+     "Amour"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 2024 ceremony?",
+  "options": [
+   "Emilia Pérez",
+   "Lost Illusions",
+   "Anatomy of a Fall",
+   "Les Misérables"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 2024 ?",
+    "options": [
+     "Emilia Pérez",
+     "Illusions perdues",
+     "Anatomie d’une chute",
+     "Les Misérables"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 2024?",
+    "options": [
+     "Emilia Pérez",
+     "Las ilusiones perdidas",
+     "Anatomía de una caída",
+     "Los miserables"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 2024?",
+    "options": [
+     "Emilia Pérez",
+     "Ilusões Perdidas",
+     "Anatomia de uma Queda",
+     "Os Miseráveis"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 2024?",
+    "options": [
+     "Emilia Pérez",
+     "Illusioni perdute",
+     "Anatomia di una caduta",
+     "I miserabili"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 2024 года?",
+    "options": [
+     "Эмилия Перес",
+     "Утраченные иллюзии",
+     "Анатомия падения",
+     "Отверженные"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2024年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "艾米莉亚·佩雷斯",
+     "幻灭",
+     "坠落的审判",
+     "悲惨世界"
+    ]
+   },
+   "ja": {
+    "question": "2024年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "エミリア・ペレス",
+     "幻滅",
+     "落下の解剖学",
+     "レ・ミゼラブル"
+    ]
+   },
+   "tr": {
+    "question": "2024 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Emilia Pérez",
+     "Sönmüş Hayaller",
+     "Bir Düşüşün Anatomisi",
+     "Sefiller"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2024 den französischen César als bester Film?",
+    "options": [
+     "Emilia Pérez",
+     "Verlorene Illusionen",
+     "Anatomie eines Falls",
+     "Les Misérables"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 2024?",
+    "options": [
+     "Emilia Pérez",
+     "Lost Illusions",
+     "Anatomy of a Fall",
+     "Les Misérables"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 2012 ceremony?",
+  "options": [
+   "The Artist",
+   "Amour",
+   "A Prophet",
+   "Timbuktu"
+  ],
+  "answer": 0,
+  "level": 2,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 2012 ?",
+    "options": [
+     "The Artist",
+     "Amour",
+     "Un prophète",
+     "Timbuktu"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 2012?",
+    "options": [
+     "The Artist",
+     "Amor",
+     "Un profeta",
+     "Timbuktu"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 2012?",
+    "options": [
+     "O Artista",
+     "Amor",
+     "O Profeta",
+     "Timbuktu"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 2012?",
+    "options": [
+     "The Artist",
+     "Amour",
+     "Il profeta",
+     "Timbuktu"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 2012 года?",
+    "options": [
+     "Артист",
+     "Любовь",
+     "Пророк",
+     "Тимбукту"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2012年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "艺术家",
+     "爱",
+     "预言者",
+     "廷巴克图"
+    ]
+   },
+   "ja": {
+    "question": "2012年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "アーティスト",
+     "愛、アムール",
+     "預言者",
+     "禁じられた歌声"
+    ]
+   },
+   "tr": {
+    "question": "2012 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Artist",
+     "Aşk",
+     "Yeraltı Peygamberi",
+     "Timbuktu"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2012 den französischen César als bester Film?",
+    "options": [
+     "The Artist",
+     "Liebe",
+     "Ein Prophet",
+     "Timbuktu"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 2012?",
+    "options": [
+     "The Artist",
+     "Amour",
+     "A Prophet",
+     "Timbuktu"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 1991 ceremony?",
+  "options": [
+   "La Haine",
+   "Au revoir les enfants",
+   "Amélie",
+   "Cyrano de Bergerac"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 1991 ?",
+    "options": [
+     "La Haine",
+     "Au revoir les enfants",
+     "Le Fabuleux Destin d’Amélie Poulain",
+     "Cyrano de Bergerac"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 1991?",
+    "options": [
+     "El odio",
+     "Adiós, muchachos",
+     "Amélie",
+     "Cyrano de Bergerac"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 1991?",
+    "options": [
+     "O Ódio",
+     "Adeus, Meninos",
+     "O Fabuloso Destino de Amélie Poulain",
+     "Cyrano de Bergerac"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 1991?",
+    "options": [
+     "L’odio",
+     "Arrivederci ragazzi",
+     "Il favoloso mondo di Amélie",
+     "Cyrano de Bergerac"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 1991 года?",
+    "options": [
+     "Ненависть",
+     "До свидания, дети",
+     "Амели",
+     "Сирано де Бержерак"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1991年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "怒火青春",
+     "再见，孩子们",
+     "天使爱美丽",
+     "大鼻子情圣"
+    ]
+   },
+   "ja": {
+    "question": "1991年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "憎しみ",
+     "さよなら子供たち",
+     "アメリ",
+     "シラノ・ド・ベルジュラック"
+    ]
+   },
+   "tr": {
+    "question": "1991 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Protesto",
+     "Hoşçakalın Çocuklar",
+     "Amélie",
+     "Cyrano de Bergerac"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1991 den französischen César als bester Film?",
+    "options": [
+     "Hass",
+     "Auf Wiedersehen, Kinder",
+     "Die fabelhafte Welt der Amélie",
+     "Cyrano de Bergerac"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 1991?",
+    "options": [
+     "La Haine",
+     "Au revoir les enfants",
+     "Amélie",
+     "Cyrano de Bergerac"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 1996 ceremony?",
+  "options": [
+   "Cyrano de Bergerac",
+   "La Haine",
+   "Amélie",
+   "Au revoir les enfants"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 1996 ?",
+    "options": [
+     "Cyrano de Bergerac",
+     "La Haine",
+     "Le Fabuleux Destin d’Amélie Poulain",
+     "Au revoir les enfants"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 1996?",
+    "options": [
+     "Cyrano de Bergerac",
+     "El odio",
+     "Amélie",
+     "Adiós, muchachos"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 1996?",
+    "options": [
+     "Cyrano de Bergerac",
+     "O Ódio",
+     "O Fabuloso Destino de Amélie Poulain",
+     "Adeus, Meninos"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 1996?",
+    "options": [
+     "Cyrano de Bergerac",
+     "L’odio",
+     "Il favoloso mondo di Amélie",
+     "Arrivederci ragazzi"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 1996 года?",
+    "options": [
+     "Сирано де Бержерак",
+     "Ненависть",
+     "Амели",
+     "До свидания, дети"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1996年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "大鼻子情圣",
+     "怒火青春",
+     "天使爱美丽",
+     "再见，孩子们"
+    ]
+   },
+   "ja": {
+    "question": "1996年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "シラノ・ド・ベルジュラック",
+     "憎しみ",
+     "アメリ",
+     "さよなら子供たち"
+    ]
+   },
+   "tr": {
+    "question": "1996 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Protesto",
+     "Amélie",
+     "Hoşçakalın Çocuklar"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1996 den französischen César als bester Film?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Hass",
+     "Die fabelhafte Welt der Amélie",
+     "Auf Wiedersehen, Kinder"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 1996?",
+    "options": [
+     "Cyrano de Bergerac",
+     "La Haine",
+     "Amélie",
+     "Au revoir les enfants"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 2003 ceremony?",
+  "options": [
+   "Amélie",
+   "The Artist",
+   "The Pianist",
+   "A Prophet"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 2003 ?",
+    "options": [
+     "Le Fabuleux Destin d’Amélie Poulain",
+     "The Artist",
+     "Le Pianiste",
+     "Un prophète"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 2003?",
+    "options": [
+     "Amélie",
+     "The Artist",
+     "El pianista",
+     "Un profeta"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 2003?",
+    "options": [
+     "O Fabuloso Destino de Amélie Poulain",
+     "O Artista",
+     "O Pianista",
+     "O Profeta"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 2003?",
+    "options": [
+     "Il favoloso mondo di Amélie",
+     "The Artist",
+     "Il pianista",
+     "Il profeta"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 2003 года?",
+    "options": [
+     "Амели",
+     "Артист",
+     "Пианист",
+     "Пророк"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2003年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "天使爱美丽",
+     "艺术家",
+     "钢琴家",
+     "预言者"
+    ]
+   },
+   "ja": {
+    "question": "2003年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "アメリ",
+     "アーティスト",
+     "戦場のピアニスト",
+     "預言者"
+    ]
+   },
+   "tr": {
+    "question": "2003 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Amélie",
+     "Artist",
+     "Piyanist",
+     "Yeraltı Peygamberi"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2003 den französischen César als bester Film?",
+    "options": [
+     "Die fabelhafte Welt der Amélie",
+     "The Artist",
+     "Der Pianist",
+     "Ein Prophet"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 2003?",
+    "options": [
+     "Amélie",
+     "The Artist",
+     "The Pianist",
+     "A Prophet"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 2010 ceremony?",
+  "options": [
+   "A Prophet",
+   "The Artist",
+   "Amour",
+   "The Pianist"
+  ],
+  "answer": 0,
+  "level": 3,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 2010 ?",
+    "options": [
+     "Un prophète",
+     "The Artist",
+     "Amour",
+     "Le Pianiste"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 2010?",
+    "options": [
+     "Un profeta",
+     "The Artist",
+     "Amor",
+     "El pianista"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 2010?",
+    "options": [
+     "O Profeta",
+     "O Artista",
+     "Amor",
+     "O Pianista"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 2010?",
+    "options": [
+     "Il profeta",
+     "The Artist",
+     "Amour",
+     "Il pianista"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 2010 года?",
+    "options": [
+     "Пророк",
+     "Артист",
+     "Любовь",
+     "Пианист"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2010年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "预言者",
+     "艺术家",
+     "爱",
+     "钢琴家"
+    ]
+   },
+   "ja": {
+    "question": "2010年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "預言者",
+     "アーティスト",
+     "愛、アムール",
+     "戦場のピアニスト"
+    ]
+   },
+   "tr": {
+    "question": "2010 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Yeraltı Peygamberi",
+     "Artist",
+     "Aşk",
+     "Piyanist"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2010 den französischen César als bester Film?",
+    "options": [
+     "Ein Prophet",
+     "The Artist",
+     "Liebe",
+     "Der Pianist"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 2010?",
+    "options": [
+     "A Prophet",
+     "The Artist",
+     "Amour",
+     "The Pianist"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 2020 ceremony?",
+  "options": [
+   "Lost Illusions",
+   "Timbuktu",
+   "Anatomy of a Fall",
+   "Les Misérables"
+  ],
+  "answer": 3,
+  "level": 3,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 2020 ?",
+    "options": [
+     "Illusions perdues",
+     "Timbuktu",
+     "Anatomie d’une chute",
+     "Les Misérables"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 2020?",
+    "options": [
+     "Las ilusiones perdidas",
+     "Timbuktu",
+     "Anatomía de una caída",
+     "Los miserables"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 2020?",
+    "options": [
+     "Ilusões Perdidas",
+     "Timbuktu",
+     "Anatomia de uma Queda",
+     "Os Miseráveis"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 2020?",
+    "options": [
+     "Illusioni perdute",
+     "Timbuktu",
+     "Anatomia di una caduta",
+     "I miserabili"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 2020 года?",
+    "options": [
+     "Утраченные иллюзии",
+     "Тимбукту",
+     "Анатомия падения",
+     "Отверженные"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2020年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "幻灭",
+     "廷巴克图",
+     "坠落的审判",
+     "悲惨世界"
+    ]
+   },
+   "ja": {
+    "question": "2020年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "幻滅",
+     "禁じられた歌声",
+     "落下の解剖学",
+     "レ・ミゼラブル"
+    ]
+   },
+   "tr": {
+    "question": "2020 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Sönmüş Hayaller",
+     "Timbuktu",
+     "Bir Düşüşün Anatomisi",
+     "Sefiller"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2020 den französischen César als bester Film?",
+    "options": [
+     "Verlorene Illusionen",
+     "Timbuktu",
+     "Anatomie eines Falls",
+     "Les Misérables"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 2020?",
+    "options": [
+     "Lost Illusions",
+     "Timbuktu",
+     "Anatomy of a Fall",
+     "Les Misérables"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 2025 ceremony?",
+  "options": [
+   "Anatomy of a Fall",
+   "Emilia Pérez",
+   "Lost Illusions",
+   "Les Misérables"
+  ],
+  "answer": 1,
+  "level": 3,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 2025 ?",
+    "options": [
+     "Anatomie d’une chute",
+     "Emilia Pérez",
+     "Illusions perdues",
+     "Les Misérables"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 2025?",
+    "options": [
+     "Anatomía de una caída",
+     "Emilia Pérez",
+     "Las ilusiones perdidas",
+     "Los miserables"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 2025?",
+    "options": [
+     "Anatomia de uma Queda",
+     "Emilia Pérez",
+     "Ilusões Perdidas",
+     "Os Miseráveis"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 2025?",
+    "options": [
+     "Anatomia di una caduta",
+     "Emilia Pérez",
+     "Illusioni perdute",
+     "I miserabili"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 2025 года?",
+    "options": [
+     "Анатомия падения",
+     "Эмилия Перес",
+     "Утраченные иллюзии",
+     "Отверженные"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在2025年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "坠落的审判",
+     "艾米莉亚·佩雷斯",
+     "幻灭",
+     "悲惨世界"
+    ]
+   },
+   "ja": {
+    "question": "2025年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "落下の解剖学",
+     "エミリア・ペレス",
+     "幻滅",
+     "レ・ミゼラブル"
+    ]
+   },
+   "tr": {
+    "question": "2025 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Bir Düşüşün Anatomisi",
+     "Emilia Pérez",
+     "Sönmüş Hayaller",
+     "Sefiller"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 2025 den französischen César als bester Film?",
+    "options": [
+     "Anatomie eines Falls",
+     "Emilia Pérez",
+     "Verlorene Illusionen",
+     "Les Misérables"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 2025?",
+    "options": [
+     "Anatomy of a Fall",
+     "Emilia Pérez",
+     "Lost Illusions",
+     "Les Misérables"
+    ]
+   }
+  }
+ },
+ {
+  "theme": "cinema",
+  "question": "Which film won France’s César Award for Best Film at the 1981 ceremony?",
+  "options": [
+   "Au revoir les enfants",
+   "Cyrano de Bergerac",
+   "The Last Metro",
+   "La Haine"
+  ],
+  "answer": 2,
+  "level": 3,
+  "source": "César Awards, Best Film winners",
+  "i18n": {
+   "fr": {
+    "question": "Quel film a remporté le César du meilleur film à la cérémonie de 1981 ?",
+    "options": [
+     "Au revoir les enfants",
+     "Cyrano de Bergerac",
+     "Le Dernier Métro",
+     "La Haine"
+    ]
+   },
+   "es": {
+    "question": "¿Qué película ganó el César a la mejor película en la ceremonia de 1981?",
+    "options": [
+     "Adiós, muchachos",
+     "Cyrano de Bergerac",
+     "El último metro",
+     "El odio"
+    ]
+   },
+   "pt": {
+    "question": "Qual filme ganhou o César de melhor filme na cerimônia de 1981?",
+    "options": [
+     "Adeus, Meninos",
+     "Cyrano de Bergerac",
+     "O Último Metrô",
+     "O Ódio"
+    ]
+   },
+   "it": {
+    "question": "Quale film ha vinto il César per il miglior film alla cerimonia del 1981?",
+    "options": [
+     "Arrivederci ragazzi",
+     "Cyrano de Bergerac",
+     "L’ultimo metrò",
+     "L’odio"
+    ]
+   },
+   "ru": {
+    "question": "Какой фильм получил французскую премию «Сезар» как лучший фильм на церемонии 1981 года?",
+    "options": [
+     "До свидания, дети",
+     "Сирано де Бержерак",
+     "Последнее метро",
+     "Ненависть"
+    ]
+   },
+   "zh": {
+    "question": "哪部电影在1981年的颁奖礼上获得法国恺撒奖最佳影片奖？",
+    "options": [
+     "再见，孩子们",
+     "大鼻子情圣",
+     "最后一班地铁",
+     "怒火青春"
+    ]
+   },
+   "ja": {
+    "question": "1981年の授賞式でフランスのセザール賞作品賞を受賞した映画はどれ？",
+    "options": [
+     "さよなら子供たち",
+     "シラノ・ド・ベルジュラック",
+     "終電車",
+     "憎しみ"
+    ]
+   },
+   "tr": {
+    "question": "1981 yılındaki törende Fransa’nın En İyi Film César’ını hangi film kazandı?",
+    "options": [
+     "Hoşçakalın Çocuklar",
+     "Cyrano de Bergerac",
+     "Son Metro",
+     "Protesto"
+    ]
+   },
+   "de": {
+    "question": "Welcher Film gewann bei der Verleihung 1981 den französischen César als bester Film?",
+    "options": [
+     "Auf Wiedersehen, Kinder",
+     "Cyrano de Bergerac",
+     "Die letzte Metro",
+     "Hass"
+    ]
+   },
+   "id": {
+    "question": "Film apa yang memenangkan penghargaan César Prancis untuk Film Terbaik pada upacara tahun 1981?",
+    "options": [
+     "Au revoir les enfants",
+     "Cyrano de Bergerac",
+     "The Last Metro",
+     "La Haine"
+    ]
+   }
+  }
+ }
+]
