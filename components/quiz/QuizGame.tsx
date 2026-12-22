@@ -9,6 +9,7 @@ import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
 import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal, type QuizScore } from '@/lib/quiz';
 import { useQuizLang } from '@/lib/quiz-lang';
+import { READER_UI } from '@/lib/reader-i18n';
 import { setQuizBoard } from '@/lib/quiz-board-store';
 import { QUIZ_LANGS, QUIZ_UI, countryName, guessLang, localeOf, optionText, questionText, type QuizLang, withYear } from '@/lib/quiz-i18n';
 import { QUIZ_DUEL_UI } from '@/lib/quiz-duel-i18n';
@@ -103,6 +104,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
           .maybeSingle();
         if (created) prof = created;
         else if (err?.code === '23505') setProfileError(`The username ${meta.username} is already taken. Choose another one.`);
+        else if (err?.code === 'P0002') setProfileError(READER_UI[lang].eReserved);
       }
       if (off) return;
       setProfile((prof as Me) ?? null);
@@ -319,7 +321,7 @@ export default function QuizGame({ countries }: { countries: Country[] }) {
             const sb = sbRef.current;
             if (!sb) return 'Not connected.';
             const { error: err } = await sb.from('reader_profiles').insert({ id: user.id, ...values });
-            if (err) return err.code === '23505' ? 'That username is already taken. Choose another one.' : 'Your profile could not be saved. Try again.';
+            if (err) return err.code === '23505' ? 'That username is already taken. Choose another one.' : err.code === 'P0002' ? READER_UI[lang].eReserved : 'Your profile could not be saved. Try again.';
             setProfile({ username: values.username, nationality_id: values.nationality_id });
             return '';
           }}

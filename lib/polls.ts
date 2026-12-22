@@ -39,6 +39,8 @@ export const AGE_BANDS: [string, string][] = [
 ];
 
 export const USERNAME_RE = /^[A-Za-z0-9_.-]{3,30}$/;
+// Pseudos réservés (le même contrôle est dans la base, migration 083 : c'est elle qui fait foi).
+export const USERNAME_RESERVED = (u: string) => /(statlas|admin|moderat|official|support|gazette|know.?the.?world)/i.test(u) || ['atlas', 'mercator', 'meridian', 'compass', 'almanac', 'gazetteer', 'bot', 'system', 'staff', 'team'].includes(u.toLowerCase());
 
 // Fin réelle d'une question : la date prévue, ou la clôture anticipée si elle a eu lieu.
 export function endsAt(p: { closes_at: string; closed_early_at: string | null }): string {

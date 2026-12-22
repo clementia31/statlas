@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
 import { browserClient } from '@/lib/supabase-browser';
-import { AGE_BANDS, USERNAME_RE, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
+import { AGE_BANDS, USERNAME_RE, USERNAME_RESERVED, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
 import { formatValue, unitLabel } from '@/lib/format';
 import { X_URL } from '@/lib/site';
 import RobotCheck, { ROBOT_CHECK_ON, type RobotCheckHandle } from '@/components/ui/RobotCheck';
@@ -141,6 +141,7 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
           .maybeSingle();
         if (created) prof = created;
         else if (error?.code === '23505') setProfileError(`The username ${meta.username} is already taken. Choose another one.`);
+        else if (error?.code === 'P0002') setProfileError(READER_UI.en.eReserved);
       }
       const { data: votes } = await sb.rpc('my_poll_votes');
       if (off) return;
@@ -301,7 +302,7 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
                 const sb = sbRef.current;
                 if (!sb) return 'Not connected.';
                 const { error } = await sb.from('reader_profiles').insert({ id: user.id, ...values });
-                if (error) return error.code === '23505' ? 'That username is already taken. Choose another one.' : 'Your profile could not be saved. Try again.';
+                if (error) return error.code === '23505' ? 'That username is already taken. Choose another one.' : error.code === 'P0002' ? READER_UI.en.eReserved : 'Your profile could not be saved. Try again.';
                 setProfile({ username: values.username });
                 return '';
               }}
@@ -656,6 +657,7 @@ function ConsentBox({ lang = 'en' }: { lang?: QuizLang }) {
 function profileValues(form: FormData, r: ReaderUi = READER_UI.en): ProfileValues | string {
   const username = String(form.get('username') ?? '').trim();
   if (!USERNAME_RE.test(username)) return r.eUsername;
+  if (USERNAME_RESERVED(username)) return r.eReserved;
   const pickId = (k: string) => String(form.get(k) ?? '') || null;
   const nationality_id = pickId('nationality_id');
   if (!nationality_id) return r.eNationality;

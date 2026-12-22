@@ -2,6 +2,22 @@
 const gazetteHosts = ['statlasgazette.com', 'www.statlasgazette.com'];
 
 const nextConfig = {
+  // En-têtes de protection, sur toutes les pages (audit du 22 déc. 2026) : le site ne s'affiche pas dans la page
+  // d'un autre site (clic piégé), le navigateur ne devine pas le type d'un fichier, l'adresse complète d'une page
+  // n'est pas transmise aux autres sites, et aucune page ne demande caméra, micro ni position.
+  poweredByHeader: false,
+  async headers() {
+    return [{
+      source: '/:path*',
+      headers: [
+        { key: 'X-Frame-Options', value: 'SAMEORIGIN' },
+        { key: 'Content-Security-Policy', value: "frame-ancestors 'self'" },
+        { key: 'X-Content-Type-Options', value: 'nosniff' },
+        { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
+        { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=()' },
+      ],
+    }];
+  },
   async redirects() {
     // statlasgazette.com → la Gazette sur le site principal (redirection permanente, chemin conservé)
     const gazette = gazetteHosts.flatMap((host) => [
