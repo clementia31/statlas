@@ -4513,5 +4513,110 @@
     ]
    }
   }
+ },
+ {
+  "theme": "food",
+  "question": "According to Belgian food historian Pierre Leclercq, which country do fries come from?",
+  "options": [
+   "Belgium",
+   "Netherlands",
+   "France",
+   "Spain"
+  ],
+  "answer": 2,
+  "level": 2,
+  "source": "Pierre Leclercq, Belgian food historian",
+  "i18n": {
+   "fr": {
+    "question": "Selon l’historien belge de la gastronomie Pierre Leclercq, de quel pays viennent les frites ?",
+    "options": [
+     "Belgique",
+     "Pays-Bas",
+     "France",
+     "Espagne"
+    ]
+   },
+   "es": {
+    "question": "Según el historiador gastronómico belga Pierre Leclercq, ¿de qué país son las patatas fritas?",
+    "options": [
+     "Bélgica",
+     "Países Bajos",
+     "Francia",
+     "España"
+    ]
+   },
+   "pt": {
+    "question": "Segundo o historiador belga da gastronomia Pierre Leclercq, de que país vêm as batatas fritas?",
+    "options": [
+     "Bélgica",
+     "Países Baixos",
+     "França",
+     "Espanha"
+    ]
+   },
+   "it": {
+    "question": "Secondo lo storico belga della gastronomia Pierre Leclercq, da quale paese vengono le patatine fritte?",
+    "options": [
+     "Belgio",
+     "Paesi Bassi",
+     "Francia",
+     "Spagna"
+    ]
+   },
+   "ru": {
+    "question": "По мнению бельгийского историка кухни Пьера Леклерка, из какой страны картофель фри?",
+    "options": [
+     "Бельгия",
+     "Нидерланды",
+     "Франция",
+     "Испания"
+    ]
+   },
+   "zh": {
+    "question": "据比利时美食史学家皮埃尔·勒克莱尔（Pierre Leclercq）称，炸薯条来自哪个国家？",
+    "options": [
+     "比利时",
+     "荷兰",
+     "法国",
+     "西班牙"
+    ]
+   },
+   "ja": {
+    "question": "ベルギーの食文化史家ピエール・ルクレールによると、フライドポテトはどの国の発祥？",
+    "options": [
+     "ベルギー",
+     "オランダ",
+     "フランス",
+     "スペイン"
+    ]
+   },
+   "tr": {
+    "question": "Belçikalı yemek tarihçisi Pierre Leclercq’e göre patates kızartması hangi ülkeden?",
+    "options": [
+     "Belçika",
+     "Hollanda",
+     "Fransa",
+     "İspanya"
+    ]
+   },
+   "de": {
+    "question": "Aus welchem Land stammen laut dem belgischen Gastronomiehistoriker Pierre Leclercq die Pommes frites?",
+    "options": [
+     "Belgien",
+     "Niederlande",
+     "Frankreich",
+     "Spanien"
+    ]
+   },
+   "id": {
+    "question": "Menurut sejarawan kuliner Belgia Pierre Leclercq, kentang goreng berasal dari negara mana?",
+    "options": [
+     "Belgia",
+     "Belanda",
+     "Prancis",
+     "Spanyol"
+    ]
+   }
+  }
  }
 ]

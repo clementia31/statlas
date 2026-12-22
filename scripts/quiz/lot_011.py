@@ -3,7 +3,7 @@ Règle : la question porte sur ce que dit un registre officiel, jamais sur « qu
 - UNESCO, listes du patrimoine culturel immatériel (ich.unesco.org) : pays qui a fait inscrire le plat ou la pratique ;
 - noms protégés dans l'Union européenne (AOP / IGP) : pays du produit, d'après la liste publiée par le ministère australien des Affaires étrangères (DFAT) pour l'accord UE-Australie ;
 - croissant : Europeana, « The history of the croissant » (le kipferl autrichien, attesté depuis le XIIIe siècle, a inspiré le croissant).
-Écartés, faute de source incontestée ou parce que plusieurs pays revendiquent le plat : frites (France / Belgique), houmous, baklava, dolma, pilaf (deux inscriptions
+Écartés, faute de source incontestée ou parce que plusieurs pays revendiquent le plat : houmous, baklava, dolma, pilaf (deux inscriptions
 rivales), lavash (deux inscriptions rivales) ; bortsch (inscrit par l'Ukraine en urgence à cause de la guerre) : ne pas l'ajouter sans redemander à Clem.
 Kimchi : inscrit aussi par la Corée du Nord, qui n'est donc jamais proposée. Noms de pays : navigateur (CLDR). Non relu par un locuteur natif.
 Sortie : data/seeds/quiz/lot-011.json."""
@@ -83,6 +83,9 @@ for r in U:
     add(int(lv), g, b.split(), q, 'UNESCO Intangible Cultural Heritage')
 for r in E:
     lv, g, b, n, k = r.split('|'); add(int(lv), g, b.split(), {l: EU[l].replace('{n}', n).replace('{x}', KIND[k][l]) for l in A}, 'EU protected food names (PDO, PGI)')
+# Frites (décision de Clem, 22 déc. 2026) : réponse « France », toujours attribuée à l'historien belge dans la question elle-même, car l'origine reste débattue.
+FRI = ['According to Belgian food historian Pierre Leclercq, which country do fries come from?', 'Selon l’historien belge de la gastronomie Pierre Leclercq, de quel pays viennent les frites ?', 'Según el historiador gastronómico belga Pierre Leclercq, ¿de qué país son las patatas fritas?', 'Segundo o historiador belga da gastronomia Pierre Leclercq, de que país vêm as batatas fritas?', 'Secondo lo storico belga della gastronomia Pierre Leclercq, da quale paese vengono le patatine fritte?', 'По мнению бельгийского историка кухни Пьера Леклерка, из какой страны картофель фри?', '据比利时美食史学家皮埃尔·勒克莱尔（Pierre Leclercq）称，炸薯条来自哪个国家？', 'ベルギーの食文化史家ピエール・ルクレールによると、フライドポテトはどの国の発祥？', 'Belçikalı yemek tarihçisi Pierre Leclercq’e göre patates kızartması hangi ülkeden?', 'Aus welchem Land stammen laut dem belgischen Gastronomiehistoriker Pierre Leclercq die Pommes frites?', 'Menurut sejarawan kuliner Belgia Pierre Leclercq, kentang goreng berasal dari negara mana?']
+add(2, 'FR', ['BE', 'NL', 'ES'], dict(zip(A, FRI)), 'Pierre Leclercq, Belgian food historian')
 assert len({q['question'] for q in out}) == len(out)
 json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'questions ; niveaux', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], '; places', seen)
