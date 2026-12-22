@@ -1191,7 +1191,7 @@ const P: Record<string, [string, string, string, string, string, string, string]
     "¿En qué país participa en el mercado laboral la mayor proporción de mujeres?",
     "Em qual país a maior parcela das mulheres participa do mercado de trabalho?",
     "In quale paese la quota maggiore di donne partecipa al mercato del lavoro?",
-    "В какой стране самая высокая доля женщин в составе рабочей силы?",
+    "В какой стране самая высокая доля женщин, работающих или ищущих работу?",
     "哪个国家的女性劳动参与率最高？",
     "女性の労働力率が最も高い国はどれですか？",
   ],
@@ -1480,9 +1480,15 @@ const ORDER: QuizLang[] = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja'];
 
 export const QUIZ_PROMPT_COUNT = Object.keys(P).length;
 
+// Phrase anglaise de la base ambiguë (la valeur est la part des femmes qui sont actives, pas la part des actifs qui sont des femmes) :
+// la base garde l'ancienne comme clé, le joueur lit celle-ci (audit des traductions du 22 déc. 2026).
+const EN_CLEAR: Record<string, string> = {
+  'In which country is the largest share of women in the labour force?': 'In which country are the largest share of women working or looking for work?',
+};
+
 // Question dans la langue du joueur ; une phrase sans traduction reste en anglais.
 export function promptIn(lang: QuizLang, english: string): string {
-  if (lang === 'en') return english;
+  if (lang === 'en') return EN_CLEAR[english] ?? english;
   const more = PROMPTS_MORE[lang];
   if (more) return more[english] ?? english;
   const row = P[english];

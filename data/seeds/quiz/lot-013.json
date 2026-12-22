@@ -58,7 +58,7 @@
 ]
 },
 "zh": {
-"question": "西班牙海鲜饭（paella）是哪个国家的国菜？",
+"question": "海鲜饭（paella）是哪个国家的国菜？",
 "options": [
 "意大利",
 "法国",
@@ -478,7 +478,7 @@
 ]
 },
 "zh": {
-"question": "越南河粉（pho）是哪个国家的国菜？",
+"question": "河粉汤（pho）是哪个国家的国菜？",
 "options": [
 "日本",
 "印度尼西亚",
@@ -1318,7 +1318,7 @@
 ]
 },
 "zh": {
-"question": "葡式鳕鱼干（bacalhau）是哪个国家的国菜？",
+"question": "盐渍鳕鱼干（bacalhau）是哪个国家的国菜？",
 "options": [
 "德国",
 "匈牙利",
@@ -1528,7 +1528,7 @@
 ]
 },
 "zh": {
-"question": "阿根廷式烤肉（asado）是哪个国家的国菜？",
+"question": "炭火烤肉（asado）是哪个国家的国菜？",
 "options": [
 "阿根廷",
 "墨西哥",
@@ -1633,7 +1633,7 @@
 ]
 },
 "zh": {
-"question": "印尼炒饭（nasi goreng）是哪个国家的国菜？",
+"question": "甜酱油炒饭（nasi goreng）是哪个国家的国菜？",
 "options": [
 "印度",
 "韩国",
@@ -2158,7 +2158,7 @@
 ]
 },
 "zh": {
-"question": "瑞典肉丸（köttbullar）是哪个国家的国菜？",
+"question": "奶油酱肉丸（köttbullar）是哪个国家的国菜？",
 "options": [
 "意大利",
 "葡萄牙",
@@ -2368,7 +2368,7 @@
 ]
 },
 "zh": {
-"question": "法式炖牛肉（pot-au-feu）是哪个国家的国菜？",
+"question": "蔬菜炖牛肉（pot-au-feu）是哪个国家的国菜？",
 "options": [
 "法国",
 "波兰",
@@ -2473,7 +2473,7 @@
 ]
 },
 "zh": {
-"question": "墨西哥巧克力辣酱（mole）是哪个国家的国菜？",
+"question": "巧克力辣酱（mole poblano）是哪个国家的国菜？",
 "options": [
 "西班牙",
 "秘鲁",
@@ -2683,7 +2683,7 @@
 ]
 },
 "zh": {
-"question": "韩式烤肉（bulgogi）是哪个国家的国菜？",
+"question": "酱腌烤牛肉（bulgogi）是哪个国家的国菜？",
 "options": [
 "泰国",
 "韩国",
@@ -2893,7 +2893,7 @@
 ]
 },
 "zh": {
-"question": "波兰酸菜炖肉（bigos）是哪个国家的国菜？",
+"question": "酸菜炖肉（bigos）是哪个国家的国菜？",
 "options": [
 "法国",
 "瑞典",
@@ -3523,7 +3523,7 @@
 ]
 },
 "zh": {
-"question": "荷兰土豆泥拌菜（stamppot）是哪个国家的国菜？",
+"question": "土豆泥拌菜（stamppot）是哪个国家的国菜？",
 "options": [
 "丹麦",
 "荷兰",
@@ -3628,7 +3628,7 @@
 ]
 },
 "zh": {
-"question": "南非咖喱肉饼（bobotie）是哪个国家的国菜？",
+"question": "咖喱肉饼（bobotie）是哪个国家的国菜？",
 "options": [
 "南非",
 "肯尼亚",
