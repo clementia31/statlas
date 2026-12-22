@@ -20,13 +20,13 @@ function loadFlag(iso: string): Promise<HTMLImageElement | null> {
   });
 }
 
-export async function drawShareCard(card: ShareCard, serif: string, sans: string): Promise<Blob> {
+// Outils de dessin communs aux images à partager : polices et drapeaux chargés, texte coupé ou raccourci, cadre arrondi.
+export async function cardTools(w0: number, h0: number, serif: string, sans: string, isos: string[]) {
   const cv = document.createElement('canvas');
-  cv.width = W; cv.height = H;
+  cv.width = w0; cv.height = h0;
   const g = cv.getContext('2d');
   if (!g) throw new Error('canvas');
   await Promise.all([`600 96px ${serif}`, `500 32px ${sans}`, `600 32px ${sans}`].map((f) => document.fonts.load(f).catch(() => [])));
-  const isos = card.type === 'win' ? [card.you.iso, card.them.iso] : card.type === 'rank' ? card.rows.map((r) => r.iso) : [card.iso];
   const flags = new Map(await Promise.all(isos.map(async (i) => [i, await loadFlag(i)] as const)));
 
   const font = (w: number, s: number, f: string) => { g.font = `${w} ${s}px ${f}`; };
@@ -49,6 +49,12 @@ export async function drawShareCard(card: ShareCard, serif: string, sans: string
     if (img) g.drawImage(img, x, y, w, h); else { g.fillStyle = C.track; g.fillRect(x, y, w, h); }
     g.restore(); box(x, y, w, h, Math.max(5, w * 0.03)); g.strokeStyle = '#CFCABD'; g.lineWidth = 2; g.stroke();
   };
+  return { cv, g, font, fit, wrap, box, flag };
+}
+
+export async function drawShareCard(card: ShareCard, serif: string, sans: string): Promise<Blob> {
+  const isos = card.type === 'win' ? [card.you.iso, card.them.iso] : card.type === 'rank' ? card.rows.map((r) => r.iso) : [card.iso];
+  const { cv, g, font, fit, wrap, box, flag } = await cardTools(W, H, serif, sans, isos);
   const note = (t: string, y: number, center = false) => { font(500, 32, sans); g.fillStyle = C.soft; g.textAlign = center ? 'center' : 'left'; wrap(t, IN).forEach((l, i) => g.fillText(l, center ? W / 2 : M, y + i * 46)); g.textAlign = 'left'; };
 
   g.fillStyle = C.bg; g.fillRect(0, 0, W, H);

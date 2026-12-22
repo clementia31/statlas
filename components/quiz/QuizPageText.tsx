@@ -4,6 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import PageHeader from '@/components/ui/PageHeader';
 import Flag from '@/components/ui/Flag';
+import QuizMap from '@/components/quiz/QuizMap';
 import ShareImage, { SHARE_SITE } from '@/components/quiz/ShareImage';
 import { QUIZ_NAME, QUIZ_QUESTIONS, QUIZ_RATED_MIN, QUIZ_THEMES, type QuizRace, type QuizRankRow } from '@/lib/quiz';
 import { useQuizBoard } from '@/lib/quiz-board-store';
@@ -107,6 +108,8 @@ export function QuizRanking({ rankings, race, games }: { rankings: Record<string
         </div>
       )}
       {share && <ShareImage lang={lang} card={share} label={at < 0 && mineNext ? r.shareImage : r.shareRanking} className="mt-4 inline-flex h-12 items-center rounded-lg bg-accent px-5 text-[15.5px] font-semibold text-white" />}
+      <QuizMap lang={lang} ranking={ranking} home={home} title={themeName ? s.rankingOf(themeName) : t.rankingTitle}
+        detail={(x) => `${pct(x.pct)} · ${all ? `${t.games}` : r.answersCol} : ${nf.format(all ? x.games : x.answers)}`.replace(' :', lang === 'fr' ? ' :' : ':')} />
       {shown.length > 0 && (
         <div data-testid="race">
           <h3 className="mt-8 font-serif text-[19px] font-semibold">{r.next}</h3>

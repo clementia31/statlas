@@ -12,7 +12,7 @@ export const SHARE_SITE = 'statlasresearch.com/quiz';
 
 // Bouton « partager en image ». L'image s'affiche d'abord : le joueur voit ce qu'il publie, et peut toujours l'enregistrer
 // en gardant le doigt dessus dans les navigateurs (Facebook, Instagram) qui n'ont ni partage ni téléchargement.
-export default function ShareImage({ lang, card, label, className }: { lang: QuizLang; card: ShareCard; label: string; className: string }) {
+export default function ShareImage({ lang, card, draw, label, className }: { lang: QuizLang; card: ShareCard | { title: string; note: string }; draw?: (serif: string, sans: string) => Promise<Blob>; label: string; className: string }) {
   const t = QUIZ_RACE_UI[lang];
   const [open, setOpen] = useState(false);
   const [file, setFile] = useState<File | null>(null);
@@ -25,7 +25,7 @@ export default function ShareImage({ lang, card, label, className }: { lang: Qui
     if (!open) return;
     let off = false; let made = '';
     setFailed(false); setFile(null); setUrl('');
-    drawShareCard(card, SERIF, SANS).then((blob) => {
+    (draw ? draw(SERIF, SANS) : drawShareCard(card as ShareCard, SERIF, SANS)).then((blob) => {
       if (off) return;
       made = URL.createObjectURL(blob);
       setFile(new File([blob], 'know-the-world.png', { type: 'image/png' })); setUrl(made);
