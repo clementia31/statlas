@@ -3,6 +3,7 @@ import type { QuizLang } from './quiz-i18n';
 // Classement des joueurs (migration 081), dans les onze langues. Non relu par des locuteurs natifs.
 // La phrase « consent » complète celle de l'inscription (lib/reader-i18n.ts) ; la règle s'ajoute aux règles de la page.
 export type QuizBoardUi = {
+  right: (p: string | number) => string;
   title: string; lead: (n: string | number) => string; world: string; player: string; rating: string; duels: string; you: string;
   empty: (n: string | number) => string; emptyHome: (c: string | number, n: string | number) => string; signIn: string;
   mine: (w: string | number, r: string | number, c: string | number) => string; need: (k: string | number) => string;
@@ -12,6 +13,7 @@ export type QuizBoardUi = {
 
 export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
   en: {
+    right: (p: string | number) => `${p}% right answers`,
     title: "Best players", lead: (n: string | number) => `Every ranked duel moves a player's rating, which starts at 1000. A player enters after ${n} ranked duels. Games against bots and challenges between friends do not count.`,
     world: "World", player: "Player", rating: "Rating", duels: "Duels", you: "you",
     empty: (n: string | number) => `No player has ${n} ranked duels yet. Be the first.`,
@@ -21,9 +23,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "One more ranked duel and you enter the ranking." : `${k} more ranked duels and you enter the ranking.`,
     hidden: "Your account is not shown in the rankings.", share: "Share my rank",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `I am #${w} in the world and #${r} in ${c} ${f} on Know the World. Can you beat me?`,
-    rule: (n: string | number) => ["Players' ranking.", `After ${n} ranked duels, your username, your country and your rating appear in the public ranking of players. Nothing else about you is shown.`],
+    rule: (n: string | number) => ["Players' ranking.", `After ${n} ranked duels, your username, your country, your rating and your share of right answers appear in the public ranking of players. Nothing else about you is shown.`],
   },
   fr: {
+    right: (p: string | number) => `${p} % de bonnes réponses`,
     title: "Meilleurs joueurs", lead: (n: string | number) => `Chaque duel classé fait bouger le classement d’un joueur, qui part de 1000. Un joueur entre après ${n} duels classés. Les parties contre un bot et les défis entre amis ne comptent pas.`,
     world: "Monde", player: "Joueur", rating: "Classement", duels: "Duels", you: "vous",
     empty: (n: string | number) => `Aucun joueur n’a encore ${n} duels classés. Soyez le premier.`,
@@ -33,9 +36,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "Encore un duel classé et vous entrez au classement." : `Encore ${k} duels classés et vous entrez au classement.`,
     hidden: "Votre compte n’apparaît pas dans les classements.", share: "Partager ma place",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Je suis n° ${w} au monde et n° ${r} de mon pays, ${c} ${f}, sur Know the World. Qui fait mieux ?`,
-    rule: (n: string | number) => ["Classement des joueurs.", `Après ${n} duels classés, votre pseudo, votre pays et votre classement apparaissent dans le classement public des joueurs. Rien d’autre sur vous n’est montré.`],
+    rule: (n: string | number) => ["Classement des joueurs.", `Après ${n} duels classés, votre pseudo, votre pays, votre classement et votre taux de bonnes réponses apparaissent dans le classement public des joueurs. Rien d’autre sur vous n’est montré.`],
   },
   es: {
+    right: (p: string | number) => `${p} % de aciertos`,
     title: "Mejores jugadores", lead: (n: string | number) => `Cada duelo clasificado mueve la puntuación de un jugador, que empieza en 1000. Un jugador entra tras ${n} duelos clasificados. Las partidas contra un bot y los retos entre amigos no cuentan.`,
     world: "Mundo", player: "Jugador", rating: "Puntuación", duels: "Duelos", you: "tú",
     empty: (n: string | number) => `Ningún jugador tiene todavía ${n} duelos clasificados. Sé el primero.`,
@@ -45,9 +49,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "Te falta un duelo clasificado para entrar en la clasificación." : `Te faltan ${k} duelos clasificados para entrar en la clasificación.`,
     hidden: "Tu cuenta no aparece en las clasificaciones.", share: "Compartir mi puesto",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Soy el n.º ${w} del mundo y el n.º ${r} de mi país, ${c} ${f}, en Know the World. ¿Puedes superarme?`,
-    rule: (n: string | number) => ["Clasificación de jugadores.", `Tras ${n} duelos clasificados, tu nombre de usuario, tu país y tu puntuación aparecen en la clasificación pública de jugadores. No se muestra nada más sobre ti.`],
+    rule: (n: string | number) => ["Clasificación de jugadores.", `Tras ${n} duelos clasificados, tu nombre de usuario, tu país, tu puntuación y tu porcentaje de aciertos aparecen en la clasificación pública de jugadores. No se muestra nada más sobre ti.`],
   },
   pt: {
+    right: (p: string | number) => `${p}% de acertos`,
     title: "Melhores jogadores", lead: (n: string | number) => `Cada duelo ranqueado altera a pontuação do jogador, que começa em 1000. Um jogador entra após ${n} duelos ranqueados. Partidas contra bots e desafios entre amigos não contam.`,
     world: "Mundo", player: "Jogador", rating: "Pontuação", duels: "Duelos", you: "você",
     empty: (n: string | number) => `Nenhum jogador tem ${n} duelos ranqueados ainda. Seja o primeiro.`,
@@ -57,9 +62,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "Falta um duelo ranqueado para você entrar no ranking." : `Faltam ${k} duelos ranqueados para você entrar no ranking.`,
     hidden: "A sua conta não aparece nos rankings.", share: "Compartilhar minha posição",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Sou o n.º ${w} do mundo e o n.º ${r} do meu país, ${c} ${f}, no Know the World. Você consegue me superar?`,
-    rule: (n: string | number) => ["Ranking de jogadores.", `Após ${n} duelos ranqueados, o seu nome de usuário, o seu país e a sua pontuação aparecem no ranking público de jogadores. Nada mais sobre você é mostrado.`],
+    rule: (n: string | number) => ["Ranking de jogadores.", `Após ${n} duelos ranqueados, o seu nome de usuário, o seu país, a sua pontuação e a sua taxa de acertos aparecem no ranking público de jogadores. Nada mais sobre você é mostrado.`],
   },
   it: {
+    right: (p: string | number) => `${p}% di risposte corrette`,
     title: "Migliori giocatori", lead: (n: string | number) => `Ogni duello classificato sposta il punteggio di un giocatore, che parte da 1000. Un giocatore entra dopo ${n} duelli classificati. Le partite contro un bot e le sfide tra amici non contano.`,
     world: "Mondo", player: "Giocatore", rating: "Punteggio", duels: "Duelli", you: "tu",
     empty: (n: string | number) => `Nessun giocatore ha ancora ${n} duelli classificati. Sii il primo.`,
@@ -69,9 +75,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "Ancora un duello classificato ed entri in classifica." : `Ancora ${k} duelli classificati ed entri in classifica.`,
     hidden: "Il tuo account non compare nelle classifiche.", share: "Condividi la mia posizione",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Sono n. ${w} al mondo e n. ${r} nel mio paese, ${c} ${f}, su Know the World. Riesci a battermi?`,
-    rule: (n: string | number) => ["Classifica dei giocatori.", `Dopo ${n} duelli classificati, il tuo nome utente, il tuo paese e il tuo punteggio compaiono nella classifica pubblica dei giocatori. Nient’altro su di te viene mostrato.`],
+    rule: (n: string | number) => ["Classifica dei giocatori.", `Dopo ${n} duelli classificati, il tuo nome utente, il tuo paese, il tuo punteggio e la tua percentuale di risposte corrette compaiono nella classifica pubblica dei giocatori. Nient’altro su di te viene mostrato.`],
   },
   ru: {
+    right: (p: string | number) => `${p} % верных ответов`,
     title: "Лучшие игроки", lead: (n: string | number) => `Каждая рейтинговая дуэль меняет рейтинг игрока; начальный рейтинг — 1000. Игрок попадает в таблицу после ${n} рейтинговых дуэлей. Игры с ботами и вызовы между друзьями не учитываются.`,
     world: "Мир", player: "Игрок", rating: "Рейтинг", duels: "Дуэли", you: "вы",
     empty: (n: string | number) => `Пока ни у кого нет ${n} рейтинговых дуэлей. Станьте первым.`,
@@ -81,9 +88,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "Ещё одна рейтинговая дуэль — и вы в таблице." : `Осталось рейтинговых дуэлей до попадания в таблицу: ${k}.`,
     hidden: "Ваш аккаунт не показывается в рейтингах.", share: "Поделиться местом",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Моё место: № ${w} в мире и № ${r} в моей стране, ${c} ${f}, в Know the World. Сможете лучше?`,
-    rule: (n: string | number) => ["Рейтинг игроков.", `После ${n} рейтинговых дуэлей ваш ник, страна и рейтинг появляются в открытой таблице игроков. Больше ничего о вас не показывается.`],
+    rule: (n: string | number) => ["Рейтинг игроков.", `После ${n} рейтинговых дуэлей ваш ник, страна, рейтинг и доля верных ответов появляются в открытой таблице игроков. Больше ничего о вас не показывается.`],
   },
   zh: {
+    right: (p: string | number) => `正确率 ${p}%`,
     title: "最佳玩家", lead: (n: string | number) => `每场排位对决都会改变玩家的积分，初始积分为1000。完成${n}场排位对决后进入排行榜。与机器人的对局和好友挑战不计入。`,
     world: "世界", player: "玩家", rating: "积分", duels: "对决", you: "你",
     empty: (n: string | number) => `还没有玩家完成${n}场排位对决。来做第一个吧。`,
@@ -93,9 +101,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "再完成1场排位对决即可进入排行榜。" : `再完成${k}场排位对决即可进入排行榜。`,
     hidden: "你的账号不会显示在排行榜中。", share: "分享我的名次",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `我在 Know the World 排名世界第${w}名、本国（${c} ${f}）第${r}名。你能超过我吗？`,
-    rule: (n: string | number) => ["玩家排行榜。", `完成${n}场排位对决后，你的昵称、国家和积分会显示在公开的玩家排行榜中。不会显示关于你的其他信息。`],
+    rule: (n: string | number) => ["玩家排行榜。", `完成${n}场排位对决后，你的昵称、国家、积分和正确率会显示在公开的玩家排行榜中。不会显示关于你的其他信息。`],
   },
   ja: {
+    right: (p: string | number) => `正答率 ${p}%`,
     title: "トッププレイヤー", lead: (n: string | number) => `ランク対象の対戦ごとにレーティングが変わります（初期値は1000）。ランク対象の対戦を${n}回終えるとランキングに入ります。ボットとの対戦と友達へのチャレンジは対象外です。`,
     world: "世界", player: "プレイヤー", rating: "レーティング", duels: "対戦", you: "あなた",
     empty: (n: string | number) => `ランク対象の対戦を${n}回終えたプレイヤーはまだいません。最初の一人になりましょう。`,
@@ -105,9 +114,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "あと1回のランク対象の対戦でランキングに入ります。" : `あと${k}回のランク対象の対戦でランキングに入ります。`,
     hidden: "あなたのアカウントはランキングに表示されません。", share: "順位をシェア",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Know the World で世界${w}位、自国（${c} ${f}）${r}位です。勝てますか？`,
-    rule: (n: string | number) => ["プレイヤーランキング。", `ランク対象の対戦を${n}回終えると、ユーザー名、国、レーティングが公開のプレイヤーランキングに表示されます。それ以外の情報は表示されません。`],
+    rule: (n: string | number) => ["プレイヤーランキング。", `ランク対象の対戦を${n}回終えると、ユーザー名、国、レーティング、正答率が公開のプレイヤーランキングに表示されます。それ以外の情報は表示されません。`],
   },
   tr: {
+    right: (p: string | number) => `%${p} doğru cevap`,
     title: "En iyi oyuncular", lead: (n: string | number) => `Her dereceli düello oyuncunun puanını değiştirir; başlangıç puanı 1000’dir. Bir oyuncu ${n} dereceli düellodan sonra sıralamaya girer. Botlara karşı oyunlar ve arkadaş meydan okumaları sayılmaz.`,
     world: "Dünya", player: "Oyuncu", rating: "Puan", duels: "Düello", you: "sen",
     empty: (n: string | number) => `Henüz hiçbir oyuncunun ${n} dereceli düellosu yok. İlk sen ol.`,
@@ -117,9 +127,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "Sıralamaya girmek için bir dereceli düello daha gerekiyor." : `Sıralamaya girmek için ${k} dereceli düello daha gerekiyor.`,
     hidden: "Hesabın sıralamalarda gösterilmiyor.", share: "Sıramı paylaş",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Know the World’de dünyada ${w}., ülkemde (${c} ${f}) ${r}. sıradayım. Beni geçebilir misin?`,
-    rule: (n: string | number) => ["Oyuncu sıralaması.", `${n} dereceli düellodan sonra kullanıcı adın, ülken ve puanın herkese açık oyuncu sıralamasında görünür. Hakkında başka hiçbir şey gösterilmez.`],
+    rule: (n: string | number) => ["Oyuncu sıralaması.", `${n} dereceli düellodan sonra kullanıcı adın, ülken, puanın ve doğru cevap oranın herkese açık oyuncu sıralamasında görünür. Hakkında başka hiçbir şey gösterilmez.`],
   },
   de: {
+    right: (p: string | number) => `${p} % richtig`,
     title: "Beste Spieler", lead: (n: string | number) => `Jedes gewertete Duell verändert die Wertung eines Spielers; sie beginnt bei 1000. Ein Spieler erscheint nach ${n} gewerteten Duellen. Spiele gegen Bots und Herausforderungen unter Freunden zählen nicht.`,
     world: "Welt", player: "Spieler", rating: "Wertung", duels: "Duelle", you: "du",
     empty: (n: string | number) => `Noch hat kein Spieler ${n} gewertete Duelle. Sei der Erste.`,
@@ -129,9 +140,10 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "Noch ein gewertetes Duell, dann stehst du in der Rangliste." : `Noch ${k} gewertete Duelle, dann stehst du in der Rangliste.`,
     hidden: "Dein Konto wird in den Ranglisten nicht angezeigt.", share: "Meinen Platz teilen",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Ich bin Nr. ${w} der Welt und Nr. ${r} in meinem Land, ${c} ${f}, bei Know the World. Schlägst du mich?`,
-    rule: (n: string | number) => ["Rangliste der Spieler.", `Nach ${n} gewerteten Duellen erscheinen dein Benutzername, dein Land und deine Wertung in der öffentlichen Rangliste der Spieler. Sonst wird nichts über dich gezeigt.`],
+    rule: (n: string | number) => ["Rangliste der Spieler.", `Nach ${n} gewerteten Duellen erscheinen dein Benutzername, dein Land, deine Wertung und deine Trefferquote in der öffentlichen Rangliste der Spieler. Sonst wird nichts über dich gezeigt.`],
   },
   id: {
+    right: (p: string | number) => `${p}% jawaban benar`,
     title: "Pemain terbaik", lead: (n: string | number) => `Setiap duel berperingkat mengubah rating pemain, yang dimulai dari 1000. Pemain masuk setelah ${n} duel berperingkat. Permainan melawan bot dan tantangan antarteman tidak dihitung.`,
     world: "Dunia", player: "Pemain", rating: "Rating", duels: "Duel", you: "kamu",
     empty: (n: string | number) => `Belum ada pemain dengan ${n} duel berperingkat. Jadilah yang pertama.`,
@@ -141,6 +153,6 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     need: (k: string | number) => Number(k) === 1 ? "Satu duel berperingkat lagi dan kamu masuk peringkat." : `${k} duel berperingkat lagi dan kamu masuk peringkat.`,
     hidden: "Akunmu tidak ditampilkan di peringkat.", share: "Bagikan posisiku",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Aku peringkat ${w} dunia dan peringkat ${r} di negaraku, ${c} ${f}, di Know the World. Bisa mengalahkanku?`,
-    rule: (n: string | number) => ["Peringkat pemain.", `Setelah ${n} duel berperingkat, nama penggunamu, negaramu, dan ratingmu tampil di peringkat pemain yang terbuka untuk umum. Tidak ada hal lain tentangmu yang ditampilkan.`],
+    rule: (n: string | number) => ["Peringkat pemain.", `Setelah ${n} duel berperingkat, nama penggunamu, negaramu, ratingmu, dan persentase jawaban benarmu tampil di peringkat pemain yang terbuka untuk umum. Tidak ada hal lain tentangmu yang ditampilkan.`],
   },
 };

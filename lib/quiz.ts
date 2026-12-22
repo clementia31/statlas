@@ -71,12 +71,12 @@ export type QuizScore = {
 // Nombre de duels classés avant d'entrer au classement des joueurs (le même seuil est dans la base, migration 081).
 export const QUIZ_RATED_MIN = 10;
 
-// Classement des joueurs (migration 081). Public : pseudo, pays, classement, duels. Un joueur y entre après 10 duels classés.
-export type QuizTopPlayer = { rank: number; username: string; iso: string; country: string; rating: number; duels: number };
+// Classement des joueurs (migration 081). Public : pseudo, pays, classement, duels, taux de bonnes réponses. Un joueur y entre après 10 duels classés.
+export type QuizTopPlayer = { rank: number; username: string; iso: string; country: string; rating: number; duels: number; accuracy: number | null };
 export type QuizBoard = {
-  username: string; iso: string; country: string; rated: number; needed: number; hidden: boolean; rating: number | null;
+  username: string; iso: string; country: string; rated: number; needed: number; hidden: boolean; rating: number | null; accuracy: number | null;
   world_rank: number | null; world_players: number; country_rank: number | null; country_players: number;
-  home: { rank: number; username: string; rating: number; duels: number; me: boolean }[];
+  home: { rank: number; username: string; rating: number; duels: number; accuracy: number | null; me: boolean }[];
 };
 
 // Fiche de statistiques du joueur (migration 077). rating et best_rating sont vides tant qu'aucun duel classé n'est joué.
@@ -123,7 +123,7 @@ export async function loadQuizTopPlayers(db: SupabaseClient): Promise<QuizTopPla
     console.error('loadQuizTopPlayers:', error.message);
     return [];
   }
-  return ((data as any[]) ?? []).map((r) => ({ rank: Number(r.rank), username: String(r.username), iso: r.iso, country: r.country, rating: Number(r.rating), duels: Number(r.duels) }));
+  return ((data as any[]) ?? []).map((r) => ({ rank: Number(r.rank), username: String(r.username), iso: r.iso, country: r.country, rating: Number(r.rating), duels: Number(r.duels), accuracy: r.accuracy === null || r.accuracy === undefined ? null : Number(r.accuracy) }));
 }
 
 export async function loadQuizTotals(db: SupabaseClient): Promise<QuizTotals> {

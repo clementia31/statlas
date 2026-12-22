@@ -25,8 +25,8 @@ export default function QuizPlayers({ players }: { players: QuizTopPlayer[] }) {
   const ranked = !!board && board.world_rank !== null && board.country_rank !== null;
   const left = board ? Math.max(1, board.needed - board.rated) : 0;
   const rows = tab === 'home' && board
-    ? board.home.map((r) => ({ key: r.username, rank: r.rank, username: r.username, iso: board.iso, country: board.country, rating: r.rating, duels: r.duels, me: r.me }))
-    : players.map((r) => ({ key: r.username, rank: r.rank, username: r.username, iso: r.iso, country: r.country, rating: r.rating, duels: r.duels, me: !!board && ranked && r.username === board.username }));
+    ? board.home.map((r) => ({ key: r.username, rank: r.rank, username: r.username, iso: board.iso, country: board.country, rating: r.rating, duels: r.duels, accuracy: r.accuracy, me: r.me }))
+    : players.map((r) => ({ key: r.username, rank: r.rank, username: r.username, iso: r.iso, country: r.country, rating: r.rating, duels: r.duels, accuracy: r.accuracy, me: !!board && ranked && r.username === board.username }));
   const chip = (on: boolean) => `inline-flex h-10 items-center gap-2 rounded-full border px-4 text-[14px] font-medium ${on ? 'border-text bg-text font-semibold text-white' : 'border-borderStrong bg-panel text-text hover:border-text'}`;
   const shareText = ranked && board ? t.shareText(nf.format(board.world_rank!), nf.format(board.country_rank!), home, flagEmoji(board.iso)) : '';
   const link = 'inline-flex h-11 items-center justify-center rounded-full border border-borderStrong bg-panel px-5 text-[14.5px] font-semibold text-text hover:border-text';
@@ -44,7 +44,7 @@ export default function QuizPlayers({ players }: { players: QuizTopPlayer[] }) {
         ) : ranked ? (
           <>
             <p className="text-[16px] font-semibold text-text" data-testid="board-place">{t.mine(nf.format(board.world_rank!), nf.format(board.country_rank!), home)}</p>
-            <p className="mt-0.5 text-[14px] tabular-nums text-textSecondary">{t.rating} {board.rating} · {t.duels} {nf.format(board.rated)}</p>
+            <p className="mt-0.5 text-[14px] tabular-nums text-textSecondary">{t.rating} {board.rating} · {t.duels} {nf.format(board.rated)}{board.accuracy != null && ` · ${t.right(nf.format(board.accuracy))}`}</p>
             {origin && (
               <div className="mt-3 flex flex-wrap gap-2.5">
                 <a className={link} target="_blank" rel="noopener noreferrer" data-testid="board-share-x"
@@ -94,6 +94,7 @@ export default function QuizPlayers({ players }: { players: QuizTopPlayer[] }) {
                         <span className="break-words">{r.username}</span>
                         <span className="sr-only">{countryName(r.iso, lang, r.country)}</span>
                         {r.me && <span className="rounded-full border border-borderStrong px-2 py-0.5 text-[12px] font-semibold text-textSecondary">{t.you}</span>}
+                        {r.accuracy != null && <span className="basis-full text-[12.5px] font-normal tabular-nums text-textMuted" data-testid="board-accuracy">{t.right(nf.format(r.accuracy))}</span>}
                       </span>
                     </span>
                   </td>
