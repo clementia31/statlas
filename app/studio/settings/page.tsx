@@ -5,6 +5,16 @@ import { ACCOUNT_NETWORKS, PROJECTS, getAccounts, profileUrl } from '@/lib/studi
 export const dynamic = 'force-dynamic';
 export const metadata = { title: 'Settings · Studio', robots: { index: false, follow: false } };
 
+// Raccourcis vers tous les sites (demande de Clem, 24 déc. 2026) : tout trouver depuis le Studio.
+// Page de John : adresse générale seulement, jamais son lien personnel. Site de recherche : privé, il s'ouvre
+// tout seul sur un appareil où le lien privé a déjà servi.
+const SITES = [
+  { name: 'Statlas', color: '#1F4FD1', note: 'Public site', url: 'https://www.statlasresearch.com' },
+  { name: 'MyInvesta', color: '#1C7C4A', note: 'App and site', url: 'https://myinvesta.fr' },
+  { name: 'Finalea · research site', color: '#B4530F', note: 'Private: opens on a device where your private link was used once', url: 'https://signaux-de-cloture.you-will-be-alright-mate.workers.dev' },
+  { name: "Finalea · John's page", color: '#B4530F', note: 'Reversal setup, daily scan of the Australian market', url: 'https://reversal-setup.you-will-be-alright-mate.workers.dev' },
+];
+
 const field = 'h-11 w-full rounded-lg border border-borderStrong bg-panel px-3 text-[16px]';
 const lab = 'block text-[13px] text-textSecondary';
 
@@ -16,7 +26,22 @@ export default async function SettingsPage({ searchParams }: { searchParams: { e
       <Eyebrow>Settings</Eyebrow>
       <h1 className="mt-1 font-serif text-[34px] font-bold leading-tight sm:text-[40px]">Settings</h1>
 
-      <section id="accounts" className="mt-8 scroll-mt-6">
+      <section id="sites" className="mt-8 scroll-mt-6">
+        <h2 className="border-b-2 border-text pb-1.5 font-serif text-[22px] font-semibold">My sites</h2>
+        <ul className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+          {SITES.map((x) => (
+            <li key={x.url}>
+              <a href={x.url} target="_blank" rel="noopener" className="flex min-h-[72px] flex-col justify-center rounded-xl border border-border bg-panel px-4 py-3 hover:border-text" style={{ borderLeft: `5px solid ${x.color}` }}>
+                <span className="text-[15.5px] font-semibold">{x.name} ↗</span>
+                <span className="text-[13px] text-textMuted">{x.note}</span>
+                <span className="break-all font-mono text-[12.5px] text-accent">{x.url.replace('https://', '')}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section id="accounts" className="mt-10 scroll-mt-6">
         <h2 className="border-b-2 border-text pb-1.5 font-serif text-[22px] font-semibold">Publishing accounts</h2>
         <p className="mt-2 text-[14px] text-textSecondary">Each post for X or Instagram belongs to one of these accounts. An account switched off stays in the history, but the robot no longer posts for it.</p>
         {error && <Notice>{error}</Notice>}
