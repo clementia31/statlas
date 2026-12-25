@@ -64,7 +64,7 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   const [profileError, setProfileError] = useState('');
   const [signIn, setSignIn] = useState(false);
   // Langue du jeu : choisie par le joueur (gardée dans le navigateur), sinon celle du navigateur. La page reste en anglais.
-  const [lang, setLang] = useQuizLang();
+  const [lang] = useQuizLang();
   const t = QUIZ_UI[lang];
 
   const [theme, setTheme] = useState<string | null>(null);
@@ -353,20 +353,6 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
 
   return (
     <div className="max-w-3xl" lang={localeOf(lang)}>
-      <div className="mb-3 flex justify-end">
-        <label className="inline-flex items-center gap-2 text-[13.5px] text-textSecondary">
-          {t.language}
-          <select
-            value={lang}
-            onChange={(e) => {
-              setLang(e.target.value as QuizLang);
-            }}
-            className="h-11 rounded-lg border border-borderStrong bg-panel px-2.5 text-[15px] text-text outline-none focus:border-accent"
-          >
-            {QUIZ_LANGS.map((l) => <option key={l.id} value={l.id} lang={l.locale}>{l.label}</option>)}
-          </select>
-        </label>
-      </div>
       <div ref={topRef} className="scroll-mt-20">
       {error && <p role="alert" className="mb-4 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14.5px] text-red">{error}</p>}
       {/* Les revanches qu'on demande au joueur s'affichent ici, au-dessus de la carte de départ (MyScore les y dépose). */}
@@ -547,6 +533,14 @@ function GuestStart({ lang, race, busy, onPlay, onKnown }: { lang: QuizLang; rac
           <button type="button" onClick={onPlay} disabled={busy} className={primary} data-testid="guest-start">{busy ? QUIZ_UI[lang].starting : g.playNow}</button>
           <button type="button" onClick={onKnown} disabled={busy} className={secondary + ' h-12'} data-testid="guest-known">{g.haveAccount}</button>
         </div>
+        <ol className="mt-5 grid gap-2.5 border-t border-border pt-4 sm:grid-cols-3 sm:gap-4" data-testid="guest-steps">
+          {g.steps.map(([head, rest], i) => (
+            <li key={i} className="flex gap-3 text-[14.5px] leading-snug text-textSecondary">
+              <span aria-hidden="true" className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-text text-[13px] font-semibold text-text">{i + 1}</span>
+              <span className="pt-0.5"><strong className="font-semibold text-text">{head}</strong> {rest}</span>
+            </li>
+          ))}
+        </ol>
       </div>
       {next && left > 0 && (
         <p className="mt-3 flex flex-wrap items-center gap-x-2.5 gap-y-1 rounded-xl border border-border bg-panel px-4 py-3 text-[14.5px] text-textSecondary" data-testid="guest-next">

@@ -13,11 +13,11 @@ export type QuizScoreUi = {
 export const QUIZ_SCORE_UI: Record<QuizLang, QuizScoreUi> = {
   en: {
     points: (n, max) => `of ${max} points`, correctOf: (n, of) => `${n} of ${of} correct`,
-    levels: ['Easy', 'Medium', 'Hard'], strike: (n) => `Strike ×${n} · +1 bonus point`, strikeHint: 'Two perfect games in a row earn a bonus point, and so does each perfect game after that.', noPoints: 'Practice games against a bot give no points.',
-    title: 'Your score', total: 'Points', bestStrike: 'Best strike', share: (p) => `${p}% of possible points`, better: (p) => `Better than ${p}% of players`,
+    levels: ['Easy', 'Medium', 'Hard'], strike: (n) => `Streak ×${n} · +1 bonus point`, strikeHint: 'Two perfect games in a row earn a bonus point, and so does each perfect game after that.', noPoints: 'Practice games against a bot give no points.',
+    title: 'Your score', total: 'Points', bestStrike: 'Best streak', share: (p) => `${p}% of possible points`, better: (p) => `Better than ${p}% of players`,
     needAnswers: (n) => `${n} more answers and you will be compared with other players.`, needPlayers: 'The comparison with other players comes when 100 players have a level.',
     best: 'Your best themes', weak: 'Themes to work on', themesEmpty: 'Your themes appear after 10 answers in a theme.', loading: 'Loading your score…',
-    rule: ['Points.', 'An easy question is worth 1 point, a medium one 2 and a hard one 3. Two perfect games in a row earn a bonus point. Points and strikes are yours; a country is ranked by the share of possible points its players win, without the bonus.'], rankingOf: (t) => `Which country knows best: ${t}`, pointsWon: 'Points won', themeNote: (min) => `A country is ranked in a theme from ${min} answers. The table describes the players of each nationality, not a country or its people.`, themeEmpty: (min) => `No country has ${min} answers in this theme yet.`, themesLabel: 'Ranking by theme',
+    rule: ['Points.', 'An easy question is worth 1 point, a medium one 2 and a hard one 3. Two perfect games in a row earn a bonus point. Points and streaks are yours; a country is ranked by the share of possible points its players win, without the bonus.'], rankingOf: (t) => `Which country knows best: ${t}`, pointsWon: 'Points won', themeNote: (min) => `A country is ranked in a theme from ${min} answers. The table describes the players of each nationality, not a country or its people.`, themeEmpty: (min) => `No country has ${min} answers in this theme yet.`, themesLabel: 'Ranking by theme',
   },
   fr: {
     points: (n, max) => `sur ${max} points`, correctOf: (n, of) => `${n} bonnes réponses sur ${of}`,

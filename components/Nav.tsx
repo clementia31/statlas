@@ -5,6 +5,7 @@ import { useState } from 'react';
 
 // Navigation principale (direction A : barre horizontale en haut)
 const ITEMS: { label: string; href: string; match: string[] }[] = [
+  { label: 'Quiz', href: '/quiz', match: ['Quiz'] },
   { label: 'Countries', href: '/countries', match: ['Countries'] },
   { label: 'Indicators', href: '/indicators', match: ['Indicators'] },
   { label: 'Rankings', href: '/rankings', match: ['Rankings', 'Sport', 'Lists'] },
@@ -35,7 +36,7 @@ export default function Nav({ active }: { active: string }) {
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-bg/95 backdrop-blur">
-      <div className="mx-auto flex h-[64px] max-w-[1280px] items-center gap-6 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-[64px] max-w-[1280px] items-center gap-2.5 px-4 lg:gap-6 sm:px-6 lg:px-8">
         <Link href="/" className="font-serif text-[24px] font-semibold tracking-tight text-text">
           Statlas
         </Link>
@@ -62,13 +63,18 @@ export default function Nav({ active }: { active: string }) {
           <SearchBox id="global-search" />
         </div>
 
+        {/* Le quiz reste à un toucher de toutes les pages (retour d'une joueuse, 24 déc. 2026). Lien simple : sur la page du jeu, il la recharge et ramène au départ. */}
+        <a href="/quiz" aria-current={active === 'Quiz' ? 'page' : undefined} className="lg:hidden ml-auto inline-flex h-11 items-center rounded-lg bg-accent px-4 text-[15px] font-semibold text-white" data-testid="nav-quiz">
+          Quiz
+        </a>
+
         <button
           type="button"
           onClick={() => setOpen((o) => !o)}
           aria-expanded={open}
           aria-controls="mobile-menu"
           aria-label={open ? 'Close menu' : 'Open menu'}
-          className="lg:hidden ml-auto flex h-11 w-11 items-center justify-center rounded-lg border border-borderStrong bg-panel"
+          className="lg:hidden flex h-11 w-11 items-center justify-center rounded-lg border border-borderStrong bg-panel"
         >
           <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
             {open ? (

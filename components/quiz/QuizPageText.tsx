@@ -1,15 +1,14 @@
 'use client';
 
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import PageHeader from '@/components/ui/PageHeader';
 import Flag from '@/components/ui/Flag';
 import QuizMap from '@/components/quiz/QuizMap';
 import ShareImage, { SHARE_SITE } from '@/components/quiz/ShareImage';
 import { QUIZ_NAME, QUIZ_QUESTIONS, QUIZ_RATED_MIN, QUIZ_THEMES, type QuizRace, type QuizRankRow } from '@/lib/quiz';
 import { useQuizBoard } from '@/lib/quiz-board-store';
 import { QUIZ_BOARD_UI } from '@/lib/quiz-board-i18n';
-import { QUIZ_UI, countryName, localeOf } from '@/lib/quiz-i18n';
+import { QUIZ_LANGS, QUIZ_UI, countryName, localeOf, type QuizLang } from '@/lib/quiz-i18n';
 import { QUIZ_FAIR_UI } from '@/lib/quiz-fair-i18n';
 import { QUIZ_REMATCH_UI } from '@/lib/quiz-rematch-i18n';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
@@ -20,9 +19,20 @@ import { QUIZ_PAGE_UI } from '@/lib/quiz-page-i18n';
 
 // Textes de la page du jeu hors de la carte : préparés en anglais, puis affichés dans la langue choisie par le joueur.
 export function QuizIntro() {
-  const [lang] = useQuizLang();
+  const [lang, setLang] = useQuizLang();
   const t = QUIZ_PAGE_UI[lang];
-  return <div lang={localeOf(lang)}><PageHeader kicker={t.kicker} title={QUIZ_NAME} description={t.description} /></div>;
+  return (
+    <div lang={localeOf(lang)} className="mb-7 max-w-3xl">
+      <div className="mb-3 flex items-center justify-between gap-3">
+        <span className="text-[14px] font-semibold uppercase tracking-[0.14em] text-accent">{t.kicker}</span>
+        <select value={lang} onChange={(e) => setLang(e.target.value as QuizLang)} aria-label={QUIZ_UI[lang].language} className="h-11 rounded-lg border border-borderStrong bg-panel px-2.5 text-[15px] text-text outline-none focus:border-accent" data-testid="quiz-lang">
+          {QUIZ_LANGS.map((l) => <option key={l.id} value={l.id} lang={l.locale}>{l.label}</option>)}
+        </select>
+      </div>
+      <h1 className="font-serif text-[34px] font-semibold leading-[1.05] tracking-[-0.02em] text-text sm:text-[44px]">{QUIZ_NAME}</h1>
+      <p className="mt-3 text-[15px] leading-relaxed text-textSecondary sm:text-[16px]">{t.description}</p>
+    </div>
+  );
 }
 
 export function QuizRanking({ rankings, race, games }: { rankings: Record<string, QuizRankRow[]>; race: QuizRace; games: number }) {
@@ -142,10 +152,24 @@ export function QuizHow() {
   const duel = QUIZ_REMATCH_UI[lang].rule;
   const board = QUIZ_BOARD_UI[lang].rule(QUIZ_RATED_MIN);
   const strong = 'font-semibold text-text';
+  // Règles repliées (retour d'une joueuse, 24 déc. 2026) : le texte reste dans la page ; l'adresse …/quiz#how les ouvre.
+  const ref = useRef<HTMLDetailsElement>(null);
+  useEffect(() => {
+    const on = () => { if (window.location.hash === '#how' && ref.current) ref.current.open = true; };
+    on();
+    window.addEventListener('hashchange', on);
+    return () => window.removeEventListener('hashchange', on);
+  }, []);
   return (
-    <section id="how" aria-labelledby="how-title" className="mt-14 max-w-3xl scroll-mt-24" lang={localeOf(lang)}>
-      <h2 id="how-title" className="border-b-2 border-text pb-1.5 font-serif text-[24px] font-semibold">{t.howTitle}</h2>
-      <div className="mt-4 space-y-3 text-[15.5px] leading-relaxed text-textSecondary">
+    <details ref={ref} id="how" className="group mt-14 max-w-3xl scroll-mt-24 rounded-xl border border-border bg-panel" lang={localeOf(lang)}>
+      <summary className="flex min-h-[64px] cursor-pointer list-none items-center justify-between gap-3 rounded-xl px-4 py-3 sm:px-6 [&::-webkit-details-marker]:hidden">
+        <span>
+          <h2 className="font-serif text-[21px] font-semibold text-text">{t.howTitle}</h2>
+          <span className="mt-0.5 block text-[14px] text-textSecondary">{t.howHint}</span>
+        </span>
+        <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" className="shrink-0 transition-transform group-open:rotate-180"><path d="M6 9l6 6 6-6" /></svg>
+      </summary>
+      <div className="space-y-3 border-t border-border px-4 pb-5 pt-4 text-[15.5px] leading-relaxed text-textSecondary sm:px-6">
         {t.how.map(([head, body]) => (
           <p key={head}><strong className={strong}>{head}</strong> {body}</p>
         ))}
@@ -159,6 +183,6 @@ export function QuizHow() {
           {t.keepAfter}
         </p>
       </div>
-    </section>
+    </details>
   );
 }
