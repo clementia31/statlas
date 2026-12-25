@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
 import { browserClient } from '@/lib/supabase-browser';
-import { ProfileForm, SignInPanel } from '@/components/polls/PollsBoard';
+import { ProfileForm, SignInPanel, useAuthSettings } from '@/components/polls/PollsBoard';
 import { USERNAME_RE } from '@/lib/polls';
 import { formatValue } from '@/lib/format';
 import { QUIZ_QUESTIONS, QUIZ_THEMES, flagEmoji, type QuizGame as Game, type QuizReveal, type QuizScore } from '@/lib/quiz';
@@ -23,6 +23,8 @@ import { CHALLENGE_KEY, ChallengeInvite, ChallengeReady, RematchAfter, RematchIn
 import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
 import type { QuizBot, QuizInvite, QuizRace } from '@/lib/quiz';
 import { QUIZ_GUEST_UI, fillGuest } from '@/lib/quiz-guest-i18n';
+import { FreeStart, KeepScore, OtherPlayer, type FreePlayer } from '@/components/quiz/FreePlay';
+import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
 import Flag from '@/components/ui/Flag';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
 
@@ -76,6 +78,13 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   const [left, setLeft] = useState(0);
   const [error, setError] = useState('');
   const sending = useRef(false);
+  // Jouer sans e-mail (migration 098) : proposé dès que Supabase accepte les comptes anonymes ; sinon, l'ancienne partie d'essai.
+  const auth = useAuthSettings();
+  const [kept, setKept] = useState(false);
+  const joining = useRef(false);
+  const [joinBusy, setJoinBusy] = useState(false);
+  const setJoining = (on: boolean) => { joining.current = on; setJoinBusy(on); };
+  const anonymous = !!user?.is_anonymous;
   const guest = useRef<GuestGame | null>(null);
   const [guestDone, setGuestDone] = useState(false);
   const [guestNat, setGuestNat] = useState('');
@@ -113,6 +122,8 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
       setProfile(user ? undefined : null);
       return;
     }
+    // Inscription sans e-mail en cours : le formulaire crée lui-même le profil.
+    if (joining.current) return;
     let off = false;
     (async () => {
       let { data: prof } = await sb.from('reader_profiles').select('username, nationality_id').eq('id', user.id).maybeSingle();
@@ -211,6 +222,21 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
     if (err) return setInviteError(err.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_FRIEND_UI[lang].failed);
     forgetInvite();
     start(undefined, true);
+  };
+
+  // Pseudo et nationalité donnés : la partie démarre aussitôt, ou le défi reçu par lien.
+  const joined = async (p: FreePlayer) => {
+    const sb = sbRef.current;
+    if (!sb) return;
+    landed.current = true;
+    if (invite && inviteCode) {
+      const { error: err } = await sb.rpc('quiz_challenge_join', { p_code: inviteCode });
+      if (err) setInviteError(err.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_FRIEND_UI[lang].failed);
+      else { forgetInvite(); await start(undefined, true); }
+    } else await start();
+    try { window.localStorage.removeItem(GUEST_KEY); } catch { /* rien à effacer */ }
+    setProfile(p);
+    setJoining(false);
   };
 
   const answer = useCallback(
@@ -350,18 +376,24 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   const dt = QUIZ_DUEL_UI[lang];
   const bot = game?.bot ?? null;
   const opp = game?.duel?.opponent ?? bot ?? null;
-
+  const free = auth.anonymous && !signIn && ready && !playing;
+  const showFree = free && !final && (joinBusy || !user || (anonymous && profile === null));
+  const openInvite = invite && invite.open && !invite.played && invite.mine !== true ? invite : null;
   return (
     <div className="max-w-3xl" lang={localeOf(lang)}>
       <div ref={topRef} className="scroll-mt-20">
+      {kept && !playing && <p role="status" className="mb-4 rounded-lg border border-green bg-[#E8F5EE] px-3 py-2.5 text-[14.5px] text-text" data-testid="keep-done">{QUIZ_FREE_UI[lang].saved}</p>}
       {error && <p role="alert" className="mb-4 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14.5px] text-red">{error}</p>}
       {/* Les revanches qu'on demande au joueur s'affichent ici, au-dessus de la carte de départ (MyScore les y dépose). */}
       <div id="quiz-rematch-slot" className="[&>div]:mb-4 [&>div]:mt-0" />
-      {invite && !playing && phase !== 'starting' && (
+      {invite && !showFree && !playing && phase !== 'starting' && (
         <ChallengeInvite lang={lang} invite={invite} busy={inviteBusy} error={inviteError} onTake={takeInvite} onDismiss={forgetInvite} />
       )}
 
-      {!ready || (user && profile === undefined) ? (
+      {showFree ? (
+        <FreeStart lang={lang} countries={countries} sb={sbRef.current} user={user} invite={openInvite} onJoining={setJoining} onJoined={joined} onLater={forgetInvite}
+          onKnown={async () => { if (anonymous) await sbRef.current?.auth.signOut(); setReturning(true); setSignIn(true); }} />
+      ) : !ready || (!user && !auth.loaded) || (user && profile === undefined && !playing) ? (
         <div className={`${card} text-[15px] text-textSecondary`} aria-busy="true">{t.loading}</div>
       ) : playing && game && q ? (
         <div className={`${card} quiz-play`} data-testid="play">
@@ -476,14 +508,14 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
           onSignOut={() => sbRef.current?.auth.signOut()}
         />
       ) : final && game && game.game_id !== 'guest' ? (
-        <Result game={game} reveals={reveals} final={final} username={profile.username} onAgain={() => start()} onRematch={() => start(undefined, true)} challenging={challenging} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
+        <Result game={game} reveals={reveals} final={final} username={profile.username} anonymous={anonymous} onSaved={() => { setKept(true); goToGame(); }} onChallenge={challenge} onAgain={() => start()} onRematch={() => start(undefined, true)} challenging={challenging} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
       ) : (
         <div className={card}>
           <h2 className="font-serif text-[24px] font-semibold">{t.ready(profile.username)}</h2>
           <p className="mt-1.5 text-[15px] text-textSecondary">{t.readyText}</p>
           <div className="mt-4 flex flex-wrap items-center gap-2.5">
             <button type="button" onClick={() => start()} disabled={phase === 'starting'} className={primary + ' w-full sm:w-auto'} data-testid="start-game">{phase === 'starting' ? t.starting : t.start}</button>
-            {games !== null && games >= 3 && <button type="button" onClick={challenge} disabled={phase === 'starting'} className={secondary + ' h-12 w-full sm:w-auto'} data-testid="challenge-new">{QUIZ_FRIEND_UI[lang].btn}</button>}
+            {games !== null && games >= 3 && <button type="button" onClick={challenge} disabled={phase === 'starting'} className={secondary + ' h-12 w-full sm:w-auto'} data-testid="challenge-new">{QUIZ_FREE_UI[lang].challenge}</button>}
           </div>
           <fieldset className="mt-5">
             <legend className="text-[13.5px] text-textSecondary">{t.theme}</legend>
@@ -510,7 +542,12 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
               <p className="mt-2 text-[13px] text-textMuted">{dt.botNote}</p>
             </div>
           )}
-          <button type="button" onClick={() => sbRef.current?.auth.signOut()} className={secondary + ' mt-5'}>{t.signOut}</button>
+          {anonymous ? (
+            <>
+              {games !== null && games > 3 && <KeepScore lang={lang} sb={sbRef.current} onSaved={() => { setKept(true); goToGame(); }} />}
+              <OtherPlayer lang={lang} username={profile.username} onLeave={() => sbRef.current?.auth.signOut()} />
+            </>
+          ) : <button type="button" onClick={() => sbRef.current?.auth.signOut()} className={secondary + ' mt-5'}>{t.signOut}</button>}
         </div>
       )}
       </div>
@@ -581,8 +618,11 @@ function GuestResult({ lang, countries, reveals, bot, onPlay }: { lang: QuizLang
   );
 }
 
-function Result({ game, reveals, final, username, onAgain, onRematch, challenging, lang, countries, myIso, sb }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; onAgain: () => void; onRematch: () => void; challenging: boolean; lang: QuizLang; countries: Country[]; myIso: string | null; sb: SupabaseClient | null }) {
+function Result({ game, reveals, final, username, anonymous, onSaved, onChallenge, onAgain, onRematch, challenging, lang, countries, myIso, sb }: { game: Game; reveals: QuizReveal[]; final: QuizReveal; username: string; anonymous: boolean; onSaved: () => void; onChallenge: () => void; onAgain: () => void; onRematch: () => void; challenging: boolean; lang: QuizLang; countries: Country[]; myIso: string | null; sb: SupabaseClient | null }) {
   const dt = QUIZ_DUEL_UI[lang];
+  const fu = QUIZ_FREE_UI[lang];
+  // « Plus tard » : la proposition d'ajouter un e-mail revient dix parties plus loin.
+  const [later, setLater] = useState(() => { try { return Number(window.localStorage.getItem('statlas-quiz-keep') ?? 0); } catch { return 0; } });
   const duel = final.duel ?? null;
   const opp = game.duel?.opponent ?? game.bot ?? null;
   const t = QUIZ_UI[lang];
@@ -633,25 +673,39 @@ function Result({ game, reveals, final, username, onAgain, onRematch, challengin
       )}
       {mine?.game?.practice && <p className="mt-2 text-[14.5px] text-textSecondary">{st.noPoints}</p>}
 
+      {/* Partie de défi : le lien à envoyer remplace l'attente d'un adversaire inconnu. */}
+      {challenging && duel?.status !== 'done' ? <ChallengeReady lang={lang} code={mine ? mine.rematch?.challenge?.code ?? null : undefined} /> : duel && <DuelOutcome lang={lang} duel={duel} gameId={game.game_id} myIso={myIso} sb={sb} friendly={!!game.duel?.friendly} />}
+      <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap" data-testid="result-actions">
+        <button type="button" onClick={onAgain} className={primary} data-testid="next-game">{duel ? dt.nextGame : t.playAgain}</button>
+        {!challenging && <button type="button" onClick={onChallenge} className={secondary + ' h-12'} data-testid="challenge-again">{fu.challenge}</button>}
+      </div>
       {c && (
         <div className="mt-5 flex items-center gap-3.5 rounded-lg border border-border bg-panel2 px-4 py-3.5">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={flagUrl(c.iso)} alt="" className="h-9 w-[54px] shrink-0 rounded-sm border border-border object-cover" />
-          <p className="text-[15px] leading-snug text-textSecondary">
-            {c.rank ? t.ranked(cName, c.rank, c.of ?? 0, nf.format(c.pct ?? 0), nf.format(c.games)) : t.unranked(cName, nf.format(c.games), nf.format(c.games_needed))}
-          </p>
+          {c.rank ? <p className="text-[15px] leading-snug text-textSecondary">{t.ranked(cName, c.rank, c.of ?? 0, nf.format(c.pct ?? 0), nf.format(c.games))}</p> : (
+            <div className="min-w-0 flex-1" data-testid="country-progress">
+              <p className="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[15.5px] font-semibold text-text">{cName}<span className="ml-auto rounded-full border border-borderStrong px-2.5 py-0.5 text-[12px] font-semibold text-textSecondary">{fu.provisional}</span></p>
+              <div aria-hidden="true" className="mt-2 h-2 overflow-hidden rounded-full bg-border"><div className="h-full rounded-full bg-accent" style={{ width: `${Math.max(2, (100 * c.games) / Math.max(1, c.games + c.games_needed))}%` }} /></div>
+              <p className="mt-1.5 text-[14px] text-textSecondary">{fillFree(fu.progress, { a: nf.format(c.games), b: nf.format(c.games + c.games_needed), c: nf.format(c.games_needed) })}</p>
+            </div>
+          )}
         </div>
       )}
 
-      {/* Partie de défi : le lien à envoyer remplace l'attente d'un adversaire inconnu. */}
-      {challenging && duel?.status !== 'done' ? <ChallengeReady lang={lang} code={mine ? mine.rematch?.challenge?.code ?? null : undefined} /> : duel && <DuelOutcome lang={lang} duel={duel} gameId={game.game_id} myIso={myIso} sb={sb} friendly={!!game.duel?.friendly} />}
+      {anonymous && game.limited ? (
+        <div className="mt-4 rounded-lg border border-accent bg-panel px-4 py-3.5" data-testid="limited">
+          <p className="mb-3 text-[14.5px] text-text">{fu.limit}</p>
+          <KeepScore lang={lang} sb={sb} open plain onSaved={onSaved} />
+        </div>
+      ) : anonymous && mine?.me && mine.me.games >= 3 && mine.me.games >= later && (
+        <KeepScore lang={lang} sb={sb} onSaved={onSaved} onNotNow={() => { const n = (mine.me?.games ?? 0) + 10; setLater(n); try { window.localStorage.setItem('statlas-quiz-keep', String(n)); } catch { /* revient à la partie suivante */ } }} />
+      )}
       <RematchAfter sb={sb} lang={lang} rematch={mine?.rematch} onPlay={onRematch} />
       <RematchInbox sb={sb} lang={lang} rematch={mine?.rematch} onPlay={onRematch} />
       {mine?.me && <ScoreCard lang={lang} score={mine} />}
 
       <div className="mt-5 flex flex-wrap gap-2.5">
-        {/* Quand la revanche est proposée, c'est elle le bouton principal : « partie suivante » devient « autre adversaire ». */}
-        <button type="button" onClick={onAgain} className={mine?.rematch?.after && !mine.rematch.after.pending ? secondary + ' h-12' : primary} data-testid="next-game">{duel ? dt.nextGame : t.playAgain}</button>
         {winCard && <ShareImage lang={lang} card={winCard} label={rt.shareImage} className={secondary + ' h-12'} />}
         {shareUrl && <a href={shareUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareX}</a>}
         {fbUrl && <a href={fbUrl} target="_blank" rel="noopener noreferrer" className={secondary + ' h-12'}>{t.shareFacebook}</a>}

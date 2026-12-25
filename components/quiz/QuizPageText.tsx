@@ -12,6 +12,7 @@ import { QUIZ_LANGS, QUIZ_UI, countryName, localeOf, type QuizLang } from '@/lib
 import { QUIZ_FAIR_UI } from '@/lib/quiz-fair-i18n';
 import { QUIZ_REMATCH_UI } from '@/lib/quiz-rematch-i18n';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
+import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
 import { QUIZ_RACE_UI } from '@/lib/quiz-race-i18n';
 import type { ShareCard } from '@/lib/share-card';
 import { useQuizLang } from '@/lib/quiz-lang';
@@ -22,15 +23,16 @@ export function QuizIntro() {
   const [lang, setLang] = useQuizLang();
   const t = QUIZ_PAGE_UI[lang];
   return (
-    <div lang={localeOf(lang)} className="mb-7 max-w-3xl">
-      <div className="mb-3 flex items-center justify-between gap-3">
+    <div lang={localeOf(lang)} className="-mt-4 mb-4 max-w-3xl sm:mb-7 sm:mt-0">
+      <div className="mb-1.5 flex items-center justify-between gap-3">
         <span className="text-[14px] font-semibold uppercase tracking-[0.14em] text-accent">{t.kicker}</span>
         <select value={lang} onChange={(e) => setLang(e.target.value as QuizLang)} aria-label={QUIZ_UI[lang].language} className="h-11 rounded-lg border border-borderStrong bg-panel px-2.5 text-[15px] text-text outline-none focus:border-accent" data-testid="quiz-lang">
           {QUIZ_LANGS.map((l) => <option key={l.id} value={l.id} lang={l.locale}>{l.label}</option>)}
         </select>
       </div>
       <h1 className="font-serif text-[34px] font-semibold leading-[1.05] tracking-[-0.02em] text-text sm:text-[44px]">{QUIZ_NAME}</h1>
-      <p className="mt-3 text-[15px] leading-relaxed text-textSecondary sm:text-[16px]">{t.description}</p>
+      {/* Navigateur interne de Facebook (écran très bas) : la phrase s'efface pour que le bouton de départ reste visible. */}
+      <p className="mt-2.5 text-[15px] leading-relaxed text-textSecondary sm:text-[16px] [@media(max-width:639px)_and_(max-height:600px)]:hidden">{t.description}</p>
     </div>
   );
 }
@@ -57,8 +59,11 @@ export function QuizRanking({ rankings, race, games }: { rankings: Record<string
   // Un pays entré au classement depuis la lecture des seuils n'est pas montré deux fois.
   const waiting = (race.next[theme] ?? []).filter((x) => !ranking.some((y) => y.iso === x.iso));
   const mineNext = waiting.find((x) => x.iso === home);
-  const shown = waiting.slice(0, 5);
-  if (mineNext && !shown.includes(mineNext)) shown.splice(4, 1, mineNext);
+  // Tous les pays qui ont commencé, les plus avancés d'abord ; au-delà de dix, un bouton montre la suite.
+  const [full, setFull] = useState(false);
+  const shown = full ? waiting : waiting.slice(0, 10);
+  if (mineNext && !shown.includes(mineNext)) shown.splice(9, 1, mineNext);
+  const f = QUIZ_FREE_UI[lang];
   const pct = (n: number) => `${nf.format(Math.round(n * 10) / 10)}%`;
 
   // Image à partager : la place du pays du joueur, sinon ce qui lui manque pour entrer, sinon le haut du tableau.
@@ -118,11 +123,13 @@ export function QuizRanking({ rankings, race, games }: { rankings: Record<string
         </div>
       )}
       {share && <ShareImage lang={lang} card={share} label={at < 0 && mineNext ? r.shareImage : r.shareRanking} className="mt-4 inline-flex h-12 items-center rounded-lg bg-accent px-5 text-[15.5px] font-semibold text-white" />}
-      <QuizMap lang={lang} ranking={ranking} home={home} title={themeName ? s.rankingOf(themeName) : t.rankingTitle}
-        detail={(x) => `${pct(x.pct)} · ${all ? `${t.games}` : r.answersCol} : ${nf.format(all ? x.games : x.answers)}`.replace(' :', lang === 'fr' ? ' :' : ':')} />
       {shown.length > 0 && (
         <div data-testid="race">
-          <h3 className="mt-8 font-serif text-[19px] font-semibold">{r.next}</h3>
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+            <h3 className="font-serif text-[19px] font-semibold">{f.onWay}</h3>
+            <span className="rounded-full border border-borderStrong px-2.5 py-0.5 text-[12px] font-semibold text-textSecondary">{f.provisional}</span>
+          </div>
+          {all && <p className="mt-1 text-[14px] text-textSecondary">{fillFree(f.rankAfter, { n: nf.format(minGames) })}</p>}
           <ul className="mt-3 divide-y divide-border rounded-xl border border-border bg-panel">
             {shown.map((x) => {
               const goal = unit(min), left = unit(min - x.answers);
@@ -132,15 +139,18 @@ export function QuizRanking({ rankings, race, games }: { rankings: Record<string
                     <Flag iso={x.iso} />
                     <Link href={`/countries/${x.slug}`} className="font-medium text-text hover:text-accent">{countryName(x.iso, lang, x.country)}</Link>
                     {x.iso === home && <span className="whitespace-nowrap text-[13px] font-semibold text-accent">{r.yours}</span>}
-                    <span className="ml-auto text-[14px] tabular-nums text-textSecondary">{r.toGo(nf.format(left), left, all)}</span>
+                    <span className="ml-auto text-[14px] tabular-nums text-textSecondary">{nf.format(goal - left)} / {nf.format(goal)}</span>
                   </div>
                   <div aria-hidden="true" className="mt-2 h-2 overflow-hidden rounded-full bg-panel2"><div className="h-full rounded-full bg-accent" style={{ width: `${Math.max(2, (100 * (goal - left)) / goal)}%` }} /></div>
                 </li>
               );
             })}
           </ul>
+          {!full && waiting.length > shown.length && <button type="button" onClick={() => setFull(true)} className="mt-3 inline-flex h-11 items-center rounded-lg border border-borderStrong bg-panel px-4 text-[14px] font-medium text-text hover:border-text" data-testid="race-all">{fillFree(f.showAll, { n: nf.format(waiting.length) })}</button>}
         </div>
       )}
+      <QuizMap lang={lang} ranking={ranking} home={home} title={themeName ? s.rankingOf(themeName) : t.rankingTitle}
+        detail={(x) => `${pct(x.pct)} · ${all ? `${t.games}` : r.answersCol} : ${nf.format(all ? x.games : x.answers)}`.replace(' :', lang === 'fr' ? ' :' : ':')} />
     </section>
   );
 }
@@ -178,9 +188,9 @@ export function QuizHow() {
         <p><strong className={strong}>{QUIZ_FAIR_UI[lang].head}</strong> {QUIZ_FAIR_UI[lang].body}</p>
         <p data-testid="board-rule"><strong className={strong}>{board[0]}</strong> {board[1]}</p>
         <p>
-          <strong className={strong}>{t.keepTitle}</strong> {t.keepBefore}
+          <strong className={strong}>{t.keepTitle}</strong> {QUIZ_FREE_UI[lang].ruleBefore}
           <Link href="/polls#how" className="font-semibold text-accent hover:underline">{t.keepLink}</Link>
-          {t.keepAfter}
+          {QUIZ_FREE_UI[lang].ruleAfter}
         </p>
       </div>
     </details>

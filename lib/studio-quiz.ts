@@ -10,7 +10,7 @@ export type QModel = { kind: string; prompt: string; theme: string; first_id: nu
 export type QExample = { id: number; kind: string; prompt: string; options: QOption[]; correct_idx: number; shown: number; right_count: number; level: number; locked: boolean; active: boolean; unit: string | null; source: string | null; data_year: number | null; i18n: QuizI18n };
 export type QByNat = { question: { id: number; kind: string; prompt: string; options: QOption[]; correct_idx: number; i18n: QuizI18n; iso: string | null } | null; answers: number; right: number; rows: { country: string; iso: string; answers: number; right: number; wrong: number | null }[]; others: { nationalities: number; answers: number } };
 export type QWatch = { id: number; kind: string; theme: string; prompt: string; options: QOption[]; correct_idx: number; i18n: QuizI18n; shown: number; right_count: number; level: number; iso: string | null; rate: number };
-export type QPlayer = { username: string; country: string | null; iso: string | null; staff: boolean; games: number; answers: number; right_count: number; n1: number; r1: number; n2: number; r2: number; n3: number; r3: number };
+export type QPlayer = { guest?: boolean; username: string; country: string | null; iso: string | null; staff: boolean; games: number; answers: number; right_count: number; n1: number; r1: number; n2: number; r2: number; n3: number; r3: number };
 
 async function call<T>(fn: string, args: Record<string, unknown> = {}): Promise<{ data: T | null; error: string | null }> {
   const db = adminClient();
@@ -42,5 +42,8 @@ export type QMetrics = {
 export const getQuizMetrics = (days: number | null) => call<QMetrics>('studio_quiz_metrics', { p_days: days });
 
 // Partie d'essai sans compte (migration 095) : totaux par jour, rien sur les personnes.
+// Joueurs arrivés sans e-mail (migration 098).
+export type QGuests = { since: string | null; visits: number; players: number; finished: number; three: number; returned: number; email: number; all_with_email: number; all_without_email: number };
+export const getQuizGuests = (days: number | null) => call<QGuests>('studio_quiz_guests', { p_days: days });
 export type QDemo = { since: string | null; visits: number; start: number; finish: number; signup: number };
 export const getQuizDemo = (days: number | null) => call<QDemo>('studio_quiz_demo', { p_days: days });

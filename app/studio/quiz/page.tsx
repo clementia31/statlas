@@ -2,7 +2,7 @@ import Link from 'next/link';
 import StudioShell, { Eyebrow, Notice } from '@/components/studio/Shell';
 import SubmitButton from '@/components/studio/SubmitButton';
 import { QUIZ_LANGS, findCountries, findPrompts, optionText, questionText, type QuizI18n } from '@/lib/quiz-i18n';
-import { getQuizByNationality, getQuizDemo, getQuizExamples, getQuizMetrics, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
+import { getQuizByNationality, getQuizDemo, getQuizExamples, getQuizGuests, getQuizMetrics, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
 import { approveQuestion, deleteProposal, postponeQuestion, removeModel, removeQuestion, restoreModel, restoreQuestion, setModelLevel } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -339,7 +339,7 @@ async function Players({ sp }: { sp: SP }) {
             <tbody>
               {rows.map((p) => (
                 <tr key={p.username} className="border-t border-border">
-                  <td className="py-2">{p.username}<span className="text-textSecondary"> · {p.country ?? 'unknown'}</span>{p.staff && <span className="ml-2"><Pill>Team · not counted</Pill></span>}</td>
+                  <td className="py-2">{p.username}<span className="text-textSecondary"> · {p.country ?? 'unknown'}</span>{p.guest && <span className="ml-2"><Pill>No email</Pill></span>}{p.staff && <span className="ml-2"><Pill>Team · not counted</Pill></span>}</td>
                   <td className="py-2 text-right tabular-nums">{nf(p.games)}</td>
                   <td className="py-2 text-right font-semibold tabular-nums">{pct(p.right_count, p.answers)}</td>
                   {cell(p.r1, p.n1)}{cell(p.r2, p.n2)}{cell(p.r3, p.n3)}
@@ -359,7 +359,7 @@ const PERIODS: [string, string, number | null][] = [['7', '7 days', 7], ['30', '
 
 async function Metrics({ sp }: { sp: SP }) {
   const period = PERIODS.find((p) => p[0] === sp.period) ?? PERIODS[1];
-  const [{ data: m, error }, { data: demo }] = await Promise.all([getQuizMetrics(period[2]), getQuizDemo(period[2])]);
+  const [{ data: m, error }, { data: demo }, { data: guests }] = await Promise.all([getQuizMetrics(period[2]), getQuizDemo(period[2]), getQuizGuests(period[2])]);
   const span = period[2] === null ? 'since launch' : `in the last ${period[2]} days`;
   const tile = (label: string, value: string, sub?: string) => (
     <div className="rounded-xl bg-panel2 px-4 py-3">
@@ -389,8 +389,8 @@ async function Metrics({ sp }: { sp: SP }) {
       {m && (
         <>
           <div className="mt-4 grid grid-cols-2 gap-3 lg:grid-cols-4" data-testid="metrics-tiles">
-            {tile('Registered players', nf(m.registered), `+${nf(m.registered_new)} ${span}`)}
-            {tile('Played at least once', nf(m.played), `${pct(m.played, m.registered)} of registered`)}
+            {tile('Players', nf(m.registered), guests ? `${nf(guests.all_with_email)} with an email · ${nf(guests.all_without_email)} without` : `+${nf(m.registered_new)} ${span}`)}
+            {tile('Played at least once', nf(m.played), `${pct(m.played, m.registered)} of players · +${nf(m.registered_new)} new ${span}`)}
             {tile('Active, last 7 days', nf(m.active7), `${nf(m.active_yesterday)} yesterday`)}
             {tile('Came back another day', pct(m.returned, m.played), `${nf(m.returned)} of ${nf(m.played)} players`)}
             {tile('Games played', nf(m.games), `${m.game_players > 0 ? (m.games / m.game_players).toFixed(1) : '0'} per player · + ${nf(m.practice_games)} practice`)}
@@ -398,6 +398,20 @@ async function Metrics({ sp }: { sp: SP }) {
             {tile('Friend challenges', nf(m.challenge_links), `${m.challenge_links > 0 ? (m.challenge_friends / m.challenge_links).toFixed(1) : '0'} friends per link`)}
             {tile('Countries with players', nf(m.countries), `${nf(m.countries_ranked)} in the public ranking`)}
           </div>
+
+          {guests && guests.since && (
+            <div className="mt-5 rounded-xl border border-border bg-panel px-4 py-4" data-testid="metrics-free">
+              <h3 className="text-[14.5px] font-semibold">Playing without an email: from visit to regular player</h3>
+              <p className="mt-1 text-[12.5px] text-textSecondary">Counted since {guests.since}. Page views, not people. A person who plays on two devices without an email counts as two players: quote the players with an email when a figure must be exact.</p>
+              <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-5">
+                {tile('Views of the quiz page', nf(guests.visits))}
+                {tile('Players who joined', nf(guests.players), `${pct(guests.players, guests.visits)} of views`)}
+                {tile('Finished a game', nf(guests.finished), `${pct(guests.finished, guests.players)} of players · ${nf(guests.three)} played 3 or more`)}
+                {tile('Came back another day', nf(guests.returned), `${pct(guests.returned, guests.players)} of players`)}
+                {tile('Added an email', nf(guests.email), `${pct(guests.email, guests.players)} of players`)}
+              </div>
+            </div>
+          )}
 
           {demo && (
             <div className="mt-5 rounded-xl border border-border bg-panel px-4 py-4" data-testid="metrics-guest">

@@ -29,7 +29,7 @@ function load(): Promise<void> {
   return loading;
 }
 
-const RobotCheck = forwardRef<RobotCheckHandle, { lang?: string; onToken: (token: string) => void; onFail?: () => void }>(function RobotCheck({ lang = 'en', onToken, onFail }, ref) {
+const RobotCheck = forwardRef<RobotCheckHandle, { lang?: string; quiet?: boolean; onToken: (token: string) => void; onFail?: () => void }>(function RobotCheck({ lang = 'en', quiet = false, onToken, onFail }, ref) {
   const box = useRef<HTMLDivElement>(null);
   const id = useRef<string | null>(null);
   const cb = useRef({ onToken, onFail });
@@ -50,6 +50,8 @@ const RobotCheck = forwardRef<RobotCheckHandle, { lang?: string; onToken: (token
         if (off || !box.current) return;
         id.current = (window as any).turnstile.render(box.current, {
           sitekey: TURNSTILE_SITE_KEY,
+          // Discret : la case n'apparaît que si Cloudflare a besoin d'un geste du visiteur.
+          appearance: quiet ? 'interaction-only' : 'always',
           language: LANG[lang] ?? lang,
           callback: (token: string) => cb.current.onToken(token),
           'expired-callback': () => cb.current.onToken(''),
@@ -62,10 +64,10 @@ const RobotCheck = forwardRef<RobotCheckHandle, { lang?: string; onToken: (token
       try { if (id.current !== null) (window as any).turnstile?.remove(id.current); } catch {}
       id.current = null;
     };
-  }, [lang]);
+  }, [lang, quiet]);
 
   if (!ROBOT_CHECK_ON) return null;
-  return <div ref={box} className="mt-4 min-h-[65px]" data-testid="robot-check" />;
+  return <div ref={box} className={quiet ? '' : 'mt-4 min-h-[65px]'} data-testid="robot-check" />;
 });
 
 export default RobotCheck;

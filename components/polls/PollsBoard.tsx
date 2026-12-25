@@ -7,6 +7,7 @@ import { browserClient, recoveryClient } from '@/lib/supabase-browser';
 import { AGE_BANDS, USERNAME_RE, USERNAME_RESERVED, cleanUsername, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
 import { formatValue, unitLabel } from '@/lib/format';
 import { X_URL } from '@/lib/site';
+import { KeepScore } from '@/components/quiz/FreePlay';
 import RobotCheck, { ROBOT_CHECK_ON, type RobotCheckHandle } from '@/components/ui/RobotCheck';
 
 // Page /polls : voter, s'inscrire par lien reçu par e-mail, puis voir la réponse et les résultats.
@@ -275,6 +276,13 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
       <div ref={accountRef} className="scroll-mt-24">
         {notice && <p role="status" className="mb-4 rounded-lg border border-border bg-panel px-4 py-3 text-[14.5px] text-text">{notice}</p>}
         {needConfirm && user?.email && <ConfirmEmailPanel email={user.email} sb={sbRef.current} />}
+        {/* Joueur du quiz sans e-mail : un vote demande une adresse, ajoutée ici au même joueur, puis confirmée. */}
+        {needConfirm && user && !user.email && (
+          <div className="mb-4 rounded-xl border border-borderStrong bg-panel p-4 sm:p-5">
+            <p className="mb-3 text-[14.5px] text-textSecondary">Playing the quiz needs no email, but a vote does: one reader, one vote. Your choice is kept in the meantime.</p>
+            <KeepScore lang="en" sb={sbRef.current} open plain />
+          </div>
+        )}
         {!ready ? null : user ? (
           profile === undefined ? null : profile ? (
             <AccountBar
@@ -575,7 +583,7 @@ function AccountBar({ username, email, onSignOut, onDelete }: { username: string
     <div className="rounded-xl border border-border bg-panel px-4 py-3 sm:px-5">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="min-w-0 text-[14.5px] text-textSecondary">
-          Signed in as <strong className="font-semibold text-text">{username}</strong> <span className="break-all text-textMuted">({email})</span>
+          Signed in as <strong className="font-semibold text-text">{username}</strong> {email && <span className="break-all text-textMuted">({email})</span>}
         </p>
         <div className="flex flex-wrap gap-2.5">
           <button type="button" onClick={onSignOut} className={secondary}>Sign out</button>
@@ -757,21 +765,22 @@ function ConfirmEmailPanel({ email, sb }: { email: string; sb: SupabaseClient | 
 // le formulaire e-mail + mot de passe reste seul. C'est le navigateur de quiconque clique sur une publicité Facebook ou Instagram.
 const NO_GOOGLE = /FBAN|FBAV|FB_IAB|FBIOS|Instagram|LinkedInApp|BytedanceWebview|musical_ly|TikTok/i;
 
-type AuthSettings = { google: boolean; apple: boolean; password: boolean };
+type AuthSettings = { google: boolean; apple: boolean; password: boolean; anonymous: boolean; loaded: boolean };
 
 // Ce que le projet Supabase accepte aujourd'hui (réglage public) : les boutons Google et Apple et l'inscription par mot de passe
 // n'apparaissent que s'ils sont activés dans Supabase › Authentication. Aucun bouton mort, aucune variable à tenir à la main.
-function useAuthSettings(): AuthSettings {
-  const [settings, setSettings] = useState<AuthSettings>({ google: false, apple: false, password: false });
+export function useAuthSettings(): AuthSettings {
+  const [settings, setSettings] = useState<AuthSettings>({ google: false, apple: false, password: false, anonymous: false, loaded: false });
   useEffect(() => {
     let off = false;
     fetch(`${process.env.NEXT_PUBLIC_SUPABASE_URL}/auth/v1/settings`, { headers: { apikey: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY! } })
       .then((r) => (r.ok ? r.json() : null))
       .then((j) => {
-        if (off || !j) return;
-        setSettings({ google: !!j.external?.google && !NO_GOOGLE.test(navigator.userAgent), apple: !!j.external?.apple, password: !!j.mailer_autoconfirm && j.external?.email !== false });
+        if (off) return;
+        if (!j) return setSettings((x) => ({ ...x, loaded: true }));
+        setSettings({ loaded: true, anonymous: !!j.external?.anonymous_users, google: !!j.external?.google && !NO_GOOGLE.test(navigator.userAgent), apple: !!j.external?.apple, password: !!j.mailer_autoconfirm && j.external?.email !== false });
       })
-      .catch(() => {});
+      .catch(() => { if (!off) setSettings((x) => ({ ...x, loaded: true })); });
     return () => {
       off = true;
     };

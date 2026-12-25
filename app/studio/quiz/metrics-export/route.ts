@@ -1,5 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
-import { getQuizMetrics } from '@/lib/studio-quiz';
+import { getQuizGuests, getQuizMetrics } from '@/lib/studio-quiz';
 
 export const dynamic = 'force-dynamic';
 
@@ -16,7 +16,7 @@ export async function GET(req: NextRequest) {
   const q = req.nextUrl.searchParams;
   const days = q.get('period') === '7' ? 7 : q.get('period') === 'all' ? null : 30;
   const group = q.get('group') === '50' ? 50 : 0;
-  const { data: m, error } = await getQuizMetrics(days);
+  const [{ data: m, error }, { data: guests }] = await Promise.all([getQuizMetrics(days), getQuizGuests(days)]);
   if (!m) return NextResponse.json({ error: error ?? 'no data' }, { status: 503 });
   const span = days === null ? 'since launch' : `last ${days} days`;
   const rate = (r: number, n: number) => (n > 0 ? Math.round((1000 * r) / n) / 10 : '');
@@ -24,7 +24,8 @@ export async function GET(req: NextRequest) {
     ['Know the World: metrics', new Date().toISOString().slice(0, 10), `period: ${span}`],
     [],
     ['Metric', 'Value'],
-    ['Registered players (all-time)', m.registered],
+    ['Players, with or without an email (all-time)', m.registered],
+    ...(guests ? [['Players with an email (all-time)', guests.all_with_email], ['Players without an email (all-time)', guests.all_without_email]] : []),
     [`New players (${span})`, m.registered_new],
     ['Played at least once (all-time)', m.played],
     ['Active in the last 7 days', m.active7],

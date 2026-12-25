@@ -11,7 +11,7 @@ export const metadata = withShare({
   alternates: { canonical: '/privacy' },
 });
 
-// Chaque phrase décrit ce que fait réellement le site (vérifié dans le code et la base le 22 déc. 2026).
+// Chaque phrase décrit ce que fait réellement le site (vérifié dans le code et la base le 25 déc. 2026).
 // Si une collecte change (compte, jeu, compteur de visites, service extérieur), cette page change dans le même envoi.
 const SECTIONS: [string, string[]][] = [
   ['Reading the site', [
@@ -19,12 +19,12 @@ const SECTIONS: [string, string[]][] = [
     'We count visits as daily totals by page, origin and country. To avoid counting the same visitor twice in a day, a scrambled fingerprint is computed from the network address and the browser. It is erased the next day; the address itself is not stored. Browsers that ask not to be tracked are not counted.',
   ]],
   ['Your account', [
-    'An account is needed to answer polls and to play the quiz beyond one trial game. We keep your email address, your username and your nationality and, only if you give them, your country of residence and your age group.',
+    'You can play the quiz with a username and your nationality, without an email. An account with an email is needed to answer polls and to find your score on another device. For an account we keep your email address, your username and your nationality and, only if you give them, your country of residence and your age group.',
     'Your email is used to sign you in and to send you a code if you forget your password. We do not send newsletters and we do not sell or rent personal data.',
     'If you choose “Continue with Google”, Google sends us your email address, your name and your profile picture. They are stored with your account; your name and picture are never shown on the site. We get no access to your Gmail, contacts or files.',
   ]],
   ['Playing the quiz', [
-    'You can try one quiz game without an account. We record nothing about you for it, only how many trial games are started and finished each day. A note in your browser remembers that you played it and the country you chose, until you have an account.',
+    'If you play without an email, we keep your username, your nationality and your games. Your player is tied to the browser you use: if you clear its data, we cannot find your score again. You can add an email at any time.',
     'We record your games: the questions, your answers, the time taken for each answer and how many times you left the game screen during a question. The last two help us find automated or assisted play; a person decides whether an account is taken out of the rankings.',
     'Your answers count towards the total of your country. Your opponents see your username, your country and your answers to the questions you both played.',
     'After 10 ranked duels, your username, country, rating, number of duels and share of right answers appear in the public ranking of players.',
@@ -33,13 +33,13 @@ const SECTIONS: [string, string[]][] = [
     'Each vote is recorded with its time and cannot be changed. Results are published as totals. Breakdowns by group are only shown for groups of at least 50 voters.',
   ]],
   ['What stays in your browser', [
-    'Your browser keeps your sign-in session, the language you chose for the quiz, and small reminders such as an invitation you opened. Signing out ends the session.',
+    'Your browser keeps your session, with or without an email, the language you chose for the quiz, and small reminders such as an invitation you opened. Signing out ends the session.',
   ]],
   ['Services we rely on', [
-    'Supabase stores accounts and game data. Vercel hosts the site. Resend delivers our sign-in and password emails. Cloudflare Turnstile checks that a sign-up comes from a person. Google handles sign-in if you choose it. Flags, fonts and map outlines are loaded from flagcdn.com, Google Fonts and jsDelivr. These services receive your network address, as any website does.',
+    'Supabase stores accounts and game data. Vercel hosts the site. Resend delivers our sign-in and password emails. Cloudflare Turnstile checks that a new player or a sign-up is a person. Google handles sign-in if you choose it. Flags, fonts and map outlines are loaded from flagcdn.com, Google Fonts and jsDelivr. These services receive your network address, as any website does.',
   ]],
   ['Deleting your account', [
-    'Sign in, open the Polls page and choose to delete your account. Your email, profile, statistics and place in the rankings are removed immediately. Past votes and answers stay in the totals, no longer linked to an account. The username you used in past duels stays visible to the opponents you played; write to us to have it removed.',
+    'In the browser where you play or are signed in, open the Polls page and choose to delete your account. Your email, profile, statistics and place in the rankings are removed immediately. Past votes and answers stay in the totals, no longer linked to an account. The username you used in past duels stays visible to the opponents you played; write to us to have it removed.',
   ]],
   ['Your requests', [
     'You can ask for a copy of your data, a correction, or its deletion. If you live in the European Union, you can also complain to your national data protection authority.',
@@ -51,7 +51,7 @@ export default function PrivacyPage() {
     <AppShell active="">
       <div className="text-[13px] text-textMuted">Privacy</div>
       <h1 className="mt-2.5 font-serif text-[34px] font-semibold leading-[1.05] tracking-[-0.02em] text-text sm:text-[48px]">Privacy</h1>
-      <p className="mt-4 max-w-[760px] text-[17px] leading-[1.55] text-textSecondary">What Statlas keeps about you, why, and how to have it removed. Last updated on 22 December 2026.</p>
+      <p className="mt-4 max-w-[760px] text-[17px] leading-[1.55] text-textSecondary">What Statlas keeps about you, why, and how to have it removed. Last updated on 25 December 2026.</p>
       <div className="mt-8 max-w-[760px]">
         {SECTIONS.map(([title, paragraphs]) => (
           <section key={title} className="border-t border-border py-6">
