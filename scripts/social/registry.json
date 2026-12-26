@@ -713,6 +713,17 @@
       "title": "Know the World: Brazil vs Argentina, first to 50 games (Portuguese and Spanish)",
       "period": "2026",
       "selection": "no figures; threshold of 50 games"
+    },
+    {
+      "slug": "video-quiz-ireland-uk",
+      "made": "2026-12-26",
+      "kind": "video",
+      "format": "quiz_demo",
+      "channel": "facebook",
+      "indicator": "none",
+      "title": "Know the World: Ireland vs United Kingdom, example ranking then example game (ad for Ireland)",
+      "period": "2026",
+      "selection": "example ranking without figures, three quiz questions, 3-3 cliffhanger"
     }
   ]
 }
