@@ -4,6 +4,7 @@ import { useRef, useState } from 'react';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
 import RobotCheck, { ROBOT_CHECK_ON, type RobotCheckHandle } from '@/components/ui/RobotCheck';
 import Flag from '@/components/ui/Flag';
+import { trackStep, type FunnelStep } from '@/lib/quiz-funnel';
 import { cleanUsername, USERNAME_RE, USERNAME_RESERVED } from '@/lib/polls';
 import { countryName, localeOf, type QuizLang } from '@/lib/quiz-i18n';
 import { flagEmoji, type QuizInvite } from '@/lib/quiz';
@@ -44,26 +45,31 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
     if (!sb || busy) return;
     const form = new FormData(e.currentTarget);
     const username = String(form.get('username') ?? '').trim(), nationality_id = String(form.get('nationality_id') ?? '');
-    if (!USERNAME_RE.test(username)) return setError(r.eUsername);
-    if (USERNAME_RESERVED(username)) return setError(r.eReserved);
-    if (!nationality_id) return setError(r.eNationality.split(/(?<=[.。])\s*/)[0]);
+    const refuse = (msg: string) => { trackStep(sb, 'form'); setError(msg); };
+    if (!USERNAME_RE.test(username)) return refuse(r.eUsername);
+    if (USERNAME_RESERVED(username)) return refuse(r.eReserved);
+    if (!nationality_id) return refuse(r.eNationality.split(/(?<=[.。])\s*/)[0]);
+    trackStep(sb, 'tap');
     setBusy(true); setError(''); onJoining(true);
-    const stop = (msg: string) => { setBusy(false); onJoining(false); setError(msg); };
+    const stop = (msg: string, step: FunnelStep) => { trackStep(sb, step); setBusy(false); onJoining(false); setError(msg); };
     const free = await sb.rpc('quiz_username_free', { p_name: username });
-    if (free.data === false) return stop(f.taken);
+    if (free.data === false) return stop(f.taken, 'form');
     let id = user?.id ?? null;
     if (!id && ROBOT_CHECK_ON) {
       for (let i = 0; i < 40 && !token.current && !down.current; i++) await new Promise((ok) => setTimeout(ok, 200));
-      if (!token.current) return stop(down.current ? r.eCheckLoad : r.eCheck);
+      if (!token.current) return stop(down.current ? r.eCheckLoad : r.eCheck, 'check');
     }
     if (!id) {
       const res = await sb.auth.signInAnonymously({ options: { captchaToken: ROBOT_CHECK_ON ? token.current : undefined } });
       robotRef.current?.reset();
-      if (res.error || !res.data.user) return stop(/captcha/i.test(res.error?.message ?? '') ? r.eCheck : res.error?.status === 429 ? r.eTooMany : f.joinFailed);
+      if (res.error || !res.data.user) {
+        const robot = /captcha/i.test(res.error?.message ?? '');
+        return stop(robot ? r.eCheck : res.error?.status === 429 ? r.eTooMany : f.joinFailed, robot ? 'check' : 'error');
+      }
       id = res.data.user.id;
     }
     const { error: err } = await sb.from('reader_profiles').insert({ id, username, nationality_id });
-    if (err) return stop(err.code === '23505' ? f.taken : err.code === 'P0002' ? r.eReserved : f.joinFailed);
+    if (err) return stop(err.code === '23505' ? f.taken : err.code === 'P0002' ? r.eReserved : f.joinFailed, err.code === '23505' || err.code === 'P0002' ? 'form' : 'error');
     onJoined({ username, nationality_id });
   };
 

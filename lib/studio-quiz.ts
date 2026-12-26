@@ -45,5 +45,9 @@ export const getQuizMetrics = (days: number | null) => call<QMetrics>('studio_qu
 // Joueurs arrivés sans e-mail (migration 098).
 export type QGuests = { since: string | null; visits: number; players: number; finished: number; three: number; returned: number; email: number; all_with_email: number; all_without_email: number };
 export const getQuizGuests = (days: number | null) => call<QGuests>('studio_quiz_guests', { p_days: days });
+// Où les visiteurs s'arrêtent avant de jouer (migration 100).
+export type QFunnelCounts = { view: number; tap: number; form: number; check: number; error: number; start: number; finish: number; again: number };
+export type QFunnel = { since: string | null; total: QFunnelCounts; rows: (QFunnelCounts & { source: string; country: string })[] };
+export const getQuizFunnel = (days: number | null) => call<QFunnel>('studio_quiz_funnel', { p_days: days });
 export type QDemo = { since: string | null; visits: number; start: number; finish: number; signup: number };
 export const getQuizDemo = (days: number | null) => call<QDemo>('studio_quiz_demo', { p_days: days });

@@ -23,6 +23,7 @@ import { CHALLENGE_KEY, ChallengeInvite, ChallengeReady, RematchAfter, RematchIn
 import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
 import type { QuizBot, QuizInvite, QuizRace } from '@/lib/quiz';
 import { QUIZ_GUEST_UI, fillGuest } from '@/lib/quiz-guest-i18n';
+import { trackStep } from '@/lib/quiz-funnel';
 import { FreeStart, KeepScore, OtherPlayer, type FreePlayer } from '@/components/quiz/FreePlay';
 import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
 import Flag from '@/components/ui/Flag';
@@ -179,8 +180,9 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
     if (!sb || phase === 'starting') return;
     setError('');
     setPhase('starting');
+    trackStep(sb, 'tap');
     const { data, error: err } = await sb.rpc('quiz_demo_start');
-    if (err || !data) { setPhase('idle'); setSignIn(true); return; }
+    if (err || !data) { trackStep(sb, 'error'); setPhase('idle'); setSignIn(true); return; }
     const g = data as GuestGame;
     guest.current = g;
     sending.current = false;
@@ -378,6 +380,22 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   const opp = game?.duel?.opponent ?? bot ?? null;
   const free = auth.anonymous && !signIn && ready && !playing;
   const showFree = free && !final && (joinBusy || !user || (anonymous && profile === null));
+  // Compteur anonyme (migration 100) : écran de départ vu par un visiteur, première partie commencée, finie, puis une deuxième.
+  const stranger = showFree || (ready && auth.loaded && !user && !signIn && !guestDone && !invite && !playing);
+  useEffect(() => {
+    if (!stranger) return;
+    // Un joueur déjà connu voit passer cet écran un instant, le temps de lire son profil : on attend avant de compter.
+    const timer = setTimeout(() => trackStep(sbRef.current, 'view'), 700);
+    return () => clearTimeout(timer);
+  }, [stranger]);
+  const gamesSeen = useRef(new Set<string>());
+  const gameId = game?.game_id;
+  useEffect(() => {
+    if (!playing || !gameId) return;
+    gamesSeen.current.add(gameId);
+    trackStep(sbRef.current, gamesSeen.current.size > 1 ? 'again' : 'start');
+  }, [playing, gameId]);
+  useEffect(() => { if (phase === 'done') trackStep(sbRef.current, 'finish'); }, [phase]);
   const openInvite = invite && invite.open && !invite.played && invite.mine !== true ? invite : null;
   return (
     <div className="max-w-3xl" lang={localeOf(lang)}>

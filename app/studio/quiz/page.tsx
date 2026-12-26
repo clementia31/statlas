@@ -2,7 +2,7 @@ import Link from 'next/link';
 import StudioShell, { Eyebrow, Notice } from '@/components/studio/Shell';
 import SubmitButton from '@/components/studio/SubmitButton';
 import { QUIZ_LANGS, findCountries, findPrompts, optionText, questionText, type QuizI18n } from '@/lib/quiz-i18n';
-import { getQuizByNationality, getQuizDemo, getQuizExamples, getQuizGuests, getQuizMetrics, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
+import { getQuizByNationality, getQuizDemo, getQuizExamples, getQuizFunnel, getQuizGuests, getQuizMetrics, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
 import { approveQuestion, deleteProposal, postponeQuestion, removeModel, removeQuestion, restoreModel, restoreQuestion, setModelLevel } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -359,7 +359,7 @@ const PERIODS: [string, string, number | null][] = [['7', '7 days', 7], ['30', '
 
 async function Metrics({ sp }: { sp: SP }) {
   const period = PERIODS.find((p) => p[0] === sp.period) ?? PERIODS[1];
-  const [{ data: m, error }, { data: demo }, { data: guests }] = await Promise.all([getQuizMetrics(period[2]), getQuizDemo(period[2]), getQuizGuests(period[2])]);
+  const [{ data: m, error }, { data: demo }, { data: guests }, { data: funnel }] = await Promise.all([getQuizMetrics(period[2]), getQuizDemo(period[2]), getQuizGuests(period[2]), getQuizFunnel(period[2])]);
   const span = period[2] === null ? 'since launch' : `in the last ${period[2]} days`;
   const tile = (label: string, value: string, sub?: string) => (
     <div className="rounded-xl bg-panel2 px-4 py-3">
@@ -398,6 +398,37 @@ async function Metrics({ sp }: { sp: SP }) {
             {tile('Friend challenges', nf(m.challenge_links), `${m.challenge_links > 0 ? (m.challenge_friends / m.challenge_links).toFixed(1) : '0'} friends per link`)}
             {tile('Countries with players', nf(m.countries), `${nf(m.countries_ranked)} in the public ranking`)}
           </div>
+
+          {funnel && (
+            <div className="mt-5 rounded-xl border border-border bg-panel px-4 py-4" data-testid="metrics-funnel">
+              <h3 className="text-[14.5px] font-semibold">Where new visitors stop</h3>
+              <p className="mt-1 text-[12.5px] text-textSecondary">{funnel.since ? `Counted since ${funnel.since}. ` : 'Nothing counted yet. '}Visitors without an account, each step once per visit. Anonymous totals. Your own tests in a private window are counted too.</p>
+              <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-5">
+                {tile('Saw the first screen', nf(funnel.total.view))}
+                {tile('Pressed Play', nf(funnel.total.tap), `${pct(funnel.total.tap, funnel.total.view)} of those who saw it`)}
+                {tile('Started a game', nf(funnel.total.start), `${pct(funnel.total.start, funnel.total.view)} of those who saw it`)}
+                {tile('Finished it', nf(funnel.total.finish), `${pct(funnel.total.finish, funnel.total.start)} of started`)}
+                {tile('Played again', nf(funnel.total.again), `${pct(funnel.total.again, funnel.total.finish)} of finished`)}
+              </div>
+              <p className="mt-3 text-[13px] text-textSecondary">Blocked on the way: <strong className="font-semibold text-text">{nf(funnel.total.form)}</strong> form refused (empty field, username taken) · <strong className="font-semibold text-text">{nf(funnel.total.check)}</strong> robot check · <strong className="font-semibold text-text">{nf(funnel.total.error)}</strong> technical error</p>
+              {funnel.rows.length > 0 && (
+                <div className="mt-3 overflow-x-auto">
+                  <table className="w-full min-w-[640px] text-[13px]">
+                    <thead><tr className="text-left text-[12.5px] text-textSecondary">{['Came from', 'Country', 'Saw it', 'Pressed Play', 'Started', 'Finished', 'Again', 'Blocked'].map((h, i) => <th key={h} className={`py-1.5 font-normal ${i > 1 ? 'text-right' : ''}`}>{h}</th>)}</tr></thead>
+                    <tbody>
+                      {funnel.rows.map((r) => (
+                        <tr key={`${r.source}|${r.country}`} className="border-t border-border">
+                          <td className="py-1.5 pr-3">{r.source}</td>
+                          <td className="py-1.5 pr-3">{r.country || '—'}</td>
+                          {[r.view, r.tap, r.start, r.finish, r.again, r.form + r.check + r.error].map((v, i) => <td key={i} className="py-1.5 text-right tabular-nums">{nf(v)}</td>)}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+            </div>
+          )}
 
           {guests && guests.since && (
             <div className="mt-5 rounded-xl border border-border bg-panel px-4 py-4" data-testid="metrics-free">
