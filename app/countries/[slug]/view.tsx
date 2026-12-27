@@ -68,6 +68,14 @@ export default async function CountryPage({ params, searchParams }: { params: { 
   factRows.push(['Region', `${regionOf(entity.iso_code)}${entity.iso_code && ISO[entity.iso_code]?.[2] ? ' · ' + ISO[entity.iso_code][2] : ''}`]);
   if (facts?.official_languages?.length) factRows.push(['Languages', facts.official_languages.join(', ')]);
   if (facts?.currency_code) factRows.push(['Currency', `${currencyName ?? facts.currency_code} (${facts.currency_code})`]);
+  // Monnaie d'avant l'euro (migration 102, Banque centrale européenne).
+  if (facts?.former_currency_name && facts.euro_since) {
+    const cash = facts.euro_cash_since && facts.euro_cash_since !== facts.euro_since ? `, cash since ${facts.euro_cash_since}` : '';
+    factRows.push(['Before the euro', <>
+      {facts.former_currency_name} ({facts.former_currency_code})
+      <span className="block text-[12.5px] text-textMuted">1 € = {Number(facts.euro_rate)} {facts.former_currency_code} · euro since {facts.euro_since}{cash} · European Central Bank</span>
+    </>]);
+  }
   if (facts?.area_km2) factRows.push(['Area', `${new Intl.NumberFormat('en-US').format(Number(facts.area_km2))} km²`]);
   if (facts?.borders_iso3) factRows.push(['Land borders', facts.borders_iso3.length === 0 ? 'None' : `${facts.borders_iso3.length} ${facts.borders_iso3.length === 1 ? 'country' : 'countries'}`]);
   if (facts) factRows.push(['Landlocked', facts.landlocked ? 'Yes' : 'No']);
