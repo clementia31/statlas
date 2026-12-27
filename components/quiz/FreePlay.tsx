@@ -5,7 +5,7 @@ import type { SupabaseClient, User } from '@supabase/supabase-js';
 import RobotCheck, { ROBOT_CHECK_ON, type RobotCheckHandle } from '@/components/ui/RobotCheck';
 import Flag from '@/components/ui/Flag';
 import { trackStep, type FunnelStep } from '@/lib/quiz-funnel';
-import { cleanUsername, USERNAME_RE, USERNAME_RESERVED } from '@/lib/polls';
+import { cleanUsername, USERNAME_IS_EMAIL, USERNAME_RE, USERNAME_RESERVED } from '@/lib/polls';
 import { countryName, localeOf, type QuizLang } from '@/lib/quiz-i18n';
 import { flagEmoji, type QuizInvite } from '@/lib/quiz';
 import { READER_UI } from '@/lib/reader-i18n';
@@ -32,13 +32,13 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
   const f = QUIZ_FREE_UI[lang], g = QUIZ_GUEST_UI[lang], r = READER_UI[lang], fr = QUIZ_FRIEND_UI[lang];
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
-  const [fixed, setFixed] = useState(false);
+  const [fixed, setFixed] = useState('');
   const robotRef = useRef<RobotCheckHandle>(null);
   // Le test anti-robot se fait en silence : si le joueur est plus rapide que lui, on attend son feu vert quelques secondes.
   const token = useRef('');
   const down = useRef(false);
   const list = countries.map((c) => ({ id: c.id, iso: c.iso, name: countryName(c.iso, lang, c.name) })).sort((a, b) => a.name.localeCompare(b.name, localeOf(lang)));
-  const tidy = (el: HTMLInputElement) => { const v = cleanUsername(el.value); if (v !== el.value) { el.value = v; setFixed(true); } };
+  const tidy = (el: HTMLInputElement) => { const v = cleanUsername(el.value); if (v !== el.value) { setFixed(/.@/.test(el.value) ? r.eEmailName : r.eUsername); el.value = v; } };
 
   const submit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -47,6 +47,7 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
     const username = String(form.get('username') ?? '').trim(), nationality_id = String(form.get('nationality_id') ?? '');
     const refuse = (msg: string) => { trackStep(sb, 'form'); setError(msg); };
     if (!USERNAME_RE.test(username)) return refuse(r.eUsername);
+    if (USERNAME_IS_EMAIL(username)) return refuse(r.eEmailName);
     if (USERNAME_RESERVED(username)) return refuse(r.eReserved);
     if (!nationality_id) return refuse(r.eNationality.split(/(?<=[.。])\s*/)[0]);
     trackStep(sb, 'tap');
@@ -88,7 +89,7 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
       )}
       <div className="mt-3 grid gap-2.5 sm:mt-4 sm:grid-cols-2 sm:items-end sm:gap-3">
         <label className="block text-[14px] font-medium text-text">{f.username}
-          <input name="username" required minLength={3} maxLength={30} autoComplete="username" autoCapitalize="none" spellCheck={false} className={field} data-testid="free-username"
+          <input name="username" required minLength={3} maxLength={30} autoComplete="nickname" autoCapitalize="none" spellCheck={false} className={field} data-testid="free-username"
             onInput={(e) => { if (!(e.nativeEvent as InputEvent).isComposing) tidy(e.currentTarget); }} onCompositionEnd={(e) => tidy(e.currentTarget)} onBlur={(e) => tidy(e.currentTarget)} />
         </label>
         <label className="block text-[14px] font-medium text-text">{f.nationality}
@@ -98,7 +99,7 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
           </select>
         </label>
       </div>
-      {fixed && <p role="status" className="mt-1.5 text-[13px] text-textSecondary">{r.eUsername}</p>}
+      {fixed && <p role="status" className="mt-1.5 text-[13px] text-textSecondary">{fixed}</p>}
       {!user && <div className="[&>div:not(:empty)]:mt-3"><RobotCheck ref={robotRef} quiet lang={lang} onToken={(tk) => { token.current = tk; if (tk) down.current = false; }} onFail={() => { down.current = true; }} /></div>}
       {error && <p role="alert" className={alertBox}>{error}</p>}
       <div className="mt-3 flex flex-col sm:mt-4 gap-2.5 sm:flex-row">

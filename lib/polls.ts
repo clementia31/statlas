@@ -40,7 +40,10 @@ export const AGE_BANDS: [string, string][] = [
 
 export const USERNAME_RE = /^[A-Za-z0-9_.-]{3,30}$/;
 // Ce que le formulaire garde d'un pseudo pendant la saisie : lettres sans accent, chiffres, point, tiret, tiret bas, 30 signes au plus.
-export const cleanUsername = (v: string) => v.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '_').replace(/[^A-Za-z0-9_.-]/g, '').slice(0, 30);
+// Une adresse e-mail collée ou proposée par le navigateur perd tout ce qui suit le « @ » : le pseudo est public.
+export const cleanUsername = (v: string) => v.replace(/^@+/, '').split('@')[0].normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/\s+/g, '_').replace(/[^A-Za-z0-9_.-]/g, '').slice(0, 30);
+// Pseudo qui reste une adresse e-mail (même règle dans la base, migration 103).
+export const USERNAME_IS_EMAIL = (u: string) => /(gmail|googlemail|hotmail|protonmail|icloud|yahoo)\.?[a-z]{0,3}(\.[a-z]{0,3})?$/i.test(u) || /(outlook|live|orange|free|sfr|laposte|wanadoo|gmx|web|libero|mail|bol|uol|qq|yandex)\.[a-z]{2,3}(\.[a-z]{2})?$/i.test(u) || /\.(com|net|org|edu)(\.[a-z]{2})?$/i.test(u);
 // Pseudos réservés (le même contrôle est dans la base, migration 083 : c'est elle qui fait foi).
 export const USERNAME_RESERVED = (u: string) => /(statlas|admin|moderat|official|support|gazette|know.?the.?world)/i.test(u) || ['atlas', 'mercator', 'meridian', 'compass', 'almanac', 'gazetteer', 'bot', 'system', 'staff', 'team'].includes(u.toLowerCase());
 

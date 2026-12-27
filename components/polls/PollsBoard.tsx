@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
 import { browserClient, recoveryClient } from '@/lib/supabase-browser';
-import { AGE_BANDS, USERNAME_RE, USERNAME_RESERVED, cleanUsername, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
+import { AGE_BANDS, USERNAME_IS_EMAIL, USERNAME_RE, USERNAME_RESERVED, cleanUsername, endsAt, loadPollLinks, loadPolls, pollState, type Poll, type PollLinks } from '@/lib/polls';
 import { formatValue, unitLabel } from '@/lib/format';
 import { X_URL } from '@/lib/site';
 import { KeepScore } from '@/components/quiz/FreePlay';
@@ -625,21 +625,21 @@ function ProfileFields({ countries: all, idPrefix, defaults = {}, lang = 'en' }:
   const countries = localCountries(all, lang);
   // Le pseudo se corrige tout seul pendant la saisie (retour de Clem, 22 déc. 2026 : une erreur après coup « fait galérer ») :
   // accents retirés, espaces changés en tiret bas, tout autre signe enlevé. Une ligne explique alors la règle.
-  const [fixed, setFixed] = useState(false);
+  const [fixed, setFixed] = useState('');
   const tidy = (el: HTMLInputElement) => {
     const clean = cleanUsername(el.value);
-    if (clean !== el.value) { el.value = clean; setFixed(true); }
+    if (clean !== el.value) { setFixed(/.@/.test(el.value) ? r.eEmailName : r.eUsername); el.value = clean; }
   };
   return (
     <>
       <label className={lab}>
         {r.username}
-        <input name="username" required minLength={3} maxLength={30} pattern="[A-Za-z0-9_.\-]{3,30}" autoComplete="username" placeholder="datafan42" className={`mt-1 ${field}`} id={`${idPrefix}-username`}
+        <input name="username" required minLength={3} maxLength={30} pattern="[A-Za-z0-9_.\-]{3,30}" autoComplete="nickname" placeholder="datafan42" className={`mt-1 ${field}`} id={`${idPrefix}-username`}
           aria-describedby={fixed ? `${idPrefix}-username-note` : undefined}
           onInput={(e) => { if (!(e.nativeEvent as InputEvent).isComposing) tidy(e.currentTarget); }}
           onCompositionEnd={(e) => tidy(e.currentTarget)}
           onBlur={(e) => tidy(e.currentTarget)} />
-        {fixed && <span id={`${idPrefix}-username-note`} role="status" className="mt-1 block text-[13px] font-normal text-textSecondary">{r.eUsername}</span>}
+        {fixed && <span id={`${idPrefix}-username-note`} role="status" className="mt-1 block text-[13px] font-normal text-textSecondary">{fixed}</span>}
       </label>
       <label className={lab}>
         {r.nationality}
@@ -678,6 +678,7 @@ function ConsentBox({ lang = 'en' }: { lang?: QuizLang }) {
 function profileValues(form: FormData, r: ReaderUi = READER_UI.en): ProfileValues | string {
   const username = String(form.get('username') ?? '').trim();
   if (!USERNAME_RE.test(username)) return r.eUsername;
+  if (USERNAME_IS_EMAIL(username)) return r.eEmailName;
   if (USERNAME_RESERVED(username)) return r.eReserved;
   const pickId = (k: string) => String(form.get(k) ?? '') || null;
   const nationality_id = pickId('nationality_id');
