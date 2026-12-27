@@ -757,6 +757,17 @@
       "title": "Know the World: Germany vs United Kingdom, example ranking then example game (German, ad for Germany)",
       "period": "2026",
       "selection": "example ranking without figures (Germany, United Kingdom, France, Italy, Netherlands), three quiz questions, 3-3 cliffhanger"
+    },
+    {
+      "slug": "video-quiz-uk-germany-en",
+      "made": "2026-12-27",
+      "kind": "video",
+      "format": "quiz_demo",
+      "channel": "facebook",
+      "indicator": "none",
+      "title": "Know the World: United Kingdom vs Germany, whose side are you on (English, ad for the UK)",
+      "period": "2026",
+      "selection": "example ranking without figures (United Kingdom, Germany, France, Italy, Spain), three quiz questions, 3-3 cliffhanger"
     }
   ]
 }
