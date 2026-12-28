@@ -1,0 +1,8858 @@
+[
+{
+"theme": "history",
+"question": "In which country is the Acropolis of Athens?",
+"options": [
+"Egypt",
+"Italy",
+"Turkey",
+"Greece"
+],
+"answer": 3,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "L’Acropole d’Athènes : dans quel pays se trouve ce site ?",
+"options": [
+"Égypte",
+"Italie",
+"Turquie",
+"Grèce"
+]
+},
+"es": {
+"question": "La Acrópolis de Atenas: ¿en qué país está este lugar?",
+"options": [
+"Egipto",
+"Italia",
+"Turquía",
+"Grecia"
+]
+},
+"pt": {
+"question": "A Acrópole de Atenas: em que país fica este lugar?",
+"options": [
+"Egito",
+"Itália",
+"Turquia",
+"Grécia"
+]
+},
+"it": {
+"question": "L’Acropoli di Atene: in quale paese si trova questo sito?",
+"options": [
+"Egitto",
+"Italia",
+"Turchia",
+"Grecia"
+]
+},
+"ru": {
+"question": "Афинский акрополь: в какой стране находится это место?",
+"options": [
+"Египет",
+"Италия",
+"Турция",
+"Греция"
+]
+},
+"zh": {
+"question": "雅典卫城位于哪个国家？",
+"options": [
+"埃及",
+"意大利",
+"土耳其",
+"希腊"
+]
+},
+"ja": {
+"question": "アテネのアクロポリスはどの国にある？",
+"options": [
+"エジプト",
+"イタリア",
+"トルコ",
+"ギリシャ"
+]
+},
+"tr": {
+"question": "Atina Akropolisi: Burası hangi ülkededir?",
+"options": [
+"Mısır",
+"İtalya",
+"Türkiye",
+"Yunanistan"
+]
+},
+"de": {
+"question": "Die Akropolis von Athen: In welchem Land liegt dieser Ort?",
+"options": [
+"Ägypten",
+"Italien",
+"Türkei",
+"Griechenland"
+]
+},
+"id": {
+"question": "Akropolis Athena: di negara mana tempat ini berada?",
+"options": [
+"Mesir",
+"Italia",
+"Turki",
+"Yunani"
+]
+},
+"el": {
+"question": "Η Ακρόπολη των Αθηνών: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αίγυπτος",
+"Ιταλία",
+"Τουρκία",
+"Ελλάδα"
+]
+},
+"pl": {
+"question": "Akropol ateński: w którym kraju znajduje się to miejsce?",
+"options": [
+"Egipt",
+"Włochy",
+"Turcja",
+"Grecja"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Alhambra?",
+"options": [
+"Italy",
+"Spain",
+"Morocco",
+"Portugal"
+],
+"answer": 1,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "L’Alhambra : dans quel pays se trouve ce site ?",
+"options": [
+"Italie",
+"Espagne",
+"Maroc",
+"Portugal"
+]
+},
+"es": {
+"question": "La Alhambra: ¿en qué país está este lugar?",
+"options": [
+"Italia",
+"España",
+"Marruecos",
+"Portugal"
+]
+},
+"pt": {
+"question": "A Alhambra: em que país fica este lugar?",
+"options": [
+"Itália",
+"Espanha",
+"Marrocos",
+"Portugal"
+]
+},
+"it": {
+"question": "L’Alhambra: in quale paese si trova questo sito?",
+"options": [
+"Italia",
+"Spagna",
+"Marocco",
+"Portogallo"
+]
+},
+"ru": {
+"question": "Альгамбра: в какой стране находится это место?",
+"options": [
+"Италия",
+"Испания",
+"Марокко",
+"Португалия"
+]
+},
+"zh": {
+"question": "阿尔罕布拉宫位于哪个国家？",
+"options": [
+"意大利",
+"西班牙",
+"摩洛哥",
+"葡萄牙"
+]
+},
+"ja": {
+"question": "アルハンブラ宮殿はどの国にある？",
+"options": [
+"イタリア",
+"スペイン",
+"モロッコ",
+"ポルトガル"
+]
+},
+"tr": {
+"question": "Elhamra Sarayı: Burası hangi ülkededir?",
+"options": [
+"İtalya",
+"İspanya",
+"Fas",
+"Portekiz"
+]
+},
+"de": {
+"question": "Die Alhambra: In welchem Land liegt dieser Ort?",
+"options": [
+"Italien",
+"Spanien",
+"Marokko",
+"Portugal"
+]
+},
+"id": {
+"question": "Alhambra: di negara mana tempat ini berada?",
+"options": [
+"Italia",
+"Spanyol",
+"Maroko",
+"Portugal"
+]
+},
+"el": {
+"question": "Η Αλάμπρα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιταλία",
+"Ισπανία",
+"Μαρόκο",
+"Πορτογαλία"
+]
+},
+"pl": {
+"question": "Alhambra: w którym kraju znajduje się to miejsce?",
+"options": [
+"Włochy",
+"Hiszpania",
+"Maroko",
+"Portugalia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Palace of Versailles?",
+"options": [
+"France",
+"Belgium",
+"Austria",
+"Italy"
+],
+"answer": 0,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le château de Versailles : dans quel pays se trouve ce site ?",
+"options": [
+"France",
+"Belgique",
+"Autriche",
+"Italie"
+]
+},
+"es": {
+"question": "El palacio de Versalles: ¿en qué país está este lugar?",
+"options": [
+"Francia",
+"Bélgica",
+"Austria",
+"Italia"
+]
+},
+"pt": {
+"question": "O Palácio de Versalhes: em que país fica este lugar?",
+"options": [
+"França",
+"Bélgica",
+"Áustria",
+"Itália"
+]
+},
+"it": {
+"question": "La reggia di Versailles: in quale paese si trova questo sito?",
+"options": [
+"Francia",
+"Belgio",
+"Austria",
+"Italia"
+]
+},
+"ru": {
+"question": "Версальский дворец: в какой стране находится это место?",
+"options": [
+"Франция",
+"Бельгия",
+"Австрия",
+"Италия"
+]
+},
+"zh": {
+"question": "凡尔赛宫位于哪个国家？",
+"options": [
+"法国",
+"比利时",
+"奥地利",
+"意大利"
+]
+},
+"ja": {
+"question": "ヴェルサイユ宮殿はどの国にある？",
+"options": [
+"フランス",
+"ベルギー",
+"オーストリア",
+"イタリア"
+]
+},
+"tr": {
+"question": "Versay Sarayı: Burası hangi ülkededir?",
+"options": [
+"Fransa",
+"Belçika",
+"Avusturya",
+"İtalya"
+]
+},
+"de": {
+"question": "Das Schloss Versailles: In welchem Land liegt dieser Ort?",
+"options": [
+"Frankreich",
+"Belgien",
+"Österreich",
+"Italien"
+]
+},
+"id": {
+"question": "Istana Versailles: di negara mana tempat ini berada?",
+"options": [
+"Prancis",
+"Belgia",
+"Austria",
+"Italia"
+]
+},
+"el": {
+"question": "Το Ανάκτορο των Βερσαλλιών: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Γαλλία",
+"Βέλγιο",
+"Αυστρία",
+"Ιταλία"
+]
+},
+"pl": {
+"question": "Pałac wersalski: w którym kraju znajduje się to miejsce?",
+"options": [
+"Francja",
+"Belgia",
+"Austria",
+"Włochy"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Great Barrier Reef?",
+"options": [
+"Australia",
+"Indonesia",
+"Fiji",
+"New Zealand"
+],
+"answer": 0,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La Grande Barrière de corail : dans quel pays se trouve ce site ?",
+"options": [
+"Australie",
+"Indonésie",
+"Fidji",
+"Nouvelle-Zélande"
+]
+},
+"es": {
+"question": "La Gran Barrera de Coral: ¿en qué país está este lugar?",
+"options": [
+"Australia",
+"Indonesia",
+"Fiyi",
+"Nueva Zelanda"
+]
+},
+"pt": {
+"question": "A Grande Barreira de Coral: em que país fica este lugar?",
+"options": [
+"Austrália",
+"Indonésia",
+"Fiji",
+"Nova Zelândia"
+]
+},
+"it": {
+"question": "La Grande barriera corallina: in quale paese si trova questo sito?",
+"options": [
+"Australia",
+"Indonesia",
+"Figi",
+"Nuova Zelanda"
+]
+},
+"ru": {
+"question": "Большой Барьерный риф: в какой стране находится это место?",
+"options": [
+"Австралия",
+"Индонезия",
+"Фиджи",
+"Новая Зеландия"
+]
+},
+"zh": {
+"question": "大堡礁位于哪个国家？",
+"options": [
+"澳大利亚",
+"印度尼西亚",
+"斐济",
+"新西兰"
+]
+},
+"ja": {
+"question": "グレート・バリア・リーフはどの国にある？",
+"options": [
+"オーストラリア",
+"インドネシア",
+"フィジー",
+"ニュージーランド"
+]
+},
+"tr": {
+"question": "Büyük Set Resifi: Burası hangi ülkededir?",
+"options": [
+"Avustralya",
+"Endonezya",
+"Fiji",
+"Yeni Zelanda"
+]
+},
+"de": {
+"question": "Das Great Barrier Reef: In welchem Land liegt dieser Ort?",
+"options": [
+"Australien",
+"Indonesien",
+"Fidschi",
+"Neuseeland"
+]
+},
+"id": {
+"question": "Karang Penghalang Besar: di negara mana tempat ini berada?",
+"options": [
+"Australia",
+"Indonesia",
+"Fiji",
+"Selandia Baru"
+]
+},
+"el": {
+"question": "Ο Μεγάλος Κοραλλιογενής Ύφαλος: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αυστραλία",
+"Ινδονησία",
+"Φίτζι",
+"Νέα Ζηλανδία"
+]
+},
+"pl": {
+"question": "Wielka Rafa Koralowa: w którym kraju znajduje się to miejsce?",
+"options": [
+"Australia",
+"Indonezja",
+"Fidżi",
+"Nowa Zelandia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the Galápagos Islands?",
+"options": [
+"Chile",
+"Peru",
+"Ecuador",
+"Mexico"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Les îles Galápagos : dans quel pays se trouve ce site ?",
+"options": [
+"Chili",
+"Pérou",
+"Équateur",
+"Mexique"
+]
+},
+"es": {
+"question": "Las islas Galápagos: ¿en qué país está este lugar?",
+"options": [
+"Chile",
+"Perú",
+"Ecuador",
+"México"
+]
+},
+"pt": {
+"question": "As Ilhas Galápagos: em que país fica este lugar?",
+"options": [
+"Chile",
+"Peru",
+"Equador",
+"México"
+]
+},
+"it": {
+"question": "Le isole Galápagos: in quale paese si trova questo sito?",
+"options": [
+"Cile",
+"Perù",
+"Ecuador",
+"Messico"
+]
+},
+"ru": {
+"question": "Галапагосские острова: в какой стране находится это место?",
+"options": [
+"Чили",
+"Перу",
+"Эквадор",
+"Мексика"
+]
+},
+"zh": {
+"question": "加拉帕戈斯群岛位于哪个国家？",
+"options": [
+"智利",
+"秘鲁",
+"厄瓜多尔",
+"墨西哥"
+]
+},
+"ja": {
+"question": "ガラパゴス諸島はどの国にある？",
+"options": [
+"チリ",
+"ペルー",
+"エクアドル",
+"メキシコ"
+]
+},
+"tr": {
+"question": "Galápagos Adaları: Burası hangi ülkededir?",
+"options": [
+"Şili",
+"Peru",
+"Ekvador",
+"Meksika"
+]
+},
+"de": {
+"question": "Die Galapagosinseln: In welchem Land liegt dieser Ort?",
+"options": [
+"Chile",
+"Peru",
+"Ecuador",
+"Mexiko"
+]
+},
+"id": {
+"question": "Kepulauan Galápagos: di negara mana tempat ini berada?",
+"options": [
+"Cile",
+"Peru",
+"Ekuador",
+"Meksiko"
+]
+},
+"el": {
+"question": "Τα νησιά Γκαλάπαγκος: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Χιλή",
+"Περού",
+"Ισημερινός",
+"Μεξικό"
+]
+},
+"pl": {
+"question": "Wyspy Galapagos: w którym kraju znajduje się to miejsce?",
+"options": [
+"Chile",
+"Peru",
+"Ekwador",
+"Meksyk"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Serengeti National Park?",
+"options": [
+"Ethiopia",
+"Namibia",
+"Tanzania",
+"South Africa"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le parc national du Serengeti : dans quel pays se trouve ce site ?",
+"options": [
+"Éthiopie",
+"Namibie",
+"Tanzanie",
+"Afrique du Sud"
+]
+},
+"es": {
+"question": "El parque nacional Serengueti: ¿en qué país está este lugar?",
+"options": [
+"Etiopía",
+"Namibia",
+"Tanzania",
+"Sudáfrica"
+]
+},
+"pt": {
+"question": "O Parque Nacional do Serengeti: em que país fica este lugar?",
+"options": [
+"Etiópia",
+"Namíbia",
+"Tanzânia",
+"África do Sul"
+]
+},
+"it": {
+"question": "Il parco nazionale del Serengeti: in quale paese si trova questo sito?",
+"options": [
+"Etiopia",
+"Namibia",
+"Tanzania",
+"Sudafrica"
+]
+},
+"ru": {
+"question": "Национальный парк Серенгети: в какой стране находится это место?",
+"options": [
+"Эфиопия",
+"Намибия",
+"Танзания",
+"Южно-Африканская Республика"
+]
+},
+"zh": {
+"question": "塞伦盖蒂国家公园位于哪个国家？",
+"options": [
+"埃塞俄比亚",
+"纳米比亚",
+"坦桑尼亚",
+"南非"
+]
+},
+"ja": {
+"question": "セレンゲティ国立公園はどの国にある？",
+"options": [
+"エチオピア",
+"ナミビア",
+"タンザニア",
+"南アフリカ"
+]
+},
+"tr": {
+"question": "Serengeti Millî Parkı: Burası hangi ülkededir?",
+"options": [
+"Etiyopya",
+"Namibya",
+"Tanzanya",
+"Güney Afrika"
+]
+},
+"de": {
+"question": "Der Serengeti-Nationalpark: In welchem Land liegt dieser Ort?",
+"options": [
+"Äthiopien",
+"Namibia",
+"Tansania",
+"Südafrika"
+]
+},
+"id": {
+"question": "Taman Nasional Serengeti: di negara mana tempat ini berada?",
+"options": [
+"Etiopia",
+"Namibia",
+"Tanzania",
+"Afrika Selatan"
+]
+},
+"el": {
+"question": "Το Εθνικό Πάρκο Σερενγκέτι: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αιθιοπία",
+"Ναμίμπια",
+"Τανζανία",
+"Νότια Αφρική"
+]
+},
+"pl": {
+"question": "Park Narodowy Serengeti: w którym kraju znajduje się to miejsce?",
+"options": [
+"Etiopia",
+"Namibia",
+"Tanzania",
+"Republika Południowej Afryki"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Yellowstone National Park?",
+"options": [
+"Australia",
+"Canada",
+"New Zealand",
+"United States"
+],
+"answer": 3,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le parc national de Yellowstone : dans quel pays se trouve ce site ?",
+"options": [
+"Australie",
+"Canada",
+"Nouvelle-Zélande",
+"États-Unis"
+]
+},
+"es": {
+"question": "El parque nacional de Yellowstone: ¿en qué país está este lugar?",
+"options": [
+"Australia",
+"Canadá",
+"Nueva Zelanda",
+"Estados Unidos"
+]
+},
+"pt": {
+"question": "O Parque Nacional de Yellowstone: em que país fica este lugar?",
+"options": [
+"Austrália",
+"Canadá",
+"Nova Zelândia",
+"Estados Unidos"
+]
+},
+"it": {
+"question": "Il parco nazionale di Yellowstone: in quale paese si trova questo sito?",
+"options": [
+"Australia",
+"Canada",
+"Nuova Zelanda",
+"Stati Uniti"
+]
+},
+"ru": {
+"question": "Йеллоустонский национальный парк: в какой стране находится это место?",
+"options": [
+"Австралия",
+"Канада",
+"Новая Зеландия",
+"США"
+]
+},
+"zh": {
+"question": "黄石国家公园位于哪个国家？",
+"options": [
+"澳大利亚",
+"加拿大",
+"新西兰",
+"美国"
+]
+},
+"ja": {
+"question": "イエローストーン国立公園はどの国にある？",
+"options": [
+"オーストラリア",
+"カナダ",
+"ニュージーランド",
+"アメリカ合衆国"
+]
+},
+"tr": {
+"question": "Yellowstone Millî Parkı: Burası hangi ülkededir?",
+"options": [
+"Avustralya",
+"Kanada",
+"Yeni Zelanda",
+"Amerika Birleşik Devletleri"
+]
+},
+"de": {
+"question": "Der Yellowstone-Nationalpark: In welchem Land liegt dieser Ort?",
+"options": [
+"Australien",
+"Kanada",
+"Neuseeland",
+"Vereinigte Staaten"
+]
+},
+"id": {
+"question": "Taman Nasional Yellowstone: di negara mana tempat ini berada?",
+"options": [
+"Australia",
+"Kanada",
+"Selandia Baru",
+"Amerika Serikat"
+]
+},
+"el": {
+"question": "Το Εθνικό Πάρκο Γέλοουστοουν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αυστραλία",
+"Καναδάς",
+"Νέα Ζηλανδία",
+"Ηνωμένες Πολιτείες"
+]
+},
+"pl": {
+"question": "Park Narodowy Yellowstone: w którym kraju znajduje się to miejsce?",
+"options": [
+"Australia",
+"Kanada",
+"Nowa Zelandia",
+"Stany Zjednoczone"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Grand Canyon?",
+"options": [
+"Mexico",
+"United States",
+"Australia",
+"South Africa"
+],
+"answer": 1,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le Grand Canyon : dans quel pays se trouve ce site ?",
+"options": [
+"Mexique",
+"États-Unis",
+"Australie",
+"Afrique du Sud"
+]
+},
+"es": {
+"question": "El Gran Cañón: ¿en qué país está este lugar?",
+"options": [
+"México",
+"Estados Unidos",
+"Australia",
+"Sudáfrica"
+]
+},
+"pt": {
+"question": "O Grand Canyon: em que país fica este lugar?",
+"options": [
+"México",
+"Estados Unidos",
+"Austrália",
+"África do Sul"
+]
+},
+"it": {
+"question": "Il Grand Canyon: in quale paese si trova questo sito?",
+"options": [
+"Messico",
+"Stati Uniti",
+"Australia",
+"Sudafrica"
+]
+},
+"ru": {
+"question": "Большой каньон: в какой стране находится это место?",
+"options": [
+"Мексика",
+"США",
+"Австралия",
+"Южно-Африканская Республика"
+]
+},
+"zh": {
+"question": "大峡谷（Grand Canyon）位于哪个国家？",
+"options": [
+"墨西哥",
+"美国",
+"澳大利亚",
+"南非"
+]
+},
+"ja": {
+"question": "グランド・キャニオンはどの国にある？",
+"options": [
+"メキシコ",
+"アメリカ合衆国",
+"オーストラリア",
+"南アフリカ"
+]
+},
+"tr": {
+"question": "Büyük Kanyon: Burası hangi ülkededir?",
+"options": [
+"Meksika",
+"Amerika Birleşik Devletleri",
+"Avustralya",
+"Güney Afrika"
+]
+},
+"de": {
+"question": "Der Grand Canyon: In welchem Land liegt dieser Ort?",
+"options": [
+"Mexiko",
+"Vereinigte Staaten",
+"Australien",
+"Südafrika"
+]
+},
+"id": {
+"question": "Grand Canyon: di negara mana tempat ini berada?",
+"options": [
+"Meksiko",
+"Amerika Serikat",
+"Australia",
+"Afrika Selatan"
+]
+},
+"el": {
+"question": "Το Γκραντ Κάνιον: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Μεξικό",
+"Ηνωμένες Πολιτείες",
+"Αυστραλία",
+"Νότια Αφρική"
+]
+},
+"pl": {
+"question": "Wielki Kanion: w którym kraju znajduje się to miejsce?",
+"options": [
+"Meksyk",
+"Stany Zjednoczone",
+"Australia",
+"Republika Południowej Afryki"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Ha Long Bay?",
+"options": [
+"Philippines",
+"Thailand",
+"Malaysia",
+"Vietnam"
+],
+"answer": 3,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La baie d’Along : dans quel pays se trouve ce site ?",
+"options": [
+"Philippines",
+"Thaïlande",
+"Malaisie",
+"Viêt Nam"
+]
+},
+"es": {
+"question": "La bahía de Ha Long: ¿en qué país está este lugar?",
+"options": [
+"Filipinas",
+"Tailandia",
+"Malasia",
+"Vietnam"
+]
+},
+"pt": {
+"question": "A Baía de Ha Long: em que país fica este lugar?",
+"options": [
+"Filipinas",
+"Tailândia",
+"Malásia",
+"Vietnã"
+]
+},
+"it": {
+"question": "La baia di Ha Long: in quale paese si trova questo sito?",
+"options": [
+"Filippine",
+"Thailandia",
+"Malaysia",
+"Vietnam"
+]
+},
+"ru": {
+"question": "Бухта Халонг: в какой стране находится это место?",
+"options": [
+"Филиппины",
+"Таиланд",
+"Малайзия",
+"Вьетнам"
+]
+},
+"zh": {
+"question": "下龙湾位于哪个国家？",
+"options": [
+"菲律宾",
+"泰国",
+"马来西亚",
+"越南"
+]
+},
+"ja": {
+"question": "ハロン湾はどの国にある？",
+"options": [
+"フィリピン",
+"タイ",
+"マレーシア",
+"ベトナム"
+]
+},
+"tr": {
+"question": "Ha Long Körfezi: Burası hangi ülkededir?",
+"options": [
+"Filipinler",
+"Tayland",
+"Malezya",
+"Vietnam"
+]
+},
+"de": {
+"question": "Die Halong-Bucht: In welchem Land liegt dieser Ort?",
+"options": [
+"Philippinen",
+"Thailand",
+"Malaysia",
+"Vietnam"
+]
+},
+"id": {
+"question": "Teluk Ha Long: di negara mana tempat ini berada?",
+"options": [
+"Filipina",
+"Thailand",
+"Malaysia",
+"Vietnam"
+]
+},
+"el": {
+"question": "Ο κόλπος Χα Λονγκ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Φιλιππίνες",
+"Ταϊλάνδη",
+"Μαλαισία",
+"Βιετνάμ"
+]
+},
+"pl": {
+"question": "Zatoka Ha Long: w którym kraju znajduje się to miejsce?",
+"options": [
+"Filipiny",
+"Tajlandia",
+"Malezja",
+"Wietnam"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Forbidden City?",
+"options": [
+"South Korea",
+"Vietnam",
+"Japan",
+"China"
+],
+"answer": 3,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La Cité interdite : dans quel pays se trouve ce site ?",
+"options": [
+"Corée du Sud",
+"Viêt Nam",
+"Japon",
+"Chine"
+]
+},
+"es": {
+"question": "La Ciudad Prohibida: ¿en qué país está este lugar?",
+"options": [
+"Corea del Sur",
+"Vietnam",
+"Japón",
+"China"
+]
+},
+"pt": {
+"question": "A Cidade Proibida: em que país fica este lugar?",
+"options": [
+"Coreia do Sul",
+"Vietnã",
+"Japão",
+"China"
+]
+},
+"it": {
+"question": "La Città Proibita: in quale paese si trova questo sito?",
+"options": [
+"Corea del Sud",
+"Vietnam",
+"Giappone",
+"Cina"
+]
+},
+"ru": {
+"question": "Запретный город: в какой стране находится это место?",
+"options": [
+"Южная Корея",
+"Вьетнам",
+"Япония",
+"Китай"
+]
+},
+"zh": {
+"question": "紫禁城位于哪个国家？",
+"options": [
+"韩国",
+"越南",
+"日本",
+"中国"
+]
+},
+"ja": {
+"question": "紫禁城はどの国にある？",
+"options": [
+"韓国",
+"ベトナム",
+"日本",
+"中国"
+]
+},
+"tr": {
+"question": "Yasak Şehir: Burası hangi ülkededir?",
+"options": [
+"Güney Kore",
+"Vietnam",
+"Japonya",
+"Çin"
+]
+},
+"de": {
+"question": "Die Verbotene Stadt: In welchem Land liegt dieser Ort?",
+"options": [
+"Südkorea",
+"Vietnam",
+"Japan",
+"China"
+]
+},
+"id": {
+"question": "Kota Terlarang: di negara mana tempat ini berada?",
+"options": [
+"Korea Selatan",
+"Vietnam",
+"Jepang",
+"Tiongkok"
+]
+},
+"el": {
+"question": "Η Απαγορευμένη Πόλη: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Νότια Κορέα",
+"Βιετνάμ",
+"Ιαπωνία",
+"Κίνα"
+]
+},
+"pl": {
+"question": "Zakazane Miasto: w którym kraju znajduje się to miejsce?",
+"options": [
+"Korea Południowa",
+"Wietnam",
+"Japonia",
+"Chiny"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Terracotta Army?",
+"options": [
+"Japan",
+"China",
+"South Korea",
+"India"
+],
+"answer": 1,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "L’armée de terre cuite : dans quel pays se trouve ce site ?",
+"options": [
+"Japon",
+"Chine",
+"Corée du Sud",
+"Inde"
+]
+},
+"es": {
+"question": "Los guerreros de terracota: ¿en qué país está este lugar?",
+"options": [
+"Japón",
+"China",
+"Corea del Sur",
+"India"
+]
+},
+"pt": {
+"question": "O Exército de Terracota: em que país fica este lugar?",
+"options": [
+"Japão",
+"China",
+"Coreia do Sul",
+"Índia"
+]
+},
+"it": {
+"question": "L’Esercito di terracotta: in quale paese si trova questo sito?",
+"options": [
+"Giappone",
+"Cina",
+"Corea del Sud",
+"India"
+]
+},
+"ru": {
+"question": "Терракотовая армия: в какой стране находится это место?",
+"options": [
+"Япония",
+"Китай",
+"Южная Корея",
+"Индия"
+]
+},
+"zh": {
+"question": "兵马俑位于哪个国家？",
+"options": [
+"日本",
+"中国",
+"韩国",
+"印度"
+]
+},
+"ja": {
+"question": "兵馬俑はどの国にある？",
+"options": [
+"日本",
+"中国",
+"韓国",
+"インド"
+]
+},
+"tr": {
+"question": "Terracotta Ordusu: Burası hangi ülkededir?",
+"options": [
+"Japonya",
+"Çin",
+"Güney Kore",
+"Hindistan"
+]
+},
+"de": {
+"question": "Die Terrakotta-Armee: In welchem Land liegt dieser Ort?",
+"options": [
+"Japan",
+"China",
+"Südkorea",
+"Indien"
+]
+},
+"id": {
+"question": "Pasukan Terakota: di negara mana tempat ini berada?",
+"options": [
+"Jepang",
+"Tiongkok",
+"Korea Selatan",
+"India"
+]
+},
+"el": {
+"question": "Ο Πήλινος Στρατός: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιαπωνία",
+"Κίνα",
+"Νότια Κορέα",
+"Ινδία"
+]
+},
+"pl": {
+"question": "Terakotowa Armia: w którym kraju znajduje się to miejsce?",
+"options": [
+"Japonia",
+"Chiny",
+"Korea Południowa",
+"Indie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Himeji Castle?",
+"options": [
+"Japan",
+"China",
+"Thailand",
+"South Korea"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le château de Himeji : dans quel pays se trouve ce site ?",
+"options": [
+"Japon",
+"Chine",
+"Thaïlande",
+"Corée du Sud"
+]
+},
+"es": {
+"question": "El castillo de Himeji: ¿en qué país está este lugar?",
+"options": [
+"Japón",
+"China",
+"Tailandia",
+"Corea del Sur"
+]
+},
+"pt": {
+"question": "O Castelo de Himeji: em que país fica este lugar?",
+"options": [
+"Japão",
+"China",
+"Tailândia",
+"Coreia do Sul"
+]
+},
+"it": {
+"question": "Il castello di Himeji: in quale paese si trova questo sito?",
+"options": [
+"Giappone",
+"Cina",
+"Thailandia",
+"Corea del Sud"
+]
+},
+"ru": {
+"question": "Замок Химэдзи: в какой стране находится это место?",
+"options": [
+"Япония",
+"Китай",
+"Таиланд",
+"Южная Корея"
+]
+},
+"zh": {
+"question": "姬路城位于哪个国家？",
+"options": [
+"日本",
+"中国",
+"泰国",
+"韩国"
+]
+},
+"ja": {
+"question": "姫路城はどの国にある？",
+"options": [
+"日本",
+"中国",
+"タイ",
+"韓国"
+]
+},
+"tr": {
+"question": "Himeji Kalesi: Burası hangi ülkededir?",
+"options": [
+"Japonya",
+"Çin",
+"Tayland",
+"Güney Kore"
+]
+},
+"de": {
+"question": "Die Burg Himeji: In welchem Land liegt dieser Ort?",
+"options": [
+"Japan",
+"China",
+"Thailand",
+"Südkorea"
+]
+},
+"id": {
+"question": "Kastel Himeji: di negara mana tempat ini berada?",
+"options": [
+"Jepang",
+"Tiongkok",
+"Thailand",
+"Korea Selatan"
+]
+},
+"el": {
+"question": "Το κάστρο Χιμέτζι: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιαπωνία",
+"Κίνα",
+"Ταϊλάνδη",
+"Νότια Κορέα"
+]
+},
+"pl": {
+"question": "Zamek Himeji: w którym kraju znajduje się to miejsce?",
+"options": [
+"Japonia",
+"Chiny",
+"Tajlandia",
+"Korea Południowa"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Persepolis?",
+"options": [
+"Iraq",
+"Turkey",
+"Iran",
+"Egypt"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Persépolis : dans quel pays se trouve ce site ?",
+"options": [
+"Irak",
+"Turquie",
+"Iran",
+"Égypte"
+]
+},
+"es": {
+"question": "Persépolis: ¿en qué país está este lugar?",
+"options": [
+"Irak",
+"Turquía",
+"Irán",
+"Egipto"
+]
+},
+"pt": {
+"question": "Persépolis: em que país fica este lugar?",
+"options": [
+"Iraque",
+"Turquia",
+"Irã",
+"Egito"
+]
+},
+"it": {
+"question": "Persepoli: in quale paese si trova questo sito?",
+"options": [
+"Iraq",
+"Turchia",
+"Iran",
+"Egitto"
+]
+},
+"ru": {
+"question": "Персеполь: в какой стране находится это место?",
+"options": [
+"Ирак",
+"Турция",
+"Иран",
+"Египет"
+]
+},
+"zh": {
+"question": "波斯波利斯位于哪个国家？",
+"options": [
+"伊拉克",
+"土耳其",
+"伊朗",
+"埃及"
+]
+},
+"ja": {
+"question": "ペルセポリスはどの国にある？",
+"options": [
+"イラク",
+"トルコ",
+"イラン",
+"エジプト"
+]
+},
+"tr": {
+"question": "Persepolis: Burası hangi ülkededir?",
+"options": [
+"Irak",
+"Türkiye",
+"İran",
+"Mısır"
+]
+},
+"de": {
+"question": "Persepolis: In welchem Land liegt dieser Ort?",
+"options": [
+"Irak",
+"Türkei",
+"Iran",
+"Ägypten"
+]
+},
+"id": {
+"question": "Persepolis: di negara mana tempat ini berada?",
+"options": [
+"Irak",
+"Turki",
+"Iran",
+"Mesir"
+]
+},
+"el": {
+"question": "Η Περσέπολη: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιράκ",
+"Τουρκία",
+"Ιράν",
+"Αίγυπτος"
+]
+},
+"pl": {
+"question": "Persepolis: w którym kraju znajduje się to miejsce?",
+"options": [
+"Irak",
+"Turcja",
+"Iran",
+"Egipt"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the temples of Abu Simbel?",
+"options": [
+"Egypt",
+"Tunisia",
+"Jordan",
+"Libya"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Les temples d’Abou Simbel : dans quel pays se trouve ce site ?",
+"options": [
+"Égypte",
+"Tunisie",
+"Jordanie",
+"Libye"
+]
+},
+"es": {
+"question": "Los templos de Abu Simbel: ¿en qué país está este lugar?",
+"options": [
+"Egipto",
+"Túnez",
+"Jordania",
+"Libia"
+]
+},
+"pt": {
+"question": "Os templos de Abu Simbel: em que país fica este lugar?",
+"options": [
+"Egito",
+"Tunísia",
+"Jordânia",
+"Líbia"
+]
+},
+"it": {
+"question": "I templi di Abu Simbel: in quale paese si trova questo sito?",
+"options": [
+"Egitto",
+"Tunisia",
+"Giordania",
+"Libia"
+]
+},
+"ru": {
+"question": "Храмы Абу-Симбела: в какой стране находится это место?",
+"options": [
+"Египет",
+"Тунис",
+"Иордания",
+"Ливия"
+]
+},
+"zh": {
+"question": "阿布辛贝神庙位于哪个国家？",
+"options": [
+"埃及",
+"突尼斯",
+"约旦",
+"利比亚"
+]
+},
+"ja": {
+"question": "アブ・シンベル神殿はどの国にある？",
+"options": [
+"エジプト",
+"チュニジア",
+"ヨルダン",
+"リビア"
+]
+},
+"tr": {
+"question": "Abu Simbel Tapınakları: Burası hangi ülkededir?",
+"options": [
+"Mısır",
+"Tunus",
+"Ürdün",
+"Libya"
+]
+},
+"de": {
+"question": "Die Tempel von Abu Simbel: In welchem Land liegt dieser Ort?",
+"options": [
+"Ägypten",
+"Tunesien",
+"Jordanien",
+"Libyen"
+]
+},
+"id": {
+"question": "Kuil Abu Simbel: di negara mana tempat ini berada?",
+"options": [
+"Mesir",
+"Tunisia",
+"Yordania",
+"Libya"
+]
+},
+"el": {
+"question": "Οι ναοί του Αμπού Σιμπέλ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αίγυπτος",
+"Τυνησία",
+"Ιορδανία",
+"Λιβύη"
+]
+},
+"pl": {
+"question": "Świątynie Abu Simbel: w którym kraju znajduje się to miejsce?",
+"options": [
+"Egipt",
+"Tunezja",
+"Jordania",
+"Libia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Timbuktu?",
+"options": [
+"Mali",
+"Senegal",
+"Chad",
+"Niger"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Tombouctou : dans quel pays se trouve ce site ?",
+"options": [
+"Mali",
+"Sénégal",
+"Tchad",
+"Niger"
+]
+},
+"es": {
+"question": "Tombuctú: ¿en qué país está este lugar?",
+"options": [
+"Mali",
+"Senegal",
+"Chad",
+"Níger"
+]
+},
+"pt": {
+"question": "Timbuktu: em que país fica este lugar?",
+"options": [
+"Mali",
+"Senegal",
+"Chade",
+"Níger"
+]
+},
+"it": {
+"question": "Timbuctù: in quale paese si trova questo sito?",
+"options": [
+"Mali",
+"Senegal",
+"Ciad",
+"Niger"
+]
+},
+"ru": {
+"question": "Тимбукту: в какой стране находится это место?",
+"options": [
+"Мали",
+"Сенегал",
+"Чад",
+"Нигер"
+]
+},
+"zh": {
+"question": "廷巴克图位于哪个国家？",
+"options": [
+"马里",
+"塞内加尔",
+"乍得",
+"尼日尔"
+]
+},
+"ja": {
+"question": "トンブクトゥはどの国にある？",
+"options": [
+"マリ",
+"セネガル",
+"チャド",
+"ニジェール"
+]
+},
+"tr": {
+"question": "Timbuktu: Burası hangi ülkededir?",
+"options": [
+"Mali",
+"Senegal",
+"Çad",
+"Nijer"
+]
+},
+"de": {
+"question": "Timbuktu: In welchem Land liegt dieser Ort?",
+"options": [
+"Mali",
+"Senegal",
+"Tschad",
+"Niger"
+]
+},
+"id": {
+"question": "Timbuktu: di negara mana tempat ini berada?",
+"options": [
+"Mali",
+"Senegal",
+"Chad",
+"Niger"
+]
+},
+"el": {
+"question": "Το Τιμπουκτού: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Μάλι",
+"Σενεγάλη",
+"Τσαντ",
+"Νίγηρας"
+]
+},
+"pl": {
+"question": "Timbuktu: w którym kraju znajduje się to miejsce?",
+"options": [
+"Mali",
+"Senegal",
+"Czad",
+"Niger"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Robben Island?",
+"options": [
+"United Kingdom",
+"Australia",
+"Kenya",
+"South Africa"
+],
+"answer": 3,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Robben Island : dans quel pays se trouve ce site ?",
+"options": [
+"Royaume-Uni",
+"Australie",
+"Kenya",
+"Afrique du Sud"
+]
+},
+"es": {
+"question": "La isla Robben: ¿en qué país está este lugar?",
+"options": [
+"Reino Unido",
+"Australia",
+"Kenia",
+"Sudáfrica"
+]
+},
+"pt": {
+"question": "A Ilha Robben: em que país fica este lugar?",
+"options": [
+"Reino Unido",
+"Austrália",
+"Quênia",
+"África do Sul"
+]
+},
+"it": {
+"question": "Robben Island: in quale paese si trova questo sito?",
+"options": [
+"Regno Unito",
+"Australia",
+"Kenya",
+"Sudafrica"
+]
+},
+"ru": {
+"question": "Остров Роббен: в какой стране находится это место?",
+"options": [
+"Великобритания",
+"Австралия",
+"Кения",
+"Южно-Африканская Республика"
+]
+},
+"zh": {
+"question": "罗本岛位于哪个国家？",
+"options": [
+"英国",
+"澳大利亚",
+"肯尼亚",
+"南非"
+]
+},
+"ja": {
+"question": "ロベン島はどの国にある？",
+"options": [
+"イギリス",
+"オーストラリア",
+"ケニア",
+"南アフリカ"
+]
+},
+"tr": {
+"question": "Robben Adası: Burası hangi ülkededir?",
+"options": [
+"Birleşik Krallık",
+"Avustralya",
+"Kenya",
+"Güney Afrika"
+]
+},
+"de": {
+"question": "Robben Island: In welchem Land liegt dieser Ort?",
+"options": [
+"Vereinigtes Königreich",
+"Australien",
+"Kenia",
+"Südafrika"
+]
+},
+"id": {
+"question": "Pulau Robben: di negara mana tempat ini berada?",
+"options": [
+"Inggris Raya",
+"Australia",
+"Kenya",
+"Afrika Selatan"
+]
+},
+"el": {
+"question": "Το νησί Ρόμπεν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ηνωμένο Βασίλειο",
+"Αυστραλία",
+"Κένυα",
+"Νότια Αφρική"
+]
+},
+"pl": {
+"question": "Wyspa Robben: w którym kraju znajduje się to miejsce?",
+"options": [
+"Wielka Brytania",
+"Australia",
+"Kenia",
+"Republika Południowej Afryki"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Easter Island?",
+"options": [
+"Chile",
+"Ecuador",
+"Peru",
+"New Zealand"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "L’île de Pâques : dans quel pays se trouve ce site ?",
+"options": [
+"Chili",
+"Équateur",
+"Pérou",
+"Nouvelle-Zélande"
+]
+},
+"es": {
+"question": "La isla de Pascua: ¿en qué país está este lugar?",
+"options": [
+"Chile",
+"Ecuador",
+"Perú",
+"Nueva Zelanda"
+]
+},
+"pt": {
+"question": "A Ilha de Páscoa: em que país fica este lugar?",
+"options": [
+"Chile",
+"Equador",
+"Peru",
+"Nova Zelândia"
+]
+},
+"it": {
+"question": "L’Isola di Pasqua: in quale paese si trova questo sito?",
+"options": [
+"Cile",
+"Ecuador",
+"Perù",
+"Nuova Zelanda"
+]
+},
+"ru": {
+"question": "Остров Пасхи: в какой стране находится это место?",
+"options": [
+"Чили",
+"Эквадор",
+"Перу",
+"Новая Зеландия"
+]
+},
+"zh": {
+"question": "复活节岛位于哪个国家？",
+"options": [
+"智利",
+"厄瓜多尔",
+"秘鲁",
+"新西兰"
+]
+},
+"ja": {
+"question": "イースター島はどの国にある？",
+"options": [
+"チリ",
+"エクアドル",
+"ペルー",
+"ニュージーランド"
+]
+},
+"tr": {
+"question": "Paskalya Adası: Burası hangi ülkededir?",
+"options": [
+"Şili",
+"Ekvador",
+"Peru",
+"Yeni Zelanda"
+]
+},
+"de": {
+"question": "Die Osterinsel: In welchem Land liegt dieser Ort?",
+"options": [
+"Chile",
+"Ecuador",
+"Peru",
+"Neuseeland"
+]
+},
+"id": {
+"question": "Pulau Paskah: di negara mana tempat ini berada?",
+"options": [
+"Cile",
+"Ekuador",
+"Peru",
+"Selandia Baru"
+]
+},
+"el": {
+"question": "Το Νησί του Πάσχα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Χιλή",
+"Ισημερινός",
+"Περού",
+"Νέα Ζηλανδία"
+]
+},
+"pl": {
+"question": "Wyspa Wielkanocna: w którym kraju znajduje się to miejsce?",
+"options": [
+"Chile",
+"Ekwador",
+"Peru",
+"Nowa Zelandia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Maya city of Tikal?",
+"options": [
+"Cuba",
+"Peru",
+"Guatemala",
+"Colombia"
+],
+"answer": 2,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La cité maya de Tikal : dans quel pays se trouve ce site ?",
+"options": [
+"Cuba",
+"Pérou",
+"Guatemala",
+"Colombie"
+]
+},
+"es": {
+"question": "La ciudad maya de Tikal: ¿en qué país está este lugar?",
+"options": [
+"Cuba",
+"Perú",
+"Guatemala",
+"Colombia"
+]
+},
+"pt": {
+"question": "A cidade maia de Tikal: em que país fica este lugar?",
+"options": [
+"Cuba",
+"Peru",
+"Guatemala",
+"Colômbia"
+]
+},
+"it": {
+"question": "La città maya di Tikal: in quale paese si trova questo sito?",
+"options": [
+"Cuba",
+"Perù",
+"Guatemala",
+"Colombia"
+]
+},
+"ru": {
+"question": "Город майя Тикаль: в какой стране находится это место?",
+"options": [
+"Куба",
+"Перу",
+"Гватемала",
+"Колумбия"
+]
+},
+"zh": {
+"question": "蒂卡尔玛雅古城位于哪个国家？",
+"options": [
+"古巴",
+"秘鲁",
+"危地马拉",
+"哥伦比亚"
+]
+},
+"ja": {
+"question": "マヤ遺跡ティカルはどの国にある？",
+"options": [
+"キューバ",
+"ペルー",
+"グアテマラ",
+"コロンビア"
+]
+},
+"tr": {
+"question": "Maya kenti Tikal: Burası hangi ülkededir?",
+"options": [
+"Küba",
+"Peru",
+"Guatemala",
+"Kolombiya"
+]
+},
+"de": {
+"question": "Die Maya-Stadt Tikal: In welchem Land liegt dieser Ort?",
+"options": [
+"Kuba",
+"Peru",
+"Guatemala",
+"Kolumbien"
+]
+},
+"id": {
+"question": "Kota Maya Tikal: di negara mana tempat ini berada?",
+"options": [
+"Kuba",
+"Peru",
+"Guatemala",
+"Kolombia"
+]
+},
+"el": {
+"question": "Η πόλη των Μάγια Τικάλ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Κούβα",
+"Περού",
+"Γουατεμάλα",
+"Κολομβία"
+]
+},
+"pl": {
+"question": "Miasto Majów Tikal: w którym kraju znajduje się to miejsce?",
+"options": [
+"Kuba",
+"Peru",
+"Gwatemala",
+"Kolumbia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the historic centre of Prague?",
+"options": [
+"Czechia",
+"Austria",
+"Poland",
+"Hungary"
+],
+"answer": 0,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le centre historique de Prague : dans quel pays se trouve ce site ?",
+"options": [
+"Tchéquie",
+"Autriche",
+"Pologne",
+"Hongrie"
+]
+},
+"es": {
+"question": "El centro histórico de Praga: ¿en qué país está este lugar?",
+"options": [
+"Chequia",
+"Austria",
+"Polonia",
+"Hungría"
+]
+},
+"pt": {
+"question": "O centro histórico de Praga: em que país fica este lugar?",
+"options": [
+"Tchéquia",
+"Áustria",
+"Polônia",
+"Hungria"
+]
+},
+"it": {
+"question": "Il centro storico di Praga: in quale paese si trova questo sito?",
+"options": [
+"Cechia",
+"Austria",
+"Polonia",
+"Ungheria"
+]
+},
+"ru": {
+"question": "Исторический центр Праги: в какой стране находится это место?",
+"options": [
+"Чехия",
+"Австрия",
+"Польша",
+"Венгрия"
+]
+},
+"zh": {
+"question": "布拉格历史中心位于哪个国家？",
+"options": [
+"捷克",
+"奥地利",
+"波兰",
+"匈牙利"
+]
+},
+"ja": {
+"question": "プラハ歴史地区はどの国にある？",
+"options": [
+"チェコ",
+"オーストリア",
+"ポーランド",
+"ハンガリー"
+]
+},
+"tr": {
+"question": "Prag’ın tarihî merkezi: Burası hangi ülkededir?",
+"options": [
+"Çekya",
+"Avusturya",
+"Polonya",
+"Macaristan"
+]
+},
+"de": {
+"question": "Das historische Zentrum von Prag: In welchem Land liegt dieser Ort?",
+"options": [
+"Tschechien",
+"Österreich",
+"Polen",
+"Ungarn"
+]
+},
+"id": {
+"question": "Pusat bersejarah Praha: di negara mana tempat ini berada?",
+"options": [
+"Ceko",
+"Austria",
+"Polandia",
+"Hungaria"
+]
+},
+"el": {
+"question": "Το ιστορικό κέντρο της Πράγας: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Τσεχία",
+"Αυστρία",
+"Πολωνία",
+"Ουγγαρία"
+]
+},
+"pl": {
+"question": "Historyczne centrum Pragi: w którym kraju znajduje się to miejsce?",
+"options": [
+"Czechy",
+"Austria",
+"Polska",
+"Węgry"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the old city of Dubrovnik?",
+"options": [
+"Croatia",
+"Greece",
+"Slovenia",
+"Italy"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La vieille ville de Dubrovnik : dans quel pays se trouve ce site ?",
+"options": [
+"Croatie",
+"Grèce",
+"Slovénie",
+"Italie"
+]
+},
+"es": {
+"question": "La ciudad vieja de Dubrovnik: ¿en qué país está este lugar?",
+"options": [
+"Croacia",
+"Grecia",
+"Eslovenia",
+"Italia"
+]
+},
+"pt": {
+"question": "A cidade velha de Dubrovnik: em que país fica este lugar?",
+"options": [
+"Croácia",
+"Grécia",
+"Eslovênia",
+"Itália"
+]
+},
+"it": {
+"question": "La città vecchia di Dubrovnik: in quale paese si trova questo sito?",
+"options": [
+"Croazia",
+"Grecia",
+"Slovenia",
+"Italia"
+]
+},
+"ru": {
+"question": "Старый город Дубровника: в какой стране находится это место?",
+"options": [
+"Хорватия",
+"Греция",
+"Словения",
+"Италия"
+]
+},
+"zh": {
+"question": "杜布罗夫尼克古城位于哪个国家？",
+"options": [
+"克罗地亚",
+"希腊",
+"斯洛文尼亚",
+"意大利"
+]
+},
+"ja": {
+"question": "ドゥブロヴニク旧市街はどの国にある？",
+"options": [
+"クロアチア",
+"ギリシャ",
+"スロベニア",
+"イタリア"
+]
+},
+"tr": {
+"question": "Dubrovnik’in eski şehri: Burası hangi ülkededir?",
+"options": [
+"Hırvatistan",
+"Yunanistan",
+"Slovenya",
+"İtalya"
+]
+},
+"de": {
+"question": "Die Altstadt von Dubrovnik: In welchem Land liegt dieser Ort?",
+"options": [
+"Kroatien",
+"Griechenland",
+"Slowenien",
+"Italien"
+]
+},
+"id": {
+"question": "Kota tua Dubrovnik: di negara mana tempat ini berada?",
+"options": [
+"Kroasia",
+"Yunani",
+"Slovenia",
+"Italia"
+]
+},
+"el": {
+"question": "Η παλιά πόλη του Ντουμπρόβνικ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Κροατία",
+"Ελλάδα",
+"Σλοβενία",
+"Ιταλία"
+]
+},
+"pl": {
+"question": "Stare miasto w Dubrowniku: w którym kraju znajduje się to miejsce?",
+"options": [
+"Chorwacja",
+"Grecja",
+"Słowenia",
+"Włochy"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Cologne Cathedral?",
+"options": [
+"Belgium",
+"Austria",
+"Germany",
+"Netherlands"
+],
+"answer": 2,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La cathédrale de Cologne : dans quel pays se trouve ce site ?",
+"options": [
+"Belgique",
+"Autriche",
+"Allemagne",
+"Pays-Bas"
+]
+},
+"es": {
+"question": "La catedral de Colonia: ¿en qué país está este lugar?",
+"options": [
+"Bélgica",
+"Austria",
+"Alemania",
+"Países Bajos"
+]
+},
+"pt": {
+"question": "A Catedral de Colônia: em que país fica este lugar?",
+"options": [
+"Bélgica",
+"Áustria",
+"Alemanha",
+"Países Baixos"
+]
+},
+"it": {
+"question": "Il duomo di Colonia: in quale paese si trova questo sito?",
+"options": [
+"Belgio",
+"Austria",
+"Germania",
+"Paesi Bassi"
+]
+},
+"ru": {
+"question": "Кёльнский собор: в какой стране находится это место?",
+"options": [
+"Бельгия",
+"Австрия",
+"Германия",
+"Нидерланды"
+]
+},
+"zh": {
+"question": "科隆大教堂位于哪个国家？",
+"options": [
+"比利时",
+"奥地利",
+"德国",
+"荷兰"
+]
+},
+"ja": {
+"question": "ケルン大聖堂はどの国にある？",
+"options": [
+"ベルギー",
+"オーストリア",
+"ドイツ",
+"オランダ"
+]
+},
+"tr": {
+"question": "Köln Katedrali: Burası hangi ülkededir?",
+"options": [
+"Belçika",
+"Avusturya",
+"Almanya",
+"Hollanda"
+]
+},
+"de": {
+"question": "Der Kölner Dom: In welchem Land liegt dieser Ort?",
+"options": [
+"Belgien",
+"Österreich",
+"Deutschland",
+"Niederlande"
+]
+},
+"id": {
+"question": "Katedral Köln: di negara mana tempat ini berada?",
+"options": [
+"Belgia",
+"Austria",
+"Jerman",
+"Belanda"
+]
+},
+"el": {
+"question": "Ο καθεδρικός ναός της Κολωνίας: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Βέλγιο",
+"Αυστρία",
+"Γερμανία",
+"Κάτω Χώρες"
+]
+},
+"pl": {
+"question": "Katedra w Kolonii: w którym kraju znajduje się to miejsce?",
+"options": [
+"Belgia",
+"Austria",
+"Niemcy",
+"Holandia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Schönbrunn Palace?",
+"options": [
+"Germany",
+"Switzerland",
+"Hungary",
+"Austria"
+],
+"answer": 3,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le château de Schönbrunn : dans quel pays se trouve ce site ?",
+"options": [
+"Allemagne",
+"Suisse",
+"Hongrie",
+"Autriche"
+]
+},
+"es": {
+"question": "El palacio de Schönbrunn: ¿en qué país está este lugar?",
+"options": [
+"Alemania",
+"Suiza",
+"Hungría",
+"Austria"
+]
+},
+"pt": {
+"question": "O Palácio de Schönbrunn: em que país fica este lugar?",
+"options": [
+"Alemanha",
+"Suíça",
+"Hungria",
+"Áustria"
+]
+},
+"it": {
+"question": "Il castello di Schönbrunn: in quale paese si trova questo sito?",
+"options": [
+"Germania",
+"Svizzera",
+"Ungheria",
+"Austria"
+]
+},
+"ru": {
+"question": "Дворец Шёнбрунн: в какой стране находится это место?",
+"options": [
+"Германия",
+"Швейцария",
+"Венгрия",
+"Австрия"
+]
+},
+"zh": {
+"question": "美泉宫位于哪个国家？",
+"options": [
+"德国",
+"瑞士",
+"匈牙利",
+"奥地利"
+]
+},
+"ja": {
+"question": "シェーンブルン宮殿はどの国にある？",
+"options": [
+"ドイツ",
+"スイス",
+"ハンガリー",
+"オーストリア"
+]
+},
+"tr": {
+"question": "Schönbrunn Sarayı: Burası hangi ülkededir?",
+"options": [
+"Almanya",
+"İsviçre",
+"Macaristan",
+"Avusturya"
+]
+},
+"de": {
+"question": "Schloss Schönbrunn: In welchem Land liegt dieser Ort?",
+"options": [
+"Deutschland",
+"Schweiz",
+"Ungarn",
+"Österreich"
+]
+},
+"id": {
+"question": "Istana Schönbrunn: di negara mana tempat ini berada?",
+"options": [
+"Jerman",
+"Swiss",
+"Hungaria",
+"Austria"
+]
+},
+"el": {
+"question": "Το ανάκτορο Σένμπρουν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Γερμανία",
+"Ελβετία",
+"Ουγγαρία",
+"Αυστρία"
+]
+},
+"pl": {
+"question": "Pałac Schönbrunn: w którym kraju znajduje się to miejsce?",
+"options": [
+"Niemcy",
+"Szwajcaria",
+"Węgry",
+"Austria"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Kremlin and Red Square?",
+"options": [
+"Finland",
+"Russia",
+"Turkey",
+"Poland"
+],
+"answer": 1,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le Kremlin et la place Rouge : dans quel pays se trouve ce site ?",
+"options": [
+"Finlande",
+"Russie",
+"Turquie",
+"Pologne"
+]
+},
+"es": {
+"question": "El Kremlin y la Plaza Roja: ¿en qué país está este lugar?",
+"options": [
+"Finlandia",
+"Rusia",
+"Turquía",
+"Polonia"
+]
+},
+"pt": {
+"question": "O Kremlin e a Praça Vermelha: em que país fica este lugar?",
+"options": [
+"Finlândia",
+"Rússia",
+"Turquia",
+"Polônia"
+]
+},
+"it": {
+"question": "Il Cremlino e la Piazza Rossa: in quale paese si trova questo sito?",
+"options": [
+"Finlandia",
+"Russia",
+"Turchia",
+"Polonia"
+]
+},
+"ru": {
+"question": "Московский Кремль и Красная площадь: в какой стране находится это место?",
+"options": [
+"Финляндия",
+"Россия",
+"Турция",
+"Польша"
+]
+},
+"zh": {
+"question": "克里姆林宫和红场位于哪个国家？",
+"options": [
+"芬兰",
+"俄罗斯",
+"土耳其",
+"波兰"
+]
+},
+"ja": {
+"question": "クレムリンと赤の広場はどの国にある？",
+"options": [
+"フィンランド",
+"ロシア",
+"トルコ",
+"ポーランド"
+]
+},
+"tr": {
+"question": "Kremlin ve Kızıl Meydan: Burası hangi ülkededir?",
+"options": [
+"Finlandiya",
+"Rusya",
+"Türkiye",
+"Polonya"
+]
+},
+"de": {
+"question": "Der Kreml und der Rote Platz: In welchem Land liegt dieser Ort?",
+"options": [
+"Finnland",
+"Russland",
+"Türkei",
+"Polen"
+]
+},
+"id": {
+"question": "Kremlin dan Lapangan Merah: di negara mana tempat ini berada?",
+"options": [
+"Finlandia",
+"Rusia",
+"Turki",
+"Polandia"
+]
+},
+"el": {
+"question": "Το Κρεμλίνο και η Κόκκινη Πλατεία: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Φινλανδία",
+"Ρωσία",
+"Τουρκία",
+"Πολωνία"
+]
+},
+"pl": {
+"question": "Kreml i plac Czerwony: w którym kraju znajduje się to miejsce?",
+"options": [
+"Finlandia",
+"Rosja",
+"Turcja",
+"Polska"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Sydney Opera House?",
+"options": [
+"United Kingdom",
+"Australia",
+"Canada",
+"New Zealand"
+],
+"answer": 1,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "L’opéra de Sydney : dans quel pays se trouve ce site ?",
+"options": [
+"Royaume-Uni",
+"Australie",
+"Canada",
+"Nouvelle-Zélande"
+]
+},
+"es": {
+"question": "La Ópera de Sídney: ¿en qué país está este lugar?",
+"options": [
+"Reino Unido",
+"Australia",
+"Canadá",
+"Nueva Zelanda"
+]
+},
+"pt": {
+"question": "A Ópera de Sydney: em que país fica este lugar?",
+"options": [
+"Reino Unido",
+"Austrália",
+"Canadá",
+"Nova Zelândia"
+]
+},
+"it": {
+"question": "Il Teatro dell’Opera di Sydney: in quale paese si trova questo sito?",
+"options": [
+"Regno Unito",
+"Australia",
+"Canada",
+"Nuova Zelanda"
+]
+},
+"ru": {
+"question": "Сиднейский оперный театр: в какой стране находится это место?",
+"options": [
+"Великобритания",
+"Австралия",
+"Канада",
+"Новая Зеландия"
+]
+},
+"zh": {
+"question": "悉尼歌剧院位于哪个国家？",
+"options": [
+"英国",
+"澳大利亚",
+"加拿大",
+"新西兰"
+]
+},
+"ja": {
+"question": "シドニー・オペラハウスはどの国にある？",
+"options": [
+"イギリス",
+"オーストラリア",
+"カナダ",
+"ニュージーランド"
+]
+},
+"tr": {
+"question": "Sidney Opera Binası: Burası hangi ülkededir?",
+"options": [
+"Birleşik Krallık",
+"Avustralya",
+"Kanada",
+"Yeni Zelanda"
+]
+},
+"de": {
+"question": "Das Opernhaus Sydney: In welchem Land liegt dieser Ort?",
+"options": [
+"Vereinigtes Königreich",
+"Australien",
+"Kanada",
+"Neuseeland"
+]
+},
+"id": {
+"question": "Gedung Opera Sydney: di negara mana tempat ini berada?",
+"options": [
+"Inggris Raya",
+"Australia",
+"Kanada",
+"Selandia Baru"
+]
+},
+"el": {
+"question": "Η Όπερα του Σίδνεϊ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ηνωμένο Βασίλειο",
+"Αυστραλία",
+"Καναδάς",
+"Νέα Ζηλανδία"
+]
+},
+"pl": {
+"question": "Opera w Sydney: w którym kraju znajduje się to miejsce?",
+"options": [
+"Wielka Brytania",
+"Australia",
+"Kanada",
+"Nowa Zelandia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the rock fortress of Sigiriya?",
+"options": [
+"Sri Lanka",
+"Thailand",
+"Myanmar",
+"Nepal"
+],
+"answer": 0,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La forteresse rocheuse de Sigiriya : dans quel pays se trouve ce site ?",
+"options": [
+"Sri Lanka",
+"Thaïlande",
+"Myanmar (Birmanie)",
+"Népal"
+]
+},
+"es": {
+"question": "La fortaleza de roca de Sigiriya: ¿en qué país está este lugar?",
+"options": [
+"Sri Lanka",
+"Tailandia",
+"Myanmar (Birmania)",
+"Nepal"
+]
+},
+"pt": {
+"question": "A fortaleza de rocha de Sigiriya: em que país fica este lugar?",
+"options": [
+"Sri Lanka",
+"Tailândia",
+"Mianmar (Birmânia)",
+"Nepal"
+]
+},
+"it": {
+"question": "La fortezza rupestre di Sigiriya: in quale paese si trova questo sito?",
+"options": [
+"Sri Lanka",
+"Thailandia",
+"Myanmar (Birmania)",
+"Nepal"
+]
+},
+"ru": {
+"question": "Скальная крепость Сигирия: в какой стране находится это место?",
+"options": [
+"Шри-Ланка",
+"Таиланд",
+"Мьянма (Бирма)",
+"Непал"
+]
+},
+"zh": {
+"question": "锡吉里耶古城位于哪个国家？",
+"options": [
+"斯里兰卡",
+"泰国",
+"缅甸",
+"尼泊尔"
+]
+},
+"ja": {
+"question": "シーギリヤの古代都市はどの国にある？",
+"options": [
+"スリランカ",
+"タイ",
+"ミャンマー (ビルマ)",
+"ネパール"
+]
+},
+"tr": {
+"question": "Sigiriya kaya kalesi: Burası hangi ülkededir?",
+"options": [
+"Sri Lanka",
+"Tayland",
+"Myanmar (Burma)",
+"Nepal"
+]
+},
+"de": {
+"question": "Die Felsenfestung Sigiriya: In welchem Land liegt dieser Ort?",
+"options": [
+"Sri Lanka",
+"Thailand",
+"Myanmar",
+"Nepal"
+]
+},
+"id": {
+"question": "Benteng batu Sigiriya: di negara mana tempat ini berada?",
+"options": [
+"Sri Lanka",
+"Thailand",
+"Myanmar (Burma)",
+"Nepal"
+]
+},
+"el": {
+"question": "Το βραχώδες φρούριο Σιγκιρίγια: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Σρι Λάνκα",
+"Ταϊλάνδη",
+"Μιανμάρ (Βιρμανία)",
+"Νεπάλ"
+]
+},
+"pl": {
+"question": "Skalna twierdza Sigirija: w którym kraju znajduje się to miejsce?",
+"options": [
+"Sri Lanka",
+"Tajlandia",
+"Mjanma (Birma)",
+"Nepal"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the temples of Bagan?",
+"options": [
+"Myanmar",
+"Thailand",
+"Cambodia",
+"India"
+],
+"answer": 0,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Les temples de Bagan : dans quel pays se trouve ce site ?",
+"options": [
+"Myanmar (Birmanie)",
+"Thaïlande",
+"Cambodge",
+"Inde"
+]
+},
+"es": {
+"question": "Los templos de Bagan: ¿en qué país está este lugar?",
+"options": [
+"Myanmar (Birmania)",
+"Tailandia",
+"Camboya",
+"India"
+]
+},
+"pt": {
+"question": "Os templos de Bagan: em que país fica este lugar?",
+"options": [
+"Mianmar (Birmânia)",
+"Tailândia",
+"Camboja",
+"Índia"
+]
+},
+"it": {
+"question": "I templi di Bagan: in quale paese si trova questo sito?",
+"options": [
+"Myanmar (Birmania)",
+"Thailandia",
+"Cambogia",
+"India"
+]
+},
+"ru": {
+"question": "Храмы Багана: в какой стране находится это место?",
+"options": [
+"Мьянма (Бирма)",
+"Таиланд",
+"Камбоджа",
+"Индия"
+]
+},
+"zh": {
+"question": "蒲甘佛塔群位于哪个国家？",
+"options": [
+"缅甸",
+"泰国",
+"柬埔寨",
+"印度"
+]
+},
+"ja": {
+"question": "バガンの仏教遺跡はどの国にある？",
+"options": [
+"ミャンマー (ビルマ)",
+"タイ",
+"カンボジア",
+"インド"
+]
+},
+"tr": {
+"question": "Bagan tapınakları: Burası hangi ülkededir?",
+"options": [
+"Myanmar (Burma)",
+"Tayland",
+"Kamboçya",
+"Hindistan"
+]
+},
+"de": {
+"question": "Die Tempel von Bagan: In welchem Land liegt dieser Ort?",
+"options": [
+"Myanmar",
+"Thailand",
+"Kambodscha",
+"Indien"
+]
+},
+"id": {
+"question": "Candi-candi Bagan: di negara mana tempat ini berada?",
+"options": [
+"Myanmar (Burma)",
+"Thailand",
+"Kamboja",
+"India"
+]
+},
+"el": {
+"question": "Οι ναοί του Μπαγκάν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Μιανμάρ (Βιρμανία)",
+"Ταϊλάνδη",
+"Καμπότζη",
+"Ινδία"
+]
+},
+"pl": {
+"question": "Świątynie w Paganie (Bagan): w którym kraju znajduje się to miejsce?",
+"options": [
+"Mjanma (Birma)",
+"Tajlandia",
+"Kambodża",
+"Indie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Samarkand?",
+"options": [
+"Turkey",
+"Kazakhstan",
+"Uzbekistan",
+"Mongolia"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Samarcande : dans quel pays se trouve ce site ?",
+"options": [
+"Turquie",
+"Kazakhstan",
+"Ouzbékistan",
+"Mongolie"
+]
+},
+"es": {
+"question": "Samarcanda: ¿en qué país está este lugar?",
+"options": [
+"Turquía",
+"Kazajistán",
+"Uzbekistán",
+"Mongolia"
+]
+},
+"pt": {
+"question": "Samarcanda: em que país fica este lugar?",
+"options": [
+"Turquia",
+"Cazaquistão",
+"Uzbequistão",
+"Mongólia"
+]
+},
+"it": {
+"question": "Samarcanda: in quale paese si trova questo sito?",
+"options": [
+"Turchia",
+"Kazakistan",
+"Uzbekistan",
+"Mongolia"
+]
+},
+"ru": {
+"question": "Самарканд: в какой стране находится это место?",
+"options": [
+"Турция",
+"Казахстан",
+"Узбекистан",
+"Монголия"
+]
+},
+"zh": {
+"question": "撒马尔罕位于哪个国家？",
+"options": [
+"土耳其",
+"哈萨克斯坦",
+"乌兹别克斯坦",
+"蒙古"
+]
+},
+"ja": {
+"question": "サマルカンドはどの国にある？",
+"options": [
+"トルコ",
+"カザフスタン",
+"ウズベキスタン",
+"モンゴル"
+]
+},
+"tr": {
+"question": "Semerkant: Burası hangi ülkededir?",
+"options": [
+"Türkiye",
+"Kazakistan",
+"Özbekistan",
+"Moğolistan"
+]
+},
+"de": {
+"question": "Samarkand: In welchem Land liegt dieser Ort?",
+"options": [
+"Türkei",
+"Kasachstan",
+"Usbekistan",
+"Mongolei"
+]
+},
+"id": {
+"question": "Samarkand: di negara mana tempat ini berada?",
+"options": [
+"Turki",
+"Kazakhstan",
+"Uzbekistan",
+"Mongolia"
+]
+},
+"el": {
+"question": "Η Σαμαρκάνδη: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Τουρκία",
+"Καζακστάν",
+"Ουζμπεκιστάν",
+"Μογγολία"
+]
+},
+"pl": {
+"question": "Samarkanda: w którym kraju znajduje się to miejsce?",
+"options": [
+"Turcja",
+"Kazachstan",
+"Uzbekistan",
+"Mongolia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Roman city of Leptis Magna?",
+"options": [
+"Libya",
+"Spain",
+"Greece",
+"Egypt"
+],
+"answer": 0,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La cité romaine de Leptis Magna : dans quel pays se trouve ce site ?",
+"options": [
+"Libye",
+"Espagne",
+"Grèce",
+"Égypte"
+]
+},
+"es": {
+"question": "La ciudad romana de Leptis Magna: ¿en qué país está este lugar?",
+"options": [
+"Libia",
+"España",
+"Grecia",
+"Egipto"
+]
+},
+"pt": {
+"question": "A cidade romana de Léptis Magna: em que país fica este lugar?",
+"options": [
+"Líbia",
+"Espanha",
+"Grécia",
+"Egito"
+]
+},
+"it": {
+"question": "La città romana di Leptis Magna: in quale paese si trova questo sito?",
+"options": [
+"Libia",
+"Spagna",
+"Grecia",
+"Egitto"
+]
+},
+"ru": {
+"question": "Римский город Лептис-Магна: в какой стране находится это место?",
+"options": [
+"Ливия",
+"Испания",
+"Греция",
+"Египет"
+]
+},
+"zh": {
+"question": "大莱普提斯古罗马城位于哪个国家？",
+"options": [
+"利比亚",
+"西班牙",
+"希腊",
+"埃及"
+]
+},
+"ja": {
+"question": "古代ローマ都市レプティス・マグナはどの国にある？",
+"options": [
+"リビア",
+"スペイン",
+"ギリシャ",
+"エジプト"
+]
+},
+"tr": {
+"question": "Roma kenti Leptis Magna: Burası hangi ülkededir?",
+"options": [
+"Libya",
+"İspanya",
+"Yunanistan",
+"Mısır"
+]
+},
+"de": {
+"question": "Die römische Stadt Leptis Magna: In welchem Land liegt dieser Ort?",
+"options": [
+"Libyen",
+"Spanien",
+"Griechenland",
+"Ägypten"
+]
+},
+"id": {
+"question": "Kota Romawi Leptis Magna: di negara mana tempat ini berada?",
+"options": [
+"Libya",
+"Spanyol",
+"Yunani",
+"Mesir"
+]
+},
+"el": {
+"question": "Η ρωμαϊκή πόλη Λέπτις Μάγκνα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Λιβύη",
+"Ισπανία",
+"Ελλάδα",
+"Αίγυπτος"
+]
+},
+"pl": {
+"question": "Rzymskie miasto Leptis Magna: w którym kraju znajduje się to miejsce?",
+"options": [
+"Libia",
+"Hiszpania",
+"Grecja",
+"Egipt"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the ruins of Carthage?",
+"options": [
+"Greece",
+"Egypt",
+"Spain",
+"Tunisia"
+],
+"answer": 3,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Les ruines de Carthage : dans quel pays se trouve ce site ?",
+"options": [
+"Grèce",
+"Égypte",
+"Espagne",
+"Tunisie"
+]
+},
+"es": {
+"question": "Las ruinas de Cartago: ¿en qué país está este lugar?",
+"options": [
+"Grecia",
+"Egipto",
+"España",
+"Túnez"
+]
+},
+"pt": {
+"question": "As ruínas de Cartago: em que país fica este lugar?",
+"options": [
+"Grécia",
+"Egito",
+"Espanha",
+"Tunísia"
+]
+},
+"it": {
+"question": "Le rovine di Cartagine: in quale paese si trova questo sito?",
+"options": [
+"Grecia",
+"Egitto",
+"Spagna",
+"Tunisia"
+]
+},
+"ru": {
+"question": "Руины Карфагена: в какой стране находится это место?",
+"options": [
+"Греция",
+"Египет",
+"Испания",
+"Тунис"
+]
+},
+"zh": {
+"question": "迦太基遗址位于哪个国家？",
+"options": [
+"希腊",
+"埃及",
+"西班牙",
+"突尼斯"
+]
+},
+"ja": {
+"question": "カルタゴ遺跡はどの国にある？",
+"options": [
+"ギリシャ",
+"エジプト",
+"スペイン",
+"チュニジア"
+]
+},
+"tr": {
+"question": "Kartaca harabeleri: Burası hangi ülkededir?",
+"options": [
+"Yunanistan",
+"Mısır",
+"İspanya",
+"Tunus"
+]
+},
+"de": {
+"question": "Die Ruinen von Karthago: In welchem Land liegt dieser Ort?",
+"options": [
+"Griechenland",
+"Ägypten",
+"Spanien",
+"Tunesien"
+]
+},
+"id": {
+"question": "Reruntuhan Kartago: di negara mana tempat ini berada?",
+"options": [
+"Yunani",
+"Mesir",
+"Spanyol",
+"Tunisia"
+]
+},
+"el": {
+"question": "Τα ερείπια της Καρχηδόνας: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ελλάδα",
+"Αίγυπτος",
+"Ισπανία",
+"Τυνησία"
+]
+},
+"pl": {
+"question": "Ruiny Kartaginy: w którym kraju znajduje się to miejsce?",
+"options": [
+"Grecja",
+"Egipt",
+"Hiszpania",
+"Tunezja"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the ruins of Ephesus?",
+"options": [
+"Italy",
+"Egypt",
+"Turkey",
+"Iran"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Les ruines d’Éphèse : dans quel pays se trouve ce site ?",
+"options": [
+"Italie",
+"Égypte",
+"Turquie",
+"Iran"
+]
+},
+"es": {
+"question": "Las ruinas de Éfeso: ¿en qué país está este lugar?",
+"options": [
+"Italia",
+"Egipto",
+"Turquía",
+"Irán"
+]
+},
+"pt": {
+"question": "As ruínas de Éfeso: em que país fica este lugar?",
+"options": [
+"Itália",
+"Egito",
+"Turquia",
+"Irã"
+]
+},
+"it": {
+"question": "Le rovine di Efeso: in quale paese si trova questo sito?",
+"options": [
+"Italia",
+"Egitto",
+"Turchia",
+"Iran"
+]
+},
+"ru": {
+"question": "Руины Эфеса: в какой стране находится это место?",
+"options": [
+"Италия",
+"Египет",
+"Турция",
+"Иран"
+]
+},
+"zh": {
+"question": "以弗所遗址位于哪个国家？",
+"options": [
+"意大利",
+"埃及",
+"土耳其",
+"伊朗"
+]
+},
+"ja": {
+"question": "エフェソス遺跡はどの国にある？",
+"options": [
+"イタリア",
+"エジプト",
+"トルコ",
+"イラン"
+]
+},
+"tr": {
+"question": "Efes harabeleri: Burası hangi ülkededir?",
+"options": [
+"İtalya",
+"Mısır",
+"Türkiye",
+"İran"
+]
+},
+"de": {
+"question": "Die Ruinen von Ephesos: In welchem Land liegt dieser Ort?",
+"options": [
+"Italien",
+"Ägypten",
+"Türkei",
+"Iran"
+]
+},
+"id": {
+"question": "Reruntuhan Efesus: di negara mana tempat ini berada?",
+"options": [
+"Italia",
+"Mesir",
+"Turki",
+"Iran"
+]
+},
+"el": {
+"question": "Τα ερείπια της Εφέσου: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιταλία",
+"Αίγυπτος",
+"Τουρκία",
+"Ιράν"
+]
+},
+"pl": {
+"question": "Ruiny Efezu: w którym kraju znajduje się to miejsce?",
+"options": [
+"Włochy",
+"Egipt",
+"Turcja",
+"Iran"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Komodo National Park?",
+"options": [
+"Indonesia",
+"Australia",
+"Malaysia",
+"Philippines"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le parc national de Komodo : dans quel pays se trouve ce site ?",
+"options": [
+"Indonésie",
+"Australie",
+"Malaisie",
+"Philippines"
+]
+},
+"es": {
+"question": "El parque nacional de Komodo: ¿en qué país está este lugar?",
+"options": [
+"Indonesia",
+"Australia",
+"Malasia",
+"Filipinas"
+]
+},
+"pt": {
+"question": "O Parque Nacional de Komodo: em que país fica este lugar?",
+"options": [
+"Indonésia",
+"Austrália",
+"Malásia",
+"Filipinas"
+]
+},
+"it": {
+"question": "Il parco nazionale di Komodo: in quale paese si trova questo sito?",
+"options": [
+"Indonesia",
+"Australia",
+"Malaysia",
+"Filippine"
+]
+},
+"ru": {
+"question": "Национальный парк Комодо: в какой стране находится это место?",
+"options": [
+"Индонезия",
+"Австралия",
+"Малайзия",
+"Филиппины"
+]
+},
+"zh": {
+"question": "科莫多国家公园位于哪个国家？",
+"options": [
+"印度尼西亚",
+"澳大利亚",
+"马来西亚",
+"菲律宾"
+]
+},
+"ja": {
+"question": "コモド国立公園はどの国にある？",
+"options": [
+"インドネシア",
+"オーストラリア",
+"マレーシア",
+"フィリピン"
+]
+},
+"tr": {
+"question": "Komodo Millî Parkı: Burası hangi ülkededir?",
+"options": [
+"Endonezya",
+"Avustralya",
+"Malezya",
+"Filipinler"
+]
+},
+"de": {
+"question": "Der Komodo-Nationalpark: In welchem Land liegt dieser Ort?",
+"options": [
+"Indonesien",
+"Australien",
+"Malaysia",
+"Philippinen"
+]
+},
+"id": {
+"question": "Taman Nasional Komodo: di negara mana tempat ini berada?",
+"options": [
+"Indonesia",
+"Australia",
+"Malaysia",
+"Filipina"
+]
+},
+"el": {
+"question": "Το Εθνικό Πάρκο Κομόντο: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ινδονησία",
+"Αυστραλία",
+"Μαλαισία",
+"Φιλιππίνες"
+]
+},
+"pl": {
+"question": "Park Narodowy Komodo: w którym kraju znajduje się to miejsce?",
+"options": [
+"Indonezja",
+"Australia",
+"Malezja",
+"Filipiny"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the town of Luang Prabang?",
+"options": [
+"Myanmar",
+"Thailand",
+"Laos",
+"Vietnam"
+],
+"answer": 2,
+"level": 3,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La ville de Luang Prabang : dans quel pays se trouve ce site ?",
+"options": [
+"Myanmar (Birmanie)",
+"Thaïlande",
+"Laos",
+"Viêt Nam"
+]
+},
+"es": {
+"question": "La ciudad de Luang Prabang: ¿en qué país está este lugar?",
+"options": [
+"Myanmar (Birmania)",
+"Tailandia",
+"Laos",
+"Vietnam"
+]
+},
+"pt": {
+"question": "A cidade de Luang Prabang: em que país fica este lugar?",
+"options": [
+"Mianmar (Birmânia)",
+"Tailândia",
+"Laos",
+"Vietnã"
+]
+},
+"it": {
+"question": "La città di Luang Prabang: in quale paese si trova questo sito?",
+"options": [
+"Myanmar (Birmania)",
+"Thailandia",
+"Laos",
+"Vietnam"
+]
+},
+"ru": {
+"question": "Город Луангпхабанг: в какой стране находится это место?",
+"options": [
+"Мьянма (Бирма)",
+"Таиланд",
+"Лаос",
+"Вьетнам"
+]
+},
+"zh": {
+"question": "琅勃拉邦古城位于哪个国家？",
+"options": [
+"缅甸",
+"泰国",
+"老挝",
+"越南"
+]
+},
+"ja": {
+"question": "ルアンパバーンの町はどの国にある？",
+"options": [
+"ミャンマー (ビルマ)",
+"タイ",
+"ラオス",
+"ベトナム"
+]
+},
+"tr": {
+"question": "Luang Prabang kenti: Burası hangi ülkededir?",
+"options": [
+"Myanmar (Burma)",
+"Tayland",
+"Laos",
+"Vietnam"
+]
+},
+"de": {
+"question": "Die Stadt Luang Prabang: In welchem Land liegt dieser Ort?",
+"options": [
+"Myanmar",
+"Thailand",
+"Laos",
+"Vietnam"
+]
+},
+"id": {
+"question": "Kota Luang Prabang: di negara mana tempat ini berada?",
+"options": [
+"Myanmar (Burma)",
+"Thailand",
+"Laos",
+"Vietnam"
+]
+},
+"el": {
+"question": "Η πόλη Λουάνγκ Πραμπάνγκ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Μιανμάρ (Βιρμανία)",
+"Ταϊλάνδη",
+"Λάος",
+"Βιετνάμ"
+]
+},
+"pl": {
+"question": "Miasto Luang Prabang: w którym kraju znajduje się to miejsce?",
+"options": [
+"Mjanma (Birma)",
+"Tajlandia",
+"Laos",
+"Wietnam"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Stone Town of Zanzibar?",
+"options": [
+"Mozambique",
+"Tanzania",
+"Madagascar",
+"Kenya"
+],
+"answer": 1,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La ville de pierre de Zanzibar : dans quel pays se trouve ce site ?",
+"options": [
+"Mozambique",
+"Tanzanie",
+"Madagascar",
+"Kenya"
+]
+},
+"es": {
+"question": "La Ciudad de Piedra de Zanzíbar: ¿en qué país está este lugar?",
+"options": [
+"Mozambique",
+"Tanzania",
+"Madagascar",
+"Kenia"
+]
+},
+"pt": {
+"question": "A Cidade de Pedra de Zanzibar: em que país fica este lugar?",
+"options": [
+"Moçambique",
+"Tanzânia",
+"Madagascar",
+"Quênia"
+]
+},
+"it": {
+"question": "La Città di Pietra di Zanzibar: in quale paese si trova questo sito?",
+"options": [
+"Mozambico",
+"Tanzania",
+"Madagascar",
+"Kenya"
+]
+},
+"ru": {
+"question": "Каменный город Занзибара: в какой стране находится это место?",
+"options": [
+"Мозамбик",
+"Танзания",
+"Мадагаскар",
+"Кения"
+]
+},
+"zh": {
+"question": "桑给巴尔石头城位于哪个国家？",
+"options": [
+"莫桑比克",
+"坦桑尼亚",
+"马达加斯加",
+"肯尼亚"
+]
+},
+"ja": {
+"question": "ザンジバルのストーン・タウンはどの国にある？",
+"options": [
+"モザンビーク",
+"タンザニア",
+"マダガスカル",
+"ケニア"
+]
+},
+"tr": {
+"question": "Zanzibar Taş Şehri: Burası hangi ülkededir?",
+"options": [
+"Mozambik",
+"Tanzanya",
+"Madagaskar",
+"Kenya"
+]
+},
+"de": {
+"question": "Die Steinstadt von Sansibar: In welchem Land liegt dieser Ort?",
+"options": [
+"Mosambik",
+"Tansania",
+"Madagaskar",
+"Kenia"
+]
+},
+"id": {
+"question": "Kota Batu Zanzibar: di negara mana tempat ini berada?",
+"options": [
+"Mozambik",
+"Tanzania",
+"Madagaskar",
+"Kenya"
+]
+},
+"el": {
+"question": "Η Πέτρινη Πόλη της Ζανζιβάρης: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Μοζαμβίκη",
+"Τανζανία",
+"Μαδαγασκάρη",
+"Κένυα"
+]
+},
+"pl": {
+"question": "Kamienne Miasto na Zanzibarze: w którym kraju znajduje się to miejsce?",
+"options": [
+"Mozambik",
+"Tanzania",
+"Madagaskar",
+"Kenia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the sanctuary of Delphi?",
+"options": [
+"Spain",
+"Egypt",
+"Italy",
+"Greece"
+],
+"answer": 3,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le sanctuaire de Delphes : dans quel pays se trouve ce site ?",
+"options": [
+"Espagne",
+"Égypte",
+"Italie",
+"Grèce"
+]
+},
+"es": {
+"question": "El santuario de Delfos: ¿en qué país está este lugar?",
+"options": [
+"España",
+"Egipto",
+"Italia",
+"Grecia"
+]
+},
+"pt": {
+"question": "O santuário de Delfos: em que país fica este lugar?",
+"options": [
+"Espanha",
+"Egito",
+"Itália",
+"Grécia"
+]
+},
+"it": {
+"question": "Il santuario di Delfi: in quale paese si trova questo sito?",
+"options": [
+"Spagna",
+"Egitto",
+"Italia",
+"Grecia"
+]
+},
+"ru": {
+"question": "Святилище в Дельфах: в какой стране находится это место?",
+"options": [
+"Испания",
+"Египет",
+"Италия",
+"Греция"
+]
+},
+"zh": {
+"question": "德尔斐遗址位于哪个国家？",
+"options": [
+"西班牙",
+"埃及",
+"意大利",
+"希腊"
+]
+},
+"ja": {
+"question": "デルフィの遺跡はどの国にある？",
+"options": [
+"スペイン",
+"エジプト",
+"イタリア",
+"ギリシャ"
+]
+},
+"tr": {
+"question": "Delfi kutsal alanı: Burası hangi ülkededir?",
+"options": [
+"İspanya",
+"Mısır",
+"İtalya",
+"Yunanistan"
+]
+},
+"de": {
+"question": "Das Heiligtum von Delphi: In welchem Land liegt dieser Ort?",
+"options": [
+"Spanien",
+"Ägypten",
+"Italien",
+"Griechenland"
+]
+},
+"id": {
+"question": "Situs suci Delfi: di negara mana tempat ini berada?",
+"options": [
+"Spanyol",
+"Mesir",
+"Italia",
+"Yunani"
+]
+},
+"el": {
+"question": "Το ιερό των Δελφών: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ισπανία",
+"Αίγυπτος",
+"Ιταλία",
+"Ελλάδα"
+]
+},
+"pl": {
+"question": "Sanktuarium w Delfach: w którym kraju znajduje się to miejsce?",
+"options": [
+"Hiszpania",
+"Egipt",
+"Włochy",
+"Grecja"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Wieliczka Salt Mine?",
+"options": [
+"Austria",
+"Czechia",
+"Poland",
+"Hungary"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La mine de sel de Wieliczka : dans quel pays se trouve ce site ?",
+"options": [
+"Autriche",
+"Tchéquie",
+"Pologne",
+"Hongrie"
+]
+},
+"es": {
+"question": "Las minas de sal de Wieliczka: ¿en qué país está este lugar?",
+"options": [
+"Austria",
+"Chequia",
+"Polonia",
+"Hungría"
+]
+},
+"pt": {
+"question": "A mina de sal de Wieliczka: em que país fica este lugar?",
+"options": [
+"Áustria",
+"Tchéquia",
+"Polônia",
+"Hungria"
+]
+},
+"it": {
+"question": "La miniera di sale di Wieliczka: in quale paese si trova questo sito?",
+"options": [
+"Austria",
+"Cechia",
+"Polonia",
+"Ungheria"
+]
+},
+"ru": {
+"question": "Соляная шахта в Величке: в какой стране находится это место?",
+"options": [
+"Австрия",
+"Чехия",
+"Польша",
+"Венгрия"
+]
+},
+"zh": {
+"question": "维利奇卡盐矿位于哪个国家？",
+"options": [
+"奥地利",
+"捷克",
+"波兰",
+"匈牙利"
+]
+},
+"ja": {
+"question": "ヴィエリチカ岩塩坑はどの国にある？",
+"options": [
+"オーストリア",
+"チェコ",
+"ポーランド",
+"ハンガリー"
+]
+},
+"tr": {
+"question": "Wieliczka Tuz Madeni: Burası hangi ülkededir?",
+"options": [
+"Avusturya",
+"Çekya",
+"Polonya",
+"Macaristan"
+]
+},
+"de": {
+"question": "Das Salzbergwerk Wieliczka: In welchem Land liegt dieser Ort?",
+"options": [
+"Österreich",
+"Tschechien",
+"Polen",
+"Ungarn"
+]
+},
+"id": {
+"question": "Tambang Garam Wieliczka: di negara mana tempat ini berada?",
+"options": [
+"Austria",
+"Ceko",
+"Polandia",
+"Hungaria"
+]
+},
+"el": {
+"question": "Το αλατωρυχείο της Βιελίτσκα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αυστρία",
+"Τσεχία",
+"Πολωνία",
+"Ουγγαρία"
+]
+},
+"pl": {
+"question": "Kopalnia soli w Wieliczce: w którym kraju znajduje się to miejsce?",
+"options": [
+"Austria",
+"Czechy",
+"Polska",
+"Węgry"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the travertine terraces of Pamukkale?",
+"options": [
+"Iran",
+"Egypt",
+"Turkey",
+"Italy"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Les terrasses de travertin de Pamukkale : dans quel pays se trouve ce site ?",
+"options": [
+"Iran",
+"Égypte",
+"Turquie",
+"Italie"
+]
+},
+"es": {
+"question": "Las terrazas de travertino de Pamukkale: ¿en qué país está este lugar?",
+"options": [
+"Irán",
+"Egipto",
+"Turquía",
+"Italia"
+]
+},
+"pt": {
+"question": "Os terraços de travertino de Pamukkale: em que país fica este lugar?",
+"options": [
+"Irã",
+"Egito",
+"Turquia",
+"Itália"
+]
+},
+"it": {
+"question": "Le terrazze di travertino di Pamukkale: in quale paese si trova questo sito?",
+"options": [
+"Iran",
+"Egitto",
+"Turchia",
+"Italia"
+]
+},
+"ru": {
+"question": "Травертиновые террасы Памуккале: в какой стране находится это место?",
+"options": [
+"Иран",
+"Египет",
+"Турция",
+"Италия"
+]
+},
+"zh": {
+"question": "棉花堡位于哪个国家？",
+"options": [
+"伊朗",
+"埃及",
+"土耳其",
+"意大利"
+]
+},
+"ja": {
+"question": "パムッカレの石灰棚はどの国にある？",
+"options": [
+"イラン",
+"エジプト",
+"トルコ",
+"イタリア"
+]
+},
+"tr": {
+"question": "Pamukkale travertenleri: Burası hangi ülkededir?",
+"options": [
+"İran",
+"Mısır",
+"Türkiye",
+"İtalya"
+]
+},
+"de": {
+"question": "Die Travertinterrassen von Pamukkale: In welchem Land liegt dieser Ort?",
+"options": [
+"Iran",
+"Ägypten",
+"Türkei",
+"Italien"
+]
+},
+"id": {
+"question": "Teras travertin Pamukkale: di negara mana tempat ini berada?",
+"options": [
+"Iran",
+"Mesir",
+"Turki",
+"Italia"
+]
+},
+"el": {
+"question": "Οι τραβερτίνες του Παμούκαλε: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιράν",
+"Αίγυπτος",
+"Τουρκία",
+"Ιταλία"
+]
+},
+"pl": {
+"question": "Trawertynowe tarasy Pamukkale: w którym kraju znajduje się to miejsce?",
+"options": [
+"Iran",
+"Egipt",
+"Turcja",
+"Włochy"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the ruins of Troy?",
+"options": [
+"Iran",
+"Turkey",
+"Egypt",
+"Italy"
+],
+"answer": 1,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Les ruines de Troie : dans quel pays se trouve ce site ?",
+"options": [
+"Iran",
+"Turquie",
+"Égypte",
+"Italie"
+]
+},
+"es": {
+"question": "Las ruinas de Troya: ¿en qué país está este lugar?",
+"options": [
+"Irán",
+"Turquía",
+"Egipto",
+"Italia"
+]
+},
+"pt": {
+"question": "As ruínas de Troia: em que país fica este lugar?",
+"options": [
+"Irã",
+"Turquia",
+"Egito",
+"Itália"
+]
+},
+"it": {
+"question": "Le rovine di Troia: in quale paese si trova questo sito?",
+"options": [
+"Iran",
+"Turchia",
+"Egitto",
+"Italia"
+]
+},
+"ru": {
+"question": "Руины Трои: в какой стране находится это место?",
+"options": [
+"Иран",
+"Турция",
+"Египет",
+"Италия"
+]
+},
+"zh": {
+"question": "特洛伊遗址位于哪个国家？",
+"options": [
+"伊朗",
+"土耳其",
+"埃及",
+"意大利"
+]
+},
+"ja": {
+"question": "トロイ遺跡はどの国にある？",
+"options": [
+"イラン",
+"トルコ",
+"エジプト",
+"イタリア"
+]
+},
+"tr": {
+"question": "Truva harabeleri: Burası hangi ülkededir?",
+"options": [
+"İran",
+"Türkiye",
+"Mısır",
+"İtalya"
+]
+},
+"de": {
+"question": "Die Ruinen von Troja: In welchem Land liegt dieser Ort?",
+"options": [
+"Iran",
+"Türkei",
+"Ägypten",
+"Italien"
+]
+},
+"id": {
+"question": "Reruntuhan Troya: di negara mana tempat ini berada?",
+"options": [
+"Iran",
+"Turki",
+"Mesir",
+"Italia"
+]
+},
+"el": {
+"question": "Τα ερείπια της Τροίας: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιράν",
+"Τουρκία",
+"Αίγυπτος",
+"Ιταλία"
+]
+},
+"pl": {
+"question": "Ruiny Troi: w którym kraju znajduje się to miejsce?",
+"options": [
+"Iran",
+"Turcja",
+"Egipt",
+"Włochy"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Giant’s Causeway?",
+"options": [
+"Canada",
+"Norway",
+"United Kingdom",
+"Iceland"
+],
+"answer": 2,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La Chaussée des Géants : dans quel pays se trouve ce site ?",
+"options": [
+"Canada",
+"Norvège",
+"Royaume-Uni",
+"Islande"
+]
+},
+"es": {
+"question": "La Calzada del Gigante: ¿en qué país está este lugar?",
+"options": [
+"Canadá",
+"Noruega",
+"Reino Unido",
+"Islandia"
+]
+},
+"pt": {
+"question": "A Calçada dos Gigantes: em que país fica este lugar?",
+"options": [
+"Canadá",
+"Noruega",
+"Reino Unido",
+"Islândia"
+]
+},
+"it": {
+"question": "Il Selciato del Gigante: in quale paese si trova questo sito?",
+"options": [
+"Canada",
+"Norvegia",
+"Regno Unito",
+"Islanda"
+]
+},
+"ru": {
+"question": "Дорога гигантов: в какой стране находится это место?",
+"options": [
+"Канада",
+"Норвегия",
+"Великобритания",
+"Исландия"
+]
+},
+"zh": {
+"question": "巨人堤道位于哪个国家？",
+"options": [
+"加拿大",
+"挪威",
+"英国",
+"冰岛"
+]
+},
+"ja": {
+"question": "ジャイアンツ・コーズウェーはどの国にある？",
+"options": [
+"カナダ",
+"ノルウェー",
+"イギリス",
+"アイスランド"
+]
+},
+"tr": {
+"question": "Devler Kaldırımı: Burası hangi ülkededir?",
+"options": [
+"Kanada",
+"Norveç",
+"Birleşik Krallık",
+"İzlanda"
+]
+},
+"de": {
+"question": "Der Giant’s Causeway: In welchem Land liegt dieser Ort?",
+"options": [
+"Kanada",
+"Norwegen",
+"Vereinigtes Königreich",
+"Island"
+]
+},
+"id": {
+"question": "Giant’s Causeway: di negara mana tempat ini berada?",
+"options": [
+"Kanada",
+"Norwegia",
+"Inggris Raya",
+"Islandia"
+]
+},
+"el": {
+"question": "Το Μονοπάτι του Γίγαντα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Καναδάς",
+"Νορβηγία",
+"Ηνωμένο Βασίλειο",
+"Ισλανδία"
+]
+},
+"pl": {
+"question": "Grobla Olbrzyma: w którym kraju znajduje się to miejsce?",
+"options": [
+"Kanada",
+"Norwegia",
+"Wielka Brytania",
+"Islandia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the historic centre of Bruges?",
+"options": [
+"Switzerland",
+"France",
+"Denmark",
+"Belgium"
+],
+"answer": 3,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Le centre historique de Bruges : dans quel pays se trouve ce site ?",
+"options": [
+"Suisse",
+"France",
+"Danemark",
+"Belgique"
+]
+},
+"es": {
+"question": "El centro histórico de Brujas: ¿en qué país está este lugar?",
+"options": [
+"Suiza",
+"Francia",
+"Dinamarca",
+"Bélgica"
+]
+},
+"pt": {
+"question": "O centro histórico de Bruges: em que país fica este lugar?",
+"options": [
+"Suíça",
+"França",
+"Dinamarca",
+"Bélgica"
+]
+},
+"it": {
+"question": "Il centro storico di Bruges: in quale paese si trova questo sito?",
+"options": [
+"Svizzera",
+"Francia",
+"Danimarca",
+"Belgio"
+]
+},
+"ru": {
+"question": "Исторический центр Брюгге: в какой стране находится это место?",
+"options": [
+"Швейцария",
+"Франция",
+"Дания",
+"Бельгия"
+]
+},
+"zh": {
+"question": "布鲁日历史中心位于哪个国家？",
+"options": [
+"瑞士",
+"法国",
+"丹麦",
+"比利时"
+]
+},
+"ja": {
+"question": "ブルッヘ歴史地区はどの国にある？",
+"options": [
+"スイス",
+"フランス",
+"デンマーク",
+"ベルギー"
+]
+},
+"tr": {
+"question": "Brugge’ün tarihî merkezi: Burası hangi ülkededir?",
+"options": [
+"İsviçre",
+"Fransa",
+"Danimarka",
+"Belçika"
+]
+},
+"de": {
+"question": "Das historische Zentrum von Brügge: In welchem Land liegt dieser Ort?",
+"options": [
+"Schweiz",
+"Frankreich",
+"Dänemark",
+"Belgien"
+]
+},
+"id": {
+"question": "Pusat bersejarah Brugge: di negara mana tempat ini berada?",
+"options": [
+"Swiss",
+"Prancis",
+"Denmark",
+"Belgia"
+]
+},
+"el": {
+"question": "Το ιστορικό κέντρο της Μπριζ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ελβετία",
+"Γαλλία",
+"Δανία",
+"Βέλγιο"
+]
+},
+"pl": {
+"question": "Historyczne centrum Brugii: w którym kraju znajduje się to miejsce?",
+"options": [
+"Szwajcaria",
+"Francja",
+"Dania",
+"Belgia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is the Leaning Tower of Pisa?",
+"options": [
+"Greece",
+"Italy",
+"France",
+"Spain"
+],
+"answer": 1,
+"level": 1,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "La tour de Pise : dans quel pays se trouve ce site ?",
+"options": [
+"Grèce",
+"Italie",
+"France",
+"Espagne"
+]
+},
+"es": {
+"question": "La torre de Pisa: ¿en qué país está este lugar?",
+"options": [
+"Grecia",
+"Italia",
+"Francia",
+"España"
+]
+},
+"pt": {
+"question": "A Torre de Pisa: em que país fica este lugar?",
+"options": [
+"Grécia",
+"Itália",
+"França",
+"Espanha"
+]
+},
+"it": {
+"question": "La torre di Pisa: in quale paese si trova questo sito?",
+"options": [
+"Grecia",
+"Italia",
+"Francia",
+"Spagna"
+]
+},
+"ru": {
+"question": "Пизанская башня: в какой стране находится это место?",
+"options": [
+"Греция",
+"Италия",
+"Франция",
+"Испания"
+]
+},
+"zh": {
+"question": "比萨斜塔位于哪个国家？",
+"options": [
+"希腊",
+"意大利",
+"法国",
+"西班牙"
+]
+},
+"ja": {
+"question": "ピサの斜塔はどの国にある？",
+"options": [
+"ギリシャ",
+"イタリア",
+"フランス",
+"スペイン"
+]
+},
+"tr": {
+"question": "Pisa Kulesi: Burası hangi ülkededir?",
+"options": [
+"Yunanistan",
+"İtalya",
+"Fransa",
+"İspanya"
+]
+},
+"de": {
+"question": "Der Schiefe Turm von Pisa: In welchem Land liegt dieser Ort?",
+"options": [
+"Griechenland",
+"Italien",
+"Frankreich",
+"Spanien"
+]
+},
+"id": {
+"question": "Menara Pisa: di negara mana tempat ini berada?",
+"options": [
+"Yunani",
+"Italia",
+"Prancis",
+"Spanyol"
+]
+},
+"el": {
+"question": "Ο Πύργος της Πίζας: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ελλάδα",
+"Ιταλία",
+"Γαλλία",
+"Ισπανία"
+]
+},
+"pl": {
+"question": "Krzywa Wieża w Pizie: w którym kraju znajduje się to miejsce?",
+"options": [
+"Grecja",
+"Włochy",
+"Francja",
+"Hiszpania"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country is Jeju Island?",
+"options": [
+"South Korea",
+"Philippines",
+"China",
+"Japan"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "L’île de Jeju : dans quel pays se trouve ce site ?",
+"options": [
+"Corée du Sud",
+"Philippines",
+"Chine",
+"Japon"
+]
+},
+"es": {
+"question": "La isla de Jeju: ¿en qué país está este lugar?",
+"options": [
+"Corea del Sur",
+"Filipinas",
+"China",
+"Japón"
+]
+},
+"pt": {
+"question": "A Ilha de Jeju: em que país fica este lugar?",
+"options": [
+"Coreia do Sul",
+"Filipinas",
+"China",
+"Japão"
+]
+},
+"it": {
+"question": "L’isola di Jeju: in quale paese si trova questo sito?",
+"options": [
+"Corea del Sud",
+"Filippine",
+"Cina",
+"Giappone"
+]
+},
+"ru": {
+"question": "Остров Чеджудо: в какой стране находится это место?",
+"options": [
+"Южная Корея",
+"Филиппины",
+"Китай",
+"Япония"
+]
+},
+"zh": {
+"question": "济州岛位于哪个国家？",
+"options": [
+"韩国",
+"菲律宾",
+"中国",
+"日本"
+]
+},
+"ja": {
+"question": "済州島はどの国にある？",
+"options": [
+"韓国",
+"フィリピン",
+"中国",
+"日本"
+]
+},
+"tr": {
+"question": "Jeju Adası: Burası hangi ülkededir?",
+"options": [
+"Güney Kore",
+"Filipinler",
+"Çin",
+"Japonya"
+]
+},
+"de": {
+"question": "Die Insel Jeju: In welchem Land liegt dieser Ort?",
+"options": [
+"Südkorea",
+"Philippinen",
+"China",
+"Japan"
+]
+},
+"id": {
+"question": "Pulau Jeju: di negara mana tempat ini berada?",
+"options": [
+"Korea Selatan",
+"Filipina",
+"Tiongkok",
+"Jepang"
+]
+},
+"el": {
+"question": "Το νησί Τζετζού: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Νότια Κορέα",
+"Φιλιππίνες",
+"Κίνα",
+"Ιαπωνία"
+]
+},
+"pl": {
+"question": "Wyspa Czedżu: w którym kraju znajduje się to miejsce?",
+"options": [
+"Korea Południowa",
+"Filipiny",
+"Chiny",
+"Japonia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "In which country are the Plitvice Lakes?",
+"options": [
+"Croatia",
+"Slovenia",
+"Switzerland",
+"Austria"
+],
+"answer": 0,
+"level": 2,
+"source": "UNESCO World Heritage List",
+"i18n": {
+"fr": {
+"question": "Les lacs de Plitvice : dans quel pays se trouve ce site ?",
+"options": [
+"Croatie",
+"Slovénie",
+"Suisse",
+"Autriche"
+]
+},
+"es": {
+"question": "Los lagos de Plitvice: ¿en qué país está este lugar?",
+"options": [
+"Croacia",
+"Eslovenia",
+"Suiza",
+"Austria"
+]
+},
+"pt": {
+"question": "Os Lagos de Plitvice: em que país fica este lugar?",
+"options": [
+"Croácia",
+"Eslovênia",
+"Suíça",
+"Áustria"
+]
+},
+"it": {
+"question": "I laghi di Plitvice: in quale paese si trova questo sito?",
+"options": [
+"Croazia",
+"Slovenia",
+"Svizzera",
+"Austria"
+]
+},
+"ru": {
+"question": "Плитвицкие озёра: в какой стране находится это место?",
+"options": [
+"Хорватия",
+"Словения",
+"Швейцария",
+"Австрия"
+]
+},
+"zh": {
+"question": "普利特维采湖群位于哪个国家？",
+"options": [
+"克罗地亚",
+"斯洛文尼亚",
+"瑞士",
+"奥地利"
+]
+},
+"ja": {
+"question": "プリトヴィツェ湖群はどの国にある？",
+"options": [
+"クロアチア",
+"スロベニア",
+"スイス",
+"オーストリア"
+]
+},
+"tr": {
+"question": "Plitvice Gölleri: Burası hangi ülkededir?",
+"options": [
+"Hırvatistan",
+"Slovenya",
+"İsviçre",
+"Avusturya"
+]
+},
+"de": {
+"question": "Die Plitvicer Seen: In welchem Land liegt dieser Ort?",
+"options": [
+"Kroatien",
+"Slowenien",
+"Schweiz",
+"Österreich"
+]
+},
+"id": {
+"question": "Danau Plitvice: di negara mana tempat ini berada?",
+"options": [
+"Kroasia",
+"Slovenia",
+"Swiss",
+"Austria"
+]
+},
+"el": {
+"question": "Οι λίμνες Πλίτβιτσε: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Κροατία",
+"Σλοβενία",
+"Ελβετία",
+"Αυστρία"
+]
+},
+"pl": {
+"question": "Jeziora Plitwickie: w którym kraju znajduje się to miejsce?",
+"options": [
+"Chorwacja",
+"Słowenia",
+"Szwajcaria",
+"Austria"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Lake Balkhash?",
+"options": [
+"Uzbekistan",
+"Iran",
+"Mongolia",
+"Kazakhstan"
+],
+"answer": 3,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le lac Balkhach : dans quel pays se trouve ce site ?",
+"options": [
+"Ouzbékistan",
+"Iran",
+"Mongolie",
+"Kazakhstan"
+]
+},
+"es": {
+"question": "El lago Baljash: ¿en qué país está este lugar?",
+"options": [
+"Uzbekistán",
+"Irán",
+"Mongolia",
+"Kazajistán"
+]
+},
+"pt": {
+"question": "O lago Balkhash: em que país fica este lugar?",
+"options": [
+"Uzbequistão",
+"Irã",
+"Mongólia",
+"Cazaquistão"
+]
+},
+"it": {
+"question": "Il lago Balqaš: in quale paese si trova questo sito?",
+"options": [
+"Uzbekistan",
+"Iran",
+"Mongolia",
+"Kazakistan"
+]
+},
+"ru": {
+"question": "Озеро Балхаш: в какой стране находится это место?",
+"options": [
+"Узбекистан",
+"Иран",
+"Монголия",
+"Казахстан"
+]
+},
+"zh": {
+"question": "巴尔喀什湖位于哪个国家？",
+"options": [
+"乌兹别克斯坦",
+"伊朗",
+"蒙古",
+"哈萨克斯坦"
+]
+},
+"ja": {
+"question": "バルハシ湖はどの国にある？",
+"options": [
+"ウズベキスタン",
+"イラン",
+"モンゴル",
+"カザフスタン"
+]
+},
+"tr": {
+"question": "Balkaş Gölü: Burası hangi ülkededir?",
+"options": [
+"Özbekistan",
+"İran",
+"Moğolistan",
+"Kazakistan"
+]
+},
+"de": {
+"question": "Der Balchaschsee: In welchem Land liegt dieser Ort?",
+"options": [
+"Usbekistan",
+"Iran",
+"Mongolei",
+"Kasachstan"
+]
+},
+"id": {
+"question": "Danau Balkhash: di negara mana tempat ini berada?",
+"options": [
+"Uzbekistan",
+"Iran",
+"Mongolia",
+"Kazakhstan"
+]
+},
+"el": {
+"question": "Η λίμνη Μπαλκάς: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ουζμπεκιστάν",
+"Ιράν",
+"Μογγολία",
+"Καζακστάν"
+]
+},
+"pl": {
+"question": "Jezioro Bałchasz: w którym kraju znajduje się to miejsce?",
+"options": [
+"Uzbekistan",
+"Iran",
+"Mongolia",
+"Kazachstan"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Mount Huascarán?",
+"options": [
+"Colombia",
+"Peru",
+"Mexico",
+"Chile"
+],
+"answer": 1,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le Huascarán : dans quel pays se trouve ce site ?",
+"options": [
+"Colombie",
+"Pérou",
+"Mexique",
+"Chili"
+]
+},
+"es": {
+"question": "El nevado Huascarán: ¿en qué país está este lugar?",
+"options": [
+"Colombia",
+"Perú",
+"México",
+"Chile"
+]
+},
+"pt": {
+"question": "O Nevado Huascarán: em que país fica este lugar?",
+"options": [
+"Colômbia",
+"Peru",
+"México",
+"Chile"
+]
+},
+"it": {
+"question": "Il Huascarán: in quale paese si trova questo sito?",
+"options": [
+"Colombia",
+"Perù",
+"Messico",
+"Cile"
+]
+},
+"ru": {
+"question": "Гора Уаскаран: в какой стране находится это место?",
+"options": [
+"Колумбия",
+"Перу",
+"Мексика",
+"Чили"
+]
+},
+"zh": {
+"question": "瓦斯卡兰山位于哪个国家？",
+"options": [
+"哥伦比亚",
+"秘鲁",
+"墨西哥",
+"智利"
+]
+},
+"ja": {
+"question": "ワスカラン山はどの国にある？",
+"options": [
+"コロンビア",
+"ペルー",
+"メキシコ",
+"チリ"
+]
+},
+"tr": {
+"question": "Huascarán Dağı: Burası hangi ülkededir?",
+"options": [
+"Kolombiya",
+"Peru",
+"Meksika",
+"Şili"
+]
+},
+"de": {
+"question": "Der Huascarán: In welchem Land liegt dieser Ort?",
+"options": [
+"Kolumbien",
+"Peru",
+"Mexiko",
+"Chile"
+]
+},
+"id": {
+"question": "Gunung Huascarán: di negara mana tempat ini berada?",
+"options": [
+"Kolombia",
+"Peru",
+"Meksiko",
+"Cile"
+]
+},
+"el": {
+"question": "Το όρος Ουασκαράν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Κολομβία",
+"Περού",
+"Μεξικό",
+"Χιλή"
+]
+},
+"pl": {
+"question": "Góra Huascarán: w którym kraju znajduje się to miejsce?",
+"options": [
+"Kolumbia",
+"Peru",
+"Meksyk",
+"Chile"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Mount Logan?",
+"options": [
+"New Zealand",
+"United Kingdom",
+"Canada",
+"Norway"
+],
+"answer": 2,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le mont Logan : dans quel pays se trouve ce site ?",
+"options": [
+"Nouvelle-Zélande",
+"Royaume-Uni",
+"Canada",
+"Norvège"
+]
+},
+"es": {
+"question": "El monte Logan: ¿en qué país está este lugar?",
+"options": [
+"Nueva Zelanda",
+"Reino Unido",
+"Canadá",
+"Noruega"
+]
+},
+"pt": {
+"question": "O Monte Logan: em que país fica este lugar?",
+"options": [
+"Nova Zelândia",
+"Reino Unido",
+"Canadá",
+"Noruega"
+]
+},
+"it": {
+"question": "Il monte Logan: in quale paese si trova questo sito?",
+"options": [
+"Nuova Zelanda",
+"Regno Unito",
+"Canada",
+"Norvegia"
+]
+},
+"ru": {
+"question": "Гора Логан: в какой стране находится это место?",
+"options": [
+"Новая Зеландия",
+"Великобритания",
+"Канада",
+"Норвегия"
+]
+},
+"zh": {
+"question": "洛根山位于哪个国家？",
+"options": [
+"新西兰",
+"英国",
+"加拿大",
+"挪威"
+]
+},
+"ja": {
+"question": "ローガン山はどの国にある？",
+"options": [
+"ニュージーランド",
+"イギリス",
+"カナダ",
+"ノルウェー"
+]
+},
+"tr": {
+"question": "Logan Dağı: Burası hangi ülkededir?",
+"options": [
+"Yeni Zelanda",
+"Birleşik Krallık",
+"Kanada",
+"Norveç"
+]
+},
+"de": {
+"question": "Der Mount Logan: In welchem Land liegt dieser Ort?",
+"options": [
+"Neuseeland",
+"Vereinigtes Königreich",
+"Kanada",
+"Norwegen"
+]
+},
+"id": {
+"question": "Gunung Logan: di negara mana tempat ini berada?",
+"options": [
+"Selandia Baru",
+"Inggris Raya",
+"Kanada",
+"Norwegia"
+]
+},
+"el": {
+"question": "Το όρος Λόγκαν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Νέα Ζηλανδία",
+"Ηνωμένο Βασίλειο",
+"Καναδάς",
+"Νορβηγία"
+]
+},
+"pl": {
+"question": "Góra Logan: w którym kraju znajduje się to miejsce?",
+"options": [
+"Nowa Zelandia",
+"Wielka Brytania",
+"Kanada",
+"Norwegia"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Lake Saimaa?",
+"options": [
+"Finland",
+"Sweden",
+"Estonia",
+"Norway"
+],
+"answer": 0,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le lac Saimaa : dans quel pays se trouve ce site ?",
+"options": [
+"Finlande",
+"Suède",
+"Estonie",
+"Norvège"
+]
+},
+"es": {
+"question": "El lago Saimaa: ¿en qué país está este lugar?",
+"options": [
+"Finlandia",
+"Suecia",
+"Estonia",
+"Noruega"
+]
+},
+"pt": {
+"question": "O lago Saimaa: em que país fica este lugar?",
+"options": [
+"Finlândia",
+"Suécia",
+"Estônia",
+"Noruega"
+]
+},
+"it": {
+"question": "Il lago Saimaa: in quale paese si trova questo sito?",
+"options": [
+"Finlandia",
+"Svezia",
+"Estonia",
+"Norvegia"
+]
+},
+"ru": {
+"question": "Озеро Сайма: в какой стране находится это место?",
+"options": [
+"Финляндия",
+"Швеция",
+"Эстония",
+"Норвегия"
+]
+},
+"zh": {
+"question": "塞马湖位于哪个国家？",
+"options": [
+"芬兰",
+"瑞典",
+"爱沙尼亚",
+"挪威"
+]
+},
+"ja": {
+"question": "サイマー湖はどの国にある？",
+"options": [
+"フィンランド",
+"スウェーデン",
+"エストニア",
+"ノルウェー"
+]
+},
+"tr": {
+"question": "Saimaa Gölü: Burası hangi ülkededir?",
+"options": [
+"Finlandiya",
+"İsveç",
+"Estonya",
+"Norveç"
+]
+},
+"de": {
+"question": "Der Saimaa-See: In welchem Land liegt dieser Ort?",
+"options": [
+"Finnland",
+"Schweden",
+"Estland",
+"Norwegen"
+]
+},
+"id": {
+"question": "Danau Saimaa: di negara mana tempat ini berada?",
+"options": [
+"Finlandia",
+"Swedia",
+"Estonia",
+"Norwegia"
+]
+},
+"el": {
+"question": "Η λίμνη Σάιμαα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Φινλανδία",
+"Σουηδία",
+"Εσθονία",
+"Νορβηγία"
+]
+},
+"pl": {
+"question": "Jezioro Saimaa: w którym kraju znajduje się to miejsce?",
+"options": [
+"Finlandia",
+"Szwecja",
+"Estonia",
+"Norwegia"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Puncak Jaya (Carstensz Pyramid)?",
+"options": [
+"Australia",
+"Indonesia",
+"Philippines",
+"Malaysia"
+],
+"answer": 1,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le Puncak Jaya (pyramide Carstensz) : dans quel pays se trouve ce site ?",
+"options": [
+"Australie",
+"Indonésie",
+"Philippines",
+"Malaisie"
+]
+},
+"es": {
+"question": "El Puncak Jaya (pirámide de Carstensz): ¿en qué país está este lugar?",
+"options": [
+"Australia",
+"Indonesia",
+"Filipinas",
+"Malasia"
+]
+},
+"pt": {
+"question": "O Puncak Jaya (Pirâmide Carstensz): em que país fica este lugar?",
+"options": [
+"Austrália",
+"Indonésia",
+"Filipinas",
+"Malásia"
+]
+},
+"it": {
+"question": "Il Puncak Jaya (Piramide Carstensz): in quale paese si trova questo sito?",
+"options": [
+"Australia",
+"Indonesia",
+"Filippine",
+"Malaysia"
+]
+},
+"ru": {
+"question": "Гора Пунчак-Джая: в какой стране находится это место?",
+"options": [
+"Австралия",
+"Индонезия",
+"Филиппины",
+"Малайзия"
+]
+},
+"zh": {
+"question": "查亚峰位于哪个国家？",
+"options": [
+"澳大利亚",
+"印度尼西亚",
+"菲律宾",
+"马来西亚"
+]
+},
+"ja": {
+"question": "プンチャック・ジャヤはどの国にある？",
+"options": [
+"オーストラリア",
+"インドネシア",
+"フィリピン",
+"マレーシア"
+]
+},
+"tr": {
+"question": "Puncak Jaya (Carstensz Piramidi): Burası hangi ülkededir?",
+"options": [
+"Avustralya",
+"Endonezya",
+"Filipinler",
+"Malezya"
+]
+},
+"de": {
+"question": "Der Puncak Jaya (Carstensz-Pyramide): In welchem Land liegt dieser Ort?",
+"options": [
+"Australien",
+"Indonesien",
+"Philippinen",
+"Malaysia"
+]
+},
+"id": {
+"question": "Puncak Jaya (Piramida Carstensz): di negara mana tempat ini berada?",
+"options": [
+"Australia",
+"Indonesia",
+"Filipina",
+"Malaysia"
+]
+},
+"el": {
+"question": "Το Πουντσάκ Τζάγια: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αυστραλία",
+"Ινδονησία",
+"Φιλιππίνες",
+"Μαλαισία"
+]
+},
+"pl": {
+"question": "Puncak Jaya (Piramida Carstensza): w którym kraju znajduje się to miejsce?",
+"options": [
+"Australia",
+"Indonezja",
+"Filipiny",
+"Malezja"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Lake Onega?",
+"options": [
+"Russia",
+"Kazakhstan",
+"Estonia",
+"Sweden"
+],
+"answer": 0,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le lac Onega : dans quel pays se trouve ce site ?",
+"options": [
+"Russie",
+"Kazakhstan",
+"Estonie",
+"Suède"
+]
+},
+"es": {
+"question": "El lago Onega: ¿en qué país está este lugar?",
+"options": [
+"Rusia",
+"Kazajistán",
+"Estonia",
+"Suecia"
+]
+},
+"pt": {
+"question": "O lago Onega: em que país fica este lugar?",
+"options": [
+"Rússia",
+"Cazaquistão",
+"Estônia",
+"Suécia"
+]
+},
+"it": {
+"question": "Il lago Onega: in quale paese si trova questo sito?",
+"options": [
+"Russia",
+"Kazakistan",
+"Estonia",
+"Svezia"
+]
+},
+"ru": {
+"question": "Онежское озеро: в какой стране находится это место?",
+"options": [
+"Россия",
+"Казахстан",
+"Эстония",
+"Швеция"
+]
+},
+"zh": {
+"question": "奥涅加湖位于哪个国家？",
+"options": [
+"俄罗斯",
+"哈萨克斯坦",
+"爱沙尼亚",
+"瑞典"
+]
+},
+"ja": {
+"question": "オネガ湖はどの国にある？",
+"options": [
+"ロシア",
+"カザフスタン",
+"エストニア",
+"スウェーデン"
+]
+},
+"tr": {
+"question": "Onega Gölü: Burası hangi ülkededir?",
+"options": [
+"Rusya",
+"Kazakistan",
+"Estonya",
+"İsveç"
+]
+},
+"de": {
+"question": "Der Onegasee: In welchem Land liegt dieser Ort?",
+"options": [
+"Russland",
+"Kasachstan",
+"Estland",
+"Schweden"
+]
+},
+"id": {
+"question": "Danau Onega: di negara mana tempat ini berada?",
+"options": [
+"Rusia",
+"Kazakhstan",
+"Estonia",
+"Swedia"
+]
+},
+"el": {
+"question": "Η λίμνη Ονέγκα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ρωσία",
+"Καζακστάν",
+"Εσθονία",
+"Σουηδία"
+]
+},
+"pl": {
+"question": "Jezioro Onega: w którym kraju znajduje się to miejsce?",
+"options": [
+"Rosja",
+"Kazachstan",
+"Estonia",
+"Szwecja"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is the Taklamakan Desert?",
+"options": [
+"China",
+"Iran",
+"Kazakhstan",
+"Mongolia"
+],
+"answer": 0,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le désert du Taklamakan : dans quel pays se trouve ce site ?",
+"options": [
+"Chine",
+"Iran",
+"Kazakhstan",
+"Mongolie"
+]
+},
+"es": {
+"question": "El desierto de Taklamakán: ¿en qué país está este lugar?",
+"options": [
+"China",
+"Irán",
+"Kazajistán",
+"Mongolia"
+]
+},
+"pt": {
+"question": "O deserto de Taklamakan: em que país fica este lugar?",
+"options": [
+"China",
+"Irã",
+"Cazaquistão",
+"Mongólia"
+]
+},
+"it": {
+"question": "Il deserto del Taklamakan: in quale paese si trova questo sito?",
+"options": [
+"Cina",
+"Iran",
+"Kazakistan",
+"Mongolia"
+]
+},
+"ru": {
+"question": "Пустыня Такла-Макан: в какой стране находится это место?",
+"options": [
+"Китай",
+"Иран",
+"Казахстан",
+"Монголия"
+]
+},
+"zh": {
+"question": "塔克拉玛干沙漠位于哪个国家？",
+"options": [
+"中国",
+"伊朗",
+"哈萨克斯坦",
+"蒙古"
+]
+},
+"ja": {
+"question": "タクラマカン砂漠はどの国にある？",
+"options": [
+"中国",
+"イラン",
+"カザフスタン",
+"モンゴル"
+]
+},
+"tr": {
+"question": "Taklamakan Çölü: Burası hangi ülkededir?",
+"options": [
+"Çin",
+"İran",
+"Kazakistan",
+"Moğolistan"
+]
+},
+"de": {
+"question": "Die Taklamakan-Wüste: In welchem Land liegt dieser Ort?",
+"options": [
+"China",
+"Iran",
+"Kasachstan",
+"Mongolei"
+]
+},
+"id": {
+"question": "Gurun Taklamakan: di negara mana tempat ini berada?",
+"options": [
+"Tiongkok",
+"Iran",
+"Kazakhstan",
+"Mongolia"
+]
+},
+"el": {
+"question": "Η έρημος Τακλαμακάν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Κίνα",
+"Ιράν",
+"Καζακστάν",
+"Μογγολία"
+]
+},
+"pl": {
+"question": "Pustynia Takla Makan: w którym kraju znajduje się to miejsce?",
+"options": [
+"Chiny",
+"Iran",
+"Kazachstan",
+"Mongolia"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is the Simpson Desert?",
+"options": [
+"United States",
+"Canada",
+"South Africa",
+"Australia"
+],
+"answer": 3,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le désert de Simpson : dans quel pays se trouve ce site ?",
+"options": [
+"États-Unis",
+"Canada",
+"Afrique du Sud",
+"Australie"
+]
+},
+"es": {
+"question": "El desierto de Simpson: ¿en qué país está este lugar?",
+"options": [
+"Estados Unidos",
+"Canadá",
+"Sudáfrica",
+"Australia"
+]
+},
+"pt": {
+"question": "O deserto de Simpson: em que país fica este lugar?",
+"options": [
+"Estados Unidos",
+"Canadá",
+"África do Sul",
+"Austrália"
+]
+},
+"it": {
+"question": "Il deserto di Simpson: in quale paese si trova questo sito?",
+"options": [
+"Stati Uniti",
+"Canada",
+"Sudafrica",
+"Australia"
+]
+},
+"ru": {
+"question": "Пустыня Симпсон: в какой стране находится это место?",
+"options": [
+"США",
+"Канада",
+"Южно-Африканская Республика",
+"Австралия"
+]
+},
+"zh": {
+"question": "辛普森沙漠位于哪个国家？",
+"options": [
+"美国",
+"加拿大",
+"南非",
+"澳大利亚"
+]
+},
+"ja": {
+"question": "シンプソン砂漠はどの国にある？",
+"options": [
+"アメリカ合衆国",
+"カナダ",
+"南アフリカ",
+"オーストラリア"
+]
+},
+"tr": {
+"question": "Simpson Çölü: Burası hangi ülkededir?",
+"options": [
+"Amerika Birleşik Devletleri",
+"Kanada",
+"Güney Afrika",
+"Avustralya"
+]
+},
+"de": {
+"question": "Die Simpsonwüste: In welchem Land liegt dieser Ort?",
+"options": [
+"Vereinigte Staaten",
+"Kanada",
+"Südafrika",
+"Australien"
+]
+},
+"id": {
+"question": "Gurun Simpson: di negara mana tempat ini berada?",
+"options": [
+"Amerika Serikat",
+"Kanada",
+"Afrika Selatan",
+"Australia"
+]
+},
+"el": {
+"question": "Η έρημος Σίμπσον: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ηνωμένες Πολιτείες",
+"Καναδάς",
+"Νότια Αφρική",
+"Αυστραλία"
+]
+},
+"pl": {
+"question": "Pustynia Simpsona: w którym kraju znajduje się to miejsce?",
+"options": [
+"Stany Zjednoczone",
+"Kanada",
+"Republika Południowej Afryki",
+"Australia"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is the Salar de Uyuni salt flat?",
+"options": [
+"Paraguay",
+"Bolivia",
+"Mexico",
+"Ecuador"
+],
+"answer": 1,
+"level": 2,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le désert de sel d’Uyuni : dans quel pays se trouve ce site ?",
+"options": [
+"Paraguay",
+"Bolivie",
+"Mexique",
+"Équateur"
+]
+},
+"es": {
+"question": "El salar de Uyuni: ¿en qué país está este lugar?",
+"options": [
+"Paraguay",
+"Bolivia",
+"México",
+"Ecuador"
+]
+},
+"pt": {
+"question": "O Salar de Uyuni: em que país fica este lugar?",
+"options": [
+"Paraguai",
+"Bolívia",
+"México",
+"Equador"
+]
+},
+"it": {
+"question": "Il Salar de Uyuni: in quale paese si trova questo sito?",
+"options": [
+"Paraguay",
+"Bolivia",
+"Messico",
+"Ecuador"
+]
+},
+"ru": {
+"question": "Солончак Уюни: в какой стране находится это место?",
+"options": [
+"Парагвай",
+"Боливия",
+"Мексика",
+"Эквадор"
+]
+},
+"zh": {
+"question": "乌尤尼盐沼位于哪个国家？",
+"options": [
+"巴拉圭",
+"玻利维亚",
+"墨西哥",
+"厄瓜多尔"
+]
+},
+"ja": {
+"question": "ウユニ塩湖はどの国にある？",
+"options": [
+"パラグアイ",
+"ボリビア",
+"メキシコ",
+"エクアドル"
+]
+},
+"tr": {
+"question": "Uyuni Tuz Gölü: Burası hangi ülkededir?",
+"options": [
+"Paraguay",
+"Bolivya",
+"Meksika",
+"Ekvador"
+]
+},
+"de": {
+"question": "Der Salzsee Salar de Uyuni: In welchem Land liegt dieser Ort?",
+"options": [
+"Paraguay",
+"Bolivien",
+"Mexiko",
+"Ecuador"
+]
+},
+"id": {
+"question": "Dataran garam Salar de Uyuni: di negara mana tempat ini berada?",
+"options": [
+"Paraguay",
+"Bolivia",
+"Meksiko",
+"Ekuador"
+]
+},
+"el": {
+"question": "Η αλυκή Σαλάρ ντε Ουγιούνι: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Παραγουάη",
+"Βολιβία",
+"Μεξικό",
+"Ισημερινός"
+]
+},
+"pl": {
+"question": "Solnisko Salar de Uyuni: w którym kraju znajduje się to miejsce?",
+"options": [
+"Paragwaj",
+"Boliwia",
+"Meksyk",
+"Ekwador"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Death Valley?",
+"options": [
+"Australia",
+"United States",
+"South Africa",
+"Mexico"
+],
+"answer": 1,
+"level": 1,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "La vallée de la Mort : dans quel pays se trouve ce site ?",
+"options": [
+"Australie",
+"États-Unis",
+"Afrique du Sud",
+"Mexique"
+]
+},
+"es": {
+"question": "El Valle de la Muerte: ¿en qué país está este lugar?",
+"options": [
+"Australia",
+"Estados Unidos",
+"Sudáfrica",
+"México"
+]
+},
+"pt": {
+"question": "O Vale da Morte: em que país fica este lugar?",
+"options": [
+"Austrália",
+"Estados Unidos",
+"África do Sul",
+"México"
+]
+},
+"it": {
+"question": "La Valle della Morte: in quale paese si trova questo sito?",
+"options": [
+"Australia",
+"Stati Uniti",
+"Sudafrica",
+"Messico"
+]
+},
+"ru": {
+"question": "Долина Смерти: в какой стране находится это место?",
+"options": [
+"Австралия",
+"США",
+"Южно-Африканская Республика",
+"Мексика"
+]
+},
+"zh": {
+"question": "死亡谷位于哪个国家？",
+"options": [
+"澳大利亚",
+"美国",
+"南非",
+"墨西哥"
+]
+},
+"ja": {
+"question": "デスバレーはどの国にある？",
+"options": [
+"オーストラリア",
+"アメリカ合衆国",
+"南アフリカ",
+"メキシコ"
+]
+},
+"tr": {
+"question": "Ölüm Vadisi: Burası hangi ülkededir?",
+"options": [
+"Avustralya",
+"Amerika Birleşik Devletleri",
+"Güney Afrika",
+"Meksika"
+]
+},
+"de": {
+"question": "Das Death Valley: In welchem Land liegt dieser Ort?",
+"options": [
+"Australien",
+"Vereinigte Staaten",
+"Südafrika",
+"Mexiko"
+]
+},
+"id": {
+"question": "Death Valley (Lembah Kematian): di negara mana tempat ini berada?",
+"options": [
+"Australia",
+"Amerika Serikat",
+"Afrika Selatan",
+"Meksiko"
+]
+},
+"el": {
+"question": "Η Κοιλάδα του Θανάτου: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αυστραλία",
+"Ηνωμένες Πολιτείες",
+"Νότια Αφρική",
+"Μεξικό"
+]
+},
+"pl": {
+"question": "Dolina Śmierci: w którym kraju znajduje się to miejsce?",
+"options": [
+"Australia",
+"Stany Zjednoczone",
+"Republika Południowej Afryki",
+"Meksyk"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is the Great Salt Lake?",
+"options": [
+"Australia",
+"United States",
+"Iran",
+"Canada"
+],
+"answer": 1,
+"level": 2,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le Grand Lac Salé : dans quel pays se trouve ce site ?",
+"options": [
+"Australie",
+"États-Unis",
+"Iran",
+"Canada"
+]
+},
+"es": {
+"question": "El Gran Lago Salado: ¿en qué país está este lugar?",
+"options": [
+"Australia",
+"Estados Unidos",
+"Irán",
+"Canadá"
+]
+},
+"pt": {
+"question": "O Grande Lago Salgado: em que país fica este lugar?",
+"options": [
+"Austrália",
+"Estados Unidos",
+"Irã",
+"Canadá"
+]
+},
+"it": {
+"question": "Il Gran Lago Salato: in quale paese si trova questo sito?",
+"options": [
+"Australia",
+"Stati Uniti",
+"Iran",
+"Canada"
+]
+},
+"ru": {
+"question": "Большое Солёное озеро: в какой стране находится это место?",
+"options": [
+"Австралия",
+"США",
+"Иран",
+"Канада"
+]
+},
+"zh": {
+"question": "大盐湖位于哪个国家？",
+"options": [
+"澳大利亚",
+"美国",
+"伊朗",
+"加拿大"
+]
+},
+"ja": {
+"question": "グレートソルト湖はどの国にある？",
+"options": [
+"オーストラリア",
+"アメリカ合衆国",
+"イラン",
+"カナダ"
+]
+},
+"tr": {
+"question": "Büyük Tuz Gölü: Burası hangi ülkededir?",
+"options": [
+"Avustralya",
+"Amerika Birleşik Devletleri",
+"İran",
+"Kanada"
+]
+},
+"de": {
+"question": "Der Große Salzsee: In welchem Land liegt dieser Ort?",
+"options": [
+"Australien",
+"Vereinigte Staaten",
+"Iran",
+"Kanada"
+]
+},
+"id": {
+"question": "Danau Garam Besar: di negara mana tempat ini berada?",
+"options": [
+"Australia",
+"Amerika Serikat",
+"Iran",
+"Kanada"
+]
+},
+"el": {
+"question": "Η Μεγάλη Αλμυρή Λίμνη: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αυστραλία",
+"Ηνωμένες Πολιτείες",
+"Ιράν",
+"Καναδάς"
+]
+},
+"pl": {
+"question": "Wielkie Jezioro Słone: w którym kraju znajduje się to miejsce?",
+"options": [
+"Australia",
+"Stany Zjednoczone",
+"Iran",
+"Kanada"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Angel Falls?",
+"options": [
+"Colombia",
+"Venezuela",
+"Brazil",
+"Argentina"
+],
+"answer": 1,
+"level": 2,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le Salto Ángel : dans quel pays se trouve ce site ?",
+"options": [
+"Colombie",
+"Venezuela",
+"Brésil",
+"Argentine"
+]
+},
+"es": {
+"question": "El Salto Ángel: ¿en qué país está este lugar?",
+"options": [
+"Colombia",
+"Venezuela",
+"Brasil",
+"Argentina"
+]
+},
+"pt": {
+"question": "O Salto Ángel: em que país fica este lugar?",
+"options": [
+"Colômbia",
+"Venezuela",
+"Brasil",
+"Argentina"
+]
+},
+"it": {
+"question": "Il Salto Ángel: in quale paese si trova questo sito?",
+"options": [
+"Colombia",
+"Venezuela",
+"Brasile",
+"Argentina"
+]
+},
+"ru": {
+"question": "Водопад Анхель: в какой стране находится это место?",
+"options": [
+"Колумбия",
+"Венесуэла",
+"Бразилия",
+"Аргентина"
+]
+},
+"zh": {
+"question": "安赫尔瀑布位于哪个国家？",
+"options": [
+"哥伦比亚",
+"委内瑞拉",
+"巴西",
+"阿根廷"
+]
+},
+"ja": {
+"question": "エンジェルフォールはどの国にある？",
+"options": [
+"コロンビア",
+"ベネズエラ",
+"ブラジル",
+"アルゼンチン"
+]
+},
+"tr": {
+"question": "Angel Şelalesi: Burası hangi ülkededir?",
+"options": [
+"Kolombiya",
+"Venezuela",
+"Brezilya",
+"Arjantin"
+]
+},
+"de": {
+"question": "Der Salto Ángel: In welchem Land liegt dieser Ort?",
+"options": [
+"Kolumbien",
+"Venezuela",
+"Brasilien",
+"Argentinien"
+]
+},
+"id": {
+"question": "Air Terjun Angel: di negara mana tempat ini berada?",
+"options": [
+"Kolombia",
+"Venezuela",
+"Brasil",
+"Argentina"
+]
+},
+"el": {
+"question": "Οι καταρράκτες Άνχελ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Κολομβία",
+"Βενεζουέλα",
+"Βραζιλία",
+"Αργεντινή"
+]
+},
+"pl": {
+"question": "Wodospad Salto Angel: w którym kraju znajduje się to miejsce?",
+"options": [
+"Kolumbia",
+"Wenezuela",
+"Brazylia",
+"Argentyna"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Cape Horn?",
+"options": [
+"New Zealand",
+"South Africa",
+"Peru",
+"Chile"
+],
+"answer": 3,
+"level": 2,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le cap Horn : dans quel pays se trouve ce site ?",
+"options": [
+"Nouvelle-Zélande",
+"Afrique du Sud",
+"Pérou",
+"Chili"
+]
+},
+"es": {
+"question": "El cabo de Hornos: ¿en qué país está este lugar?",
+"options": [
+"Nueva Zelanda",
+"Sudáfrica",
+"Perú",
+"Chile"
+]
+},
+"pt": {
+"question": "O Cabo Horn: em que país fica este lugar?",
+"options": [
+"Nova Zelândia",
+"África do Sul",
+"Peru",
+"Chile"
+]
+},
+"it": {
+"question": "Capo Horn: in quale paese si trova questo sito?",
+"options": [
+"Nuova Zelanda",
+"Sudafrica",
+"Perù",
+"Cile"
+]
+},
+"ru": {
+"question": "Мыс Горн: в какой стране находится это место?",
+"options": [
+"Новая Зеландия",
+"Южно-Африканская Республика",
+"Перу",
+"Чили"
+]
+},
+"zh": {
+"question": "合恩角位于哪个国家？",
+"options": [
+"新西兰",
+"南非",
+"秘鲁",
+"智利"
+]
+},
+"ja": {
+"question": "ホーン岬はどの国にある？",
+"options": [
+"ニュージーランド",
+"南アフリカ",
+"ペルー",
+"チリ"
+]
+},
+"tr": {
+"question": "Horn Burnu: Burası hangi ülkededir?",
+"options": [
+"Yeni Zelanda",
+"Güney Afrika",
+"Peru",
+"Şili"
+]
+},
+"de": {
+"question": "Kap Hoorn: In welchem Land liegt dieser Ort?",
+"options": [
+"Neuseeland",
+"Südafrika",
+"Peru",
+"Chile"
+]
+},
+"id": {
+"question": "Tanjung Horn: di negara mana tempat ini berada?",
+"options": [
+"Selandia Baru",
+"Afrika Selatan",
+"Peru",
+"Cile"
+]
+},
+"el": {
+"question": "Το ακρωτήριο Χορν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Νέα Ζηλανδία",
+"Νότια Αφρική",
+"Περού",
+"Χιλή"
+]
+},
+"pl": {
+"question": "Przylądek Horn: w którym kraju znajduje się to miejsce?",
+"options": [
+"Nowa Zelandia",
+"Republika Południowej Afryki",
+"Peru",
+"Chile"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is the Cape of Good Hope?",
+"options": [
+"Australia",
+"Mozambique",
+"South Africa",
+"Namibia"
+],
+"answer": 2,
+"level": 1,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le cap de Bonne-Espérance : dans quel pays se trouve ce site ?",
+"options": [
+"Australie",
+"Mozambique",
+"Afrique du Sud",
+"Namibie"
+]
+},
+"es": {
+"question": "El cabo de Buena Esperanza: ¿en qué país está este lugar?",
+"options": [
+"Australia",
+"Mozambique",
+"Sudáfrica",
+"Namibia"
+]
+},
+"pt": {
+"question": "O Cabo da Boa Esperança: em que país fica este lugar?",
+"options": [
+"Austrália",
+"Moçambique",
+"África do Sul",
+"Namíbia"
+]
+},
+"it": {
+"question": "Il Capo di Buona Speranza: in quale paese si trova questo sito?",
+"options": [
+"Australia",
+"Mozambico",
+"Sudafrica",
+"Namibia"
+]
+},
+"ru": {
+"question": "Мыс Доброй Надежды: в какой стране находится это место?",
+"options": [
+"Австралия",
+"Мозамбик",
+"Южно-Африканская Республика",
+"Намибия"
+]
+},
+"zh": {
+"question": "好望角位于哪个国家？",
+"options": [
+"澳大利亚",
+"莫桑比克",
+"南非",
+"纳米比亚"
+]
+},
+"ja": {
+"question": "喜望峰はどの国にある？",
+"options": [
+"オーストラリア",
+"モザンビーク",
+"南アフリカ",
+"ナミビア"
+]
+},
+"tr": {
+"question": "Ümit Burnu: Burası hangi ülkededir?",
+"options": [
+"Avustralya",
+"Mozambik",
+"Güney Afrika",
+"Namibya"
+]
+},
+"de": {
+"question": "Das Kap der Guten Hoffnung: In welchem Land liegt dieser Ort?",
+"options": [
+"Australien",
+"Mosambik",
+"Südafrika",
+"Namibia"
+]
+},
+"id": {
+"question": "Tanjung Harapan: di negara mana tempat ini berada?",
+"options": [
+"Australia",
+"Mozambik",
+"Afrika Selatan",
+"Namibia"
+]
+},
+"el": {
+"question": "Το ακρωτήριο της Καλής Ελπίδας: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Αυστραλία",
+"Μοζαμβίκη",
+"Νότια Αφρική",
+"Ναμίμπια"
+]
+},
+"pl": {
+"question": "Przylądek Dobrej Nadziei: w którym kraju znajduje się to miejsce?",
+"options": [
+"Australia",
+"Mozambik",
+"Republika Południowej Afryki",
+"Namibia"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Mount Vesuvius?",
+"options": [
+"Italy",
+"Greece",
+"Turkey",
+"Spain"
+],
+"answer": 0,
+"level": 1,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le Vésuve : dans quel pays se trouve ce site ?",
+"options": [
+"Italie",
+"Grèce",
+"Turquie",
+"Espagne"
+]
+},
+"es": {
+"question": "El Vesubio: ¿en qué país está este lugar?",
+"options": [
+"Italia",
+"Grecia",
+"Turquía",
+"España"
+]
+},
+"pt": {
+"question": "O Vesúvio: em que país fica este lugar?",
+"options": [
+"Itália",
+"Grécia",
+"Turquia",
+"Espanha"
+]
+},
+"it": {
+"question": "Il Vesuvio: in quale paese si trova questo sito?",
+"options": [
+"Italia",
+"Grecia",
+"Turchia",
+"Spagna"
+]
+},
+"ru": {
+"question": "Вулкан Везувий: в какой стране находится это место?",
+"options": [
+"Италия",
+"Греция",
+"Турция",
+"Испания"
+]
+},
+"zh": {
+"question": "维苏威火山位于哪个国家？",
+"options": [
+"意大利",
+"希腊",
+"土耳其",
+"西班牙"
+]
+},
+"ja": {
+"question": "ヴェスヴィオ山はどの国にある？",
+"options": [
+"イタリア",
+"ギリシャ",
+"トルコ",
+"スペイン"
+]
+},
+"tr": {
+"question": "Vezüv Yanardağı: Burası hangi ülkededir?",
+"options": [
+"İtalya",
+"Yunanistan",
+"Türkiye",
+"İspanya"
+]
+},
+"de": {
+"question": "Der Vesuv: In welchem Land liegt dieser Ort?",
+"options": [
+"Italien",
+"Griechenland",
+"Türkei",
+"Spanien"
+]
+},
+"id": {
+"question": "Gunung Vesuvius: di negara mana tempat ini berada?",
+"options": [
+"Italia",
+"Yunani",
+"Turki",
+"Spanyol"
+]
+},
+"el": {
+"question": "Ο Βεζούβιος: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιταλία",
+"Ελλάδα",
+"Τουρκία",
+"Ισπανία"
+]
+},
+"pl": {
+"question": "Wezuwiusz: w którym kraju znajduje się to miejsce?",
+"options": [
+"Włochy",
+"Grecja",
+"Turcja",
+"Hiszpania"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Mount Olympus?",
+"options": [
+"Greece",
+"Italy",
+"Bulgaria",
+"Serbia"
+],
+"answer": 0,
+"level": 1,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le mont Olympe : dans quel pays se trouve ce site ?",
+"options": [
+"Grèce",
+"Italie",
+"Bulgarie",
+"Serbie"
+]
+},
+"es": {
+"question": "El monte Olimpo: ¿en qué país está este lugar?",
+"options": [
+"Grecia",
+"Italia",
+"Bulgaria",
+"Serbia"
+]
+},
+"pt": {
+"question": "O Monte Olimpo: em que país fica este lugar?",
+"options": [
+"Grécia",
+"Itália",
+"Bulgária",
+"Sérvia"
+]
+},
+"it": {
+"question": "Il monte Olimpo: in quale paese si trova questo sito?",
+"options": [
+"Grecia",
+"Italia",
+"Bulgaria",
+"Serbia"
+]
+},
+"ru": {
+"question": "Гора Олимп: в какой стране находится это место?",
+"options": [
+"Греция",
+"Италия",
+"Болгария",
+"Сербия"
+]
+},
+"zh": {
+"question": "奥林匹斯山位于哪个国家？",
+"options": [
+"希腊",
+"意大利",
+"保加利亚",
+"塞尔维亚"
+]
+},
+"ja": {
+"question": "オリンポス山はどの国にある？",
+"options": [
+"ギリシャ",
+"イタリア",
+"ブルガリア",
+"セルビア"
+]
+},
+"tr": {
+"question": "Olimpos Dağı: Burası hangi ülkededir?",
+"options": [
+"Yunanistan",
+"İtalya",
+"Bulgaristan",
+"Sırbistan"
+]
+},
+"de": {
+"question": "Der Olymp: In welchem Land liegt dieser Ort?",
+"options": [
+"Griechenland",
+"Italien",
+"Bulgarien",
+"Serbien"
+]
+},
+"id": {
+"question": "Gunung Olimpus: di negara mana tempat ini berada?",
+"options": [
+"Yunani",
+"Italia",
+"Bulgaria",
+"Serbia"
+]
+},
+"el": {
+"question": "Ο Όλυμπος: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ελλάδα",
+"Ιταλία",
+"Βουλγαρία",
+"Σερβία"
+]
+},
+"pl": {
+"question": "Olimp: w którym kraju znajduje się to miejsce?",
+"options": [
+"Grecja",
+"Włochy",
+"Bułgaria",
+"Serbia"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Aoraki / Mount Cook?",
+"options": [
+"New Zealand",
+"Japan",
+"Australia",
+"Chile"
+],
+"answer": 0,
+"level": 2,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "L’Aoraki / mont Cook : dans quel pays se trouve ce site ?",
+"options": [
+"Nouvelle-Zélande",
+"Japon",
+"Australie",
+"Chili"
+]
+},
+"es": {
+"question": "El Aoraki / monte Cook: ¿en qué país está este lugar?",
+"options": [
+"Nueva Zelanda",
+"Japón",
+"Australia",
+"Chile"
+]
+},
+"pt": {
+"question": "O Aoraki / Monte Cook: em que país fica este lugar?",
+"options": [
+"Nova Zelândia",
+"Japão",
+"Austrália",
+"Chile"
+]
+},
+"it": {
+"question": "L’Aoraki / Monte Cook: in quale paese si trova questo sito?",
+"options": [
+"Nuova Zelanda",
+"Giappone",
+"Australia",
+"Cile"
+]
+},
+"ru": {
+"question": "Гора Кука (Аораки): в какой стране находится это место?",
+"options": [
+"Новая Зеландия",
+"Япония",
+"Австралия",
+"Чили"
+]
+},
+"zh": {
+"question": "库克山（奥拉基）位于哪个国家？",
+"options": [
+"新西兰",
+"日本",
+"澳大利亚",
+"智利"
+]
+},
+"ja": {
+"question": "アオラキ／マウント・クックはどの国にある？",
+"options": [
+"ニュージーランド",
+"日本",
+"オーストラリア",
+"チリ"
+]
+},
+"tr": {
+"question": "Aoraki / Cook Dağı: Burası hangi ülkededir?",
+"options": [
+"Yeni Zelanda",
+"Japonya",
+"Avustralya",
+"Şili"
+]
+},
+"de": {
+"question": "Der Aoraki / Mount Cook: In welchem Land liegt dieser Ort?",
+"options": [
+"Neuseeland",
+"Japan",
+"Australien",
+"Chile"
+]
+},
+"id": {
+"question": "Aoraki / Gunung Cook: di negara mana tempat ini berada?",
+"options": [
+"Selandia Baru",
+"Jepang",
+"Australia",
+"Cile"
+]
+},
+"el": {
+"question": "Το Αοράκι / όρος Κουκ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Νέα Ζηλανδία",
+"Ιαπωνία",
+"Αυστραλία",
+"Χιλή"
+]
+},
+"pl": {
+"question": "Aoraki / Góra Cooka: w którym kraju znajduje się to miejsce?",
+"options": [
+"Nowa Zelandia",
+"Japonia",
+"Australia",
+"Chile"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Uluru (Ayers Rock)?",
+"options": [
+"United States",
+"New Zealand",
+"South Africa",
+"Australia"
+],
+"answer": 3,
+"level": 1,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Uluru (Ayers Rock) : dans quel pays se trouve ce site ?",
+"options": [
+"États-Unis",
+"Nouvelle-Zélande",
+"Afrique du Sud",
+"Australie"
+]
+},
+"es": {
+"question": "Uluru (Ayers Rock): ¿en qué país está este lugar?",
+"options": [
+"Estados Unidos",
+"Nueva Zelanda",
+"Sudáfrica",
+"Australia"
+]
+},
+"pt": {
+"question": "Uluru (Ayers Rock): em que país fica este lugar?",
+"options": [
+"Estados Unidos",
+"Nova Zelândia",
+"África do Sul",
+"Austrália"
+]
+},
+"it": {
+"question": "Uluru (Ayers Rock): in quale paese si trova questo sito?",
+"options": [
+"Stati Uniti",
+"Nuova Zelanda",
+"Sudafrica",
+"Australia"
+]
+},
+"ru": {
+"question": "Улуру (Айерс-Рок): в какой стране находится это место?",
+"options": [
+"США",
+"Новая Зеландия",
+"Южно-Африканская Республика",
+"Австралия"
+]
+},
+"zh": {
+"question": "乌鲁鲁（艾尔斯岩）位于哪个国家？",
+"options": [
+"美国",
+"新西兰",
+"南非",
+"澳大利亚"
+]
+},
+"ja": {
+"question": "ウルル（エアーズロック）はどの国にある？",
+"options": [
+"アメリカ合衆国",
+"ニュージーランド",
+"南アフリカ",
+"オーストラリア"
+]
+},
+"tr": {
+"question": "Uluru (Ayers Kayası): Burası hangi ülkededir?",
+"options": [
+"Amerika Birleşik Devletleri",
+"Yeni Zelanda",
+"Güney Afrika",
+"Avustralya"
+]
+},
+"de": {
+"question": "Der Uluru (Ayers Rock): In welchem Land liegt dieser Ort?",
+"options": [
+"Vereinigte Staaten",
+"Neuseeland",
+"Südafrika",
+"Australien"
+]
+},
+"id": {
+"question": "Uluru (Ayers Rock): di negara mana tempat ini berada?",
+"options": [
+"Amerika Serikat",
+"Selandia Baru",
+"Afrika Selatan",
+"Australia"
+]
+},
+"el": {
+"question": "Το Ουλουρού (Ayers Rock): σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ηνωμένες Πολιτείες",
+"Νέα Ζηλανδία",
+"Νότια Αφρική",
+"Αυστραλία"
+]
+},
+"pl": {
+"question": "Uluru (Ayers Rock): w którym kraju znajduje się to miejsce?",
+"options": [
+"Stany Zjednoczone",
+"Nowa Zelandia",
+"Republika Południowej Afryki",
+"Australia"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Mount Kinabalu?",
+"options": [
+"Thailand",
+"Malaysia",
+"Vietnam",
+"Philippines"
+],
+"answer": 1,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le mont Kinabalu : dans quel pays se trouve ce site ?",
+"options": [
+"Thaïlande",
+"Malaisie",
+"Viêt Nam",
+"Philippines"
+]
+},
+"es": {
+"question": "El monte Kinabalu: ¿en qué país está este lugar?",
+"options": [
+"Tailandia",
+"Malasia",
+"Vietnam",
+"Filipinas"
+]
+},
+"pt": {
+"question": "O Monte Kinabalu: em que país fica este lugar?",
+"options": [
+"Tailândia",
+"Malásia",
+"Vietnã",
+"Filipinas"
+]
+},
+"it": {
+"question": "Il monte Kinabalu: in quale paese si trova questo sito?",
+"options": [
+"Thailandia",
+"Malaysia",
+"Vietnam",
+"Filippine"
+]
+},
+"ru": {
+"question": "Гора Кинабалу: в какой стране находится это место?",
+"options": [
+"Таиланд",
+"Малайзия",
+"Вьетнам",
+"Филиппины"
+]
+},
+"zh": {
+"question": "京那巴鲁山位于哪个国家？",
+"options": [
+"泰国",
+"马来西亚",
+"越南",
+"菲律宾"
+]
+},
+"ja": {
+"question": "キナバル山はどの国にある？",
+"options": [
+"タイ",
+"マレーシア",
+"ベトナム",
+"フィリピン"
+]
+},
+"tr": {
+"question": "Kinabalu Dağı: Burası hangi ülkededir?",
+"options": [
+"Tayland",
+"Malezya",
+"Vietnam",
+"Filipinler"
+]
+},
+"de": {
+"question": "Der Kinabalu: In welchem Land liegt dieser Ort?",
+"options": [
+"Thailand",
+"Malaysia",
+"Vietnam",
+"Philippinen"
+]
+},
+"id": {
+"question": "Gunung Kinabalu: di negara mana tempat ini berada?",
+"options": [
+"Thailand",
+"Malaysia",
+"Vietnam",
+"Filipina"
+]
+},
+"el": {
+"question": "Το όρος Κιναμπάλου: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ταϊλάνδη",
+"Μαλαισία",
+"Βιετνάμ",
+"Φιλιππίνες"
+]
+},
+"pl": {
+"question": "Góra Kinabalu: w którym kraju znajduje się to miejsce?",
+"options": [
+"Tajlandia",
+"Malezja",
+"Wietnam",
+"Filipiny"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Mount Pinatubo?",
+"options": [
+"Malaysia",
+"Indonesia",
+"Japan",
+"Philippines"
+],
+"answer": 3,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le Pinatubo : dans quel pays se trouve ce site ?",
+"options": [
+"Malaisie",
+"Indonésie",
+"Japon",
+"Philippines"
+]
+},
+"es": {
+"question": "El monte Pinatubo: ¿en qué país está este lugar?",
+"options": [
+"Malasia",
+"Indonesia",
+"Japón",
+"Filipinas"
+]
+},
+"pt": {
+"question": "O Monte Pinatubo: em que país fica este lugar?",
+"options": [
+"Malásia",
+"Indonésia",
+"Japão",
+"Filipinas"
+]
+},
+"it": {
+"question": "Il Pinatubo: in quale paese si trova questo sito?",
+"options": [
+"Malaysia",
+"Indonesia",
+"Giappone",
+"Filippine"
+]
+},
+"ru": {
+"question": "Вулкан Пинатубо: в какой стране находится это место?",
+"options": [
+"Малайзия",
+"Индонезия",
+"Япония",
+"Филиппины"
+]
+},
+"zh": {
+"question": "皮纳图博火山位于哪个国家？",
+"options": [
+"马来西亚",
+"印度尼西亚",
+"日本",
+"菲律宾"
+]
+},
+"ja": {
+"question": "ピナトゥボ山はどの国にある？",
+"options": [
+"マレーシア",
+"インドネシア",
+"日本",
+"フィリピン"
+]
+},
+"tr": {
+"question": "Pinatubo Yanardağı: Burası hangi ülkededir?",
+"options": [
+"Malezya",
+"Endonezya",
+"Japonya",
+"Filipinler"
+]
+},
+"de": {
+"question": "Der Pinatubo: In welchem Land liegt dieser Ort?",
+"options": [
+"Malaysia",
+"Indonesien",
+"Japan",
+"Philippinen"
+]
+},
+"id": {
+"question": "Gunung Pinatubo: di negara mana tempat ini berada?",
+"options": [
+"Malaysia",
+"Indonesia",
+"Jepang",
+"Filipina"
+]
+},
+"el": {
+"question": "Το ηφαίστειο Πινατούμπο: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Μαλαισία",
+"Ινδονησία",
+"Ιαπωνία",
+"Φιλιππίνες"
+]
+},
+"pl": {
+"question": "Wulkan Pinatubo: w którym kraju znajduje się to miejsce?",
+"options": [
+"Malezja",
+"Indonezja",
+"Japonia",
+"Filipiny"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Mount Damavand?",
+"options": [
+"Iran",
+"Iraq",
+"Afghanistan",
+"Turkey"
+],
+"answer": 0,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le mont Damavand : dans quel pays se trouve ce site ?",
+"options": [
+"Iran",
+"Irak",
+"Afghanistan",
+"Turquie"
+]
+},
+"es": {
+"question": "El monte Damavand: ¿en qué país está este lugar?",
+"options": [
+"Irán",
+"Irak",
+"Afganistán",
+"Turquía"
+]
+},
+"pt": {
+"question": "O Monte Damavand: em que país fica este lugar?",
+"options": [
+"Irã",
+"Iraque",
+"Afeganistão",
+"Turquia"
+]
+},
+"it": {
+"question": "Il monte Damavand: in quale paese si trova questo sito?",
+"options": [
+"Iran",
+"Iraq",
+"Afghanistan",
+"Turchia"
+]
+},
+"ru": {
+"question": "Гора Демавенд: в какой стране находится это место?",
+"options": [
+"Иран",
+"Ирак",
+"Афганистан",
+"Турция"
+]
+},
+"zh": {
+"question": "达马万德山位于哪个国家？",
+"options": [
+"伊朗",
+"伊拉克",
+"阿富汗",
+"土耳其"
+]
+},
+"ja": {
+"question": "ダマーヴァンド山はどの国にある？",
+"options": [
+"イラン",
+"イラク",
+"アフガニスタン",
+"トルコ"
+]
+},
+"tr": {
+"question": "Demavend Dağı: Burası hangi ülkededir?",
+"options": [
+"İran",
+"Irak",
+"Afganistan",
+"Türkiye"
+]
+},
+"de": {
+"question": "Der Damavand: In welchem Land liegt dieser Ort?",
+"options": [
+"Iran",
+"Irak",
+"Afghanistan",
+"Türkei"
+]
+},
+"id": {
+"question": "Gunung Damavand: di negara mana tempat ini berada?",
+"options": [
+"Iran",
+"Irak",
+"Afganistan",
+"Turki"
+]
+},
+"el": {
+"question": "Το όρος Νταμαβάντ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιράν",
+"Ιράκ",
+"Αφγανιστάν",
+"Τουρκία"
+]
+},
+"pl": {
+"question": "Góra Demawend: w którym kraju znajduje się to miejsce?",
+"options": [
+"Iran",
+"Irak",
+"Afganistan",
+"Turcja"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Mount Toubkal?",
+"options": [
+"Morocco",
+"Tunisia",
+"Egypt",
+"Algeria"
+],
+"answer": 0,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le djebel Toubkal : dans quel pays se trouve ce site ?",
+"options": [
+"Maroc",
+"Tunisie",
+"Égypte",
+"Algérie"
+]
+},
+"es": {
+"question": "El monte Tubqal: ¿en qué país está este lugar?",
+"options": [
+"Marruecos",
+"Túnez",
+"Egipto",
+"Argelia"
+]
+},
+"pt": {
+"question": "O Monte Toubkal: em que país fica este lugar?",
+"options": [
+"Marrocos",
+"Tunísia",
+"Egito",
+"Argélia"
+]
+},
+"it": {
+"question": "Il monte Toubkal: in quale paese si trova questo sito?",
+"options": [
+"Marocco",
+"Tunisia",
+"Egitto",
+"Algeria"
+]
+},
+"ru": {
+"question": "Гора Тубкаль: в какой стране находится это место?",
+"options": [
+"Марокко",
+"Тунис",
+"Египет",
+"Алжир"
+]
+},
+"zh": {
+"question": "图卜卡勒山位于哪个国家？",
+"options": [
+"摩洛哥",
+"突尼斯",
+"埃及",
+"阿尔及利亚"
+]
+},
+"ja": {
+"question": "ツブカル山はどの国にある？",
+"options": [
+"モロッコ",
+"チュニジア",
+"エジプト",
+"アルジェリア"
+]
+},
+"tr": {
+"question": "Tubkal Dağı: Burası hangi ülkededir?",
+"options": [
+"Fas",
+"Tunus",
+"Mısır",
+"Cezayir"
+]
+},
+"de": {
+"question": "Der Toubkal: In welchem Land liegt dieser Ort?",
+"options": [
+"Marokko",
+"Tunesien",
+"Ägypten",
+"Algerien"
+]
+},
+"id": {
+"question": "Gunung Toubkal: di negara mana tempat ini berada?",
+"options": [
+"Maroko",
+"Tunisia",
+"Mesir",
+"Aljazair"
+]
+},
+"el": {
+"question": "Το όρος Τουμπκάλ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Μαρόκο",
+"Τυνησία",
+"Αίγυπτος",
+"Αλγερία"
+]
+},
+"pl": {
+"question": "Góra Tubkal: w którym kraju znajduje się to miejsce?",
+"options": [
+"Maroko",
+"Tunezja",
+"Egipt",
+"Algieria"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Mount Triglav?",
+"options": [
+"Slovakia",
+"Slovenia",
+"Croatia",
+"Switzerland"
+],
+"answer": 1,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le Triglav : dans quel pays se trouve ce site ?",
+"options": [
+"Slovaquie",
+"Slovénie",
+"Croatie",
+"Suisse"
+]
+},
+"es": {
+"question": "El monte Triglav: ¿en qué país está este lugar?",
+"options": [
+"Eslovaquia",
+"Eslovenia",
+"Croacia",
+"Suiza"
+]
+},
+"pt": {
+"question": "O Monte Triglav: em que país fica este lugar?",
+"options": [
+"Eslováquia",
+"Eslovênia",
+"Croácia",
+"Suíça"
+]
+},
+"it": {
+"question": "Il monte Tricorno (Triglav): in quale paese si trova questo sito?",
+"options": [
+"Slovacchia",
+"Slovenia",
+"Croazia",
+"Svizzera"
+]
+},
+"ru": {
+"question": "Гора Триглав: в какой стране находится это место?",
+"options": [
+"Словакия",
+"Словения",
+"Хорватия",
+"Швейцария"
+]
+},
+"zh": {
+"question": "特里格拉夫峰位于哪个国家？",
+"options": [
+"斯洛伐克",
+"斯洛文尼亚",
+"克罗地亚",
+"瑞士"
+]
+},
+"ja": {
+"question": "トリグラウ山はどの国にある？",
+"options": [
+"スロバキア",
+"スロベニア",
+"クロアチア",
+"スイス"
+]
+},
+"tr": {
+"question": "Triglav Dağı: Burası hangi ülkededir?",
+"options": [
+"Slovakya",
+"Slovenya",
+"Hırvatistan",
+"İsviçre"
+]
+},
+"de": {
+"question": "Der Triglav: In welchem Land liegt dieser Ort?",
+"options": [
+"Slowakei",
+"Slowenien",
+"Kroatien",
+"Schweiz"
+]
+},
+"id": {
+"question": "Gunung Triglav: di negara mana tempat ini berada?",
+"options": [
+"Slovakia",
+"Slovenia",
+"Kroasia",
+"Swiss"
+]
+},
+"el": {
+"question": "Το όρος Τρίγκλαβ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Σλοβακία",
+"Σλοβενία",
+"Κροατία",
+"Ελβετία"
+]
+},
+"pl": {
+"question": "Góra Triglav: w którym kraju znajduje się to miejsce?",
+"options": [
+"Słowacja",
+"Słowenia",
+"Chorwacja",
+"Szwajcaria"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is the Chimborazo volcano?",
+"options": [
+"Bolivia",
+"Peru",
+"Ecuador",
+"Colombia"
+],
+"answer": 2,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le volcan Chimborazo : dans quel pays se trouve ce site ?",
+"options": [
+"Bolivie",
+"Pérou",
+"Équateur",
+"Colombie"
+]
+},
+"es": {
+"question": "El volcán Chimborazo: ¿en qué país está este lugar?",
+"options": [
+"Bolivia",
+"Perú",
+"Ecuador",
+"Colombia"
+]
+},
+"pt": {
+"question": "O vulcão Chimborazo: em que país fica este lugar?",
+"options": [
+"Bolívia",
+"Peru",
+"Equador",
+"Colômbia"
+]
+},
+"it": {
+"question": "Il vulcano Chimborazo: in quale paese si trova questo sito?",
+"options": [
+"Bolivia",
+"Perù",
+"Ecuador",
+"Colombia"
+]
+},
+"ru": {
+"question": "Вулкан Чимборасо: в какой стране находится это место?",
+"options": [
+"Боливия",
+"Перу",
+"Эквадор",
+"Колумбия"
+]
+},
+"zh": {
+"question": "钦博拉索山位于哪个国家？",
+"options": [
+"玻利维亚",
+"秘鲁",
+"厄瓜多尔",
+"哥伦比亚"
+]
+},
+"ja": {
+"question": "チンボラソ山はどの国にある？",
+"options": [
+"ボリビア",
+"ペルー",
+"エクアドル",
+"コロンビア"
+]
+},
+"tr": {
+"question": "Chimborazo Yanardağı: Burası hangi ülkededir?",
+"options": [
+"Bolivya",
+"Peru",
+"Ekvador",
+"Kolombiya"
+]
+},
+"de": {
+"question": "Der Vulkan Chimborazo: In welchem Land liegt dieser Ort?",
+"options": [
+"Bolivien",
+"Peru",
+"Ecuador",
+"Kolumbien"
+]
+},
+"id": {
+"question": "Gunung Chimborazo: di negara mana tempat ini berada?",
+"options": [
+"Bolivia",
+"Peru",
+"Ekuador",
+"Kolombia"
+]
+},
+"el": {
+"question": "Το ηφαίστειο Τσιμποράσο: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Βολιβία",
+"Περού",
+"Ισημερινός",
+"Κολομβία"
+]
+},
+"pl": {
+"question": "Wulkan Chimborazo: w którym kraju znajduje się to miejsce?",
+"options": [
+"Boliwia",
+"Peru",
+"Ekwador",
+"Kolumbia"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is the Mauna Kea volcano?",
+"options": [
+"New Zealand",
+"Indonesia",
+"Japan",
+"United States"
+],
+"answer": 3,
+"level": 2,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le volcan Mauna Kea : dans quel pays se trouve ce site ?",
+"options": [
+"Nouvelle-Zélande",
+"Indonésie",
+"Japon",
+"États-Unis"
+]
+},
+"es": {
+"question": "El volcán Mauna Kea: ¿en qué país está este lugar?",
+"options": [
+"Nueva Zelanda",
+"Indonesia",
+"Japón",
+"Estados Unidos"
+]
+},
+"pt": {
+"question": "O vulcão Mauna Kea: em que país fica este lugar?",
+"options": [
+"Nova Zelândia",
+"Indonésia",
+"Japão",
+"Estados Unidos"
+]
+},
+"it": {
+"question": "Il vulcano Mauna Kea: in quale paese si trova questo sito?",
+"options": [
+"Nuova Zelanda",
+"Indonesia",
+"Giappone",
+"Stati Uniti"
+]
+},
+"ru": {
+"question": "Вулкан Мауна-Кеа: в какой стране находится это место?",
+"options": [
+"Новая Зеландия",
+"Индонезия",
+"Япония",
+"США"
+]
+},
+"zh": {
+"question": "冒纳凯阿火山位于哪个国家？",
+"options": [
+"新西兰",
+"印度尼西亚",
+"日本",
+"美国"
+]
+},
+"ja": {
+"question": "マウナ・ケア山はどの国にある？",
+"options": [
+"ニュージーランド",
+"インドネシア",
+"日本",
+"アメリカ合衆国"
+]
+},
+"tr": {
+"question": "Mauna Kea Yanardağı: Burası hangi ülkededir?",
+"options": [
+"Yeni Zelanda",
+"Endonezya",
+"Japonya",
+"Amerika Birleşik Devletleri"
+]
+},
+"de": {
+"question": "Der Vulkan Mauna Kea: In welchem Land liegt dieser Ort?",
+"options": [
+"Neuseeland",
+"Indonesien",
+"Japan",
+"Vereinigte Staaten"
+]
+},
+"id": {
+"question": "Gunung Mauna Kea: di negara mana tempat ini berada?",
+"options": [
+"Selandia Baru",
+"Indonesia",
+"Jepang",
+"Amerika Serikat"
+]
+},
+"el": {
+"question": "Το ηφαίστειο Μάουνα Κέα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Νέα Ζηλανδία",
+"Ινδονησία",
+"Ιαπωνία",
+"Ηνωμένες Πολιτείες"
+]
+},
+"pl": {
+"question": "Wulkan Mauna Kea: w którym kraju znajduje się to miejsce?",
+"options": [
+"Nowa Zelandia",
+"Indonezja",
+"Japonia",
+"Stany Zjednoczone"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Lake Vänern?",
+"options": [
+"Finland",
+"Sweden",
+"Denmark",
+"Norway"
+],
+"answer": 1,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le lac Vänern : dans quel pays se trouve ce site ?",
+"options": [
+"Finlande",
+"Suède",
+"Danemark",
+"Norvège"
+]
+},
+"es": {
+"question": "El lago Vänern: ¿en qué país está este lugar?",
+"options": [
+"Finlandia",
+"Suecia",
+"Dinamarca",
+"Noruega"
+]
+},
+"pt": {
+"question": "O lago Vänern: em que país fica este lugar?",
+"options": [
+"Finlândia",
+"Suécia",
+"Dinamarca",
+"Noruega"
+]
+},
+"it": {
+"question": "Il lago Vänern: in quale paese si trova questo sito?",
+"options": [
+"Finlandia",
+"Svezia",
+"Danimarca",
+"Norvegia"
+]
+},
+"ru": {
+"question": "Озеро Венерн: в какой стране находится это место?",
+"options": [
+"Финляндия",
+"Швеция",
+"Дания",
+"Норвегия"
+]
+},
+"zh": {
+"question": "维纳恩湖位于哪个国家？",
+"options": [
+"芬兰",
+"瑞典",
+"丹麦",
+"挪威"
+]
+},
+"ja": {
+"question": "ヴェーネルン湖はどの国にある？",
+"options": [
+"フィンランド",
+"スウェーデン",
+"デンマーク",
+"ノルウェー"
+]
+},
+"tr": {
+"question": "Vänern Gölü: Burası hangi ülkededir?",
+"options": [
+"Finlandiya",
+"İsveç",
+"Danimarka",
+"Norveç"
+]
+},
+"de": {
+"question": "Der Vänersee: In welchem Land liegt dieser Ort?",
+"options": [
+"Finnland",
+"Schweden",
+"Dänemark",
+"Norwegen"
+]
+},
+"id": {
+"question": "Danau Vänern: di negara mana tempat ini berada?",
+"options": [
+"Finlandia",
+"Swedia",
+"Denmark",
+"Norwegia"
+]
+},
+"el": {
+"question": "Η λίμνη Βένερν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Φινλανδία",
+"Σουηδία",
+"Δανία",
+"Νορβηγία"
+]
+},
+"pl": {
+"question": "Jezioro Wener: w którym kraju znajduje się to miejsce?",
+"options": [
+"Finlandia",
+"Szwecja",
+"Dania",
+"Norwegia"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Lake Toba?",
+"options": [
+"Malaysia",
+"Thailand",
+"Indonesia",
+"Philippines"
+],
+"answer": 2,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le lac Toba : dans quel pays se trouve ce site ?",
+"options": [
+"Malaisie",
+"Thaïlande",
+"Indonésie",
+"Philippines"
+]
+},
+"es": {
+"question": "El lago Toba: ¿en qué país está este lugar?",
+"options": [
+"Malasia",
+"Tailandia",
+"Indonesia",
+"Filipinas"
+]
+},
+"pt": {
+"question": "O lago Toba: em que país fica este lugar?",
+"options": [
+"Malásia",
+"Tailândia",
+"Indonésia",
+"Filipinas"
+]
+},
+"it": {
+"question": "Il lago Toba: in quale paese si trova questo sito?",
+"options": [
+"Malaysia",
+"Thailandia",
+"Indonesia",
+"Filippine"
+]
+},
+"ru": {
+"question": "Озеро Тоба: в какой стране находится это место?",
+"options": [
+"Малайзия",
+"Таиланд",
+"Индонезия",
+"Филиппины"
+]
+},
+"zh": {
+"question": "多巴湖位于哪个国家？",
+"options": [
+"马来西亚",
+"泰国",
+"印度尼西亚",
+"菲律宾"
+]
+},
+"ja": {
+"question": "トバ湖はどの国にある？",
+"options": [
+"マレーシア",
+"タイ",
+"インドネシア",
+"フィリピン"
+]
+},
+"tr": {
+"question": "Toba Gölü: Burası hangi ülkededir?",
+"options": [
+"Malezya",
+"Tayland",
+"Endonezya",
+"Filipinler"
+]
+},
+"de": {
+"question": "Der Tobasee: In welchem Land liegt dieser Ort?",
+"options": [
+"Malaysia",
+"Thailand",
+"Indonesien",
+"Philippinen"
+]
+},
+"id": {
+"question": "Danau Toba: di negara mana tempat ini berada?",
+"options": [
+"Malaysia",
+"Thailand",
+"Indonesia",
+"Filipina"
+]
+},
+"el": {
+"question": "Η λίμνη Τόμπα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Μαλαισία",
+"Ταϊλάνδη",
+"Ινδονησία",
+"Φιλιππίνες"
+]
+},
+"pl": {
+"question": "Jezioro Toba: w którym kraju znajduje się to miejsce?",
+"options": [
+"Malezja",
+"Tajlandia",
+"Indonezja",
+"Filipiny"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Lake Garda?",
+"options": [
+"Italy",
+"Switzerland",
+"France",
+"Austria"
+],
+"answer": 0,
+"level": 2,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le lac de Garde : dans quel pays se trouve ce site ?",
+"options": [
+"Italie",
+"Suisse",
+"France",
+"Autriche"
+]
+},
+"es": {
+"question": "El lago de Garda: ¿en qué país está este lugar?",
+"options": [
+"Italia",
+"Suiza",
+"Francia",
+"Austria"
+]
+},
+"pt": {
+"question": "O lago de Garda: em que país fica este lugar?",
+"options": [
+"Itália",
+"Suíça",
+"França",
+"Áustria"
+]
+},
+"it": {
+"question": "Il lago di Garda: in quale paese si trova questo sito?",
+"options": [
+"Italia",
+"Svizzera",
+"Francia",
+"Austria"
+]
+},
+"ru": {
+"question": "Озеро Гарда: в какой стране находится это место?",
+"options": [
+"Италия",
+"Швейцария",
+"Франция",
+"Австрия"
+]
+},
+"zh": {
+"question": "加尔达湖位于哪个国家？",
+"options": [
+"意大利",
+"瑞士",
+"法国",
+"奥地利"
+]
+},
+"ja": {
+"question": "ガルダ湖はどの国にある？",
+"options": [
+"イタリア",
+"スイス",
+"フランス",
+"オーストリア"
+]
+},
+"tr": {
+"question": "Garda Gölü: Burası hangi ülkededir?",
+"options": [
+"İtalya",
+"İsviçre",
+"Fransa",
+"Avusturya"
+]
+},
+"de": {
+"question": "Der Gardasee: In welchem Land liegt dieser Ort?",
+"options": [
+"Italien",
+"Schweiz",
+"Frankreich",
+"Österreich"
+]
+},
+"id": {
+"question": "Danau Garda: di negara mana tempat ini berada?",
+"options": [
+"Italia",
+"Swiss",
+"Prancis",
+"Austria"
+]
+},
+"el": {
+"question": "Η λίμνη Γκάρντα: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιταλία",
+"Ελβετία",
+"Γαλλία",
+"Αυστρία"
+]
+},
+"pl": {
+"question": "Jezioro Garda: w którym kraju znajduje się to miejsce?",
+"options": [
+"Włochy",
+"Szwajcaria",
+"Francja",
+"Austria"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is Lake Van?",
+"options": [
+"Iraq",
+"Turkey",
+"Greece",
+"Egypt"
+],
+"answer": 1,
+"level": 3,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le lac de Van : dans quel pays se trouve ce site ?",
+"options": [
+"Irak",
+"Turquie",
+"Grèce",
+"Égypte"
+]
+},
+"es": {
+"question": "El lago Van: ¿en qué país está este lugar?",
+"options": [
+"Irak",
+"Turquía",
+"Grecia",
+"Egipto"
+]
+},
+"pt": {
+"question": "O lago Van: em que país fica este lugar?",
+"options": [
+"Iraque",
+"Turquia",
+"Grécia",
+"Egito"
+]
+},
+"it": {
+"question": "Il lago di Van: in quale paese si trova questo sito?",
+"options": [
+"Iraq",
+"Turchia",
+"Grecia",
+"Egitto"
+]
+},
+"ru": {
+"question": "Озеро Ван: в какой стране находится это место?",
+"options": [
+"Ирак",
+"Турция",
+"Греция",
+"Египет"
+]
+},
+"zh": {
+"question": "凡湖位于哪个国家？",
+"options": [
+"伊拉克",
+"土耳其",
+"希腊",
+"埃及"
+]
+},
+"ja": {
+"question": "ヴァン湖はどの国にある？",
+"options": [
+"イラク",
+"トルコ",
+"ギリシャ",
+"エジプト"
+]
+},
+"tr": {
+"question": "Van Gölü: Burası hangi ülkededir?",
+"options": [
+"Irak",
+"Türkiye",
+"Yunanistan",
+"Mısır"
+]
+},
+"de": {
+"question": "Der Vansee: In welchem Land liegt dieser Ort?",
+"options": [
+"Irak",
+"Türkei",
+"Griechenland",
+"Ägypten"
+]
+},
+"id": {
+"question": "Danau Van: di negara mana tempat ini berada?",
+"options": [
+"Irak",
+"Turki",
+"Yunani",
+"Mesir"
+]
+},
+"el": {
+"question": "Η λίμνη Βαν: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Ιράκ",
+"Τουρκία",
+"Ελλάδα",
+"Αίγυπτος"
+]
+},
+"pl": {
+"question": "Jezioro Wan: w którym kraju znajduje się to miejsce?",
+"options": [
+"Irak",
+"Turcja",
+"Grecja",
+"Egipt"
+]
+}
+}
+},
+{
+"theme": "geography",
+"question": "In which country is the Vatnajökull glacier?",
+"options": [
+"Norway",
+"Finland",
+"Canada",
+"Iceland"
+],
+"answer": 3,
+"level": 2,
+"source": "Natural Earth",
+"i18n": {
+"fr": {
+"question": "Le glacier Vatnajökull : dans quel pays se trouve ce site ?",
+"options": [
+"Norvège",
+"Finlande",
+"Canada",
+"Islande"
+]
+},
+"es": {
+"question": "El glaciar Vatnajökull: ¿en qué país está este lugar?",
+"options": [
+"Noruega",
+"Finlandia",
+"Canadá",
+"Islandia"
+]
+},
+"pt": {
+"question": "O glaciar Vatnajökull: em que país fica este lugar?",
+"options": [
+"Noruega",
+"Finlândia",
+"Canadá",
+"Islândia"
+]
+},
+"it": {
+"question": "Il ghiacciaio Vatnajökull: in quale paese si trova questo sito?",
+"options": [
+"Norvegia",
+"Finlandia",
+"Canada",
+"Islanda"
+]
+},
+"ru": {
+"question": "Ледник Ватнайёкюдль: в какой стране находится это место?",
+"options": [
+"Норвегия",
+"Финляндия",
+"Канада",
+"Исландия"
+]
+},
+"zh": {
+"question": "瓦特纳冰原位于哪个国家？",
+"options": [
+"挪威",
+"芬兰",
+"加拿大",
+"冰岛"
+]
+},
+"ja": {
+"question": "ヴァトナヨークトル氷河はどの国にある？",
+"options": [
+"ノルウェー",
+"フィンランド",
+"カナダ",
+"アイスランド"
+]
+},
+"tr": {
+"question": "Vatnajökull Buzulu: Burası hangi ülkededir?",
+"options": [
+"Norveç",
+"Finlandiya",
+"Kanada",
+"İzlanda"
+]
+},
+"de": {
+"question": "Der Gletscher Vatnajökull: In welchem Land liegt dieser Ort?",
+"options": [
+"Norwegen",
+"Finnland",
+"Kanada",
+"Island"
+]
+},
+"id": {
+"question": "Gletser Vatnajökull: di negara mana tempat ini berada?",
+"options": [
+"Norwegia",
+"Finlandia",
+"Kanada",
+"Islandia"
+]
+},
+"el": {
+"question": "Ο παγετώνας Βατναγιέκουλ: σε ποια χώρα βρίσκεται αυτό το μέρος;",
+"options": [
+"Νορβηγία",
+"Φινλανδία",
+"Καναδάς",
+"Ισλανδία"
+]
+},
+"pl": {
+"question": "Lodowiec Vatnajökull: w którym kraju znajduje się to miejsce?",
+"options": [
+"Norwegia",
+"Finlandia",
+"Kanada",
+"Islandia"
+]
+}
+}
+}
+]
