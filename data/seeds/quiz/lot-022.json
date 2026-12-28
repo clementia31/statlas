@@ -1,0 +1,4799 @@
+[
+{
+"theme": "culture",
+"question": "The Sagrada Família in Barcelona: who was the architect?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Oscar Niemeyer",
+"Le Corbusier"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, Sagrada Família",
+"i18n": {
+"fr": {
+"question": "La Sagrada Família de Barcelone : qui en est l’architecte ?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Oscar Niemeyer",
+"Le Corbusier"
+]
+},
+"es": {
+"question": "La Sagrada Familia de Barcelona: ¿quién fue su arquitecto?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Oscar Niemeyer",
+"Le Corbusier"
+]
+},
+"pt": {
+"question": "A Sagrada Família de Barcelona: quem foi o arquiteto?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Oscar Niemeyer",
+"Le Corbusier"
+]
+},
+"it": {
+"question": "La Sagrada Família di Barcellona: chi ne è l’architetto?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Oscar Niemeyer",
+"Le Corbusier"
+]
+},
+"ru": {
+"question": "Саграда Фамилия в Барселоне: кто архитектор?",
+"options": [
+"Антонио Гауди",
+"Кристофер Рен",
+"Оскар Нимейер",
+"Ле Корбюзье"
+]
+},
+"zh": {
+"question": "巴塞罗那圣家堂的建筑师是谁？",
+"options": [
+"安东尼·高迪",
+"克里斯托弗·雷恩",
+"奥斯卡·尼迈耶",
+"勒·柯布西耶"
+]
+},
+"ja": {
+"question": "バルセロナのサグラダ・ファミリアを設計した建築家は誰？",
+"options": [
+"アントニ・ガウディ",
+"クリストファー・レン",
+"オスカー・ニーマイヤー",
+"ル・コルビュジエ"
+]
+},
+"tr": {
+"question": "Barselona’daki Sagrada Família: Mimarı kimdir?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Oscar Niemeyer",
+"Le Corbusier"
+]
+},
+"de": {
+"question": "Die Sagrada Família in Barcelona: Wer war der Architekt?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Oscar Niemeyer",
+"Le Corbusier"
+]
+},
+"id": {
+"question": "Sagrada Família di Barcelona: siapa arsiteknya?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Oscar Niemeyer",
+"Le Corbusier"
+]
+},
+"el": {
+"question": "Η Σαγράδα Φαμίλια στη Βαρκελώνη: ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Αντόνι Γκαουντί",
+"Κρίστοφερ Ρεν",
+"Όσκαρ Νιμάγιερ",
+"Λε Κορμπυζιέ"
+]
+},
+"pl": {
+"question": "Sagrada Família w Barcelonie: kto był architektem?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Oscar Niemeyer",
+"Le Corbusier"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Sydney Opera House: who was the architect?",
+"options": [
+"Frank Gehry",
+"I. M. Pei",
+"Oscar Niemeyer",
+"Jørn Utzon"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Sydney Opera House",
+"i18n": {
+"fr": {
+"question": "L’Opéra de Sydney : qui en est l’architecte ?",
+"options": [
+"Frank Gehry",
+"Ieoh Ming Pei",
+"Oscar Niemeyer",
+"Jørn Utzon"
+]
+},
+"es": {
+"question": "La Ópera de Sídney: ¿quién fue su arquitecto?",
+"options": [
+"Frank Gehry",
+"I. M. Pei",
+"Oscar Niemeyer",
+"Jørn Utzon"
+]
+},
+"pt": {
+"question": "A Ópera de Sydney: quem foi o arquiteto?",
+"options": [
+"Frank Gehry",
+"I. M. Pei",
+"Oscar Niemeyer",
+"Jørn Utzon"
+]
+},
+"it": {
+"question": "Il Teatro dell’Opera di Sydney: chi ne è l’architetto?",
+"options": [
+"Frank Gehry",
+"I. M. Pei",
+"Oscar Niemeyer",
+"Jørn Utzon"
+]
+},
+"ru": {
+"question": "Сиднейский оперный театр: кто архитектор?",
+"options": [
+"Фрэнк Гери",
+"Бэй Юймин",
+"Оскар Нимейер",
+"Йорн Утзон"
+]
+},
+"zh": {
+"question": "悉尼歌剧院的建筑师是谁？",
+"options": [
+"弗兰克·盖里",
+"贝聿铭",
+"奥斯卡·尼迈耶",
+"约恩·乌松"
+]
+},
+"ja": {
+"question": "シドニー・オペラハウスを設計した建築家は誰？",
+"options": [
+"フランク・ゲーリー",
+"イオ・ミン・ペイ",
+"オスカー・ニーマイヤー",
+"ヨーン・ウツソン"
+]
+},
+"tr": {
+"question": "Sidney Opera Binası: Mimarı kimdir?",
+"options": [
+"Frank Gehry",
+"I. M. Pei",
+"Oscar Niemeyer",
+"Jørn Utzon"
+]
+},
+"de": {
+"question": "Das Opernhaus Sydney: Wer war der Architekt?",
+"options": [
+"Frank Gehry",
+"I. M. Pei",
+"Oscar Niemeyer",
+"Jørn Utzon"
+]
+},
+"id": {
+"question": "Gedung Opera Sydney: siapa arsiteknya?",
+"options": [
+"Frank Gehry",
+"I. M. Pei",
+"Oscar Niemeyer",
+"Jørn Utzon"
+]
+},
+"el": {
+"question": "Η Όπερα του Σίδνεϊ: ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Φρανκ Γκέρι",
+"Ι. Μ. Πέι",
+"Όσκαρ Νιμάγιερ",
+"Γιορν Ούτσον"
+]
+},
+"pl": {
+"question": "Opera w Sydney: kto był architektem?",
+"options": [
+"Frank Gehry",
+"I. M. Pei",
+"Oscar Niemeyer",
+"Jørn Utzon"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Guggenheim Museum Bilbao: who was the architect?",
+"options": [
+"I. M. Pei",
+"Frank Gehry",
+"Jørn Utzon",
+"Ludwig Mies van der Rohe"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Guggenheim Museum Bilbao",
+"i18n": {
+"fr": {
+"question": "Le musée Guggenheim de Bilbao : qui en est l’architecte ?",
+"options": [
+"Ieoh Ming Pei",
+"Frank Gehry",
+"Jørn Utzon",
+"Ludwig Mies van der Rohe"
+]
+},
+"es": {
+"question": "El Museo Guggenheim Bilbao: ¿quién fue su arquitecto?",
+"options": [
+"I. M. Pei",
+"Frank Gehry",
+"Jørn Utzon",
+"Ludwig Mies van der Rohe"
+]
+},
+"pt": {
+"question": "O Museu Guggenheim Bilbao: quem foi o arquiteto?",
+"options": [
+"I. M. Pei",
+"Frank Gehry",
+"Jørn Utzon",
+"Ludwig Mies van der Rohe"
+]
+},
+"it": {
+"question": "Il Museo Guggenheim di Bilbao: chi ne è l’architetto?",
+"options": [
+"I. M. Pei",
+"Frank Gehry",
+"Jørn Utzon",
+"Ludwig Mies van der Rohe"
+]
+},
+"ru": {
+"question": "Музей Гуггенхайма в Бильбао: кто архитектор?",
+"options": [
+"Бэй Юймин",
+"Фрэнк Гери",
+"Йорн Утзон",
+"Людвиг Мис ван дер Роэ"
+]
+},
+"zh": {
+"question": "毕尔巴鄂古根海姆博物馆的建筑师是谁？",
+"options": [
+"贝聿铭",
+"弗兰克·盖里",
+"约恩·乌松",
+"密斯·凡德罗"
+]
+},
+"ja": {
+"question": "ビルバオ・グッゲンハイム美術館を設計した建築家は誰？",
+"options": [
+"イオ・ミン・ペイ",
+"フランク・ゲーリー",
+"ヨーン・ウツソン",
+"ミース・ファン・デル・ローエ"
+]
+},
+"tr": {
+"question": "Bilbao Guggenheim Müzesi: Mimarı kimdir?",
+"options": [
+"I. M. Pei",
+"Frank Gehry",
+"Jørn Utzon",
+"Ludwig Mies van der Rohe"
+]
+},
+"de": {
+"question": "Das Guggenheim-Museum Bilbao: Wer war der Architekt?",
+"options": [
+"I. M. Pei",
+"Frank Gehry",
+"Jørn Utzon",
+"Ludwig Mies van der Rohe"
+]
+},
+"id": {
+"question": "Museum Guggenheim Bilbao: siapa arsiteknya?",
+"options": [
+"I. M. Pei",
+"Frank Gehry",
+"Jørn Utzon",
+"Ludwig Mies van der Rohe"
+]
+},
+"el": {
+"question": "Το Μουσείο Γκούγκενχαϊμ του Μπιλμπάο: ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Ι. Μ. Πέι",
+"Φρανκ Γκέρι",
+"Γιορν Ούτσον",
+"Λούντβιχ Μις φαν ντερ Ρόε"
+]
+},
+"pl": {
+"question": "Muzeum Guggenheima w Bilbao: kto był architektem?",
+"options": [
+"I. M. Pei",
+"Frank Gehry",
+"Jørn Utzon",
+"Ludwig Mies van der Rohe"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Louvre Pyramid: who was the architect?",
+"options": [
+"I. M. Pei",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Frank Gehry"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Louvre Pyramid",
+"i18n": {
+"fr": {
+"question": "La pyramide du Louvre : qui en est l’architecte ?",
+"options": [
+"Ieoh Ming Pei",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Frank Gehry"
+]
+},
+"es": {
+"question": "La pirámide del Louvre: ¿quién fue su arquitecto?",
+"options": [
+"I. M. Pei",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Frank Gehry"
+]
+},
+"pt": {
+"question": "A Pirâmide do Louvre: quem foi o arquiteto?",
+"options": [
+"I. M. Pei",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Frank Gehry"
+]
+},
+"it": {
+"question": "La piramide del Louvre: chi ne è l’architetto?",
+"options": [
+"I. M. Pei",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Frank Gehry"
+]
+},
+"ru": {
+"question": "Пирамида Лувра: кто архитектор?",
+"options": [
+"Бэй Юймин",
+"Ле Корбюзье",
+"Фрэнк Ллойд Райт",
+"Фрэнк Гери"
+]
+},
+"zh": {
+"question": "卢浮宫玻璃金字塔的建筑师是谁？",
+"options": [
+"贝聿铭",
+"勒·柯布西耶",
+"弗兰克·劳埃德·赖特",
+"弗兰克·盖里"
+]
+},
+"ja": {
+"question": "ルーヴル・ピラミッドを設計した建築家は誰？",
+"options": [
+"イオ・ミン・ペイ",
+"ル・コルビュジエ",
+"フランク・ロイド・ライト",
+"フランク・ゲーリー"
+]
+},
+"tr": {
+"question": "Louvre Piramidi: Mimarı kimdir?",
+"options": [
+"I. M. Pei",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Frank Gehry"
+]
+},
+"de": {
+"question": "Die Glaspyramide des Louvre: Wer war der Architekt?",
+"options": [
+"I. M. Pei",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Frank Gehry"
+]
+},
+"id": {
+"question": "Piramida Louvre: siapa arsiteknya?",
+"options": [
+"I. M. Pei",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Frank Gehry"
+]
+},
+"el": {
+"question": "Η Πυραμίδα του Λούβρου: ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Ι. Μ. Πέι",
+"Λε Κορμπυζιέ",
+"Φρανκ Λόιντ Ράιτ",
+"Φρανκ Γκέρι"
+]
+},
+"pl": {
+"question": "Piramida Luwru: kto był architektem?",
+"options": [
+"I. M. Pei",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Frank Gehry"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "St Paul’s Cathedral in London: who was the architect?",
+"options": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Christopher Wren",
+"Filippo Brunelleschi"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, St Paul's Cathedral",
+"i18n": {
+"fr": {
+"question": "La cathédrale Saint-Paul de Londres : qui en est l’architecte ?",
+"options": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Christopher Wren",
+"Filippo Brunelleschi"
+]
+},
+"es": {
+"question": "La catedral de San Pablo de Londres: ¿quién fue su arquitecto?",
+"options": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Christopher Wren",
+"Filippo Brunelleschi"
+]
+},
+"pt": {
+"question": "A Catedral de São Paulo, em Londres: quem foi o arquiteto?",
+"options": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Christopher Wren",
+"Filippo Brunelleschi"
+]
+},
+"it": {
+"question": "La cattedrale di San Paolo a Londra: chi ne è l’architetto?",
+"options": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Christopher Wren",
+"Filippo Brunelleschi"
+]
+},
+"ru": {
+"question": "Собор Святого Павла в Лондоне: кто архитектор?",
+"options": [
+"Антонио Гауди",
+"Ле Корбюзье",
+"Кристофер Рен",
+"Филиппо Брунеллески"
+]
+},
+"zh": {
+"question": "伦敦圣保罗大教堂的建筑师是谁？",
+"options": [
+"安东尼·高迪",
+"勒·柯布西耶",
+"克里斯托弗·雷恩",
+"菲利波·布鲁内莱斯基"
+]
+},
+"ja": {
+"question": "ロンドンのセント・ポール大聖堂を設計した建築家は誰？",
+"options": [
+"アントニ・ガウディ",
+"ル・コルビュジエ",
+"クリストファー・レン",
+"フィリッポ・ブルネレスキ"
+]
+},
+"tr": {
+"question": "Londra’daki Aziz Paul Katedrali: Mimarı kimdir?",
+"options": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Christopher Wren",
+"Filippo Brunelleschi"
+]
+},
+"de": {
+"question": "Die St Paul’s Cathedral in London: Wer war der Architekt?",
+"options": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Christopher Wren",
+"Filippo Brunelleschi"
+]
+},
+"id": {
+"question": "Katedral Santo Paulus di London: siapa arsiteknya?",
+"options": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Christopher Wren",
+"Filippo Brunelleschi"
+]
+},
+"el": {
+"question": "Ο Καθεδρικός του Αγίου Παύλου στο Λονδίνο: ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Αντόνι Γκαουντί",
+"Λε Κορμπυζιέ",
+"Κρίστοφερ Ρεν",
+"Φιλίππο Μπρουνελέσκι"
+]
+},
+"pl": {
+"question": "Katedra św. Pawła w Londynie: kto był architektem?",
+"options": [
+"Antoni Gaudí",
+"Le Corbusier",
+"Christopher Wren",
+"Filippo Brunelleschi"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Fallingwater (the house over a waterfall): who was the architect?",
+"options": [
+"Le Corbusier",
+"Frank Gehry",
+"Ludwig Mies van der Rohe",
+"Frank Lloyd Wright"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Fallingwater",
+"i18n": {
+"fr": {
+"question": "La Maison sur la cascade (Fallingwater) : qui en est l’architecte ?",
+"options": [
+"Le Corbusier",
+"Frank Gehry",
+"Ludwig Mies van der Rohe",
+"Frank Lloyd Wright"
+]
+},
+"es": {
+"question": "La Casa de la Cascada (Fallingwater): ¿quién fue su arquitecto?",
+"options": [
+"Le Corbusier",
+"Frank Gehry",
+"Ludwig Mies van der Rohe",
+"Frank Lloyd Wright"
+]
+},
+"pt": {
+"question": "A Casa da Cascata (Fallingwater): quem foi o arquiteto?",
+"options": [
+"Le Corbusier",
+"Frank Gehry",
+"Ludwig Mies van der Rohe",
+"Frank Lloyd Wright"
+]
+},
+"it": {
+"question": "La Casa sulla cascata (Fallingwater): chi ne è l’architetto?",
+"options": [
+"Le Corbusier",
+"Frank Gehry",
+"Ludwig Mies van der Rohe",
+"Frank Lloyd Wright"
+]
+},
+"ru": {
+"question": "Дом над водопадом (Fallingwater): кто архитектор?",
+"options": [
+"Ле Корбюзье",
+"Фрэнк Гери",
+"Людвиг Мис ван дер Роэ",
+"Фрэнк Ллойд Райт"
+]
+},
+"zh": {
+"question": "流水别墅的建筑师是谁？",
+"options": [
+"勒·柯布西耶",
+"弗兰克·盖里",
+"密斯·凡德罗",
+"弗兰克·劳埃德·赖特"
+]
+},
+"ja": {
+"question": "落水荘（フォーリングウォーター）を設計した建築家は誰？",
+"options": [
+"ル・コルビュジエ",
+"フランク・ゲーリー",
+"ミース・ファン・デル・ローエ",
+"フランク・ロイド・ライト"
+]
+},
+"tr": {
+"question": "Şelale Evi (Fallingwater): Mimarı kimdir?",
+"options": [
+"Le Corbusier",
+"Frank Gehry",
+"Ludwig Mies van der Rohe",
+"Frank Lloyd Wright"
+]
+},
+"de": {
+"question": "Fallingwater (das Haus über dem Wasserfall): Wer war der Architekt?",
+"options": [
+"Le Corbusier",
+"Frank Gehry",
+"Ludwig Mies van der Rohe",
+"Frank Lloyd Wright"
+]
+},
+"id": {
+"question": "Fallingwater (rumah di atas air terjun): siapa arsiteknya?",
+"options": [
+"Le Corbusier",
+"Frank Gehry",
+"Ludwig Mies van der Rohe",
+"Frank Lloyd Wright"
+]
+},
+"el": {
+"question": "Το Σπίτι του Καταρράκτη (Fallingwater): ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Λε Κορμπυζιέ",
+"Φρανκ Γκέρι",
+"Λούντβιχ Μις φαν ντερ Ρόε",
+"Φρανκ Λόιντ Ράιτ"
+]
+},
+"pl": {
+"question": "Dom nad wodospadem (Fallingwater): kto był architektem?",
+"options": [
+"Le Corbusier",
+"Frank Gehry",
+"Ludwig Mies van der Rohe",
+"Frank Lloyd Wright"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Cathedral of Brasília: who was the architect?",
+"options": [
+"Jørn Utzon",
+"Antoni Gaudí",
+"Le Corbusier",
+"Oscar Niemeyer"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Cathedral of Brasília",
+"i18n": {
+"fr": {
+"question": "La cathédrale de Brasilia : qui en est l’architecte ?",
+"options": [
+"Jørn Utzon",
+"Antoni Gaudí",
+"Le Corbusier",
+"Oscar Niemeyer"
+]
+},
+"es": {
+"question": "La Catedral de Brasilia: ¿quién fue su arquitecto?",
+"options": [
+"Jørn Utzon",
+"Antoni Gaudí",
+"Le Corbusier",
+"Oscar Niemeyer"
+]
+},
+"pt": {
+"question": "A Catedral de Brasília: quem foi o arquiteto?",
+"options": [
+"Jørn Utzon",
+"Antoni Gaudí",
+"Le Corbusier",
+"Oscar Niemeyer"
+]
+},
+"it": {
+"question": "La cattedrale di Brasilia: chi ne è l’architetto?",
+"options": [
+"Jørn Utzon",
+"Antoni Gaudí",
+"Le Corbusier",
+"Oscar Niemeyer"
+]
+},
+"ru": {
+"question": "Кафедральный собор Бразилиа: кто архитектор?",
+"options": [
+"Йорн Утзон",
+"Антонио Гауди",
+"Ле Корбюзье",
+"Оскар Нимейер"
+]
+},
+"zh": {
+"question": "巴西利亚大教堂的建筑师是谁？",
+"options": [
+"约恩·乌松",
+"安东尼·高迪",
+"勒·柯布西耶",
+"奥斯卡·尼迈耶"
+]
+},
+"ja": {
+"question": "ブラジリア大聖堂を設計した建築家は誰？",
+"options": [
+"ヨーン・ウツソン",
+"アントニ・ガウディ",
+"ル・コルビュジエ",
+"オスカー・ニーマイヤー"
+]
+},
+"tr": {
+"question": "Brasília Katedrali: Mimarı kimdir?",
+"options": [
+"Jørn Utzon",
+"Antoni Gaudí",
+"Le Corbusier",
+"Oscar Niemeyer"
+]
+},
+"de": {
+"question": "Die Kathedrale von Brasília: Wer war der Architekt?",
+"options": [
+"Jørn Utzon",
+"Antoni Gaudí",
+"Le Corbusier",
+"Oscar Niemeyer"
+]
+},
+"id": {
+"question": "Katedral Brasília: siapa arsiteknya?",
+"options": [
+"Jørn Utzon",
+"Antoni Gaudí",
+"Le Corbusier",
+"Oscar Niemeyer"
+]
+},
+"el": {
+"question": "Ο Καθεδρικός Ναός της Μπραζίλια: ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Γιορν Ούτσον",
+"Αντόνι Γκαουντί",
+"Λε Κορμπυζιέ",
+"Όσκαρ Νιμάγιερ"
+]
+},
+"pl": {
+"question": "Katedra w Brasílii: kto był architektem?",
+"options": [
+"Jørn Utzon",
+"Antoni Gaudí",
+"Le Corbusier",
+"Oscar Niemeyer"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The dome of Florence Cathedral: who was the architect?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Filippo Brunelleschi",
+"I. M. Pei"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, Florence Cathedral",
+"i18n": {
+"fr": {
+"question": "La coupole de la cathédrale de Florence : qui en est l’architecte ?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Filippo Brunelleschi",
+"Ieoh Ming Pei"
+]
+},
+"es": {
+"question": "La cúpula de la catedral de Florencia: ¿quién fue su arquitecto?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Filippo Brunelleschi",
+"I. M. Pei"
+]
+},
+"pt": {
+"question": "A cúpula da Catedral de Florença: quem foi o arquiteto?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Filippo Brunelleschi",
+"I. M. Pei"
+]
+},
+"it": {
+"question": "La cupola del Duomo di Firenze: chi ne è l’architetto?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Filippo Brunelleschi",
+"I. M. Pei"
+]
+},
+"ru": {
+"question": "Купол Флорентийского собора: кто архитектор?",
+"options": [
+"Антонио Гауди",
+"Кристофер Рен",
+"Филиппо Брунеллески",
+"Бэй Юймин"
+]
+},
+"zh": {
+"question": "佛罗伦萨大教堂的穹顶的建筑师是谁？",
+"options": [
+"安东尼·高迪",
+"克里斯托弗·雷恩",
+"菲利波·布鲁内莱斯基",
+"贝聿铭"
+]
+},
+"ja": {
+"question": "フィレンツェ大聖堂のドームを設計した建築家は誰？",
+"options": [
+"アントニ・ガウディ",
+"クリストファー・レン",
+"フィリッポ・ブルネレスキ",
+"イオ・ミン・ペイ"
+]
+},
+"tr": {
+"question": "Floransa Katedrali’nin kubbesi: Mimarı kimdir?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Filippo Brunelleschi",
+"I. M. Pei"
+]
+},
+"de": {
+"question": "Die Kuppel des Doms von Florenz: Wer war der Architekt?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Filippo Brunelleschi",
+"I. M. Pei"
+]
+},
+"id": {
+"question": "Kubah Katedral Firenze: siapa arsiteknya?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Filippo Brunelleschi",
+"I. M. Pei"
+]
+},
+"el": {
+"question": "Ο τρούλος του Καθεδρικού της Φλωρεντίας: ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Αντόνι Γκαουντί",
+"Κρίστοφερ Ρεν",
+"Φιλίππο Μπρουνελέσκι",
+"Ι. Μ. Πέι"
+]
+},
+"pl": {
+"question": "Kopuła katedry we Florencji: kto był architektem?",
+"options": [
+"Antoni Gaudí",
+"Christopher Wren",
+"Filippo Brunelleschi",
+"I. M. Pei"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The chapel of Notre-Dame du Haut in Ronchamp: who was the architect?",
+"options": [
+"Frank Lloyd Wright",
+"Le Corbusier",
+"Oscar Niemeyer",
+"Ludwig Mies van der Rohe"
+],
+"answer": 1,
+"level": 3,
+"source": "Wikipedia, Notre-Dame du Haut",
+"i18n": {
+"fr": {
+"question": "La chapelle Notre-Dame-du-Haut de Ronchamp : qui en est l’architecte ?",
+"options": [
+"Frank Lloyd Wright",
+"Le Corbusier",
+"Oscar Niemeyer",
+"Ludwig Mies van der Rohe"
+]
+},
+"es": {
+"question": "La capilla de Notre-Dame du Haut en Ronchamp: ¿quién fue su arquitecto?",
+"options": [
+"Frank Lloyd Wright",
+"Le Corbusier",
+"Oscar Niemeyer",
+"Ludwig Mies van der Rohe"
+]
+},
+"pt": {
+"question": "A capela de Notre-Dame du Haut, em Ronchamp: quem foi o arquiteto?",
+"options": [
+"Frank Lloyd Wright",
+"Le Corbusier",
+"Oscar Niemeyer",
+"Ludwig Mies van der Rohe"
+]
+},
+"it": {
+"question": "La cappella di Notre-Dame du Haut a Ronchamp: chi ne è l’architetto?",
+"options": [
+"Frank Lloyd Wright",
+"Le Corbusier",
+"Oscar Niemeyer",
+"Ludwig Mies van der Rohe"
+]
+},
+"ru": {
+"question": "Капелла Нотр-Дам-дю-О в Роншане: кто архитектор?",
+"options": [
+"Фрэнк Ллойд Райт",
+"Ле Корбюзье",
+"Оскар Нимейер",
+"Людвиг Мис ван дер Роэ"
+]
+},
+"zh": {
+"question": "朗香教堂的建筑师是谁？",
+"options": [
+"弗兰克·劳埃德·赖特",
+"勒·柯布西耶",
+"奥斯卡·尼迈耶",
+"密斯·凡德罗"
+]
+},
+"ja": {
+"question": "ロンシャンの礼拝堂を設計した建築家は誰？",
+"options": [
+"フランク・ロイド・ライト",
+"ル・コルビュジエ",
+"オスカー・ニーマイヤー",
+"ミース・ファン・デル・ローエ"
+]
+},
+"tr": {
+"question": "Ronchamp’daki Notre-Dame du Haut Şapeli: Mimarı kimdir?",
+"options": [
+"Frank Lloyd Wright",
+"Le Corbusier",
+"Oscar Niemeyer",
+"Ludwig Mies van der Rohe"
+]
+},
+"de": {
+"question": "Die Kapelle Notre-Dame du Haut in Ronchamp: Wer war der Architekt?",
+"options": [
+"Frank Lloyd Wright",
+"Le Corbusier",
+"Oscar Niemeyer",
+"Ludwig Mies van der Rohe"
+]
+},
+"id": {
+"question": "Kapel Notre-Dame du Haut di Ronchamp: siapa arsiteknya?",
+"options": [
+"Frank Lloyd Wright",
+"Le Corbusier",
+"Oscar Niemeyer",
+"Ludwig Mies van der Rohe"
+]
+},
+"el": {
+"question": "Το παρεκκλήσι της Νοτρ-Νταμ ντυ Ω στη Ρονσάν: ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Φρανκ Λόιντ Ράιτ",
+"Λε Κορμπυζιέ",
+"Όσκαρ Νιμάγιερ",
+"Λούντβιχ Μις φαν ντερ Ρόε"
+]
+},
+"pl": {
+"question": "Kaplica Notre-Dame du Haut w Ronchamp: kto był architektem?",
+"options": [
+"Frank Lloyd Wright",
+"Le Corbusier",
+"Oscar Niemeyer",
+"Ludwig Mies van der Rohe"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Farnsworth House: who was the architect?",
+"options": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Jørn Utzon"
+],
+"answer": 0,
+"level": 3,
+"source": "Wikipedia, Farnsworth House",
+"i18n": {
+"fr": {
+"question": "La maison Farnsworth : qui en est l’architecte ?",
+"options": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Jørn Utzon"
+]
+},
+"es": {
+"question": "La Casa Farnsworth: ¿quién fue su arquitecto?",
+"options": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Jørn Utzon"
+]
+},
+"pt": {
+"question": "A Casa Farnsworth: quem foi o arquiteto?",
+"options": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Jørn Utzon"
+]
+},
+"it": {
+"question": "Casa Farnsworth: chi ne è l’architetto?",
+"options": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Jørn Utzon"
+]
+},
+"ru": {
+"question": "Дом Фарнсуорт: кто архитектор?",
+"options": [
+"Людвиг Мис ван дер Роэ",
+"Ле Корбюзье",
+"Фрэнк Ллойд Райт",
+"Йорн Утзон"
+]
+},
+"zh": {
+"question": "范斯沃斯住宅的建筑师是谁？",
+"options": [
+"密斯·凡德罗",
+"勒·柯布西耶",
+"弗兰克·劳埃德·赖特",
+"约恩·乌松"
+]
+},
+"ja": {
+"question": "ファンズワース邸を設計した建築家は誰？",
+"options": [
+"ミース・ファン・デル・ローエ",
+"ル・コルビュジエ",
+"フランク・ロイド・ライト",
+"ヨーン・ウツソン"
+]
+},
+"tr": {
+"question": "Farnsworth Evi: Mimarı kimdir?",
+"options": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Jørn Utzon"
+]
+},
+"de": {
+"question": "Das Farnsworth House: Wer war der Architekt?",
+"options": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Jørn Utzon"
+]
+},
+"id": {
+"question": "Rumah Farnsworth: siapa arsiteknya?",
+"options": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Jørn Utzon"
+]
+},
+"el": {
+"question": "Η Οικία Φάρνσγουορθ: ποιος ήταν ο αρχιτέκτονας;",
+"options": [
+"Λούντβιχ Μις φαν ντερ Ρόε",
+"Λε Κορμπυζιέ",
+"Φρανκ Λόιντ Ράιτ",
+"Γιορν Ούτσον"
+]
+},
+"pl": {
+"question": "Dom Farnsworth: kto był architektem?",
+"options": [
+"Ludwig Mies van der Rohe",
+"Le Corbusier",
+"Frank Lloyd Wright",
+"Jørn Utzon"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Thinker: who was the sculptor?",
+"options": [
+"Michelangelo",
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Antonio Canova"
+],
+"answer": 1,
+"level": 1,
+"source": "Wikipedia, The Thinker",
+"i18n": {
+"fr": {
+"question": "Le Penseur : qui en est le sculpteur ?",
+"options": [
+"Michel-Ange",
+"Auguste Rodin",
+"Le Bernin",
+"Antonio Canova"
+]
+},
+"es": {
+"question": "El pensador: ¿quién es su escultor?",
+"options": [
+"Miguel Ángel",
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Antonio Canova"
+]
+},
+"pt": {
+"question": "O Pensador: quem é o escultor?",
+"options": [
+"Michelangelo",
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Antonio Canova"
+]
+},
+"it": {
+"question": "Il pensatore: chi ne è lo scultore?",
+"options": [
+"Michelangelo",
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Antonio Canova"
+]
+},
+"ru": {
+"question": "Мыслитель: кто скульптор?",
+"options": [
+"Микеланджело",
+"Огюст Роден",
+"Джованни Лоренцо Бернини",
+"Антонио Канова"
+]
+},
+"zh": {
+"question": "《思想者》的雕塑家是谁？",
+"options": [
+"米开朗基罗",
+"奥古斯特·罗丹",
+"吉安·洛伦佐·贝尼尼",
+"安东尼奥·卡诺瓦"
+]
+},
+"ja": {
+"question": "『考える人』を制作した彫刻家は誰？",
+"options": [
+"ミケランジェロ",
+"オーギュスト・ロダン",
+"ジャン・ロレンツォ・ベルニーニ",
+"アントニオ・カノーヴァ"
+]
+},
+"tr": {
+"question": "Düşünen Adam: Heykeltıraşı kimdir?",
+"options": [
+"Michelangelo",
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Antonio Canova"
+]
+},
+"de": {
+"question": "Der Denker: Wer war der Bildhauer?",
+"options": [
+"Michelangelo",
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Antonio Canova"
+]
+},
+"id": {
+"question": "The Thinker (Sang Pemikir): siapa pematungnya?",
+"options": [
+"Michelangelo",
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Antonio Canova"
+]
+},
+"el": {
+"question": "Ο Σκεπτόμενος: ποιος είναι ο γλύπτης;",
+"options": [
+"Μιχαήλ Άγγελος",
+"Ογκίστ Ροντέν",
+"Τζαν Λορέντσο Μπερνίνι",
+"Αντόνιο Κανόβα"
+]
+},
+"pl": {
+"question": "Myśliciel: kto jest rzeźbiarzem?",
+"options": [
+"Michał Anioł",
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Antonio Canova"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The marble David in Florence: who was the sculptor?",
+"options": [
+"Auguste Rodin",
+"Myron",
+"Antonio Canova",
+"Michelangelo"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, David (Michelangelo)",
+"i18n": {
+"fr": {
+"question": "Le David en marbre de Florence : qui en est le sculpteur ?",
+"options": [
+"Auguste Rodin",
+"Myron",
+"Antonio Canova",
+"Michel-Ange"
+]
+},
+"es": {
+"question": "El David de mármol de Florencia: ¿quién es su escultor?",
+"options": [
+"Auguste Rodin",
+"Mirón",
+"Antonio Canova",
+"Miguel Ángel"
+]
+},
+"pt": {
+"question": "O David de mármore de Florença: quem é o escultor?",
+"options": [
+"Auguste Rodin",
+"Míron",
+"Antonio Canova",
+"Michelangelo"
+]
+},
+"it": {
+"question": "Il David in marmo di Firenze: chi ne è lo scultore?",
+"options": [
+"Auguste Rodin",
+"Mirone",
+"Antonio Canova",
+"Michelangelo"
+]
+},
+"ru": {
+"question": "Мраморный «Давид» во Флоренции: кто скульптор?",
+"options": [
+"Огюст Роден",
+"Мирон",
+"Антонио Канова",
+"Микеланджело"
+]
+},
+"zh": {
+"question": "佛罗伦萨的大理石雕像《大卫》的雕塑家是谁？",
+"options": [
+"奥古斯特·罗丹",
+"米隆",
+"安东尼奥·卡诺瓦",
+"米开朗基罗"
+]
+},
+"ja": {
+"question": "フィレンツェの大理石像『ダビデ像』を制作した彫刻家は誰？",
+"options": [
+"オーギュスト・ロダン",
+"ミュロン",
+"アントニオ・カノーヴァ",
+"ミケランジェロ"
+]
+},
+"tr": {
+"question": "Floransa’daki mermer Davut heykeli: Heykeltıraşı kimdir?",
+"options": [
+"Auguste Rodin",
+"Myron",
+"Antonio Canova",
+"Michelangelo"
+]
+},
+"de": {
+"question": "Der marmorne David in Florenz: Wer war der Bildhauer?",
+"options": [
+"Auguste Rodin",
+"Myron",
+"Antonio Canova",
+"Michelangelo"
+]
+},
+"id": {
+"question": "Patung David dari marmer di Firenze: siapa pematungnya?",
+"options": [
+"Auguste Rodin",
+"Myron",
+"Antonio Canova",
+"Michelangelo"
+]
+},
+"el": {
+"question": "Ο μαρμάρινος Δαβίδ της Φλωρεντίας: ποιος είναι ο γλύπτης;",
+"options": [
+"Ογκίστ Ροντέν",
+"Μύρων",
+"Αντόνιο Κανόβα",
+"Μιχαήλ Άγγελος"
+]
+},
+"pl": {
+"question": "Marmurowy Dawid we Florencji: kto jest rzeźbiarzem?",
+"options": [
+"Auguste Rodin",
+"Myron",
+"Antonio Canova",
+"Michał Anioł"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Statue of Liberty in New York: who was the sculptor?",
+"options": [
+"Auguste Bartholdi",
+"Auguste Rodin",
+"Antonio Canova",
+"Gian Lorenzo Bernini"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Statue of Liberty",
+"i18n": {
+"fr": {
+"question": "La statue de la Liberté à New York : qui en est le sculpteur ?",
+"options": [
+"Auguste Bartholdi",
+"Auguste Rodin",
+"Antonio Canova",
+"Le Bernin"
+]
+},
+"es": {
+"question": "La Estatua de la Libertad de Nueva York: ¿quién es su escultor?",
+"options": [
+"Auguste Bartholdi",
+"Auguste Rodin",
+"Antonio Canova",
+"Gian Lorenzo Bernini"
+]
+},
+"pt": {
+"question": "A Estátua da Liberdade, em Nova York: quem é o escultor?",
+"options": [
+"Auguste Bartholdi",
+"Auguste Rodin",
+"Antonio Canova",
+"Gian Lorenzo Bernini"
+]
+},
+"it": {
+"question": "La Statua della Libertà a New York: chi ne è lo scultore?",
+"options": [
+"Auguste Bartholdi",
+"Auguste Rodin",
+"Antonio Canova",
+"Gian Lorenzo Bernini"
+]
+},
+"ru": {
+"question": "Статуя Свободы в Нью-Йорке: кто скульптор?",
+"options": [
+"Огюст Бартольди",
+"Огюст Роден",
+"Антонио Канова",
+"Джованни Лоренцо Бернини"
+]
+},
+"zh": {
+"question": "纽约自由女神像的雕塑家是谁？",
+"options": [
+"奥古斯特·巴托尔迪",
+"奥古斯特·罗丹",
+"安东尼奥·卡诺瓦",
+"吉安·洛伦佐·贝尼尼"
+]
+},
+"ja": {
+"question": "ニューヨークの自由の女神像を制作した彫刻家は誰？",
+"options": [
+"オーギュスト・バルトルディ",
+"オーギュスト・ロダン",
+"アントニオ・カノーヴァ",
+"ジャン・ロレンツォ・ベルニーニ"
+]
+},
+"tr": {
+"question": "New York’taki Özgürlük Heykeli: Heykeltıraşı kimdir?",
+"options": [
+"Auguste Bartholdi",
+"Auguste Rodin",
+"Antonio Canova",
+"Gian Lorenzo Bernini"
+]
+},
+"de": {
+"question": "Die Freiheitsstatue in New York: Wer war der Bildhauer?",
+"options": [
+"Auguste Bartholdi",
+"Auguste Rodin",
+"Antonio Canova",
+"Gian Lorenzo Bernini"
+]
+},
+"id": {
+"question": "Patung Liberty di New York: siapa pematungnya?",
+"options": [
+"Auguste Bartholdi",
+"Auguste Rodin",
+"Antonio Canova",
+"Gian Lorenzo Bernini"
+]
+},
+"el": {
+"question": "Το Άγαλμα της Ελευθερίας στη Νέα Υόρκη: ποιος είναι ο γλύπτης;",
+"options": [
+"Ογκίστ Μπαρτολντί",
+"Ογκίστ Ροντέν",
+"Αντόνιο Κανόβα",
+"Τζαν Λορέντσο Μπερνίνι"
+]
+},
+"pl": {
+"question": "Statua Wolności w Nowym Jorku: kto jest rzeźbiarzem?",
+"options": [
+"Auguste Bartholdi",
+"Auguste Rodin",
+"Antonio Canova",
+"Gian Lorenzo Bernini"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Discobolus (discus thrower): who was the sculptor?",
+"options": [
+"Myron",
+"Antonio Canova",
+"Michelangelo",
+"Gian Lorenzo Bernini"
+],
+"answer": 0,
+"level": 3,
+"source": "Wikipedia, Discobolus",
+"i18n": {
+"fr": {
+"question": "Le Discobole : qui en est le sculpteur ?",
+"options": [
+"Myron",
+"Antonio Canova",
+"Michel-Ange",
+"Le Bernin"
+]
+},
+"es": {
+"question": "El Discóbolo: ¿quién es su escultor?",
+"options": [
+"Mirón",
+"Antonio Canova",
+"Miguel Ángel",
+"Gian Lorenzo Bernini"
+]
+},
+"pt": {
+"question": "O Discóbolo: quem é o escultor?",
+"options": [
+"Míron",
+"Antonio Canova",
+"Michelangelo",
+"Gian Lorenzo Bernini"
+]
+},
+"it": {
+"question": "Il Discobolo: chi ne è lo scultore?",
+"options": [
+"Mirone",
+"Antonio Canova",
+"Michelangelo",
+"Gian Lorenzo Bernini"
+]
+},
+"ru": {
+"question": "Дискобол: кто скульптор?",
+"options": [
+"Мирон",
+"Антонио Канова",
+"Микеланджело",
+"Джованни Лоренцо Бернини"
+]
+},
+"zh": {
+"question": "《掷铁饼者》的雕塑家是谁？",
+"options": [
+"米隆",
+"安东尼奥·卡诺瓦",
+"米开朗基罗",
+"吉安·洛伦佐·贝尼尼"
+]
+},
+"ja": {
+"question": "『円盤投げ』を制作した彫刻家は誰？",
+"options": [
+"ミュロン",
+"アントニオ・カノーヴァ",
+"ミケランジェロ",
+"ジャン・ロレンツォ・ベルニーニ"
+]
+},
+"tr": {
+"question": "Disk Atan Adam (Diskobolos): Heykeltıraşı kimdir?",
+"options": [
+"Myron",
+"Antonio Canova",
+"Michelangelo",
+"Gian Lorenzo Bernini"
+]
+},
+"de": {
+"question": "Der Diskobol (Diskuswerfer): Wer war der Bildhauer?",
+"options": [
+"Myron",
+"Antonio Canova",
+"Michelangelo",
+"Gian Lorenzo Bernini"
+]
+},
+"id": {
+"question": "Discobolus (pelempar cakram): siapa pematungnya?",
+"options": [
+"Myron",
+"Antonio Canova",
+"Michelangelo",
+"Gian Lorenzo Bernini"
+]
+},
+"el": {
+"question": "Ο Δισκοβόλος: ποιος είναι ο γλύπτης;",
+"options": [
+"Μύρων",
+"Αντόνιο Κανόβα",
+"Μιχαήλ Άγγελος",
+"Τζαν Λορέντσο Μπερνίνι"
+]
+},
+"pl": {
+"question": "Dyskobol: kto jest rzeźbiarzem?",
+"options": [
+"Myron",
+"Antonio Canova",
+"Michał Anioł",
+"Gian Lorenzo Bernini"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Apollo and Daphne (Borghese Gallery): who was the sculptor?",
+"options": [
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova"
+],
+"answer": 1,
+"level": 3,
+"source": "Wikipedia, Apollo and Daphne (Bernini)",
+"i18n": {
+"fr": {
+"question": "Apollon et Daphné (galerie Borghèse) : qui en est le sculpteur ?",
+"options": [
+"Auguste Rodin",
+"Le Bernin",
+"Michel-Ange",
+"Antonio Canova"
+]
+},
+"es": {
+"question": "Apolo y Dafne (Galería Borghese): ¿quién es su escultor?",
+"options": [
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Miguel Ángel",
+"Antonio Canova"
+]
+},
+"pt": {
+"question": "Apolo e Dafne (Galeria Borghese): quem é o escultor?",
+"options": [
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova"
+]
+},
+"it": {
+"question": "Apollo e Dafne (Galleria Borghese): chi ne è lo scultore?",
+"options": [
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova"
+]
+},
+"ru": {
+"question": "«Аполлон и Дафна» (галерея Боргезе): кто скульптор?",
+"options": [
+"Огюст Роден",
+"Джованни Лоренцо Бернини",
+"Микеланджело",
+"Антонио Канова"
+]
+},
+"zh": {
+"question": "《阿波罗与达芙妮》（博尔盖塞美术馆）的雕塑家是谁？",
+"options": [
+"奥古斯特·罗丹",
+"吉安·洛伦佐·贝尼尼",
+"米开朗基罗",
+"安东尼奥·卡诺瓦"
+]
+},
+"ja": {
+"question": "『アポロンとダフネ』（ボルゲーゼ美術館）を制作した彫刻家は誰？",
+"options": [
+"オーギュスト・ロダン",
+"ジャン・ロレンツォ・ベルニーニ",
+"ミケランジェロ",
+"アントニオ・カノーヴァ"
+]
+},
+"tr": {
+"question": "Apollon ve Daphne (Borghese Galerisi): Heykeltıraşı kimdir?",
+"options": [
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova"
+]
+},
+"de": {
+"question": "Apollo und Daphne (Galleria Borghese): Wer war der Bildhauer?",
+"options": [
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova"
+]
+},
+"id": {
+"question": "Apollo dan Daphne (Galeri Borghese): siapa pematungnya?",
+"options": [
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova"
+]
+},
+"el": {
+"question": "Απόλλων και Δάφνη (Πινακοθήκη Μποργκέζε): ποιος είναι ο γλύπτης;",
+"options": [
+"Ογκίστ Ροντέν",
+"Τζαν Λορέντσο Μπερνίνι",
+"Μιχαήλ Άγγελος",
+"Αντόνιο Κανόβα"
+]
+},
+"pl": {
+"question": "Apollo i Dafne (Galeria Borghese): kto jest rzeźbiarzem?",
+"options": [
+"Auguste Rodin",
+"Gian Lorenzo Bernini",
+"Michał Anioł",
+"Antonio Canova"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Psyche Revived by Cupid’s Kiss (Louvre): who was the sculptor?",
+"options": [
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova",
+"Auguste Bartholdi"
+],
+"answer": 2,
+"level": 3,
+"source": "Wikipedia, Psyche Revived by Cupid's Kiss",
+"i18n": {
+"fr": {
+"question": "Psyché ranimée par le baiser de l’Amour (Louvre) : qui en est le sculpteur ?",
+"options": [
+"Le Bernin",
+"Michel-Ange",
+"Antonio Canova",
+"Auguste Bartholdi"
+]
+},
+"es": {
+"question": "Psique reanimada por el beso del amor (Louvre): ¿quién es su escultor?",
+"options": [
+"Gian Lorenzo Bernini",
+"Miguel Ángel",
+"Antonio Canova",
+"Auguste Bartholdi"
+]
+},
+"pt": {
+"question": "Psiquê Reanimada pelo Beijo do Amor (Louvre): quem é o escultor?",
+"options": [
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova",
+"Auguste Bartholdi"
+]
+},
+"it": {
+"question": "Amore e Psiche (Louvre): chi ne è lo scultore?",
+"options": [
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova",
+"Auguste Bartholdi"
+]
+},
+"ru": {
+"question": "«Амур и Психея» (Лувр): кто скульптор?",
+"options": [
+"Джованни Лоренцо Бернини",
+"Микеланджело",
+"Антонио Канова",
+"Огюст Бартольди"
+]
+},
+"zh": {
+"question": "《丘比特之吻唤醒普赛克》（卢浮宫）的雕塑家是谁？",
+"options": [
+"吉安·洛伦佐·贝尼尼",
+"米开朗基罗",
+"安东尼奥·卡诺瓦",
+"奥古斯特·巴托尔迪"
+]
+},
+"ja": {
+"question": "『アモルの接吻で蘇るプシュケ』（ルーヴル美術館）を制作した彫刻家は誰？",
+"options": [
+"ジャン・ロレンツォ・ベルニーニ",
+"ミケランジェロ",
+"アントニオ・カノーヴァ",
+"オーギュスト・バルトルディ"
+]
+},
+"tr": {
+"question": "Aşk Tanrısı’nın Öpücüğüyle Canlanan Psykhe (Louvre): Heykeltıraşı kimdir?",
+"options": [
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova",
+"Auguste Bartholdi"
+]
+},
+"de": {
+"question": "Amor und Psyche (Louvre): Wer war der Bildhauer?",
+"options": [
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova",
+"Auguste Bartholdi"
+]
+},
+"id": {
+"question": "Psyche Revived by Cupid’s Kiss (Louvre): siapa pematungnya?",
+"options": [
+"Gian Lorenzo Bernini",
+"Michelangelo",
+"Antonio Canova",
+"Auguste Bartholdi"
+]
+},
+"el": {
+"question": "Ο Έρως και η Ψυχή (Λούβρο): ποιος είναι ο γλύπτης;",
+"options": [
+"Τζαν Λορέντσο Μπερνίνι",
+"Μιχαήλ Άγγελος",
+"Αντόνιο Κανόβα",
+"Ογκίστ Μπαρτολντί"
+]
+},
+"pl": {
+"question": "Amor i Psyche (Luwr): kto jest rzeźbiarzem?",
+"options": [
+"Gian Lorenzo Bernini",
+"Michał Anioł",
+"Antonio Canova",
+"Auguste Bartholdi"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The novel Ulysses (1922): who wrote this work?",
+"options": [
+"James Joyce",
+"Oscar Wilde",
+"Franz Kafka",
+"Samuel Beckett"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Ulysses (novel)",
+"i18n": {
+"fr": {
+"question": "Le roman Ulysse (1922) : qui a écrit cette œuvre ?",
+"options": [
+"James Joyce",
+"Oscar Wilde",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"es": {
+"question": "La novela Ulises (1922): ¿quién escribió esta obra?",
+"options": [
+"James Joyce",
+"Oscar Wilde",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"pt": {
+"question": "O romance Ulisses (1922): quem escreveu esta obra?",
+"options": [
+"James Joyce",
+"Oscar Wilde",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"it": {
+"question": "Il romanzo Ulisse (1922): chi ha scritto quest’opera?",
+"options": [
+"James Joyce",
+"Oscar Wilde",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"ru": {
+"question": "Роман «Улисс» (1922): кто написал это произведение?",
+"options": [
+"Джеймс Джойс",
+"Оскар Уайльд",
+"Франц Кафка",
+"Сэмюэл Беккет"
+]
+},
+"zh": {
+"question": "小说《尤利西斯》（1922年）的作者是谁？",
+"options": [
+"詹姆斯·乔伊斯",
+"奥斯卡·王尔德",
+"弗兰茨·卡夫卡",
+"萨缪尔·贝克特"
+]
+},
+"ja": {
+"question": "小説『ユリシーズ』（1922年）の作者は誰？",
+"options": [
+"ジェイムズ・ジョイス",
+"オスカー・ワイルド",
+"フランツ・カフカ",
+"サミュエル・ベケット"
+]
+},
+"tr": {
+"question": "Ulysses adlı roman (1922): Bu eseri kim yazdı?",
+"options": [
+"James Joyce",
+"Oscar Wilde",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"de": {
+"question": "Der Roman Ulysses (1922): Wer schrieb dieses Werk?",
+"options": [
+"James Joyce",
+"Oscar Wilde",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"id": {
+"question": "Novel Ulysses (1922): siapa penulis karya ini?",
+"options": [
+"James Joyce",
+"Oscar Wilde",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"el": {
+"question": "Το μυθιστόρημα Οδυσσέας (1922): ποιος έγραψε αυτό το έργο;",
+"options": [
+"Τζέιμς Τζόις",
+"Όσκαρ Ουάιλντ",
+"Φραντς Κάφκα",
+"Σάμιουελ Μπέκετ"
+]
+},
+"pl": {
+"question": "Powieść Ulisses (1922): kto napisał to dzieło?",
+"options": [
+"James Joyce",
+"Oscar Wilde",
+"Franz Kafka",
+"Samuel Beckett"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The novel Dracula (1897): who wrote this work?",
+"options": [
+"George Orwell",
+"Bram Stoker",
+"Jonathan Swift",
+"Oscar Wilde"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Dracula",
+"i18n": {
+"fr": {
+"question": "Le roman Dracula (1897) : qui a écrit cette œuvre ?",
+"options": [
+"George Orwell",
+"Bram Stoker",
+"Jonathan Swift",
+"Oscar Wilde"
+]
+},
+"es": {
+"question": "La novela Drácula (1897): ¿quién escribió esta obra?",
+"options": [
+"George Orwell",
+"Bram Stoker",
+"Jonathan Swift",
+"Oscar Wilde"
+]
+},
+"pt": {
+"question": "O romance Drácula (1897): quem escreveu esta obra?",
+"options": [
+"George Orwell",
+"Bram Stoker",
+"Jonathan Swift",
+"Oscar Wilde"
+]
+},
+"it": {
+"question": "Il romanzo Dracula (1897): chi ha scritto quest’opera?",
+"options": [
+"George Orwell",
+"Bram Stoker",
+"Jonathan Swift",
+"Oscar Wilde"
+]
+},
+"ru": {
+"question": "Роман «Дракула» (1897): кто написал это произведение?",
+"options": [
+"Джордж Оруэлл",
+"Брэм Стокер",
+"Джонатан Свифт",
+"Оскар Уайльд"
+]
+},
+"zh": {
+"question": "小说《德古拉》（1897年）的作者是谁？",
+"options": [
+"乔治·奥威尔",
+"布拉姆·斯托克",
+"乔纳森·斯威夫特",
+"奥斯卡·王尔德"
+]
+},
+"ja": {
+"question": "小説『吸血鬼ドラキュラ』（1897年）の作者は誰？",
+"options": [
+"ジョージ・オーウェル",
+"ブラム・ストーカー",
+"ジョナサン・スウィフト",
+"オスカー・ワイルド"
+]
+},
+"tr": {
+"question": "Drakula adlı roman (1897): Bu eseri kim yazdı?",
+"options": [
+"George Orwell",
+"Bram Stoker",
+"Jonathan Swift",
+"Oscar Wilde"
+]
+},
+"de": {
+"question": "Der Roman Dracula (1897): Wer schrieb dieses Werk?",
+"options": [
+"George Orwell",
+"Bram Stoker",
+"Jonathan Swift",
+"Oscar Wilde"
+]
+},
+"id": {
+"question": "Novel Dracula (1897): siapa penulis karya ini?",
+"options": [
+"George Orwell",
+"Bram Stoker",
+"Jonathan Swift",
+"Oscar Wilde"
+]
+},
+"el": {
+"question": "Το μυθιστόρημα Δράκουλας (1897): ποιος έγραψε αυτό το έργο;",
+"options": [
+"Τζορτζ Όργουελ",
+"Μπραμ Στόκερ",
+"Τζόναθαν Σουίφτ",
+"Όσκαρ Ουάιλντ"
+]
+},
+"pl": {
+"question": "Powieść Drakula (1897): kto napisał to dzieło?",
+"options": [
+"George Orwell",
+"Bram Stoker",
+"Jonathan Swift",
+"Oscar Wilde"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Picture of Dorian Gray: who wrote this work?",
+"options": [
+"Oscar Wilde",
+"Bram Stoker",
+"James Joyce",
+"Ernest Hemingway"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, The Picture of Dorian Gray",
+"i18n": {
+"fr": {
+"question": "Le Portrait de Dorian Gray : qui a écrit cette œuvre ?",
+"options": [
+"Oscar Wilde",
+"Bram Stoker",
+"James Joyce",
+"Ernest Hemingway"
+]
+},
+"es": {
+"question": "El retrato de Dorian Gray: ¿quién escribió esta obra?",
+"options": [
+"Oscar Wilde",
+"Bram Stoker",
+"James Joyce",
+"Ernest Hemingway"
+]
+},
+"pt": {
+"question": "O Retrato de Dorian Gray: quem escreveu esta obra?",
+"options": [
+"Oscar Wilde",
+"Bram Stoker",
+"James Joyce",
+"Ernest Hemingway"
+]
+},
+"it": {
+"question": "Il ritratto di Dorian Gray: chi ha scritto quest’opera?",
+"options": [
+"Oscar Wilde",
+"Bram Stoker",
+"James Joyce",
+"Ernest Hemingway"
+]
+},
+"ru": {
+"question": "Портрет Дориана Грея: кто написал это произведение?",
+"options": [
+"Оскар Уайльд",
+"Брэм Стокер",
+"Джеймс Джойс",
+"Эрнест Хемингуэй"
+]
+},
+"zh": {
+"question": "《道林·格雷的画像》的作者是谁？",
+"options": [
+"奥斯卡·王尔德",
+"布拉姆·斯托克",
+"詹姆斯·乔伊斯",
+"欧内斯特·海明威"
+]
+},
+"ja": {
+"question": "『ドリアン・グレイの肖像』の作者は誰？",
+"options": [
+"オスカー・ワイルド",
+"ブラム・ストーカー",
+"ジェイムズ・ジョイス",
+"アーネスト・ヘミングウェイ"
+]
+},
+"tr": {
+"question": "Dorian Gray’in Portresi: Bu eseri kim yazdı?",
+"options": [
+"Oscar Wilde",
+"Bram Stoker",
+"James Joyce",
+"Ernest Hemingway"
+]
+},
+"de": {
+"question": "Das Bildnis des Dorian Gray: Wer schrieb dieses Werk?",
+"options": [
+"Oscar Wilde",
+"Bram Stoker",
+"James Joyce",
+"Ernest Hemingway"
+]
+},
+"id": {
+"question": "The Picture of Dorian Gray: siapa penulis karya ini?",
+"options": [
+"Oscar Wilde",
+"Bram Stoker",
+"James Joyce",
+"Ernest Hemingway"
+]
+},
+"el": {
+"question": "Το Πορτρέτο του Ντόριαν Γκρέι: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Όσκαρ Ουάιλντ",
+"Μπραμ Στόκερ",
+"Τζέιμς Τζόις",
+"Έρνεστ Χέμινγουεϊ"
+]
+},
+"pl": {
+"question": "Portret Doriana Graya: kto napisał to dzieło?",
+"options": [
+"Oscar Wilde",
+"Bram Stoker",
+"James Joyce",
+"Ernest Hemingway"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Gulliver’s Travels: who wrote this work?",
+"options": [
+"George Orwell",
+"Antoine de Saint-Exupéry",
+"Oscar Wilde",
+"Jonathan Swift"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Gulliver's Travels",
+"i18n": {
+"fr": {
+"question": "Les Voyages de Gulliver : qui a écrit cette œuvre ?",
+"options": [
+"George Orwell",
+"Antoine de Saint-Exupéry",
+"Oscar Wilde",
+"Jonathan Swift"
+]
+},
+"es": {
+"question": "Los viajes de Gulliver: ¿quién escribió esta obra?",
+"options": [
+"George Orwell",
+"Antoine de Saint-Exupéry",
+"Oscar Wilde",
+"Jonathan Swift"
+]
+},
+"pt": {
+"question": "As Viagens de Gulliver: quem escreveu esta obra?",
+"options": [
+"George Orwell",
+"Antoine de Saint-Exupéry",
+"Oscar Wilde",
+"Jonathan Swift"
+]
+},
+"it": {
+"question": "I viaggi di Gulliver: chi ha scritto quest’opera?",
+"options": [
+"George Orwell",
+"Antoine de Saint-Exupéry",
+"Oscar Wilde",
+"Jonathan Swift"
+]
+},
+"ru": {
+"question": "Путешествия Гулливера: кто написал это произведение?",
+"options": [
+"Джордж Оруэлл",
+"Антуан де Сент-Экзюпери",
+"Оскар Уайльд",
+"Джонатан Свифт"
+]
+},
+"zh": {
+"question": "《格列佛游记》的作者是谁？",
+"options": [
+"乔治·奥威尔",
+"圣埃克苏佩里",
+"奥斯卡·王尔德",
+"乔纳森·斯威夫特"
+]
+},
+"ja": {
+"question": "『ガリヴァー旅行記』の作者は誰？",
+"options": [
+"ジョージ・オーウェル",
+"サン＝テグジュペリ",
+"オスカー・ワイルド",
+"ジョナサン・スウィフト"
+]
+},
+"tr": {
+"question": "Gulliver’in Gezileri: Bu eseri kim yazdı?",
+"options": [
+"George Orwell",
+"Antoine de Saint-Exupéry",
+"Oscar Wilde",
+"Jonathan Swift"
+]
+},
+"de": {
+"question": "Gullivers Reisen: Wer schrieb dieses Werk?",
+"options": [
+"George Orwell",
+"Antoine de Saint-Exupéry",
+"Oscar Wilde",
+"Jonathan Swift"
+]
+},
+"id": {
+"question": "Perjalanan Gulliver: siapa penulis karya ini?",
+"options": [
+"George Orwell",
+"Antoine de Saint-Exupéry",
+"Oscar Wilde",
+"Jonathan Swift"
+]
+},
+"el": {
+"question": "Τα ταξίδια του Γκιούλιβερ: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Τζορτζ Όργουελ",
+"Αντουάν ντε Σαιντ-Εξυπερύ",
+"Όσκαρ Ουάιλντ",
+"Τζόναθαν Σουίφτ"
+]
+},
+"pl": {
+"question": "Podróże Guliwera: kto napisał to dzieło?",
+"options": [
+"George Orwell",
+"Antoine de Saint-Exupéry",
+"Oscar Wilde",
+"Jonathan Swift"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Waiting for Godot: who wrote this work?",
+"options": [
+"Jorge Luis Borges",
+"James Joyce",
+"Franz Kafka",
+"Samuel Beckett"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Waiting for Godot",
+"i18n": {
+"fr": {
+"question": "En attendant Godot : qui a écrit cette œuvre ?",
+"options": [
+"Jorge Luis Borges",
+"James Joyce",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"es": {
+"question": "Esperando a Godot: ¿quién escribió esta obra?",
+"options": [
+"Jorge Luis Borges",
+"James Joyce",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"pt": {
+"question": "À Espera de Godot: quem escreveu esta obra?",
+"options": [
+"Jorge Luis Borges",
+"James Joyce",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"it": {
+"question": "Aspettando Godot: chi ha scritto quest’opera?",
+"options": [
+"Jorge Luis Borges",
+"James Joyce",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"ru": {
+"question": "В ожидании Годо: кто написал это произведение?",
+"options": [
+"Хорхе Луис Борхес",
+"Джеймс Джойс",
+"Франц Кафка",
+"Сэмюэл Беккет"
+]
+},
+"zh": {
+"question": "《等待戈多》的作者是谁？",
+"options": [
+"豪尔赫·路易斯·博尔赫斯",
+"詹姆斯·乔伊斯",
+"弗兰茨·卡夫卡",
+"萨缪尔·贝克特"
+]
+},
+"ja": {
+"question": "『ゴドーを待ちながら』の作者は誰？",
+"options": [
+"ホルヘ・ルイス・ボルヘス",
+"ジェイムズ・ジョイス",
+"フランツ・カフカ",
+"サミュエル・ベケット"
+]
+},
+"tr": {
+"question": "Godot’yu Beklerken: Bu eseri kim yazdı?",
+"options": [
+"Jorge Luis Borges",
+"James Joyce",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"de": {
+"question": "Warten auf Godot: Wer schrieb dieses Werk?",
+"options": [
+"Jorge Luis Borges",
+"James Joyce",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"id": {
+"question": "Menunggu Godot: siapa penulis karya ini?",
+"options": [
+"Jorge Luis Borges",
+"James Joyce",
+"Franz Kafka",
+"Samuel Beckett"
+]
+},
+"el": {
+"question": "Περιμένοντας τον Γκοντό: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Χόρχε Λουίς Μπόρχες",
+"Τζέιμς Τζόις",
+"Φραντς Κάφκα",
+"Σάμιουελ Μπέκετ"
+]
+},
+"pl": {
+"question": "Czekając na Godota: kto napisał to dzieło?",
+"options": [
+"Jorge Luis Borges",
+"James Joyce",
+"Franz Kafka",
+"Samuel Beckett"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Ficciones (1944): who wrote this work?",
+"options": [
+"Paulo Coelho",
+"Julio Cortázar",
+"Franz Kafka",
+"Jorge Luis Borges"
+],
+"answer": 3,
+"level": 3,
+"source": "Wikipedia, Ficciones",
+"i18n": {
+"fr": {
+"question": "Fictions (1944) : qui a écrit cette œuvre ?",
+"options": [
+"Paulo Coelho",
+"Julio Cortázar",
+"Franz Kafka",
+"Jorge Luis Borges"
+]
+},
+"es": {
+"question": "Ficciones (1944): ¿quién escribió esta obra?",
+"options": [
+"Paulo Coelho",
+"Julio Cortázar",
+"Franz Kafka",
+"Jorge Luis Borges"
+]
+},
+"pt": {
+"question": "Ficções (1944): quem escreveu esta obra?",
+"options": [
+"Paulo Coelho",
+"Julio Cortázar",
+"Franz Kafka",
+"Jorge Luis Borges"
+]
+},
+"it": {
+"question": "Finzioni (1944): chi ha scritto quest’opera?",
+"options": [
+"Paulo Coelho",
+"Julio Cortázar",
+"Franz Kafka",
+"Jorge Luis Borges"
+]
+},
+"ru": {
+"question": "«Вымыслы» (1944): кто написал это произведение?",
+"options": [
+"Пауло Коэльо",
+"Хулио Кортасар",
+"Франц Кафка",
+"Хорхе Луис Борхес"
+]
+},
+"zh": {
+"question": "《虚构集》（1944年）的作者是谁？",
+"options": [
+"保罗·柯艾略",
+"胡利奥·科塔萨尔",
+"弗兰茨·卡夫卡",
+"豪尔赫·路易斯·博尔赫斯"
+]
+},
+"ja": {
+"question": "『伝奇集』（1944年）の作者は誰？",
+"options": [
+"パウロ・コエーリョ",
+"フリオ・コルタサル",
+"フランツ・カフカ",
+"ホルヘ・ルイス・ボルヘス"
+]
+},
+"tr": {
+"question": "Ficciones (1944): Bu eseri kim yazdı?",
+"options": [
+"Paulo Coelho",
+"Julio Cortázar",
+"Franz Kafka",
+"Jorge Luis Borges"
+]
+},
+"de": {
+"question": "Fiktionen (1944): Wer schrieb dieses Werk?",
+"options": [
+"Paulo Coelho",
+"Julio Cortázar",
+"Franz Kafka",
+"Jorge Luis Borges"
+]
+},
+"id": {
+"question": "Ficciones (1944): siapa penulis karya ini?",
+"options": [
+"Paulo Coelho",
+"Julio Cortázar",
+"Franz Kafka",
+"Jorge Luis Borges"
+]
+},
+"el": {
+"question": "Μυθοπλασίες (1944): ποιος έγραψε αυτό το έργο;",
+"options": [
+"Πάουλο Κοέλιο",
+"Χούλιο Κορτάσαρ",
+"Φραντς Κάφκα",
+"Χόρχε Λουίς Μπόρχες"
+]
+},
+"pl": {
+"question": "Fikcje (1944): kto napisał to dzieło?",
+"options": [
+"Paulo Coelho",
+"Julio Cortázar",
+"Franz Kafka",
+"Jorge Luis Borges"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Hopscotch (Rayuela): who wrote this work?",
+"options": [
+"Machado de Assis",
+"Julio Cortázar",
+"José Hernández",
+"Jorge Luis Borges"
+],
+"answer": 1,
+"level": 3,
+"source": "Wikipedia, Hopscotch (Cortázar novel)",
+"i18n": {
+"fr": {
+"question": "Marelle (Rayuela) : qui a écrit cette œuvre ?",
+"options": [
+"Machado de Assis",
+"Julio Cortázar",
+"José Hernández",
+"Jorge Luis Borges"
+]
+},
+"es": {
+"question": "Rayuela: ¿quién escribió esta obra?",
+"options": [
+"Machado de Assis",
+"Julio Cortázar",
+"José Hernández",
+"Jorge Luis Borges"
+]
+},
+"pt": {
+"question": "O Jogo da Amarelinha (Rayuela): quem escreveu esta obra?",
+"options": [
+"Machado de Assis",
+"Julio Cortázar",
+"José Hernández",
+"Jorge Luis Borges"
+]
+},
+"it": {
+"question": "Il gioco del mondo (Rayuela): chi ha scritto quest’opera?",
+"options": [
+"Machado de Assis",
+"Julio Cortázar",
+"José Hernández",
+"Jorge Luis Borges"
+]
+},
+"ru": {
+"question": "Игра в классики: кто написал это произведение?",
+"options": [
+"Машаду де Ассис",
+"Хулио Кортасар",
+"Хосе Эрнандес",
+"Хорхе Луис Борхес"
+]
+},
+"zh": {
+"question": "《跳房子》的作者是谁？",
+"options": [
+"马查多·德·阿西斯",
+"胡利奥·科塔萨尔",
+"何塞·埃尔南德斯",
+"豪尔赫·路易斯·博尔赫斯"
+]
+},
+"ja": {
+"question": "『石蹴り遊び』の作者は誰？",
+"options": [
+"マシャード・デ・アシス",
+"フリオ・コルタサル",
+"ホセ・エルナンデス",
+"ホルヘ・ルイス・ボルヘス"
+]
+},
+"tr": {
+"question": "Seksek (Rayuela): Bu eseri kim yazdı?",
+"options": [
+"Machado de Assis",
+"Julio Cortázar",
+"José Hernández",
+"Jorge Luis Borges"
+]
+},
+"de": {
+"question": "Rayuela. Himmel und Hölle: Wer schrieb dieses Werk?",
+"options": [
+"Machado de Assis",
+"Julio Cortázar",
+"José Hernández",
+"Jorge Luis Borges"
+]
+},
+"id": {
+"question": "Rayuela (Hopscotch): siapa penulis karya ini?",
+"options": [
+"Machado de Assis",
+"Julio Cortázar",
+"José Hernández",
+"Jorge Luis Borges"
+]
+},
+"el": {
+"question": "Κουτσό (Rayuela): ποιος έγραψε αυτό το έργο;",
+"options": [
+"Μασάντο ντε Ασίς",
+"Χούλιο Κορτάσαρ",
+"Χοσέ Ερνάντες",
+"Χόρχε Λουίς Μπόρχες"
+]
+},
+"pl": {
+"question": "Gra w klasy: kto napisał to dzieło?",
+"options": [
+"Machado de Assis",
+"Julio Cortázar",
+"José Hernández",
+"Jorge Luis Borges"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The epic poem Martín Fierro: who wrote this work?",
+"options": [
+"Machado de Assis",
+"Jorge Luis Borges",
+"Julio Cortázar",
+"José Hernández"
+],
+"answer": 3,
+"level": 3,
+"source": "Wikipedia, Martín Fierro",
+"i18n": {
+"fr": {
+"question": "Le poème épique Martín Fierro : qui a écrit cette œuvre ?",
+"options": [
+"Machado de Assis",
+"Jorge Luis Borges",
+"Julio Cortázar",
+"José Hernández"
+]
+},
+"es": {
+"question": "El poema Martín Fierro: ¿quién escribió esta obra?",
+"options": [
+"Machado de Assis",
+"Jorge Luis Borges",
+"Julio Cortázar",
+"José Hernández"
+]
+},
+"pt": {
+"question": "O poema épico Martín Fierro: quem escreveu esta obra?",
+"options": [
+"Machado de Assis",
+"Jorge Luis Borges",
+"Julio Cortázar",
+"José Hernández"
+]
+},
+"it": {
+"question": "Il poema epico Martín Fierro: chi ha scritto quest’opera?",
+"options": [
+"Machado de Assis",
+"Jorge Luis Borges",
+"Julio Cortázar",
+"José Hernández"
+]
+},
+"ru": {
+"question": "Поэма «Мартин Фьерро»: кто написал это произведение?",
+"options": [
+"Машаду де Ассис",
+"Хорхе Луис Борхес",
+"Хулио Кортасар",
+"Хосе Эрнандес"
+]
+},
+"zh": {
+"question": "史诗《马丁·菲耶罗》的作者是谁？",
+"options": [
+"马查多·德·阿西斯",
+"豪尔赫·路易斯·博尔赫斯",
+"胡利奥·科塔萨尔",
+"何塞·埃尔南德斯"
+]
+},
+"ja": {
+"question": "叙事詩『マルティン・フィエロ』の作者は誰？",
+"options": [
+"マシャード・デ・アシス",
+"ホルヘ・ルイス・ボルヘス",
+"フリオ・コルタサル",
+"ホセ・エルナンデス"
+]
+},
+"tr": {
+"question": "Martín Fierro destanı: Bu eseri kim yazdı?",
+"options": [
+"Machado de Assis",
+"Jorge Luis Borges",
+"Julio Cortázar",
+"José Hernández"
+]
+},
+"de": {
+"question": "Das Epos Martín Fierro: Wer schrieb dieses Werk?",
+"options": [
+"Machado de Assis",
+"Jorge Luis Borges",
+"Julio Cortázar",
+"José Hernández"
+]
+},
+"id": {
+"question": "Puisi epik Martín Fierro: siapa penulis karya ini?",
+"options": [
+"Machado de Assis",
+"Jorge Luis Borges",
+"Julio Cortázar",
+"José Hernández"
+]
+},
+"el": {
+"question": "Το έπος Μαρτίν Φιέρο: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Μασάντο ντε Ασίς",
+"Χόρχε Λουίς Μπόρχες",
+"Χούλιο Κορτάσαρ",
+"Χοσέ Ερνάντες"
+]
+},
+"pl": {
+"question": "Poemat Martín Fierro: kto napisał to dzieło?",
+"options": [
+"Machado de Assis",
+"Jorge Luis Borges",
+"Julio Cortázar",
+"José Hernández"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Dom Casmurro: who wrote this work?",
+"options": [
+"José Hernández",
+"Machado de Assis",
+"Jorge Luis Borges",
+"Paulo Coelho"
+],
+"answer": 1,
+"level": 3,
+"source": "Wikipedia, Dom Casmurro",
+"i18n": {
+"fr": {
+"question": "Dom Casmurro : qui a écrit cette œuvre ?",
+"options": [
+"José Hernández",
+"Machado de Assis",
+"Jorge Luis Borges",
+"Paulo Coelho"
+]
+},
+"es": {
+"question": "Dom Casmurro: ¿quién escribió esta obra?",
+"options": [
+"José Hernández",
+"Machado de Assis",
+"Jorge Luis Borges",
+"Paulo Coelho"
+]
+},
+"pt": {
+"question": "Dom Casmurro: quem escreveu esta obra?",
+"options": [
+"José Hernández",
+"Machado de Assis",
+"Jorge Luis Borges",
+"Paulo Coelho"
+]
+},
+"it": {
+"question": "Dom Casmurro: chi ha scritto quest’opera?",
+"options": [
+"José Hernández",
+"Machado de Assis",
+"Jorge Luis Borges",
+"Paulo Coelho"
+]
+},
+"ru": {
+"question": "Дон Касмурро: кто написал это произведение?",
+"options": [
+"Хосе Эрнандес",
+"Машаду де Ассис",
+"Хорхе Луис Борхес",
+"Пауло Коэльо"
+]
+},
+"zh": {
+"question": "《唐·卡斯穆罗》的作者是谁？",
+"options": [
+"何塞·埃尔南德斯",
+"马查多·德·阿西斯",
+"豪尔赫·路易斯·博尔赫斯",
+"保罗·柯艾略"
+]
+},
+"ja": {
+"question": "『ドン・カズムーロ』の作者は誰？",
+"options": [
+"ホセ・エルナンデス",
+"マシャード・デ・アシス",
+"ホルヘ・ルイス・ボルヘス",
+"パウロ・コエーリョ"
+]
+},
+"tr": {
+"question": "Dom Casmurro: Bu eseri kim yazdı?",
+"options": [
+"José Hernández",
+"Machado de Assis",
+"Jorge Luis Borges",
+"Paulo Coelho"
+]
+},
+"de": {
+"question": "Dom Casmurro: Wer schrieb dieses Werk?",
+"options": [
+"José Hernández",
+"Machado de Assis",
+"Jorge Luis Borges",
+"Paulo Coelho"
+]
+},
+"id": {
+"question": "Dom Casmurro: siapa penulis karya ini?",
+"options": [
+"José Hernández",
+"Machado de Assis",
+"Jorge Luis Borges",
+"Paulo Coelho"
+]
+},
+"el": {
+"question": "Ντομ Κασμούρο: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Χοσέ Ερνάντες",
+"Μασάντο ντε Ασίς",
+"Χόρχε Λουίς Μπόρχες",
+"Πάουλο Κοέλιο"
+]
+},
+"pl": {
+"question": "Dom Casmurro: kto napisał to dzieło?",
+"options": [
+"José Hernández",
+"Machado de Assis",
+"Jorge Luis Borges",
+"Paulo Coelho"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The novel The Alchemist (1988): who wrote this work?",
+"options": [
+"Ernest Hemingway",
+"Julio Cortázar",
+"Paulo Coelho",
+"Machado de Assis"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, The Alchemist (novel)",
+"i18n": {
+"fr": {
+"question": "Le roman L’Alchimiste (1988) : qui a écrit cette œuvre ?",
+"options": [
+"Ernest Hemingway",
+"Julio Cortázar",
+"Paulo Coelho",
+"Machado de Assis"
+]
+},
+"es": {
+"question": "La novela El alquimista (1988): ¿quién escribió esta obra?",
+"options": [
+"Ernest Hemingway",
+"Julio Cortázar",
+"Paulo Coelho",
+"Machado de Assis"
+]
+},
+"pt": {
+"question": "O romance O Alquimista (1988): quem escreveu esta obra?",
+"options": [
+"Ernest Hemingway",
+"Julio Cortázar",
+"Paulo Coelho",
+"Machado de Assis"
+]
+},
+"it": {
+"question": "Il romanzo L’alchimista (1988): chi ha scritto quest’opera?",
+"options": [
+"Ernest Hemingway",
+"Julio Cortázar",
+"Paulo Coelho",
+"Machado de Assis"
+]
+},
+"ru": {
+"question": "Роман «Алхимик» (1988): кто написал это произведение?",
+"options": [
+"Эрнест Хемингуэй",
+"Хулио Кортасар",
+"Пауло Коэльо",
+"Машаду де Ассис"
+]
+},
+"zh": {
+"question": "小说《牧羊少年奇幻之旅》（1988年）的作者是谁？",
+"options": [
+"欧内斯特·海明威",
+"胡利奥·科塔萨尔",
+"保罗·柯艾略",
+"马查多·德·阿西斯"
+]
+},
+"ja": {
+"question": "小説『アルケミスト』（1988年）の作者は誰？",
+"options": [
+"アーネスト・ヘミングウェイ",
+"フリオ・コルタサル",
+"パウロ・コエーリョ",
+"マシャード・デ・アシス"
+]
+},
+"tr": {
+"question": "Simyacı adlı roman (1988): Bu eseri kim yazdı?",
+"options": [
+"Ernest Hemingway",
+"Julio Cortázar",
+"Paulo Coelho",
+"Machado de Assis"
+]
+},
+"de": {
+"question": "Der Roman Der Alchimist (1988): Wer schrieb dieses Werk?",
+"options": [
+"Ernest Hemingway",
+"Julio Cortázar",
+"Paulo Coelho",
+"Machado de Assis"
+]
+},
+"id": {
+"question": "Novel Sang Alkemis (1988): siapa penulis karya ini?",
+"options": [
+"Ernest Hemingway",
+"Julio Cortázar",
+"Paulo Coelho",
+"Machado de Assis"
+]
+},
+"el": {
+"question": "Το μυθιστόρημα Ο Αλχημιστής (1988): ποιος έγραψε αυτό το έργο;",
+"options": [
+"Έρνεστ Χέμινγουεϊ",
+"Χούλιο Κορτάσαρ",
+"Πάουλο Κοέλιο",
+"Μασάντο ντε Ασίς"
+]
+},
+"pl": {
+"question": "Powieść Alchemik (1988): kto napisał to dzieło?",
+"options": [
+"Ernest Hemingway",
+"Julio Cortázar",
+"Paulo Coelho",
+"Machado de Assis"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The novel Nineteen Eighty-Four (1984): who wrote this work?",
+"options": [
+"George Orwell",
+"Ernest Hemingway",
+"Franz Kafka",
+"Antoine de Saint-Exupéry"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, Nineteen Eighty-Four",
+"i18n": {
+"fr": {
+"question": "Le roman 1984 : qui a écrit cette œuvre ?",
+"options": [
+"George Orwell",
+"Ernest Hemingway",
+"Franz Kafka",
+"Antoine de Saint-Exupéry"
+]
+},
+"es": {
+"question": "La novela 1984: ¿quién escribió esta obra?",
+"options": [
+"George Orwell",
+"Ernest Hemingway",
+"Franz Kafka",
+"Antoine de Saint-Exupéry"
+]
+},
+"pt": {
+"question": "O romance 1984: quem escreveu esta obra?",
+"options": [
+"George Orwell",
+"Ernest Hemingway",
+"Franz Kafka",
+"Antoine de Saint-Exupéry"
+]
+},
+"it": {
+"question": "Il romanzo 1984: chi ha scritto quest’opera?",
+"options": [
+"George Orwell",
+"Ernest Hemingway",
+"Franz Kafka",
+"Antoine de Saint-Exupéry"
+]
+},
+"ru": {
+"question": "Роман «1984»: кто написал это произведение?",
+"options": [
+"Джордж Оруэлл",
+"Эрнест Хемингуэй",
+"Франц Кафка",
+"Антуан де Сент-Экзюпери"
+]
+},
+"zh": {
+"question": "小说《一九八四》的作者是谁？",
+"options": [
+"乔治·奥威尔",
+"欧内斯特·海明威",
+"弗兰茨·卡夫卡",
+"圣埃克苏佩里"
+]
+},
+"ja": {
+"question": "小説『1984年』の作者は誰？",
+"options": [
+"ジョージ・オーウェル",
+"アーネスト・ヘミングウェイ",
+"フランツ・カフカ",
+"サン＝テグジュペリ"
+]
+},
+"tr": {
+"question": "1984 adlı roman: Bu eseri kim yazdı?",
+"options": [
+"George Orwell",
+"Ernest Hemingway",
+"Franz Kafka",
+"Antoine de Saint-Exupéry"
+]
+},
+"de": {
+"question": "Der Roman 1984: Wer schrieb dieses Werk?",
+"options": [
+"George Orwell",
+"Ernest Hemingway",
+"Franz Kafka",
+"Antoine de Saint-Exupéry"
+]
+},
+"id": {
+"question": "Novel 1984: siapa penulis karya ini?",
+"options": [
+"George Orwell",
+"Ernest Hemingway",
+"Franz Kafka",
+"Antoine de Saint-Exupéry"
+]
+},
+"el": {
+"question": "Το μυθιστόρημα 1984: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Τζορτζ Όργουελ",
+"Έρνεστ Χέμινγουεϊ",
+"Φραντς Κάφκα",
+"Αντουάν ντε Σαιντ-Εξυπερύ"
+]
+},
+"pl": {
+"question": "Powieść Rok 1984: kto napisał to dzieło?",
+"options": [
+"George Orwell",
+"Ernest Hemingway",
+"Franz Kafka",
+"Antoine de Saint-Exupéry"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Little Prince: who wrote this work?",
+"options": [
+"Paulo Coelho",
+"Antoine de Saint-Exupéry",
+"Ernest Hemingway",
+"Jonathan Swift"
+],
+"answer": 1,
+"level": 1,
+"source": "Wikipedia, The Little Prince",
+"i18n": {
+"fr": {
+"question": "Le Petit Prince : qui a écrit cette œuvre ?",
+"options": [
+"Paulo Coelho",
+"Antoine de Saint-Exupéry",
+"Ernest Hemingway",
+"Jonathan Swift"
+]
+},
+"es": {
+"question": "El principito: ¿quién escribió esta obra?",
+"options": [
+"Paulo Coelho",
+"Antoine de Saint-Exupéry",
+"Ernest Hemingway",
+"Jonathan Swift"
+]
+},
+"pt": {
+"question": "O Pequeno Príncipe: quem escreveu esta obra?",
+"options": [
+"Paulo Coelho",
+"Antoine de Saint-Exupéry",
+"Ernest Hemingway",
+"Jonathan Swift"
+]
+},
+"it": {
+"question": "Il piccolo principe: chi ha scritto quest’opera?",
+"options": [
+"Paulo Coelho",
+"Antoine de Saint-Exupéry",
+"Ernest Hemingway",
+"Jonathan Swift"
+]
+},
+"ru": {
+"question": "Маленький принц: кто написал это произведение?",
+"options": [
+"Пауло Коэльо",
+"Антуан де Сент-Экзюпери",
+"Эрнест Хемингуэй",
+"Джонатан Свифт"
+]
+},
+"zh": {
+"question": "《小王子》的作者是谁？",
+"options": [
+"保罗·柯艾略",
+"圣埃克苏佩里",
+"欧内斯特·海明威",
+"乔纳森·斯威夫特"
+]
+},
+"ja": {
+"question": "『星の王子さま』の作者は誰？",
+"options": [
+"パウロ・コエーリョ",
+"サン＝テグジュペリ",
+"アーネスト・ヘミングウェイ",
+"ジョナサン・スウィフト"
+]
+},
+"tr": {
+"question": "Küçük Prens: Bu eseri kim yazdı?",
+"options": [
+"Paulo Coelho",
+"Antoine de Saint-Exupéry",
+"Ernest Hemingway",
+"Jonathan Swift"
+]
+},
+"de": {
+"question": "Der kleine Prinz: Wer schrieb dieses Werk?",
+"options": [
+"Paulo Coelho",
+"Antoine de Saint-Exupéry",
+"Ernest Hemingway",
+"Jonathan Swift"
+]
+},
+"id": {
+"question": "Pangeran Cilik: siapa penulis karya ini?",
+"options": [
+"Paulo Coelho",
+"Antoine de Saint-Exupéry",
+"Ernest Hemingway",
+"Jonathan Swift"
+]
+},
+"el": {
+"question": "Ο Μικρός Πρίγκιπας: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Πάουλο Κοέλιο",
+"Αντουάν ντε Σαιντ-Εξυπερύ",
+"Έρνεστ Χέμινγουεϊ",
+"Τζόναθαν Σουίφτ"
+]
+},
+"pl": {
+"question": "Mały Książę: kto napisał to dzieło?",
+"options": [
+"Paulo Coelho",
+"Antoine de Saint-Exupéry",
+"Ernest Hemingway",
+"Jonathan Swift"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The novella The Metamorphosis (1915): who wrote this work?",
+"options": [
+"James Joyce",
+"Samuel Beckett",
+"Franz Kafka",
+"George Orwell"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, The Metamorphosis",
+"i18n": {
+"fr": {
+"question": "La nouvelle La Métamorphose (1915) : qui a écrit cette œuvre ?",
+"options": [
+"James Joyce",
+"Samuel Beckett",
+"Franz Kafka",
+"George Orwell"
+]
+},
+"es": {
+"question": "La novela corta La metamorfosis (1915): ¿quién escribió esta obra?",
+"options": [
+"James Joyce",
+"Samuel Beckett",
+"Franz Kafka",
+"George Orwell"
+]
+},
+"pt": {
+"question": "A novela A Metamorfose (1915): quem escreveu esta obra?",
+"options": [
+"James Joyce",
+"Samuel Beckett",
+"Franz Kafka",
+"George Orwell"
+]
+},
+"it": {
+"question": "Il racconto La metamorfosi (1915): chi ha scritto quest’opera?",
+"options": [
+"James Joyce",
+"Samuel Beckett",
+"Franz Kafka",
+"George Orwell"
+]
+},
+"ru": {
+"question": "Повесть «Превращение» (1915): кто написал это произведение?",
+"options": [
+"Джеймс Джойс",
+"Сэмюэл Беккет",
+"Франц Кафка",
+"Джордж Оруэлл"
+]
+},
+"zh": {
+"question": "中篇小说《变形记》（1915年）的作者是谁？",
+"options": [
+"詹姆斯·乔伊斯",
+"萨缪尔·贝克特",
+"弗兰茨·卡夫卡",
+"乔治·奥威尔"
+]
+},
+"ja": {
+"question": "小説『変身』（1915年）の作者は誰？",
+"options": [
+"ジェイムズ・ジョイス",
+"サミュエル・ベケット",
+"フランツ・カフカ",
+"ジョージ・オーウェル"
+]
+},
+"tr": {
+"question": "Dönüşüm adlı novella (1915): Bu eseri kim yazdı?",
+"options": [
+"James Joyce",
+"Samuel Beckett",
+"Franz Kafka",
+"George Orwell"
+]
+},
+"de": {
+"question": "Die Erzählung Die Verwandlung (1915): Wer schrieb dieses Werk?",
+"options": [
+"James Joyce",
+"Samuel Beckett",
+"Franz Kafka",
+"George Orwell"
+]
+},
+"id": {
+"question": "Novela Metamorfosis (1915): siapa penulis karya ini?",
+"options": [
+"James Joyce",
+"Samuel Beckett",
+"Franz Kafka",
+"George Orwell"
+]
+},
+"el": {
+"question": "Η νουβέλα Η Μεταμόρφωση (1915): ποιος έγραψε αυτό το έργο;",
+"options": [
+"Τζέιμς Τζόις",
+"Σάμιουελ Μπέκετ",
+"Φραντς Κάφκα",
+"Τζορτζ Όργουελ"
+]
+},
+"pl": {
+"question": "Opowiadanie Przemiana (1915): kto napisał to dzieło?",
+"options": [
+"James Joyce",
+"Samuel Beckett",
+"Franz Kafka",
+"George Orwell"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Old Man and the Sea: who wrote this work?",
+"options": [
+"Ernest Hemingway",
+"Jorge Luis Borges",
+"George Orwell",
+"Antoine de Saint-Exupéry"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, The Old Man and the Sea",
+"i18n": {
+"fr": {
+"question": "Le Vieil Homme et la Mer : qui a écrit cette œuvre ?",
+"options": [
+"Ernest Hemingway",
+"Jorge Luis Borges",
+"George Orwell",
+"Antoine de Saint-Exupéry"
+]
+},
+"es": {
+"question": "El viejo y el mar: ¿quién escribió esta obra?",
+"options": [
+"Ernest Hemingway",
+"Jorge Luis Borges",
+"George Orwell",
+"Antoine de Saint-Exupéry"
+]
+},
+"pt": {
+"question": "O Velho e o Mar: quem escreveu esta obra?",
+"options": [
+"Ernest Hemingway",
+"Jorge Luis Borges",
+"George Orwell",
+"Antoine de Saint-Exupéry"
+]
+},
+"it": {
+"question": "Il vecchio e il mare: chi ha scritto quest’opera?",
+"options": [
+"Ernest Hemingway",
+"Jorge Luis Borges",
+"George Orwell",
+"Antoine de Saint-Exupéry"
+]
+},
+"ru": {
+"question": "Старик и море: кто написал это произведение?",
+"options": [
+"Эрнест Хемингуэй",
+"Хорхе Луис Борхес",
+"Джордж Оруэлл",
+"Антуан де Сент-Экзюпери"
+]
+},
+"zh": {
+"question": "《老人与海》的作者是谁？",
+"options": [
+"欧内斯特·海明威",
+"豪尔赫·路易斯·博尔赫斯",
+"乔治·奥威尔",
+"圣埃克苏佩里"
+]
+},
+"ja": {
+"question": "『老人と海』の作者は誰？",
+"options": [
+"アーネスト・ヘミングウェイ",
+"ホルヘ・ルイス・ボルヘス",
+"ジョージ・オーウェル",
+"サン＝テグジュペリ"
+]
+},
+"tr": {
+"question": "Yaşlı Adam ve Deniz: Bu eseri kim yazdı?",
+"options": [
+"Ernest Hemingway",
+"Jorge Luis Borges",
+"George Orwell",
+"Antoine de Saint-Exupéry"
+]
+},
+"de": {
+"question": "Der alte Mann und das Meer: Wer schrieb dieses Werk?",
+"options": [
+"Ernest Hemingway",
+"Jorge Luis Borges",
+"George Orwell",
+"Antoine de Saint-Exupéry"
+]
+},
+"id": {
+"question": "Lelaki Tua dan Laut: siapa penulis karya ini?",
+"options": [
+"Ernest Hemingway",
+"Jorge Luis Borges",
+"George Orwell",
+"Antoine de Saint-Exupéry"
+]
+},
+"el": {
+"question": "Ο γέρος και η θάλασσα: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Έρνεστ Χέμινγουεϊ",
+"Χόρχε Λουίς Μπόρχες",
+"Τζορτζ Όργουελ",
+"Αντουάν ντε Σαιντ-Εξυπερύ"
+]
+},
+"pl": {
+"question": "Stary człowiek i morze: kto napisał to dzieło?",
+"options": [
+"Ernest Hemingway",
+"Jorge Luis Borges",
+"George Orwell",
+"Antoine de Saint-Exupéry"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The song “The Girl from Ipanema” (the music): who composed this work?",
+"options": [
+"Joaquín Rodrigo",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Astor Piazzolla"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, The Girl from Ipanema",
+"i18n": {
+"fr": {
+"question": "La chanson « Garota de Ipanema », La Fille d’Ipanema (la musique) : qui a composé cette œuvre ?",
+"options": [
+"Joaquín Rodrigo",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Astor Piazzolla"
+]
+},
+"es": {
+"question": "La canción «La chica de Ipanema» (la música): ¿quién compuso esta obra?",
+"options": [
+"Joaquín Rodrigo",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Astor Piazzolla"
+]
+},
+"pt": {
+"question": "A canção «Garota de Ipanema» (a música): quem compôs esta obra?",
+"options": [
+"Joaquín Rodrigo",
+"George Gershwin",
+"Tom Jobim",
+"Astor Piazzolla"
+]
+},
+"it": {
+"question": "La canzone «La ragazza di Ipanema» (la musica): chi ha composto quest’opera?",
+"options": [
+"Joaquín Rodrigo",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Astor Piazzolla"
+]
+},
+"ru": {
+"question": "Песня «Девушка из Ипанемы» (музыка): кто написал эту музыку?",
+"options": [
+"Хоакин Родриго",
+"Джордж Гершвин",
+"Антониу Карлос Жобин",
+"Астор Пьяццолла"
+]
+},
+"zh": {
+"question": "歌曲《伊帕内玛女孩》（曲）是谁创作的音乐作品？",
+"options": [
+"华金·罗德里戈",
+"乔治·格什温",
+"安东尼奥·卡洛斯·裘宾",
+"阿斯托尔·皮亚佐拉"
+]
+},
+"ja": {
+"question": "「イパネマの娘」（曲）を作曲したのは誰？",
+"options": [
+"ホアキン・ロドリーゴ",
+"ジョージ・ガーシュウィン",
+"アントニオ・カルロス・ジョビン",
+"アストル・ピアソラ"
+]
+},
+"tr": {
+"question": "“Ipanemalı Kız” şarkısı (müziği): Bu eseri kim besteledi?",
+"options": [
+"Joaquín Rodrigo",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Astor Piazzolla"
+]
+},
+"de": {
+"question": "Das Lied „The Girl from Ipanema“ (die Musik): Wer komponierte dieses Werk?",
+"options": [
+"Joaquín Rodrigo",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Astor Piazzolla"
+]
+},
+"id": {
+"question": "Lagu “The Girl from Ipanema” (musiknya): siapa penggubah karya ini?",
+"options": [
+"Joaquín Rodrigo",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Astor Piazzolla"
+]
+},
+"el": {
+"question": "Το τραγούδι «Το κορίτσι από την Ιπανέμα» (η μουσική): ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Χοακίν Ροντρίγκο",
+"Τζορτζ Γκέρσουιν",
+"Αντόνιο Κάρλος Ζομπίμ",
+"Άστορ Πιατσόλα"
+]
+},
+"pl": {
+"question": "Piosenka „Dziewczyna z Ipanemy” (muzyka): kto skomponował ten utwór?",
+"options": [
+"Joaquín Rodrigo",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Astor Piazzolla"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The tango Libertango: who composed this work?",
+"options": [
+"George Gershwin",
+"Astor Piazzolla",
+"Joaquín Rodrigo",
+"Antônio Carlos Jobim"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Libertango",
+"i18n": {
+"fr": {
+"question": "Le tango Libertango : qui a composé cette œuvre ?",
+"options": [
+"George Gershwin",
+"Astor Piazzolla",
+"Joaquín Rodrigo",
+"Antônio Carlos Jobim"
+]
+},
+"es": {
+"question": "El tango Libertango: ¿quién compuso esta obra?",
+"options": [
+"George Gershwin",
+"Astor Piazzolla",
+"Joaquín Rodrigo",
+"Antônio Carlos Jobim"
+]
+},
+"pt": {
+"question": "O tango Libertango: quem compôs esta obra?",
+"options": [
+"George Gershwin",
+"Astor Piazzolla",
+"Joaquín Rodrigo",
+"Tom Jobim"
+]
+},
+"it": {
+"question": "Il tango Libertango: chi ha composto quest’opera?",
+"options": [
+"George Gershwin",
+"Astor Piazzolla",
+"Joaquín Rodrigo",
+"Antônio Carlos Jobim"
+]
+},
+"ru": {
+"question": "Танго «Либертанго»: кто написал эту музыку?",
+"options": [
+"Джордж Гершвин",
+"Астор Пьяццолла",
+"Хоакин Родриго",
+"Антониу Карлос Жобин"
+]
+},
+"zh": {
+"question": "探戈《自由探戈》是谁创作的音乐作品？",
+"options": [
+"乔治·格什温",
+"阿斯托尔·皮亚佐拉",
+"华金·罗德里戈",
+"安东尼奥·卡洛斯·裘宾"
+]
+},
+"ja": {
+"question": "タンゴ『リベルタンゴ』を作曲したのは誰？",
+"options": [
+"ジョージ・ガーシュウィン",
+"アストル・ピアソラ",
+"ホアキン・ロドリーゴ",
+"アントニオ・カルロス・ジョビン"
+]
+},
+"tr": {
+"question": "Libertango adlı tango: Bu eseri kim besteledi?",
+"options": [
+"George Gershwin",
+"Astor Piazzolla",
+"Joaquín Rodrigo",
+"Antônio Carlos Jobim"
+]
+},
+"de": {
+"question": "Der Tango Libertango: Wer komponierte dieses Werk?",
+"options": [
+"George Gershwin",
+"Astor Piazzolla",
+"Joaquín Rodrigo",
+"Antônio Carlos Jobim"
+]
+},
+"id": {
+"question": "Tango Libertango: siapa penggubah karya ini?",
+"options": [
+"George Gershwin",
+"Astor Piazzolla",
+"Joaquín Rodrigo",
+"Antônio Carlos Jobim"
+]
+},
+"el": {
+"question": "Το τάνγκο Λιμπερτάνγκο: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Τζορτζ Γκέρσουιν",
+"Άστορ Πιατσόλα",
+"Χοακίν Ροντρίγκο",
+"Αντόνιο Κάρλος Ζομπίμ"
+]
+},
+"pl": {
+"question": "Tango Libertango: kto skomponował ten utwór?",
+"options": [
+"George Gershwin",
+"Astor Piazzolla",
+"Joaquín Rodrigo",
+"Antônio Carlos Jobim"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The waltz The Blue Danube: who composed this work?",
+"options": [
+"Claude Debussy",
+"Edvard Grieg",
+"Johann Strauss II",
+"Gioachino Rossini"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, The Blue Danube",
+"i18n": {
+"fr": {
+"question": "La valse Le Beau Danube bleu : qui a composé cette œuvre ?",
+"options": [
+"Claude Debussy",
+"Edvard Grieg",
+"Johann Strauss fils",
+"Gioachino Rossini"
+]
+},
+"es": {
+"question": "El vals El Danubio azul: ¿quién compuso esta obra?",
+"options": [
+"Claude Debussy",
+"Edvard Grieg",
+"Johann Strauss (hijo)",
+"Gioachino Rossini"
+]
+},
+"pt": {
+"question": "A valsa O Danúbio Azul: quem compôs esta obra?",
+"options": [
+"Claude Debussy",
+"Edvard Grieg",
+"Johann Strauss II",
+"Gioachino Rossini"
+]
+},
+"it": {
+"question": "Il valzer Sul bel Danubio blu: chi ha composto quest’opera?",
+"options": [
+"Claude Debussy",
+"Edvard Grieg",
+"Johann Strauss figlio",
+"Gioachino Rossini"
+]
+},
+"ru": {
+"question": "Вальс «На прекрасном голубом Дунае»: кто написал эту музыку?",
+"options": [
+"Клод Дебюсси",
+"Эдвард Григ",
+"Иоганн Штраус (сын)",
+"Джоаккино Россини"
+]
+},
+"zh": {
+"question": "圆舞曲《蓝色多瑙河》是谁创作的音乐作品？",
+"options": [
+"克洛德·德彪西",
+"爱德华·格里格",
+"小约翰·施特劳斯",
+"焦阿基诺·罗西尼"
+]
+},
+"ja": {
+"question": "ワルツ『美しく青きドナウ』を作曲したのは誰？",
+"options": [
+"クロード・ドビュッシー",
+"エドヴァルド・グリーグ",
+"ヨハン・シュトラウス2世",
+"ジョアキーノ・ロッシーニ"
+]
+},
+"tr": {
+"question": "Mavi Tuna valsi: Bu eseri kim besteledi?",
+"options": [
+"Claude Debussy",
+"Edvard Grieg",
+"II. Johann Strauss",
+"Gioachino Rossini"
+]
+},
+"de": {
+"question": "Der Walzer An der schönen blauen Donau: Wer komponierte dieses Werk?",
+"options": [
+"Claude Debussy",
+"Edvard Grieg",
+"Johann Strauss (Sohn)",
+"Gioachino Rossini"
+]
+},
+"id": {
+"question": "Waltz The Blue Danube: siapa penggubah karya ini?",
+"options": [
+"Claude Debussy",
+"Edvard Grieg",
+"Johann Strauss II",
+"Gioachino Rossini"
+]
+},
+"el": {
+"question": "Το βαλς Γαλάζιος Δούναβης: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Κλοντ Ντεμπισί",
+"Έντβαρντ Γκριγκ",
+"Γιόχαν Στράους ο νεότερος",
+"Τζοακίνο Ροσίνι"
+]
+},
+"pl": {
+"question": "Walc Nad pięknym modrym Dunajem: kto skomponował ten utwór?",
+"options": [
+"Claude Debussy",
+"Edvard Grieg",
+"Johann Strauss (syn)",
+"Gioachino Rossini"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The opera The Barber of Seville (1816): who composed this work?",
+"options": [
+"Claude Debussy",
+"Johann Strauss II",
+"Edvard Grieg",
+"Gioachino Rossini"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, The Barber of Seville",
+"i18n": {
+"fr": {
+"question": "L’opéra Le Barbier de Séville (1816) : qui a composé cette œuvre ?",
+"options": [
+"Claude Debussy",
+"Johann Strauss fils",
+"Edvard Grieg",
+"Gioachino Rossini"
+]
+},
+"es": {
+"question": "La ópera El barbero de Sevilla (1816): ¿quién compuso esta obra?",
+"options": [
+"Claude Debussy",
+"Johann Strauss (hijo)",
+"Edvard Grieg",
+"Gioachino Rossini"
+]
+},
+"pt": {
+"question": "A ópera O Barbeiro de Sevilha (1816): quem compôs esta obra?",
+"options": [
+"Claude Debussy",
+"Johann Strauss II",
+"Edvard Grieg",
+"Gioachino Rossini"
+]
+},
+"it": {
+"question": "L’opera Il barbiere di Siviglia (1816): chi ha composto quest’opera?",
+"options": [
+"Claude Debussy",
+"Johann Strauss figlio",
+"Edvard Grieg",
+"Gioachino Rossini"
+]
+},
+"ru": {
+"question": "Опера «Севильский цирюльник» (1816): кто написал эту музыку?",
+"options": [
+"Клод Дебюсси",
+"Иоганн Штраус (сын)",
+"Эдвард Григ",
+"Джоаккино Россини"
+]
+},
+"zh": {
+"question": "歌剧《塞维利亚的理发师》（1816年）是谁创作的音乐作品？",
+"options": [
+"克洛德·德彪西",
+"小约翰·施特劳斯",
+"爱德华·格里格",
+"焦阿基诺·罗西尼"
+]
+},
+"ja": {
+"question": "オペラ『セビリアの理髪師』（1816年）を作曲したのは誰？",
+"options": [
+"クロード・ドビュッシー",
+"ヨハン・シュトラウス2世",
+"エドヴァルド・グリーグ",
+"ジョアキーノ・ロッシーニ"
+]
+},
+"tr": {
+"question": "Sevil Berberi operası (1816): Bu eseri kim besteledi?",
+"options": [
+"Claude Debussy",
+"II. Johann Strauss",
+"Edvard Grieg",
+"Gioachino Rossini"
+]
+},
+"de": {
+"question": "Die Oper Der Barbier von Sevilla (1816): Wer komponierte dieses Werk?",
+"options": [
+"Claude Debussy",
+"Johann Strauss (Sohn)",
+"Edvard Grieg",
+"Gioachino Rossini"
+]
+},
+"id": {
+"question": "Opera The Barber of Seville (1816): siapa penggubah karya ini?",
+"options": [
+"Claude Debussy",
+"Johann Strauss II",
+"Edvard Grieg",
+"Gioachino Rossini"
+]
+},
+"el": {
+"question": "Η όπερα Ο Κουρέας της Σεβίλλης (1816): ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Κλοντ Ντεμπισί",
+"Γιόχαν Στράους ο νεότερος",
+"Έντβαρντ Γκριγκ",
+"Τζοακίνο Ροσίνι"
+]
+},
+"pl": {
+"question": "Opera Cyrulik sewilski (1816): kto skomponował ten utwór?",
+"options": [
+"Claude Debussy",
+"Johann Strauss (syn)",
+"Edvard Grieg",
+"Gioachino Rossini"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Clair de lune (Suite bergamasque): who composed this work?",
+"options": [
+"Claude Debussy",
+"Igor Stravinsky",
+"Edvard Grieg",
+"George Gershwin"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Suite bergamasque",
+"i18n": {
+"fr": {
+"question": "Clair de lune (Suite bergamasque) : qui a composé cette œuvre ?",
+"options": [
+"Claude Debussy",
+"Igor Stravinsky",
+"Edvard Grieg",
+"George Gershwin"
+]
+},
+"es": {
+"question": "Claro de luna (Suite bergamasque): ¿quién compuso esta obra?",
+"options": [
+"Claude Debussy",
+"Ígor Stravinski",
+"Edvard Grieg",
+"George Gershwin"
+]
+},
+"pt": {
+"question": "Clair de Lune (Suite bergamasque): quem compôs esta obra?",
+"options": [
+"Claude Debussy",
+"Igor Stravinsky",
+"Edvard Grieg",
+"George Gershwin"
+]
+},
+"it": {
+"question": "Clair de lune (Suite bergamasque): chi ha composto quest’opera?",
+"options": [
+"Claude Debussy",
+"Igor Stravinskij",
+"Edvard Grieg",
+"George Gershwin"
+]
+},
+"ru": {
+"question": "«Лунный свет» из «Бергамасской сюиты»: кто написал эту музыку?",
+"options": [
+"Клод Дебюсси",
+"Игорь Стравинский",
+"Эдвард Григ",
+"Джордж Гершвин"
+]
+},
+"zh": {
+"question": "《贝加莫组曲》中的《月光》是谁创作的音乐作品？",
+"options": [
+"克洛德·德彪西",
+"伊戈尔·斯特拉文斯基",
+"爱德华·格里格",
+"乔治·格什温"
+]
+},
+"ja": {
+"question": "『ベルガマスク組曲』の「月の光」を作曲したのは誰？",
+"options": [
+"クロード・ドビュッシー",
+"イーゴリ・ストラヴィンスキー",
+"エドヴァルド・グリーグ",
+"ジョージ・ガーシュウィン"
+]
+},
+"tr": {
+"question": "Ay Işığı (Suite bergamasque): Bu eseri kim besteledi?",
+"options": [
+"Claude Debussy",
+"Igor Stravinski",
+"Edvard Grieg",
+"George Gershwin"
+]
+},
+"de": {
+"question": "Clair de lune (Suite bergamasque): Wer komponierte dieses Werk?",
+"options": [
+"Claude Debussy",
+"Igor Strawinsky",
+"Edvard Grieg",
+"George Gershwin"
+]
+},
+"id": {
+"question": "Clair de lune (Suite bergamasque): siapa penggubah karya ini?",
+"options": [
+"Claude Debussy",
+"Igor Stravinsky",
+"Edvard Grieg",
+"George Gershwin"
+]
+},
+"el": {
+"question": "Το Φως του φεγγαριού (Suite bergamasque): ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Κλοντ Ντεμπισί",
+"Ιγκόρ Στραβίνσκι",
+"Έντβαρντ Γκριγκ",
+"Τζορτζ Γκέρσουιν"
+]
+},
+"pl": {
+"question": "Światło księżyca (Suita bergamasque): kto skomponował ten utwór?",
+"options": [
+"Claude Debussy",
+"Igor Strawiński",
+"Edvard Grieg",
+"George Gershwin"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The music for the play Peer Gynt: who composed this work?",
+"options": [
+"Claude Debussy",
+"Igor Stravinsky",
+"Edvard Grieg",
+"Johann Strauss II"
+],
+"answer": 2,
+"level": 3,
+"source": "Wikipedia, Peer Gynt (Grieg)",
+"i18n": {
+"fr": {
+"question": "La musique de scène de Peer Gynt : qui a composé cette œuvre ?",
+"options": [
+"Claude Debussy",
+"Igor Stravinsky",
+"Edvard Grieg",
+"Johann Strauss fils"
+]
+},
+"es": {
+"question": "La música para la obra Peer Gynt: ¿quién compuso esta obra?",
+"options": [
+"Claude Debussy",
+"Ígor Stravinski",
+"Edvard Grieg",
+"Johann Strauss (hijo)"
+]
+},
+"pt": {
+"question": "A música para a peça Peer Gynt: quem compôs esta obra?",
+"options": [
+"Claude Debussy",
+"Igor Stravinsky",
+"Edvard Grieg",
+"Johann Strauss II"
+]
+},
+"it": {
+"question": "Le musiche di scena per Peer Gynt: chi ha composto quest’opera?",
+"options": [
+"Claude Debussy",
+"Igor Stravinskij",
+"Edvard Grieg",
+"Johann Strauss figlio"
+]
+},
+"ru": {
+"question": "Музыка к пьесе «Пер Гюнт»: кто написал эту музыку?",
+"options": [
+"Клод Дебюсси",
+"Игорь Стравинский",
+"Эдвард Григ",
+"Иоганн Штраус (сын)"
+]
+},
+"zh": {
+"question": "戏剧《培尔·金特》的配乐是谁创作的音乐作品？",
+"options": [
+"克洛德·德彪西",
+"伊戈尔·斯特拉文斯基",
+"爱德华·格里格",
+"小约翰·施特劳斯"
+]
+},
+"ja": {
+"question": "劇『ペール・ギュント』の音楽を作曲したのは誰？",
+"options": [
+"クロード・ドビュッシー",
+"イーゴリ・ストラヴィンスキー",
+"エドヴァルド・グリーグ",
+"ヨハン・シュトラウス2世"
+]
+},
+"tr": {
+"question": "Peer Gynt oyununun müziği: Bu eseri kim besteledi?",
+"options": [
+"Claude Debussy",
+"Igor Stravinski",
+"Edvard Grieg",
+"II. Johann Strauss"
+]
+},
+"de": {
+"question": "Die Schauspielmusik zu Peer Gynt: Wer komponierte dieses Werk?",
+"options": [
+"Claude Debussy",
+"Igor Strawinsky",
+"Edvard Grieg",
+"Johann Strauss (Sohn)"
+]
+},
+"id": {
+"question": "Musik untuk drama Peer Gynt: siapa penggubah karya ini?",
+"options": [
+"Claude Debussy",
+"Igor Stravinsky",
+"Edvard Grieg",
+"Johann Strauss II"
+]
+},
+"el": {
+"question": "Η μουσική για το έργο Πέερ Γκυντ: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Κλοντ Ντεμπισί",
+"Ιγκόρ Στραβίνσκι",
+"Έντβαρντ Γκριγκ",
+"Γιόχαν Στράους ο νεότερος"
+]
+},
+"pl": {
+"question": "Muzyka do dramatu Peer Gynt: kto skomponował ten utwór?",
+"options": [
+"Claude Debussy",
+"Igor Strawiński",
+"Edvard Grieg",
+"Johann Strauss (syn)"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Rhapsody in Blue: who composed this work?",
+"options": [
+"Claude Debussy",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Igor Stravinsky"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Rhapsody in Blue",
+"i18n": {
+"fr": {
+"question": "Rhapsody in Blue : qui a composé cette œuvre ?",
+"options": [
+"Claude Debussy",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Igor Stravinsky"
+]
+},
+"es": {
+"question": "Rhapsody in Blue: ¿quién compuso esta obra?",
+"options": [
+"Claude Debussy",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Ígor Stravinski"
+]
+},
+"pt": {
+"question": "Rhapsody in Blue: quem compôs esta obra?",
+"options": [
+"Claude Debussy",
+"George Gershwin",
+"Tom Jobim",
+"Igor Stravinsky"
+]
+},
+"it": {
+"question": "Rapsodia in blu: chi ha composto quest’opera?",
+"options": [
+"Claude Debussy",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Igor Stravinskij"
+]
+},
+"ru": {
+"question": "Рапсодия в стиле блюз: кто написал эту музыку?",
+"options": [
+"Клод Дебюсси",
+"Джордж Гершвин",
+"Антониу Карлос Жобин",
+"Игорь Стравинский"
+]
+},
+"zh": {
+"question": "《蓝色狂想曲》是谁创作的音乐作品？",
+"options": [
+"克洛德·德彪西",
+"乔治·格什温",
+"安东尼奥·卡洛斯·裘宾",
+"伊戈尔·斯特拉文斯基"
+]
+},
+"ja": {
+"question": "『ラプソディ・イン・ブルー』を作曲したのは誰？",
+"options": [
+"クロード・ドビュッシー",
+"ジョージ・ガーシュウィン",
+"アントニオ・カルロス・ジョビン",
+"イーゴリ・ストラヴィンスキー"
+]
+},
+"tr": {
+"question": "Rhapsody in Blue: Bu eseri kim besteledi?",
+"options": [
+"Claude Debussy",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Igor Stravinski"
+]
+},
+"de": {
+"question": "Rhapsody in Blue: Wer komponierte dieses Werk?",
+"options": [
+"Claude Debussy",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Igor Strawinsky"
+]
+},
+"id": {
+"question": "Rhapsody in Blue: siapa penggubah karya ini?",
+"options": [
+"Claude Debussy",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Igor Stravinsky"
+]
+},
+"el": {
+"question": "Ραψωδία σε μπλε: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Κλοντ Ντεμπισί",
+"Τζορτζ Γκέρσουιν",
+"Αντόνιο Κάρλος Ζομπίμ",
+"Ιγκόρ Στραβίνσκι"
+]
+},
+"pl": {
+"question": "Błękitna rapsodia: kto skomponował ten utwór?",
+"options": [
+"Claude Debussy",
+"George Gershwin",
+"Antônio Carlos Jobim",
+"Igor Strawiński"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The ballet The Rite of Spring: who composed this work?",
+"options": [
+"George Gershwin",
+"Edvard Grieg",
+"Claude Debussy",
+"Igor Stravinsky"
+],
+"answer": 3,
+"level": 3,
+"source": "Wikipedia, The Rite of Spring",
+"i18n": {
+"fr": {
+"question": "Le ballet Le Sacre du printemps : qui a composé cette œuvre ?",
+"options": [
+"George Gershwin",
+"Edvard Grieg",
+"Claude Debussy",
+"Igor Stravinsky"
+]
+},
+"es": {
+"question": "El ballet La consagración de la primavera: ¿quién compuso esta obra?",
+"options": [
+"George Gershwin",
+"Edvard Grieg",
+"Claude Debussy",
+"Ígor Stravinski"
+]
+},
+"pt": {
+"question": "O balé A Sagração da Primavera: quem compôs esta obra?",
+"options": [
+"George Gershwin",
+"Edvard Grieg",
+"Claude Debussy",
+"Igor Stravinsky"
+]
+},
+"it": {
+"question": "Il balletto La sagra della primavera: chi ha composto quest’opera?",
+"options": [
+"George Gershwin",
+"Edvard Grieg",
+"Claude Debussy",
+"Igor Stravinskij"
+]
+},
+"ru": {
+"question": "Балет «Весна священная»: кто написал эту музыку?",
+"options": [
+"Джордж Гершвин",
+"Эдвард Григ",
+"Клод Дебюсси",
+"Игорь Стравинский"
+]
+},
+"zh": {
+"question": "芭蕾舞剧《春之祭》是谁创作的音乐作品？",
+"options": [
+"乔治·格什温",
+"爱德华·格里格",
+"克洛德·德彪西",
+"伊戈尔·斯特拉文斯基"
+]
+},
+"ja": {
+"question": "バレエ『春の祭典』を作曲したのは誰？",
+"options": [
+"ジョージ・ガーシュウィン",
+"エドヴァルド・グリーグ",
+"クロード・ドビュッシー",
+"イーゴリ・ストラヴィンスキー"
+]
+},
+"tr": {
+"question": "Bahar Ayini balesi: Bu eseri kim besteledi?",
+"options": [
+"George Gershwin",
+"Edvard Grieg",
+"Claude Debussy",
+"Igor Stravinski"
+]
+},
+"de": {
+"question": "Das Ballett Le sacre du printemps: Wer komponierte dieses Werk?",
+"options": [
+"George Gershwin",
+"Edvard Grieg",
+"Claude Debussy",
+"Igor Strawinsky"
+]
+},
+"id": {
+"question": "Balet The Rite of Spring: siapa penggubah karya ini?",
+"options": [
+"George Gershwin",
+"Edvard Grieg",
+"Claude Debussy",
+"Igor Stravinsky"
+]
+},
+"el": {
+"question": "Το μπαλέτο Η Ιεροτελεστία της Άνοιξης: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Τζορτζ Γκέρσουιν",
+"Έντβαρντ Γκριγκ",
+"Κλοντ Ντεμπισί",
+"Ιγκόρ Στραβίνσκι"
+]
+},
+"pl": {
+"question": "Balet Święto wiosny: kto skomponował ten utwór?",
+"options": [
+"George Gershwin",
+"Edvard Grieg",
+"Claude Debussy",
+"Igor Strawiński"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Concierto de Aranjuez: who composed this work?",
+"options": [
+"Astor Piazzolla",
+"Gioachino Rossini",
+"Joaquín Rodrigo",
+"Claude Debussy"
+],
+"answer": 2,
+"level": 3,
+"source": "Wikipedia, Concierto de Aranjuez",
+"i18n": {
+"fr": {
+"question": "Le Concerto d’Aranjuez : qui a composé cette œuvre ?",
+"options": [
+"Astor Piazzolla",
+"Gioachino Rossini",
+"Joaquín Rodrigo",
+"Claude Debussy"
+]
+},
+"es": {
+"question": "El Concierto de Aranjuez: ¿quién compuso esta obra?",
+"options": [
+"Astor Piazzolla",
+"Gioachino Rossini",
+"Joaquín Rodrigo",
+"Claude Debussy"
+]
+},
+"pt": {
+"question": "O Concierto de Aranjuez: quem compôs esta obra?",
+"options": [
+"Astor Piazzolla",
+"Gioachino Rossini",
+"Joaquín Rodrigo",
+"Claude Debussy"
+]
+},
+"it": {
+"question": "Il Concierto de Aranjuez: chi ha composto quest’opera?",
+"options": [
+"Astor Piazzolla",
+"Gioachino Rossini",
+"Joaquín Rodrigo",
+"Claude Debussy"
+]
+},
+"ru": {
+"question": "Аранхуэсский концерт: кто написал эту музыку?",
+"options": [
+"Астор Пьяццолла",
+"Джоаккино Россини",
+"Хоакин Родриго",
+"Клод Дебюсси"
+]
+},
+"zh": {
+"question": "《阿兰胡埃斯协奏曲》是谁创作的音乐作品？",
+"options": [
+"阿斯托尔·皮亚佐拉",
+"焦阿基诺·罗西尼",
+"华金·罗德里戈",
+"克洛德·德彪西"
+]
+},
+"ja": {
+"question": "『アランフエス協奏曲』を作曲したのは誰？",
+"options": [
+"アストル・ピアソラ",
+"ジョアキーノ・ロッシーニ",
+"ホアキン・ロドリーゴ",
+"クロード・ドビュッシー"
+]
+},
+"tr": {
+"question": "Aranjuez Konçertosu: Bu eseri kim besteledi?",
+"options": [
+"Astor Piazzolla",
+"Gioachino Rossini",
+"Joaquín Rodrigo",
+"Claude Debussy"
+]
+},
+"de": {
+"question": "Das Concierto de Aranjuez: Wer komponierte dieses Werk?",
+"options": [
+"Astor Piazzolla",
+"Gioachino Rossini",
+"Joaquín Rodrigo",
+"Claude Debussy"
+]
+},
+"id": {
+"question": "Concierto de Aranjuez: siapa penggubah karya ini?",
+"options": [
+"Astor Piazzolla",
+"Gioachino Rossini",
+"Joaquín Rodrigo",
+"Claude Debussy"
+]
+},
+"el": {
+"question": "Το Κοντσέρτο ντε Αρανχουέθ: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Άστορ Πιατσόλα",
+"Τζοακίνο Ροσίνι",
+"Χοακίν Ροντρίγκο",
+"Κλοντ Ντεμπισί"
+]
+},
+"pl": {
+"question": "Concierto de Aranjuez: kto skomponował ten utwór?",
+"options": [
+"Astor Piazzolla",
+"Gioachino Rossini",
+"Joaquín Rodrigo",
+"Claude Debussy"
+]
+}
+}
+}
+]
