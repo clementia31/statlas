@@ -17,7 +17,7 @@ const SECTIONS: [string, string[]][] = [
   ['Reading the site', [
     'You can read every page without an account. We set no advertising or tracking cookies.',
     'We count visits as daily totals by page, origin and country. To avoid counting the same visitor twice in a day, a scrambled fingerprint is computed from the network address and the browser. It is erased the next day; the address itself is not stored. Browsers that ask not to be tracked are not counted.',
-    'On the quiz page we also count, as daily totals by origin and country, how many visitors without an account see the first screen, press Play, meet an error, and start or finish a game. Nothing in these totals identifies a person.',
+    'On the quiz page we also count, as daily totals by origin and country, how many visitors without an account see the first screen, press Play, meet an error, and start or finish a game. We count the same way how often the “challenge a friend” window is shown and used, and how often a challenge link is opened and accepted. Nothing in these totals identifies a person.',
   ]],
   ['Your account', [
     'You can play the quiz with a username and your nationality, without an email. An account with an email is needed to answer polls and to find your score on another device. For an account we keep your email address, your username and your nationality and, only if you give them, your country of residence and your age group.',

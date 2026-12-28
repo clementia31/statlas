@@ -49,5 +49,8 @@ export const getQuizGuests = (days: number | null) => call<QGuests>('studio_quiz
 export type QFunnelCounts = { view: number; tap: number; form: number; check: number; error: number; start: number; finish: number; again: number };
 export type QFunnel = { since: string | null; total: QFunnelCounts; rows: (QFunnelCounts & { source: string; country: string })[] };
 export const getQuizFunnel = (days: number | null) => call<QFunnel>('studio_quiz_funnel', { p_days: days });
+// Fenêtre « Défier un ami » (migration 104).
+export type QFriends = { shown: number; sent: number; opened: number; joined: number; played: number };
+export const getQuizFriends = (days: number | null) => call<QFriends>('studio_quiz_friends', { p_days: days });
 export type QDemo = { since: string | null; visits: number; start: number; finish: number; signup: number };
 export const getQuizDemo = (days: number | null) => call<QDemo>('studio_quiz_demo', { p_days: days });

@@ -103,3 +103,6 @@ body {
   .quiz-play-answers:has(> button > img.h-\[84px\]) .right-2 { right: 4px; max-width: 42%; }
   .quiz-play-status { margin-top: 10px; min-height: 44px; }
 }
+
+/* Jeu : joueur déjà connu, formulaire des nouveaux venus caché avant le chargement (app/quiz/page.tsx). */
+html[data-quiz-known] [data-testid='free-start'] { visibility: hidden; }

@@ -1,6 +1,6 @@
 'use client';
 
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
 import RobotCheck, { ROBOT_CHECK_ON, type RobotCheckHandle } from '@/components/ui/RobotCheck';
 import Flag from '@/components/ui/Flag';
@@ -13,6 +13,8 @@ import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
 import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
 import { QUIZ_GUEST_UI } from '@/lib/quiz-guest-i18n';
 import { QUIZ_UI } from '@/lib/quiz-i18n';
+import { QUIZ_SHEET_UI, playForLabel, suggestName } from '@/lib/quiz-sheet-i18n';
+import { guessCountry } from '@/lib/tz-country';
 
 // Jouer sans e-mail (migration 098) : un pseudo, une nationalité, et la première partie compte.
 // Le joueur est un compte anonyme de Supabase, gardé dans ce navigateur ; il peut y ajouter un e-mail plus tard sans rien perdre.
@@ -32,19 +34,36 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
   const f = QUIZ_FREE_UI[lang], g = QUIZ_GUEST_UI[lang], r = READER_UI[lang], fr = QUIZ_FRIEND_UI[lang];
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
-  const [fixed, setFixed] = useState('');
+  const [fixed, setFixed] = useState<'' | 'eEmailName' | 'eUsername'>('');
+  const sh = QUIZ_SHEET_UI[lang];
+  // Écran déjà rempli (28 déc. 2026) : la page arrive avec le formulaire, puis le navigateur propose un pays (fuseau horaire
+  // du téléphone, rien n'est envoyé) et un pseudo. Le bouton attend que le jeu soit chargé.
+  const [live, setLive] = useState(false);
+  const [nat, setNat] = useState('');
+  const nameRef = useRef<HTMLInputElement>(null);
+  const suggested = useRef('');
+  const suggest = () => { suggested.current = suggestName(); if (nameRef.current) nameRef.current.value = suggested.current; setFixed(''); setError(''); };
+  useEffect(() => {
+    const iso = guessCountry(), c = iso ? countries.find((x) => x.iso?.toLowerCase() === iso) : null;
+    if (c) setNat((v) => v || c.id);
+    if (nameRef.current && !nameRef.current.value) suggest();
+    setLive(true);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const robotRef = useRef<RobotCheckHandle>(null);
   // Le test anti-robot se fait en silence : si le joueur est plus rapide que lui, on attend son feu vert quelques secondes.
   const token = useRef('');
   const down = useRef(false);
-  const list = countries.map((c) => ({ id: c.id, iso: c.iso, name: countryName(c.iso, lang, c.name) })).sort((a, b) => a.name.localeCompare(b.name, localeOf(lang)));
-  const tidy = (el: HTMLInputElement) => { const v = cleanUsername(el.value); if (v !== el.value) { setFixed(/.@/.test(el.value) ? r.eEmailName : r.eUsername); el.value = v; } };
+  const list = live ? countries.map((c) => ({ id: c.id, iso: c.iso, name: countryName(c.iso, lang, c.name) })).sort((a, b) => a.name.localeCompare(b.name, localeOf(lang))) : [];
+  const mine = list.find((c) => c.id === nat);
+  const tidy = (el: HTMLInputElement) => { const v = cleanUsername(el.value); if (v !== el.value) { setFixed(/.@/.test(el.value) ? 'eEmailName' : 'eUsername'); el.value = v; } };
 
   const submit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     if (!sb || busy) return;
     const form = new FormData(e.currentTarget);
-    const username = String(form.get('username') ?? '').trim(), nationality_id = String(form.get('nationality_id') ?? '');
+    let username = String(form.get('username') ?? '').trim();
+    const nationality_id = String(form.get('nationality_id') ?? '');
     const refuse = (msg: string) => { trackStep(sb, 'form'); setError(msg); };
     if (!USERNAME_RE.test(username)) return refuse(r.eUsername);
     if (USERNAME_IS_EMAIL(username)) return refuse(r.eEmailName);
@@ -53,7 +72,12 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
     trackStep(sb, 'tap');
     setBusy(true); setError(''); onJoining(true);
     const stop = (msg: string, step: FunnelStep) => { trackStep(sb, step); setBusy(false); onJoining(false); setError(msg); };
-    const free = await sb.rpc('quiz_username_free', { p_name: username });
+    let free = await sb.rpc('quiz_username_free', { p_name: username });
+    // Un pseudo proposé par nous et déjà pris : on en propose un autre sans déranger le joueur.
+    for (let i = 0; i < 4 && free.data === false && username === suggested.current; i++) {
+      suggest(); username = suggested.current;
+      free = await sb.rpc('quiz_username_free', { p_name: username });
+    }
     if (free.data === false) return stop(f.taken, 'form');
     let id = user?.id ?? null;
     if (!id && ROBOT_CHECK_ON) {
@@ -88,22 +112,28 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
         </>
       )}
       <div className="mt-3 grid gap-2.5 sm:mt-4 sm:grid-cols-2 sm:items-end sm:gap-3">
-        <label className="block text-[14px] font-medium text-text">{f.username}
-          <input name="username" required minLength={3} maxLength={30} autoComplete="nickname" autoCapitalize="none" spellCheck={false} className={field} data-testid="free-username"
-            onInput={(e) => { if (!(e.nativeEvent as InputEvent).isComposing) tidy(e.currentTarget); }} onCompositionEnd={(e) => tidy(e.currentTarget)} onBlur={(e) => tidy(e.currentTarget)} />
-        </label>
         <label className="block text-[14px] font-medium text-text">{f.nationality}
-          <select name="nationality_id" required defaultValue="" className={field} data-testid="free-country">
+          <select name="nationality_id" required value={nat} onChange={(e) => { setNat(e.target.value); setError(''); }} className={field} data-testid="free-country">
             <option value="" disabled>{r.chooseNationality}</option>
             {list.map((c) => <option key={c.id} value={c.id}>{`${flagEmoji(c.iso)} ${c.name}`.trim()}</option>)}
           </select>
         </label>
+        <div>
+          <label htmlFor="free-username" className="block text-[14px] font-medium text-text">{f.username}</label>
+          <div className="flex gap-2">
+            <input ref={nameRef} id="free-username" name="username" required minLength={3} maxLength={30} autoComplete="nickname" autoCapitalize="none" spellCheck={false} className={field + ' min-w-0 flex-1'} data-testid="free-username"
+              onInput={(e) => { if (!(e.nativeEvent as InputEvent).isComposing) tidy(e.currentTarget); }} onCompositionEnd={(e) => tidy(e.currentTarget)} onBlur={(e) => tidy(e.currentTarget)} />
+            <button type="button" onClick={suggest} disabled={busy || !live} aria-label={sh.newName} title={sh.newName} className="mt-1 inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-lg border border-borderStrong bg-panel text-text hover:border-text" data-testid="free-other-name">
+              <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 1 0-2.3 6.3M20 4v7h-7" /></svg>
+            </button>
+          </div>
+        </div>
       </div>
-      {fixed && <p role="status" className="mt-1.5 text-[13px] text-textSecondary">{fixed}</p>}
+      {fixed && <p role="status" className="mt-1.5 text-[13px] text-textSecondary">{r[fixed]}</p>}
       {!user && <div className="[&>div:not(:empty)]:mt-3"><RobotCheck ref={robotRef} quiet lang={lang} onToken={(tk) => { token.current = tk; if (tk) down.current = false; }} onFail={() => { down.current = true; }} /></div>}
       {error && <p role="alert" className={alertBox}>{error}</p>}
       <div className="mt-3 flex flex-col sm:mt-4 gap-2.5 sm:flex-row">
-        <button type="submit" disabled={busy} className={primary} data-testid="free-go">{busy ? QUIZ_UI[lang].starting : invite ? fr.take : g.playNow}</button>
+        <button type="submit" disabled={busy || !live} className={primary} data-testid="free-go">{busy ? QUIZ_UI[lang].starting : invite ? fr.take : mine ? playForLabel(lang, mine.iso, mine.name, g.playNow) : g.playNow}</button>
         <button type="button" onClick={onKnown} disabled={busy} className={secondary} data-testid="free-known">{g.haveAccount}</button>
         {invite && <button type="button" onClick={onLater} disabled={busy} className={secondary}>{fr.later}</button>}
       </div>
@@ -179,6 +209,42 @@ export function OtherPlayer({ lang, username, onLeave }: { lang: QuizLang; usern
       <div className="mt-2.5 flex flex-wrap gap-2.5">
         <button type="button" onClick={onLeave} className={secondary} data-testid="other-yes">{f.otherYes}</button>
         <button type="button" onClick={() => setAsk(false)} className={secondary}>{f.otherNo}</button>
+      </div>
+    </div>
+  );
+}
+
+// Le pays proposé d'avance était le mauvais : le corriger, jusqu'à la troisième partie (migration 104).
+export function CountryFix({ lang, countries, sb, current, onSaved }: { lang: QuizLang; countries: Country[]; sb: SupabaseClient | null; current: string | null | undefined; onSaved: (id: string) => void }) {
+  const sh = QUIZ_SHEET_UI[lang], g = QUIZ_GUEST_UI[lang];
+  const [open, setOpen] = useState(false);
+  const [nat, setNat] = useState(current ?? '');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  if (!open) return <button type="button" onClick={() => { setNat(current ?? ''); setError(''); setOpen(true); }} className="mt-2 flex min-h-[44px] items-center text-left text-[14px] font-medium text-accent hover:underline" data-testid="nat-open">{sh.wrong}</button>;
+  const list = countries.map((c) => ({ id: c.id, iso: c.iso, name: countryName(c.iso, lang, c.name) })).sort((a, b) => a.name.localeCompare(b.name, localeOf(lang)));
+  const save = async () => {
+    if (!sb || busy) return;
+    if (nat === current) return setOpen(false);
+    setBusy(true);
+    const { error: err } = await sb.rpc('quiz_change_nationality', { p_nat: nat });
+    setBusy(false);
+    if (err) return setError(sh.failed);
+    setOpen(false);
+    onSaved(nat);
+  };
+  return (
+    <div className="mt-3 rounded-lg border border-borderStrong px-4 py-3" data-testid="nat-form">
+      <label className="block text-[14px] font-medium text-text">{g.country}
+        <select value={nat} onChange={(e) => setNat(e.target.value)} className={field} data-testid="nat-select">
+          {list.map((c) => <option key={c.id} value={c.id}>{`${flagEmoji(c.iso)} ${c.name}`.trim()}</option>)}
+        </select>
+      </label>
+      <p className="mt-2 text-[13.5px] text-textSecondary">{sh.wrongNote}</p>
+      {error && <p role="alert" className={alertBox}>{error}</p>}
+      <div className="mt-3 flex flex-wrap gap-2.5">
+        <button type="button" onClick={save} disabled={busy} className={primary} data-testid="nat-save">{sh.save}</button>
+        <button type="button" onClick={() => setOpen(false)} disabled={busy} className={secondary}>{QUIZ_FREE_UI[lang].notNow}</button>
       </div>
     </div>
   );
