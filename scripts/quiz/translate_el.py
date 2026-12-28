@@ -253,6 +253,7 @@ def build(seeds):
             if not all(re.fullmatch(r'[0-9 .,-]+', str(o)) for o in q['options']):
                 item['options'] = [(opts[o] if opts is not None and (o in opts or isinstance(opts, Keep)) else NAMES[o]) for o in q['options']]
                 assert len(set(item['options'])) == 4, (lot, q['question'], item['options'])
+                item['en'] = q['options']   # réponses anglaises du fichier : la migration 105 les compare à celles de la base avant de charger
             out.append(item)
     assert len({x['question'] for x in out}) == len(out)
     return out

@@ -103,6 +103,12 @@
    "Europa",
    "Ameryka Północna",
    "Oceania"
+  ],
+  "en": [
+   "Africa",
+   "Europe",
+   "North America",
+   "Oceania"
   ]
  },
  {
@@ -113,6 +119,12 @@
    "Afryka",
    "Azja",
    "Ameryka Południowa",
+   "Oceania"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "South America",
    "Oceania"
   ]
  },
@@ -125,6 +137,12 @@
    "Europa",
    "Ameryka Południowa",
    "Oceania"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "South America",
+   "Oceania"
   ]
  },
  {
@@ -136,6 +154,12 @@
    "Azja",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -146,6 +170,12 @@
    "Azja",
    "Europa",
    "Ameryka Północna",
+   "Oceania"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "North America",
    "Oceania"
   ]
  },
@@ -158,6 +188,12 @@
    "Azja",
    "Europa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "North America"
   ]
  },
  {
@@ -169,6 +205,12 @@
    "Europa",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "Europe",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -180,6 +222,12 @@
    "Azja",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -191,6 +239,12 @@
    "Azja",
    "Europa",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "South America"
   ]
  },
  {
@@ -202,6 +256,12 @@
    "Europa",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "Europe",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -212,6 +272,12 @@
    "Azja",
    "Europa",
    "Ameryka Południowa",
+   "Oceania"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "South America",
    "Oceania"
   ]
  },
@@ -224,6 +290,12 @@
    "Azja",
    "Europa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "North America"
   ]
  },
  {
@@ -235,6 +307,12 @@
    "Azja",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -246,6 +324,12 @@
    "Azja",
    "Europa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "North America"
   ]
  },
  {
@@ -257,6 +341,12 @@
    "Europa",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -268,6 +358,12 @@
    "Azja",
    "Europa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "Europe",
+   "North America"
   ]
  },
  {
@@ -278,6 +374,12 @@
    "Afryka",
    "Azja",
    "Europa",
+   "Oceania"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "Europe",
    "Oceania"
   ]
  },
@@ -290,6 +392,12 @@
    "Europa",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -300,6 +408,12 @@
    "Afryka",
    "Azja",
    "Ameryka Północna",
+   "Oceania"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "North America",
    "Oceania"
   ]
  },
@@ -312,6 +426,12 @@
    "Ameryka Północna",
    "Ameryka Południowa",
    "Oceania"
+  ],
+  "en": [
+   "Europe",
+   "North America",
+   "South America",
+   "Oceania"
   ]
  },
  {
@@ -323,6 +443,12 @@
    "Korea Południowa",
    "Chiny",
    "Filipiny"
+  ],
+  "en": [
+   "Japan",
+   "South Korea",
+   "China",
+   "Philippines"
   ]
  },
  {
@@ -334,6 +460,12 @@
    "Tanzania",
    "Uganda",
    "Kenia"
+  ],
+  "en": [
+   "Ethiopia",
+   "Tanzania",
+   "Uganda",
+   "Kenya"
   ]
  },
  {
@@ -344,6 +476,12 @@
    "Hiszpania",
    "Włochy",
    "Grecja",
+   "Malta"
+  ],
+  "en": [
+   "Spain",
+   "Italy",
+   "Greece",
    "Malta"
   ]
  },
@@ -356,6 +494,12 @@
    "Chile",
    "Boliwia",
    "Argentyna"
+  ],
+  "en": [
+   "Peru",
+   "Chile",
+   "Bolivia",
+   "Argentina"
   ]
  },
  {
@@ -367,6 +511,12 @@
    "Norwegia",
    "Stany Zjednoczone",
    "Rosja"
+  ],
+  "en": [
+   "Canada",
+   "Norway",
+   "United States",
+   "Russia"
   ]
  },
  {
@@ -378,6 +528,12 @@
    "Australia",
    "Polska",
    "Republika Południowej Afryki"
+  ],
+  "en": [
+   "New Zealand",
+   "Australia",
+   "Poland",
+   "South Africa"
   ]
  },
  {
@@ -389,6 +545,12 @@
    "Kolumbia",
    "Chile",
    "Meksyk"
+  ],
+  "en": [
+   "Brazil",
+   "Colombia",
+   "Chile",
+   "Mexico"
   ]
  },
  {
@@ -400,6 +562,12 @@
    "Tajlandia",
    "Malezja",
    "Indonezja"
+  ],
+  "en": [
+   "Philippines",
+   "Thailand",
+   "Malaysia",
+   "Indonesia"
   ]
  },
  {
@@ -411,6 +579,12 @@
    "Chiny",
    "Indie",
    "Pakistan"
+  ],
+  "en": [
+   "Iran",
+   "China",
+   "India",
+   "Pakistan"
   ]
  },
  {
@@ -421,6 +595,12 @@
    "Rosja",
    "Kazachstan",
    "Kanada",
+   "Mongolia"
+  ],
+  "en": [
+   "Russia",
+   "Kazakhstan",
+   "Canada",
    "Mongolia"
   ]
  },
@@ -583,6 +763,12 @@
    "Hiszpania",
    "Grecja",
    "Włochy"
+  ],
+  "en": [
+   "Turkey",
+   "Spain",
+   "Greece",
+   "Italy"
   ]
  },
  {
@@ -593,6 +779,12 @@
    "Kolumbia",
    "Gwatemala",
    "Meksyk",
+   "Peru"
+  ],
+  "en": [
+   "Colombia",
+   "Guatemala",
+   "Mexico",
    "Peru"
   ]
  },
@@ -605,6 +797,12 @@
    "Norwegia",
    "Wielka Brytania",
    "Irlandia"
+  ],
+  "en": [
+   "Iceland",
+   "Norway",
+   "United Kingdom",
+   "Ireland"
   ]
  },
  {
@@ -616,6 +814,12 @@
    "Turcja",
    "Rosja",
    "Gruzja"
+  ],
+  "en": [
+   "Iran",
+   "Turkey",
+   "Russia",
+   "Georgia"
   ]
  },
  {
@@ -626,6 +830,12 @@
    "Gruzja",
    "Turcja",
    "Grecja",
+   "Iran"
+  ],
+  "en": [
+   "Georgia",
+   "Turkey",
+   "Greece",
    "Iran"
   ]
  },
@@ -638,6 +848,12 @@
    "Hiszpania",
    "Maroko",
    "Portugalia"
+  ],
+  "en": [
+   "Italy",
+   "Spain",
+   "Morocco",
+   "Portugal"
   ]
  },
  {
@@ -649,6 +865,12 @@
    "Węgry",
    "Austria",
    "Chorwacja"
+  ],
+  "en": [
+   "Romania",
+   "Hungary",
+   "Austria",
+   "Croatia"
   ]
  },
  {
@@ -660,6 +882,12 @@
    "Rosja",
    "Norwegia",
    "Finlandia"
+  ],
+  "en": [
+   "Sweden",
+   "Russia",
+   "Norway",
+   "Finland"
   ]
  },
  {
@@ -671,6 +899,12 @@
    "Wielka Brytania",
    "Dania",
    "Irlandia"
+  ],
+  "en": [
+   "Iceland",
+   "United Kingdom",
+   "Denmark",
+   "Ireland"
   ]
  },
  {
@@ -682,6 +916,12 @@
    "Nowa Zelandia",
    "Stany Zjednoczone",
    "Kanada"
+  ],
+  "en": [
+   "Mexico",
+   "New Zealand",
+   "United States",
+   "Canada"
   ]
  },
  {
@@ -692,6 +932,12 @@
    "Australia",
    "Japonia",
    "Nowa Zelandia",
+   "Chile"
+  ],
+  "en": [
+   "Australia",
+   "Japan",
+   "New Zealand",
    "Chile"
   ]
  },
@@ -704,6 +950,12 @@
    "Tajlandia",
    "Malezja",
    "Kambodża"
+  ],
+  "en": [
+   "Vietnam",
+   "Thailand",
+   "Malaysia",
+   "Cambodia"
   ]
  },
  {
@@ -715,6 +967,12 @@
    "Korea Południowa",
    "Japonia",
    "Wietnam"
+  ],
+  "en": [
+   "China",
+   "South Korea",
+   "Japan",
+   "Vietnam"
   ]
  },
  {
@@ -725,6 +983,12 @@
    "Iran",
    "Kazachstan",
    "Turcja",
+   "Armenia"
+  ],
+  "en": [
+   "Iran",
+   "Kazakhstan",
+   "Turkey",
    "Armenia"
   ]
  },
@@ -737,6 +1001,12 @@
    "Kazachstan",
    "Iran",
    "Kirgistan"
+  ],
+  "en": [
+   "Mongolia",
+   "Kazakhstan",
+   "Iran",
+   "Kyrgyzstan"
   ]
  },
  {
@@ -748,6 +1018,12 @@
    "Australia",
    "Wielka Brytania",
    "Nowa Zelandia"
+  ],
+  "en": [
+   "Indonesia",
+   "Australia",
+   "United Kingdom",
+   "New Zealand"
   ]
  },
  {
@@ -759,6 +1035,12 @@
    "Grecja",
    "Włochy",
    "Chorwacja"
+  ],
+  "en": [
+   "Turkey",
+   "Greece",
+   "Italy",
+   "Croatia"
   ]
  },
  {
@@ -770,6 +1052,12 @@
    "Hiszpania",
    "Włochy",
    "Francja"
+  ],
+  "en": [
+   "Greece",
+   "Spain",
+   "Italy",
+   "France"
   ]
  },
  {
@@ -781,6 +1069,12 @@
    "Hiszpania",
    "Francja",
    "Włochy"
+  ],
+  "en": [
+   "Greece",
+   "Spain",
+   "France",
+   "Italy"
   ]
  },
  {
@@ -792,6 +1086,12 @@
    "Malezja",
    "Indonezja",
    "Japonia"
+  ],
+  "en": [
+   "Philippines",
+   "Malaysia",
+   "Indonesia",
+   "Japan"
   ]
  },
  {
@@ -803,6 +1103,12 @@
    "Filipiny",
    "Wietnam",
    "Japonia"
+  ],
+  "en": [
+   "China",
+   "Philippines",
+   "Vietnam",
+   "Japan"
   ]
  },
  {
@@ -814,6 +1120,12 @@
    "Australia",
    "Kanada",
    "Stany Zjednoczone"
+  ],
+  "en": [
+   "United Kingdom",
+   "Australia",
+   "Canada",
+   "United States"
   ]
  },
  {
@@ -825,6 +1137,12 @@
    "Rosja",
    "Norwegia",
    "Kanada"
+  ],
+  "en": [
+   "Iceland",
+   "Russia",
+   "Norway",
+   "Canada"
   ]
  },
  {
@@ -836,6 +1154,12 @@
    "Chiny",
    "Rosja",
    "Japonia"
+  ],
+  "en": [
+   "United States",
+   "China",
+   "Russia",
+   "Japan"
   ]
  },
  {
@@ -846,6 +1170,12 @@
    "Grecja",
    "Maroko",
    "Turcja",
+   "Iran"
+  ],
+  "en": [
+   "Greece",
+   "Morocco",
+   "Turkey",
    "Iran"
   ]
  },
@@ -858,6 +1188,12 @@
    "Chorwacja",
    "Turcja",
    "Włochy"
+  ],
+  "en": [
+   "Greece",
+   "Croatia",
+   "Turkey",
+   "Italy"
   ]
  },
  {
@@ -869,6 +1205,12 @@
    "Włochy",
    "Portugalia",
    "Francja"
+  ],
+  "en": [
+   "Spain",
+   "Italy",
+   "Portugal",
+   "France"
   ]
  },
  {
@@ -879,6 +1221,12 @@
    "Meksyk",
    "Hiszpania",
    "Kolumbia",
+   "Peru"
+  ],
+  "en": [
+   "Mexico",
+   "Spain",
+   "Colombia",
    "Peru"
   ]
  },
@@ -891,6 +1239,12 @@
    "Stany Zjednoczone",
    "Hiszpania",
    "Meksyk"
+  ],
+  "en": [
+   "Chile",
+   "United States",
+   "Spain",
+   "Mexico"
   ]
  },
  {
@@ -902,6 +1256,12 @@
    "Kanada",
    "Finlandia",
    "Stany Zjednoczone"
+  ],
+  "en": [
+   "Russia",
+   "Canada",
+   "Finland",
+   "United States"
   ]
  },
  {
@@ -912,6 +1272,12 @@
    "Etiopia",
    "Maroko",
    "Kenia",
+   "Tanzania"
+  ],
+  "en": [
+   "Ethiopia",
+   "Morocco",
+   "Kenya",
    "Tanzania"
   ]
  },
@@ -924,6 +1290,12 @@
    "Dania",
    "Finlandia",
    "Norwegia"
+  ],
+  "en": [
+   "Sweden",
+   "Denmark",
+   "Finland",
+   "Norway"
   ]
  },
  {
@@ -935,6 +1307,12 @@
    "Portugalia",
    "Włochy",
    "Grecja"
+  ],
+  "en": [
+   "Spain",
+   "Portugal",
+   "Italy",
+   "Greece"
   ]
  },
  {
@@ -946,6 +1324,12 @@
    "Filipiny",
    "Japonia",
    "Chiny"
+  ],
+  "en": [
+   "South Korea",
+   "Philippines",
+   "Japan",
+   "China"
   ]
  },
  {
@@ -957,6 +1341,12 @@
    "Włochy",
    "Austria",
    "Węgry"
+  ],
+  "en": [
+   "Romania",
+   "Italy",
+   "Austria",
+   "Hungary"
   ]
  },
  {
@@ -968,6 +1358,12 @@
    "Stany Zjednoczone",
    "Nowa Zelandia",
    "Kanada"
+  ],
+  "en": [
+   "Australia",
+   "United States",
+   "New Zealand",
+   "Canada"
   ]
  },
  {
@@ -979,6 +1375,12 @@
    "Antarktyda",
    "Oceania",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Asia",
+   "Antarctica",
+   "Oceania",
+   "South America"
   ]
  },
  {
@@ -990,6 +1392,12 @@
    "Ras Daszan",
    "Kilimandżaro",
    "Góra Stanleya"
+  ],
+  "en": [
+   "Mount Kenya",
+   "Ras Dejen",
+   "Kilimanjaro",
+   "Mount Stanley"
   ]
  },
  {
@@ -1001,6 +1409,12 @@
    "Elbrus",
    "Aconcagua",
    "Kilimandżaro"
+  ],
+  "en": [
+   "Denali",
+   "Mount Elbrus",
+   "Aconcagua",
+   "Kilimanjaro"
   ]
  },
  {
@@ -1232,6 +1646,12 @@
    "Francja",
    "Włochy",
    "Hiszpania"
+  ],
+  "en": [
+   "Germany",
+   "France",
+   "Italy",
+   "Spain"
   ]
  },
  {
@@ -1243,6 +1663,12 @@
    "Dania",
    "Holandia",
    "Irlandia"
+  ],
+  "en": [
+   "United Kingdom",
+   "Denmark",
+   "Netherlands",
+   "Ireland"
   ]
  },
  {
@@ -1254,6 +1680,12 @@
    "Rosja",
    "Polska",
    "Turcja"
+  ],
+  "en": [
+   "Finland",
+   "Russia",
+   "Poland",
+   "Turkey"
   ]
  },
  {
@@ -1265,6 +1697,12 @@
    "Wietnam",
    "Indie",
    "Japonia"
+  ],
+  "en": [
+   "China",
+   "Vietnam",
+   "India",
+   "Japan"
   ]
  },
  {
@@ -1276,6 +1714,12 @@
    "Kanada",
    "Australia",
    "Meksyk"
+  ],
+  "en": [
+   "United States",
+   "Canada",
+   "Australia",
+   "Mexico"
   ]
  },
  {
@@ -1287,6 +1731,12 @@
    "Nowa Zelandia",
    "Wielka Brytania",
    "Kanada"
+  ],
+  "en": [
+   "Australia",
+   "New Zealand",
+   "United Kingdom",
+   "Canada"
   ]
  },
  {
@@ -1298,6 +1748,12 @@
    "Rumunia",
    "Niemcy",
    "Węgry"
+  ],
+  "en": [
+   "Poland",
+   "Romania",
+   "Germany",
+   "Hungary"
   ]
  },
  {
@@ -1309,6 +1765,12 @@
    "Hiszpania",
    "Francja",
    "Grecja"
+  ],
+  "en": [
+   "Italy",
+   "Spain",
+   "France",
+   "Greece"
   ]
  },
  {
@@ -1320,6 +1782,12 @@
    "Włochy",
    "Hiszpania",
    "Portugalia"
+  ],
+  "en": [
+   "France",
+   "Italy",
+   "Spain",
+   "Portugal"
   ]
  },
  {
@@ -1331,6 +1799,12 @@
    "Niemcy",
    "Włochy",
    "Francja"
+  ],
+  "en": [
+   "Spain",
+   "Germany",
+   "Italy",
+   "France"
   ]
  },
  {
@@ -1342,6 +1816,12 @@
    "Irlandia",
    "Wielka Brytania",
    "Islandia"
+  ],
+  "en": [
+   "Canada",
+   "Ireland",
+   "United Kingdom",
+   "Iceland"
   ]
  },
  {
@@ -1352,6 +1832,12 @@
    "Japonia",
    "Korea Południowa",
    "Chiny",
+   "Mongolia"
+  ],
+  "en": [
+   "Japan",
+   "South Korea",
+   "China",
    "Mongolia"
   ]
  },
@@ -1364,6 +1850,12 @@
    "Mongolia",
    "Finlandia",
    "Rosja"
+  ],
+  "en": [
+   "Canada",
+   "Mongolia",
+   "Finland",
+   "Russia"
   ]
  },
  {
@@ -1375,6 +1867,12 @@
    "Indie",
    "Wietnam",
    "Mjanma (Birma)"
+  ],
+  "en": [
+   "Thailand",
+   "India",
+   "Vietnam",
+   "Myanmar"
   ]
  },
  {
@@ -1386,6 +1884,12 @@
    "Wietnam",
    "Tajlandia",
    "Malezja"
+  ],
+  "en": [
+   "Myanmar",
+   "Vietnam",
+   "Thailand",
+   "Malaysia"
   ]
  },
  {
@@ -1397,6 +1901,12 @@
    "Peru",
    "Kolumbia",
    "Meksyk"
+  ],
+  "en": [
+   "Spain",
+   "Peru",
+   "Colombia",
+   "Mexico"
   ]
  },
  {
@@ -1408,6 +1918,12 @@
    "Hiszpania",
    "Meksyk",
    "Portugalia"
+  ],
+  "en": [
+   "Morocco",
+   "Spain",
+   "Mexico",
+   "Portugal"
   ]
  },
  {
@@ -1419,6 +1935,12 @@
    "Kanada",
    "Meksyk",
    "Wielka Brytania"
+  ],
+  "en": [
+   "United States",
+   "Canada",
+   "Mexico",
+   "United Kingdom"
   ]
  },
  {
@@ -1429,6 +1951,12 @@
    "Australia",
    "Nowa Zelandia",
    "Japonia",
+   "Chile"
+  ],
+  "en": [
+   "Australia",
+   "New Zealand",
+   "Japan",
    "Chile"
   ]
  },
@@ -1441,6 +1969,12 @@
    "Australia",
    "Republika Południowej Afryki",
    "Holandia"
+  ],
+  "en": [
+   "Kenya",
+   "Australia",
+   "South Africa",
+   "Netherlands"
   ]
  },
  {
@@ -1452,6 +1986,12 @@
    "Grecja",
    "Francja",
    "Włochy"
+  ],
+  "en": [
+   "Turkey",
+   "Greece",
+   "France",
+   "Italy"
   ]
  },
  {
@@ -1463,6 +2003,12 @@
    "Peru",
    "Kolumbia",
    "Brazylia"
+  ],
+  "en": [
+   "Mexico",
+   "Peru",
+   "Colombia",
+   "Brazil"
   ]
  },
  {
@@ -1473,6 +2019,12 @@
    "Afryka",
    "Europa",
    "Ameryka Południowa",
+   "Oceania"
+  ],
+  "en": [
+   "Africa",
+   "Europe",
+   "South America",
    "Oceania"
   ]
  },
@@ -1485,6 +2037,12 @@
    "Ameryka Południowa",
    "Europa",
    "Oceania"
+  ],
+  "en": [
+   "North America",
+   "South America",
+   "Europe",
+   "Oceania"
   ]
  },
  {
@@ -1496,6 +2054,12 @@
    "Azja",
    "Europa",
    "Afryka"
+  ],
+  "en": [
+   "South America",
+   "Asia",
+   "Europe",
+   "Africa"
   ]
  },
  {
@@ -1507,6 +2071,12 @@
    "Europa",
    "Ameryka Południowa",
    "Azja"
+  ],
+  "en": [
+   "Africa",
+   "Europe",
+   "South America",
+   "Asia"
   ]
  },
  {
@@ -1518,6 +2088,12 @@
    "Oceania",
    "Ameryka Południowa",
    "Afryka"
+  ],
+  "en": [
+   "Europe",
+   "Oceania",
+   "South America",
+   "Africa"
   ]
  },
  {
@@ -1529,6 +2105,12 @@
    "Afryka",
    "Ameryka Południowa",
    "Azja"
+  ],
+  "en": [
+   "Oceania",
+   "Africa",
+   "South America",
+   "Asia"
   ]
  },
  {
@@ -1540,6 +2122,12 @@
    "Afryka",
    "Ameryka Południowa",
    "Europa"
+  ],
+  "en": [
+   "Asia",
+   "Africa",
+   "South America",
+   "Europe"
   ]
  },
  {
@@ -1551,6 +2139,12 @@
    "Afryka",
    "Ameryka Południowa",
    "Europa"
+  ],
+  "en": [
+   "North America",
+   "Africa",
+   "South America",
+   "Europe"
   ]
  },
  {
@@ -1562,6 +2156,12 @@
    "Afryka",
    "Ameryka Południowa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Asia",
+   "Africa",
+   "South America",
+   "North America"
   ]
  },
  {
@@ -1572,6 +2172,12 @@
    "Europa",
    "Ameryka Południowa",
    "Azja",
+   "Oceania"
+  ],
+  "en": [
+   "Europe",
+   "South America",
+   "Asia",
    "Oceania"
   ]
  },
@@ -1584,6 +2190,12 @@
    "Azja",
    "Afryka",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Oceania",
+   "Asia",
+   "Africa",
+   "South America"
   ]
  },
  {
@@ -1760,6 +2372,12 @@
    "Azja",
    "Afryka",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Europe",
+   "Asia",
+   "Africa",
+   "South America"
   ]
  },
  {
@@ -1771,6 +2389,12 @@
    "Azja",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -1782,6 +2406,12 @@
    "Ameryka Południowa",
    "Ameryka Północna",
    "Azja"
+  ],
+  "en": [
+   "Europe",
+   "South America",
+   "North America",
+   "Asia"
   ]
  },
  {
@@ -1793,6 +2423,12 @@
    "Europa",
    "Azja",
    "Afryka"
+  ],
+  "en": [
+   "North America",
+   "Europe",
+   "Asia",
+   "Africa"
   ]
  },
  {
@@ -1804,6 +2440,12 @@
    "Ameryka Północna",
    "Europa",
    "Azja"
+  ],
+  "en": [
+   "South America",
+   "North America",
+   "Europe",
+   "Asia"
   ]
  },
  {
@@ -1815,6 +2457,12 @@
    "Ameryka Południowa",
    "Afryka",
    "Azja"
+  ],
+  "en": [
+   "Oceania",
+   "South America",
+   "Africa",
+   "Asia"
   ]
  },
  {
@@ -1826,6 +2474,12 @@
    "Oceania",
    "Afryka",
    "Europa"
+  ],
+  "en": [
+   "North America",
+   "Oceania",
+   "Africa",
+   "Europe"
   ]
  },
  {
@@ -1837,6 +2491,12 @@
    "Oceania",
    "Azja",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Europe",
+   "Oceania",
+   "Asia",
+   "South America"
   ]
  },
  {
@@ -1848,6 +2508,12 @@
    "Afryka",
    "Ameryka Południowa",
    "Europa"
+  ],
+  "en": [
+   "Oceania",
+   "Africa",
+   "South America",
+   "Europe"
   ]
  },
  {
@@ -1858,6 +2524,12 @@
    "Europa",
    "Afryka",
    "Ameryka Północna",
+   "Oceania"
+  ],
+  "en": [
+   "Europe",
+   "Africa",
+   "North America",
    "Oceania"
   ]
  },
@@ -1870,6 +2542,12 @@
    "Ameryka Południowa",
    "Afryka",
    "Europa"
+  ],
+  "en": [
+   "Oceania",
+   "South America",
+   "Africa",
+   "Europe"
   ]
  },
  {
@@ -1881,6 +2559,12 @@
    "Azja",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Oceania",
+   "Asia",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -1892,6 +2576,12 @@
    "Ameryka Południowa",
    "Azja",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Oceania",
+   "South America",
+   "Asia",
+   "North America"
   ]
  },
  {
@@ -1903,6 +2593,12 @@
    "Ameryka Północna",
    "Europa",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "North America",
+   "Europe",
+   "South America"
   ]
  },
  {
@@ -1914,6 +2610,12 @@
    "Ameryka Północna",
    "Oceania",
    "Europa"
+  ],
+  "en": [
+   "Africa",
+   "North America",
+   "Oceania",
+   "Europe"
   ]
  },
  {
@@ -1924,6 +2626,12 @@
    "Azja",
    "Afryka",
    "Ameryka Północna",
+   "Oceania"
+  ],
+  "en": [
+   "Asia",
+   "Africa",
+   "North America",
    "Oceania"
   ]
  },
@@ -1936,6 +2644,12 @@
    "Ameryka Północna",
    "Europa",
    "Afryka"
+  ],
+  "en": [
+   "South America",
+   "North America",
+   "Europe",
+   "Africa"
   ]
  },
  {
@@ -1947,6 +2661,12 @@
    "Ameryka Północna",
    "Afryka",
    "Europa"
+  ],
+  "en": [
+   "South America",
+   "North America",
+   "Africa",
+   "Europe"
   ]
  },
  {
@@ -1958,6 +2678,12 @@
    "Ameryka Południowa",
    "Afryka",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Asia",
+   "South America",
+   "Africa",
+   "North America"
   ]
  },
  {
@@ -1969,6 +2695,12 @@
    "Europa",
    "Ameryka Północna",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "North America",
+   "South America"
   ]
  },
  {
@@ -1980,6 +2712,12 @@
    "Ameryka Północna",
    "Europa",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "North America",
+   "Europe",
+   "South America"
   ]
  },
  {
@@ -1991,6 +2729,12 @@
    "Afryka",
    "Oceania",
    "Azja"
+  ],
+  "en": [
+   "North America",
+   "Africa",
+   "Oceania",
+   "Asia"
   ]
  },
  {
@@ -2002,6 +2746,12 @@
    "Europa",
    "Azja",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Oceania",
+   "Europe",
+   "Asia",
+   "South America"
   ]
  },
  {
@@ -2013,6 +2763,12 @@
    "Ameryka Północna",
    "Europa",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Oceania",
+   "North America",
+   "Europe",
+   "South America"
   ]
  },
  {
@@ -2024,6 +2780,12 @@
    "Ameryka Północna",
    "Oceania",
    "Afryka"
+  ],
+  "en": [
+   "Asia",
+   "North America",
+   "Oceania",
+   "Africa"
   ]
  },
  {
@@ -2031,6 +2793,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Zjawa”?",
   "options": [
+   "Brad Pitt",
+   "Tom Cruise",
+   "Leonardo DiCaprio",
+   "Tom Hanks"
+  ],
+  "en": [
    "Brad Pitt",
    "Tom Cruise",
    "Leonardo DiCaprio",
@@ -2046,6 +2814,12 @@
    "Leonardo DiCaprio",
    "Brad Pitt",
    "Jack Nicholson"
+  ],
+  "en": [
+   "Joaquin Phoenix",
+   "Leonardo DiCaprio",
+   "Brad Pitt",
+   "Jack Nicholson"
   ]
  },
  {
@@ -2053,6 +2827,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Gladiator”?",
   "options": [
+   "Mel Gibson",
+   "Brad Pitt",
+   "Tom Cruise",
+   "Russell Crowe"
+  ],
+  "en": [
    "Mel Gibson",
    "Brad Pitt",
    "Tom Cruise",
@@ -2068,6 +2848,12 @@
    "Tom Hanks",
    "Dustin Hoffman",
    "Nicolas Cage"
+  ],
+  "en": [
+   "Tom Cruise",
+   "Tom Hanks",
+   "Dustin Hoffman",
+   "Nicolas Cage"
   ]
  },
  {
@@ -2075,6 +2861,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Milczenie owiec”?",
   "options": [
+   "Jack Nicholson",
+   "Gary Oldman",
+   "Anthony Hopkins",
+   "Al Pacino"
+  ],
+  "en": [
    "Jack Nicholson",
    "Gary Oldman",
    "Anthony Hopkins",
@@ -2090,6 +2882,12 @@
    "Robert De Niro",
    "Jack Nicholson",
    "Dustin Hoffman"
+  ],
+  "en": [
+   "Marlon Brando",
+   "Robert De Niro",
+   "Jack Nicholson",
+   "Dustin Hoffman"
   ]
  },
  {
@@ -2097,6 +2895,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Bohemian Rhapsody”?",
   "options": [
+   "Eddie Redmayne",
+   "Cillian Murphy",
+   "Colin Firth",
+   "Rami Malek"
+  ],
+  "en": [
    "Eddie Redmayne",
    "Cillian Murphy",
    "Colin Firth",
@@ -2112,6 +2916,12 @@
    "Cillian Murphy",
    "Gary Oldman",
    "Joaquin Phoenix"
+  ],
+  "en": [
+   "Matthew McConaughey",
+   "Cillian Murphy",
+   "Gary Oldman",
+   "Joaquin Phoenix"
   ]
  },
  {
@@ -2119,6 +2929,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Wieloryb”?",
   "options": [
+   "Russell Crowe",
+   "Will Smith",
+   "Brendan Fraser",
+   "Nicolas Cage"
+  ],
+  "en": [
    "Russell Crowe",
    "Will Smith",
    "Brendan Fraser",
@@ -2134,6 +2950,12 @@
    "Eddie Redmayne",
    "Gary Oldman",
    "Anthony Hopkins"
+  ],
+  "en": [
+   "Colin Firth",
+   "Eddie Redmayne",
+   "Gary Oldman",
+   "Anthony Hopkins"
   ]
  },
  {
@@ -2141,6 +2963,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Pianista”?",
   "options": [
+   "Jean Dujardin",
+   "Daniel Day-Lewis",
+   "Rami Malek",
+   "Adrien Brody"
+  ],
+  "en": [
    "Jean Dujardin",
    "Daniel Day-Lewis",
    "Rami Malek",
@@ -2156,6 +2984,12 @@
    "Jack Nicholson",
    "Robert De Niro",
    "Dustin Hoffman"
+  ],
+  "en": [
+   "Al Pacino",
+   "Jack Nicholson",
+   "Robert De Niro",
+   "Dustin Hoffman"
   ]
  },
  {
@@ -2163,6 +2997,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Rain Man”?",
   "options": [
+   "Tom Cruise",
+   "Robert De Niro",
+   "Dustin Hoffman",
+   "Tom Hanks"
+  ],
+  "en": [
    "Tom Cruise",
    "Robert De Niro",
    "Dustin Hoffman",
@@ -2178,6 +3018,12 @@
    "Colin Firth",
    "Anthony Hopkins",
    "Ben Kingsley"
+  ],
+  "en": [
+   "Gary Oldman",
+   "Colin Firth",
+   "Anthony Hopkins",
+   "Ben Kingsley"
   ]
  },
  {
@@ -2185,6 +3031,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Artysta”?",
   "options": [
+   "Adrien Brody",
+   "Colin Firth",
+   "Daniel Day-Lewis",
+   "Jean Dujardin"
+  ],
+  "en": [
    "Adrien Brody",
    "Colin Firth",
    "Daniel Day-Lewis",
@@ -2200,6 +3052,12 @@
    "Ben Kingsley",
    "Anthony Hopkins",
    "Al Pacino"
+  ],
+  "en": [
+   "Daniel Day-Lewis",
+   "Ben Kingsley",
+   "Anthony Hopkins",
+   "Al Pacino"
   ]
  },
  {
@@ -2207,6 +3065,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Filadelfia”?",
   "options": [
+   "Al Pacino",
+   "Nicolas Cage",
+   "Tom Hanks",
+   "Daniel Day-Lewis"
+  ],
+  "en": [
    "Al Pacino",
    "Nicolas Cage",
    "Tom Hanks",
@@ -2222,6 +3086,12 @@
    "Scarlett Johansson",
    "Emma Stone",
    "Angelina Jolie"
+  ],
+  "en": [
+   "Natalie Portman",
+   "Scarlett Johansson",
+   "Emma Stone",
+   "Angelina Jolie"
   ]
  },
  {
@@ -2229,6 +3099,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „La La Land”?",
   "options": [
+   "Jennifer Lawrence",
+   "Natalie Portman",
+   "Scarlett Johansson",
+   "Emma Stone"
+  ],
+  "en": [
    "Jennifer Lawrence",
    "Natalie Portman",
    "Scarlett Johansson",
@@ -2244,6 +3120,12 @@
    "Julia Roberts",
    "Nicole Kidman",
    "Angelina Jolie"
+  ],
+  "en": [
+   "Sandra Bullock",
+   "Julia Roberts",
+   "Nicole Kidman",
+   "Angelina Jolie"
   ]
  },
  {
@@ -2251,6 +3133,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Niczego nie żałuję – Edith Piaf”?",
   "options": [
+   "Penélope Cruz",
+   "Kate Winslet",
+   "Marion Cotillard",
+   "Natalie Portman"
+  ],
+  "en": [
    "Penélope Cruz",
    "Kate Winslet",
    "Marion Cotillard",
@@ -2266,6 +3154,12 @@
    "Frances McDormand",
    "Sandra Bullock",
    "Cate Blanchett"
+  ],
+  "en": [
+   "Michelle Yeoh",
+   "Frances McDormand",
+   "Sandra Bullock",
+   "Cate Blanchett"
   ]
  },
  {
@@ -2273,6 +3167,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Królowa”?",
   "options": [
+   "Meryl Streep",
+   "Kate Winslet",
+   "Cate Blanchett",
+   "Helen Mirren"
+  ],
+  "en": [
    "Meryl Streep",
    "Kate Winslet",
    "Cate Blanchett",
@@ -2288,6 +3188,12 @@
    "Jodie Foster",
    "Kathy Bates",
    "Nicole Kidman"
+  ],
+  "en": [
+   "Julia Roberts",
+   "Jodie Foster",
+   "Kathy Bates",
+   "Nicole Kidman"
   ]
  },
  {
@@ -2295,6 +3201,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Monster”?",
   "options": [
+   "Hilary Swank",
+   "Angelina Jolie",
+   "Charlize Theron",
+   "Nicole Kidman"
+  ],
+  "en": [
    "Hilary Swank",
    "Angelina Jolie",
    "Charlize Theron",
@@ -2310,6 +3222,12 @@
    "Jodie Foster",
    "Meryl Streep",
    "Frances McDormand"
+  ],
+  "en": [
+   "Kathy Bates",
+   "Jodie Foster",
+   "Meryl Streep",
+   "Frances McDormand"
   ]
  },
  {
@@ -2317,6 +3235,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Za wszelką cenę”?",
   "options": [
+   "Charlize Theron",
+   "Jennifer Lawrence",
+   "Sandra Bullock",
+   "Hilary Swank"
+  ],
+  "en": [
    "Charlize Theron",
    "Jennifer Lawrence",
    "Sandra Bullock",
@@ -2332,6 +3256,12 @@
    "Nicole Kidman",
    "Gwyneth Paltrow",
    "Charlize Theron"
+  ],
+  "en": [
+   "Julia Roberts",
+   "Nicole Kidman",
+   "Gwyneth Paltrow",
+   "Charlize Theron"
   ]
  },
  {
@@ -2339,6 +3269,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Zakochany Szekspir”?",
   "options": [
+   "Cate Blanchett",
+   "Kate Winslet",
+   "Gwyneth Paltrow",
+   "Helen Mirren"
+  ],
+  "en": [
    "Cate Blanchett",
    "Kate Winslet",
    "Gwyneth Paltrow",
@@ -2354,6 +3290,12 @@
    "Meryl Streep",
    "Kathy Bates",
    "Jodie Foster"
+  ],
+  "en": [
+   "Frances McDormand",
+   "Meryl Streep",
+   "Kathy Bates",
+   "Jodie Foster"
   ]
  },
  {
@@ -2361,6 +3303,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Kabaret”?",
   "options": [
+   "Meryl Streep",
+   "Jodie Foster",
+   "Kathy Bates",
+   "Liza Minnelli"
+  ],
+  "en": [
    "Meryl Streep",
    "Jodie Foster",
    "Kathy Bates",
@@ -2376,6 +3324,12 @@
    "Frances McDormand",
    "Jodie Foster",
    "Gwyneth Paltrow"
+  ],
+  "en": [
+   "Hilary Swank",
+   "Frances McDormand",
+   "Jodie Foster",
+   "Gwyneth Paltrow"
   ]
  },
  {
@@ -2383,6 +3337,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara za reżyserię filmu „Titanic”?",
   "options": [
+   "Steven Spielberg",
+   "George Lucas",
+   "James Cameron",
+   "Ridley Scott"
+  ],
+  "en": [
    "Steven Spielberg",
    "George Lucas",
    "James Cameron",
@@ -2398,6 +3358,12 @@
    "Martin Scorsese",
    "Stanley Kubrick",
    "Clint Eastwood"
+  ],
+  "en": [
+   "Steven Spielberg",
+   "Martin Scorsese",
+   "Stanley Kubrick",
+   "Clint Eastwood"
   ]
  },
  {
@@ -2405,6 +3371,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara za reżyserię filmu „Władca Pierścieni: Powrót króla”?",
   "options": [
+   "George Lucas",
+   "James Cameron",
+   "Christopher Nolan",
+   "Peter Jackson"
+  ],
+  "en": [
    "George Lucas",
    "James Cameron",
    "Christopher Nolan",
@@ -2420,6 +3392,12 @@
    "Christopher Nolan",
    "Ridley Scott",
    "Martin Scorsese"
+  ],
+  "en": [
+   "Quentin Tarantino",
+   "Christopher Nolan",
+   "Ridley Scott",
+   "Martin Scorsese"
   ]
  },
  {
@@ -2427,6 +3405,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara za reżyserię filmu „Szeregowiec Ryan”?",
   "options": [
+   "Clint Eastwood",
+   "Mel Gibson",
+   "Steven Spielberg",
+   "Ridley Scott"
+  ],
+  "en": [
    "Clint Eastwood",
    "Mel Gibson",
    "Steven Spielberg",
@@ -2442,6 +3426,12 @@
    "Ang Lee",
    "Quentin Tarantino",
    "Guillermo del Toro"
+  ],
+  "en": [
+   "Bong Joon-ho",
+   "Ang Lee",
+   "Quentin Tarantino",
+   "Guillermo del Toro"
   ]
  },
  {
@@ -2449,6 +3439,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara za reżyserię filmu „Braveheart. Waleczne serce”?",
   "options": [
+   "Kevin Costner",
+   "Ridley Scott",
+   "Clint Eastwood",
+   "Mel Gibson"
+  ],
+  "en": [
    "Kevin Costner",
    "Ridley Scott",
    "Clint Eastwood",
@@ -2464,6 +3460,12 @@
    "Robert Zemeckis",
    "James Cameron",
    "Quentin Tarantino"
+  ],
+  "en": [
+   "Steven Spielberg",
+   "Robert Zemeckis",
+   "James Cameron",
+   "Quentin Tarantino"
   ]
  },
  {
@@ -2471,6 +3473,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara za reżyserię filmu „Infiltracja”?",
   "options": [
+   "Quentin Tarantino",
+   "Clint Eastwood",
+   "Martin Scorsese",
+   "Christopher Nolan"
+  ],
+  "en": [
    "Quentin Tarantino",
    "Clint Eastwood",
    "Martin Scorsese",
@@ -2486,6 +3494,12 @@
    "Alfonso Cuarón",
    "Peter Jackson",
    "Damien Chazelle"
+  ],
+  "en": [
+   "Guillermo del Toro",
+   "Alfonso Cuarón",
+   "Peter Jackson",
+   "Damien Chazelle"
   ]
  },
  {
@@ -2493,6 +3507,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara za reżyserię filmu „La La Land”?",
   "options": [
+   "Christopher Nolan",
+   "Quentin Tarantino",
+   "Ang Lee",
+   "Damien Chazelle"
+  ],
+  "en": [
    "Christopher Nolan",
    "Quentin Tarantino",
    "Ang Lee",
@@ -2508,6 +3528,12 @@
    "Ang Lee",
    "Peter Jackson",
    "James Cameron"
+  ],
+  "en": [
+   "Bong Joon-ho",
+   "Ang Lee",
+   "Peter Jackson",
+   "James Cameron"
   ]
  },
  {
@@ -2515,6 +3541,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara za reżyserię filmu „Grawitacja”?",
   "options": [
+   "Christopher Nolan",
+   "Ridley Scott",
+   "Alfonso Cuarón",
+   "James Cameron"
+  ],
+  "en": [
    "Christopher Nolan",
    "Ridley Scott",
    "Alfonso Cuarón",
@@ -2530,6 +3562,12 @@
    "Clint Eastwood",
    "Mel Gibson",
    "Martin Scorsese"
+  ],
+  "en": [
+   "Kevin Costner",
+   "Clint Eastwood",
+   "Mel Gibson",
+   "Martin Scorsese"
   ]
  },
  {
@@ -2537,6 +3575,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara za reżyserię filmu „Za wszelką cenę”?",
   "options": [
+   "Martin Scorsese",
+   "Kevin Costner",
+   "Robert Zemeckis",
+   "Clint Eastwood"
+  ],
+  "en": [
    "Martin Scorsese",
    "Kevin Costner",
    "Robert Zemeckis",
@@ -2552,6 +3596,12 @@
    "Titanic",
    "Gladiator",
    "Braveheart. Waleczne serce"
+  ],
+  "en": [
+   "Forrest Gump",
+   "Titanic",
+   "Gladiator",
+   "Braveheart"
   ]
  },
  {
@@ -2563,6 +3613,12 @@
    "Titanic",
    "Władca Pierścieni: Powrót króla",
    "Chicago"
+  ],
+  "en": [
+   "Gladiator",
+   "Titanic",
+   "The Lord of the Rings: The Return of the King",
+   "Chicago"
   ]
  },
  {
@@ -2570,6 +3626,12 @@
   "lang": "pl",
   "prompt": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2020 roku?",
   "options": [
+   "Parasite",
+   "Green Book",
+   "Nomadland",
+   "Moonlight"
+  ],
+  "en": [
    "Parasite",
    "Green Book",
    "Nomadland",
@@ -2585,6 +3647,12 @@
    "Wszystko wszędzie naraz",
    "CODA",
    "Oppenheimer"
+  ],
+  "en": [
+   "Anora",
+   "Everything Everywhere All at Once",
+   "CODA",
+   "Oppenheimer"
   ]
  },
  {
@@ -2594,6 +3662,12 @@
   "options": [
    "Rain Man",
    "Lista Schindlera",
+   "Titanic",
+   "American Beauty"
+  ],
+  "en": [
+   "Rain Man",
+   "Schindler’s List",
    "Titanic",
    "American Beauty"
   ]
@@ -2607,6 +3681,12 @@
    "Titanic",
    "Forrest Gump",
    "Tańczący z wilkami"
+  ],
+  "en": [
+   "The Silence of the Lambs",
+   "Titanic",
+   "Forrest Gump",
+   "Dances with Wolves"
   ]
  },
  {
@@ -2617,6 +3697,12 @@
    "Gladiator",
    "Piękny umysł",
    "Braveheart. Waleczne serce",
+   "Titanic"
+  ],
+  "en": [
+   "Gladiator",
+   "A Beautiful Mind",
+   "Braveheart",
    "Titanic"
   ]
  },
@@ -2629,6 +3715,12 @@
    "Rain Man",
    "Pluton",
    "Milczenie owiec"
+  ],
+  "en": [
+   "Schindler’s List",
+   "Rain Man",
+   "Platoon",
+   "The Silence of the Lambs"
   ]
  },
  {
@@ -2640,6 +3732,12 @@
    "Jedna bitwa po drugiej",
    "Oppenheimer",
    "Wszystko wszędzie naraz"
+  ],
+  "en": [
+   "Anora",
+   "One Battle After Another",
+   "Oppenheimer",
+   "Everything Everywhere All at Once"
   ]
  },
  {
@@ -2651,6 +3749,12 @@
    "Wszystko wszędzie naraz",
    "Anora",
    "CODA"
+  ],
+  "en": [
+   "Oppenheimer",
+   "Everything Everywhere All at Once",
+   "Anora",
+   "CODA"
   ]
  },
  {
@@ -2659,6 +3763,12 @@
   "prompt": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2023 roku?",
   "options": [
    "Wszystko wszędzie naraz",
+   "Nomadland",
+   "Oppenheimer",
+   "Parasite"
+  ],
+  "en": [
+   "Everything Everywhere All at Once",
    "Nomadland",
    "Oppenheimer",
    "Parasite"
@@ -2673,6 +3783,12 @@
    "Jak zostać królem",
    "Artysta",
    "Slumdog. Milioner z ulicy"
+  ],
+  "en": [
+   "The Departed",
+   "The King’s Speech",
+   "The Artist",
+   "Slumdog Millionaire"
   ]
  },
  {
@@ -2683,6 +3799,12 @@
    "Operacja Argo",
    "Artysta",
    "Jak zostać królem",
+   "Birdman"
+  ],
+  "en": [
+   "Argo",
+   "The Artist",
+   "The King’s Speech",
    "Birdman"
   ]
  },
@@ -2695,6 +3817,12 @@
    "Lot nad kukułczym gniazdem",
    "Ojciec chrzestny",
    "Amadeusz"
+  ],
+  "en": [
+   "Rocky",
+   "One Flew Over the Cuckoo’s Nest",
+   "The Godfather",
+   "Amadeus"
   ]
  },
  {
@@ -2706,6 +3834,12 @@
    "Ojciec chrzestny",
    "Lot nad kukułczym gniazdem",
    "Gandhi"
+  ],
+  "en": [
+   "Rocky",
+   "The Godfather",
+   "One Flew Over the Cuckoo’s Nest",
+   "Gandhi"
   ]
  },
  {
@@ -2715,6 +3849,12 @@
   "options": [
    "Zakochany Szekspir",
    "Piękny umysł",
+   "Chicago",
+   "American Beauty"
+  ],
+  "en": [
+   "Shakespeare in Love",
+   "A Beautiful Mind",
    "Chicago",
    "American Beauty"
   ]
@@ -2728,6 +3868,12 @@
    "Piękny umysł",
    "American Beauty",
    "Zakochany Szekspir"
+  ],
+  "en": [
+   "Chicago",
+   "A Beautiful Mind",
+   "American Beauty",
+   "Shakespeare in Love"
   ]
  },
  {
@@ -2739,6 +3885,12 @@
    "Za wszelką cenę",
    "Infiltracja",
    "Slumdog. Milioner z ulicy"
+  ],
+  "en": [
+   "No Country for Old Men",
+   "Million Dollar Baby",
+   "The Departed",
+   "Slumdog Millionaire"
   ]
  },
  {
@@ -2750,6 +3902,12 @@
    "Zniewolony. 12 Years a Slave",
    "Jak zostać królem",
    "Spotlight"
+  ],
+  "en": [
+   "Argo",
+   "12 Years a Slave",
+   "The King’s Speech",
+   "Spotlight"
   ]
  },
  {
@@ -2757,6 +3915,12 @@
   "lang": "pl",
   "prompt": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2016 roku?",
   "options": [
+   "Moonlight",
+   "Birdman",
+   "Green Book",
+   "Spotlight"
+  ],
+  "en": [
    "Moonlight",
    "Birdman",
    "Green Book",
@@ -2772,6 +3936,12 @@
    "Kształt wody",
    "Green Book",
    "Birdman"
+  ],
+  "en": [
+   "Moonlight",
+   "The Shape of Water",
+   "Green Book",
+   "Birdman"
   ]
  },
  {
@@ -2783,6 +3953,12 @@
    "Pluton",
    "Amadeusz",
    "Rain Man"
+  ],
+  "en": [
+   "Gandhi",
+   "Platoon",
+   "Amadeus",
+   "Rain Man"
   ]
  },
  {
@@ -2790,6 +3966,12 @@
   "lang": "pl",
   "prompt": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego na gali w 2026 roku?",
   "options": [
+   "Michael B. Jordan",
+   "Leonardo DiCaprio",
+   "Adrien Brody",
+   "Cillian Murphy"
+  ],
+  "en": [
    "Michael B. Jordan",
    "Leonardo DiCaprio",
    "Adrien Brody",
@@ -2805,6 +3987,12 @@
    "Michelle Yeoh",
    "Jennifer Lawrence",
    "Jessie Buckley"
+  ],
+  "en": [
+   "Emma Stone",
+   "Michelle Yeoh",
+   "Jennifer Lawrence",
+   "Jessie Buckley"
   ]
  },
  {
@@ -2816,6 +4004,12 @@
    "Amelia",
    "Pianista",
    "Miłość"
+  ],
+  "en": [
+   "Cyrano de Bergerac",
+   "Amélie",
+   "The Pianist",
+   "Amour"
   ]
  },
  {
@@ -2827,6 +4021,12 @@
    "Stracone złudzenia",
    "Anatomia upadku",
    "Nędznicy"
+  ],
+  "en": [
+   "Emilia Pérez",
+   "Lost Illusions",
+   "Anatomy of a Fall",
+   "Les Misérables"
   ]
  },
  {
@@ -2837,6 +4037,12 @@
    "Artysta",
    "Miłość",
    "Prorok",
+   "Timbuktu"
+  ],
+  "en": [
+   "The Artist",
+   "Amour",
+   "A Prophet",
    "Timbuktu"
   ]
  },
@@ -2849,6 +4055,12 @@
    "Do zobaczenia, chłopcy",
    "Amelia",
    "Cyrano de Bergerac"
+  ],
+  "en": [
+   "La Haine",
+   "Au revoir les enfants",
+   "Amélie",
+   "Cyrano de Bergerac"
   ]
  },
  {
@@ -2860,6 +4072,12 @@
    "Nienawiść",
    "Amelia",
    "Do zobaczenia, chłopcy"
+  ],
+  "en": [
+   "Cyrano de Bergerac",
+   "La Haine",
+   "Amélie",
+   "Au revoir les enfants"
   ]
  },
  {
@@ -2871,6 +4089,12 @@
    "Artysta",
    "Pianista",
    "Prorok"
+  ],
+  "en": [
+   "Amélie",
+   "The Artist",
+   "The Pianist",
+   "A Prophet"
   ]
  },
  {
@@ -2882,6 +4106,12 @@
    "Artysta",
    "Miłość",
    "Pianista"
+  ],
+  "en": [
+   "A Prophet",
+   "The Artist",
+   "Amour",
+   "The Pianist"
   ]
  },
  {
@@ -2893,6 +4123,12 @@
    "Timbuktu",
    "Anatomia upadku",
    "Nędznicy"
+  ],
+  "en": [
+   "Lost Illusions",
+   "Timbuktu",
+   "Anatomy of a Fall",
+   "Les Misérables"
   ]
  },
  {
@@ -2904,6 +4140,12 @@
    "Emilia Pérez",
    "Stracone złudzenia",
    "Nędznicy"
+  ],
+  "en": [
+   "Anatomy of a Fall",
+   "Emilia Pérez",
+   "Lost Illusions",
+   "Les Misérables"
   ]
  },
  {
@@ -2915,6 +4157,12 @@
    "Cyrano de Bergerac",
    "Ostatnie metro",
    "Nienawiść"
+  ],
+  "en": [
+   "Au revoir les enfants",
+   "Cyrano de Bergerac",
+   "The Last Metro",
+   "La Haine"
   ]
  },
  {
@@ -2926,6 +4174,12 @@
    "Austria",
    "Szwajcaria",
    "Holandia"
+  ],
+  "en": [
+   "Belgium",
+   "Austria",
+   "Switzerland",
+   "Netherlands"
   ]
  },
  {
@@ -2937,6 +4191,12 @@
    "Libia",
    "Senegal",
    "Maroko"
+  ],
+  "en": [
+   "Egypt",
+   "Libya",
+   "Senegal",
+   "Morocco"
   ]
  },
  {
@@ -2948,6 +4208,12 @@
    "Grecja",
    "Francja",
    "Hiszpania"
+  ],
+  "en": [
+   "Italy",
+   "Greece",
+   "France",
+   "Spain"
   ]
  },
  {
@@ -2959,6 +4225,12 @@
    "Włochy",
    "Francja",
    "Szwajcaria"
+  ],
+  "en": [
+   "Belgium",
+   "Italy",
+   "France",
+   "Switzerland"
   ]
  },
  {
@@ -2970,6 +4242,12 @@
    "Tajlandia",
    "Malezja",
    "Indonezja"
+  ],
+  "en": [
+   "Vietnam",
+   "Thailand",
+   "Malaysia",
+   "Indonesia"
   ]
  },
  {
@@ -2981,6 +4259,12 @@
    "Chiny",
    "Wietnam",
    "Korea Południowa"
+  ],
+  "en": [
+   "Japan",
+   "China",
+   "Vietnam",
+   "South Korea"
   ]
  },
  {
@@ -2992,6 +4276,12 @@
    "Korea Południowa",
    "Chiny",
    "Tajlandia"
+  ],
+  "en": [
+   "Japan",
+   "South Korea",
+   "China",
+   "Thailand"
   ]
  },
  {
@@ -3003,6 +4293,12 @@
    "Meksyk",
    "Peru",
    "Ekwador"
+  ],
+  "en": [
+   "Chile",
+   "Mexico",
+   "Peru",
+   "Ecuador"
   ]
  },
  {
@@ -3014,6 +4310,12 @@
    "Tunezja",
    "Egipt",
    "Liban"
+  ],
+  "en": [
+   "Libya",
+   "Tunisia",
+   "Egypt",
+   "Lebanon"
   ]
  },
  {
@@ -3025,6 +4327,12 @@
    "Jordania",
    "Tunezja",
    "Egipt"
+  ],
+  "en": [
+   "Lebanon",
+   "Jordan",
+   "Tunisia",
+   "Egypt"
   ]
  },
  {
@@ -3036,6 +4344,12 @@
    "Tajlandia",
    "Wietnam",
    "Filipiny"
+  ],
+  "en": [
+   "Singapore",
+   "Thailand",
+   "Vietnam",
+   "Philippines"
   ]
  },
  {
@@ -3046,6 +4360,12 @@
    "Grecja",
    "Bułgaria",
    "Turcja",
+   "Serbia"
+  ],
+  "en": [
+   "Greece",
+   "Bulgaria",
+   "Turkey",
    "Serbia"
   ]
  },
@@ -3058,6 +4378,12 @@
    "Jordania",
    "Irak",
    "Egipt"
+  ],
+  "en": [
+   "Saudi Arabia",
+   "Jordan",
+   "Iraq",
+   "Egypt"
   ]
  },
  {
@@ -3068,6 +4394,12 @@
    "Dominikana",
    "Jamajka",
    "Kuba",
+   "Haiti"
+  ],
+  "en": [
+   "Dominican Republic",
+   "Jamaica",
+   "Cuba",
    "Haiti"
   ]
  },
@@ -3080,6 +4412,12 @@
    "Cypr",
    "Włochy",
    "Grecja"
+  ],
+  "en": [
+   "Malta",
+   "Cyprus",
+   "Italy",
+   "Greece"
   ]
  },
  {
@@ -3089,6 +4427,12 @@
   "options": [
    "Ghana",
    "Egipt",
+   "Malawi",
+   "Senegal"
+  ],
+  "en": [
+   "Ghana",
+   "Egypt",
    "Malawi",
    "Senegal"
   ]
@@ -3102,6 +4446,12 @@
    "Wybrzeże Kości Słoniowej",
    "Ghana",
    "Nigeria"
+  ],
+  "en": [
+   "Senegal",
+   "Ivory Coast",
+   "Ghana",
+   "Nigeria"
   ]
  },
  {
@@ -3113,6 +4463,12 @@
    "Argentyna",
    "Kolumbia",
    "Brazylia"
+  ],
+  "en": [
+   "Portugal",
+   "Argentina",
+   "Colombia",
+   "Brazil"
   ]
  },
  {
@@ -3124,6 +4480,12 @@
    "Japonia",
    "Chiny",
    "Wietnam"
+  ],
+  "en": [
+   "South Korea",
+   "Japan",
+   "China",
+   "Vietnam"
   ]
  },
  {
@@ -3135,6 +4497,12 @@
    "Włochy",
    "Grecja",
    "Cypr"
+  ],
+  "en": [
+   "Bulgaria",
+   "Italy",
+   "Greece",
+   "Cyprus"
   ]
  },
  {
@@ -3146,6 +4514,12 @@
    "Francja",
    "Belgia",
    "Włochy"
+  ],
+  "en": [
+   "Switzerland",
+   "France",
+   "Belgium",
+   "Italy"
   ]
  },
  {
@@ -3157,6 +4531,12 @@
    "Szwajcaria",
    "Hiszpania",
    "Francja"
+  ],
+  "en": [
+   "Belgium",
+   "Switzerland",
+   "Spain",
+   "France"
   ]
  },
  {
@@ -3168,6 +4548,12 @@
    "Hiszpania",
    "Grecja",
    "Portugalia"
+  ],
+  "en": [
+   "Italy",
+   "Spain",
+   "Greece",
+   "Portugal"
   ]
  },
  {
@@ -3179,6 +4565,12 @@
    "Hiszpania",
    "Włochy",
    "Chorwacja"
+  ],
+  "en": [
+   "France",
+   "Spain",
+   "Italy",
+   "Croatia"
   ]
  },
  {
@@ -3190,6 +4582,12 @@
    "Włochy",
    "Portugalia",
    "Francja"
+  ],
+  "en": [
+   "Spain",
+   "Italy",
+   "Portugal",
+   "France"
   ]
  },
  {
@@ -3201,6 +4599,12 @@
    "Włochy",
    "Francja",
    "Hiszpania"
+  ],
+  "en": [
+   "Portugal",
+   "Italy",
+   "France",
+   "Spain"
   ]
  },
  {
@@ -3212,6 +4616,12 @@
    "Austria",
    "Holandia",
    "Polska"
+  ],
+  "en": [
+   "Germany",
+   "Austria",
+   "Netherlands",
+   "Poland"
   ]
  },
  {
@@ -3222,6 +4632,12 @@
    "Francja",
    "Szwajcaria",
    "Włochy",
+   "Austria"
+  ],
+  "en": [
+   "France",
+   "Switzerland",
+   "Italy",
    "Austria"
   ]
  },
@@ -3234,6 +4650,12 @@
    "Włochy",
    "Grecja",
    "Portugalia"
+  ],
+  "en": [
+   "Spain",
+   "Italy",
+   "Greece",
+   "Portugal"
   ]
  },
  {
@@ -3245,6 +4667,12 @@
    "Szwajcaria",
    "Włochy",
    "Francja"
+  ],
+  "en": [
+   "Belgium",
+   "Switzerland",
+   "Italy",
+   "France"
   ]
  },
  {
@@ -3256,6 +4684,12 @@
    "Włochy",
    "Hiszpania",
    "Belgia"
+  ],
+  "en": [
+   "France",
+   "Italy",
+   "Spain",
+   "Belgium"
   ]
  },
  {
@@ -3267,6 +4701,12 @@
    "Norwegia",
    "Dania",
    "Niemcy"
+  ],
+  "en": [
+   "Sweden",
+   "Norway",
+   "Denmark",
+   "Germany"
   ]
  },
  {
@@ -3278,6 +4718,12 @@
    "Austria",
    "Szwajcaria",
    "Słowenia"
+  ],
+  "en": [
+   "Germany",
+   "Austria",
+   "Switzerland",
+   "Slovenia"
   ]
  },
  {
@@ -3289,6 +4735,12 @@
    "Dania",
    "Polska",
    "Niemcy"
+  ],
+  "en": [
+   "Austria",
+   "Denmark",
+   "Poland",
+   "Germany"
   ]
  },
  {
@@ -3300,6 +4752,12 @@
    "Rumunia",
    "Serbia",
    "Słowacja"
+  ],
+  "en": [
+   "Hungary",
+   "Romania",
+   "Serbia",
+   "Slovakia"
   ]
  },
  {
@@ -3311,6 +4769,12 @@
    "Hiszpania",
    "Grecja",
    "Cypr"
+  ],
+  "en": [
+   "Italy",
+   "Spain",
+   "Greece",
+   "Cyprus"
   ]
  },
  {
@@ -3322,6 +4786,12 @@
    "Portugalia",
    "Brazylia",
    "Włochy"
+  ],
+  "en": [
+   "Spain",
+   "Portugal",
+   "Brazil",
+   "Italy"
   ]
  },
  {
@@ -3333,6 +4803,12 @@
    "Austria",
    "Węgry",
    "Słowenia"
+  ],
+  "en": [
+   "Croatia",
+   "Austria",
+   "Hungary",
+   "Slovenia"
   ]
  },
  {
@@ -3343,6 +4819,12 @@
    "Rumunia",
    "Bułgaria",
    "Węgry",
+   "Serbia"
+  ],
+  "en": [
+   "Romania",
+   "Bulgaria",
+   "Hungary",
    "Serbia"
   ]
  },
@@ -3355,6 +4837,12 @@
    "Malta",
    "Cypr",
    "Bułgaria"
+  ],
+  "en": [
+   "Greece",
+   "Malta",
+   "Cyprus",
+   "Bulgaria"
   ]
  },
  {
@@ -3366,6 +4854,12 @@
    "Hiszpania",
    "Francja",
    "Portugalia"
+  ],
+  "en": [
+   "Italy",
+   "Spain",
+   "France",
+   "Portugal"
   ]
  },
  {
@@ -3376,6 +4870,12 @@
    "Węgry",
    "Słowenia",
    "Niemcy",
+   "Austria"
+  ],
+  "en": [
+   "Hungary",
+   "Slovenia",
+   "Germany",
    "Austria"
   ]
  },
@@ -3388,6 +4888,12 @@
    "Francja",
    "Hiszpania",
    "Szwajcaria"
+  ],
+  "en": [
+   "Italy",
+   "France",
+   "Spain",
+   "Switzerland"
   ]
  },
  {
@@ -3399,6 +4905,12 @@
    "Holandia",
    "Francja",
    "Hiszpania"
+  ],
+  "en": [
+   "Belgium",
+   "Netherlands",
+   "France",
+   "Spain"
   ]
  },
  {
@@ -3410,6 +4922,12 @@
    "Brazylia",
    "Kanada",
    "Kolumbia"
+  ],
+  "en": [
+   "Guatemala",
+   "Brazil",
+   "Canada",
+   "Colombia"
   ]
  },
  {
@@ -3420,6 +4938,12 @@
    "Hiszpania",
    "Liechtenstein",
    "Polska",
+   "San Marino"
+  ],
+  "en": [
+   "Spain",
+   "Liechtenstein",
+   "Poland",
    "San Marino"
   ]
  },
@@ -3432,6 +4956,12 @@
    "Monako",
    "Watykan",
    "Portugalia"
+  ],
+  "en": [
+   "Italy",
+   "Monaco",
+   "Vatican City",
+   "Portugal"
   ]
  },
  {
@@ -3443,6 +4973,12 @@
    "Polska",
    "Liechtenstein",
    "Hiszpania"
+  ],
+  "en": [
+   "Monaco",
+   "Poland",
+   "Liechtenstein",
+   "Spain"
   ]
  },
  {
@@ -3454,6 +4990,12 @@
    "Andora",
    "Szwajcaria",
    "Portugalia"
+  ],
+  "en": [
+   "Spain",
+   "Andorra",
+   "Switzerland",
+   "Portugal"
   ]
  },
  {
@@ -3463,6 +5005,12 @@
   "options": [
    "Argentyna",
    "Ekwador",
+   "Chile",
+   "Panama"
+  ],
+  "en": [
+   "Argentina",
+   "Ecuador",
    "Chile",
    "Panama"
   ]
@@ -3476,6 +5024,12 @@
    "Brazylia",
    "Panama",
    "Stany Zjednoczone"
+  ],
+  "en": [
+   "Mexico",
+   "Brazil",
+   "Panama",
+   "United States"
   ]
  },
  {
@@ -3487,6 +5041,12 @@
    "Hiszpania",
    "Grecja",
    "Włochy"
+  ],
+  "en": [
+   "Andorra",
+   "Spain",
+   "Greece",
+   "Italy"
   ]
  },
  {
@@ -3498,6 +5058,12 @@
    "Luksemburg",
    "Austria",
    "Belgia"
+  ],
+  "en": [
+   "Monaco",
+   "Luxembourg",
+   "Austria",
+   "Belgium"
   ]
  },
  {
@@ -3509,6 +5075,12 @@
    "Gujana",
    "Kolumbia",
    "Wenezuela"
+  ],
+  "en": [
+   "Chile",
+   "Guyana",
+   "Colombia",
+   "Venezuela"
   ]
  },
  {
@@ -3520,6 +5092,12 @@
    "Monako",
    "Liechtenstein",
    "Holandia"
+  ],
+  "en": [
+   "Switzerland",
+   "Monaco",
+   "Liechtenstein",
+   "Netherlands"
   ]
  },
  {
@@ -3531,6 +5109,12 @@
    "Niemcy",
    "Dania",
    "Watykan"
+  ],
+  "en": [
+   "Poland",
+   "Germany",
+   "Denmark",
+   "Vatican City"
   ]
  },
  {
@@ -3541,6 +5125,12 @@
    "Kanada",
    "Salwador",
    "Stany Zjednoczone",
+   "Honduras"
+  ],
+  "en": [
+   "Canada",
+   "El Salvador",
+   "United States",
    "Honduras"
   ]
  },
@@ -3553,6 +5143,12 @@
    "Gujana",
    "Surinam",
    "Urugwaj"
+  ],
+  "en": [
+   "Ecuador",
+   "Guyana",
+   "Suriname",
+   "Uruguay"
   ]
  },
  {
@@ -3563,6 +5159,12 @@
    "Kolumbia",
    "Brazylia",
    "Ekwador",
+   "Peru"
+  ],
+  "en": [
+   "Colombia",
+   "Brazil",
+   "Ecuador",
    "Peru"
   ]
  },
@@ -3575,6 +5177,12 @@
    "Libia",
    "Algieria",
    "Etiopia"
+  ],
+  "en": [
+   "Tunisia",
+   "Libya",
+   "Algeria",
+   "Ethiopia"
   ]
  },
  {
@@ -3586,6 +5194,12 @@
    "Szwajcaria",
    "Niemcy",
    "Monako"
+  ],
+  "en": [
+   "Luxembourg",
+   "Switzerland",
+   "Germany",
+   "Monaco"
   ]
  },
  {
@@ -3597,6 +5211,12 @@
    "Łotwa",
    "Estonia",
    "Litwa"
+  ],
+  "en": [
+   "Sweden",
+   "Latvia",
+   "Estonia",
+   "Lithuania"
   ]
  },
  {
@@ -3607,6 +5227,12 @@
    "Argentyna",
    "Chile",
    "Urugwaj",
+   "Panama"
+  ],
+  "en": [
+   "Argentina",
+   "Chile",
+   "Uruguay",
    "Panama"
   ]
  },
@@ -3619,6 +5245,12 @@
    "Brazylia",
    "Surinam",
    "Chile"
+  ],
+  "en": [
+   "Bolivia",
+   "Brazil",
+   "Suriname",
+   "Chile"
   ]
  },
  {
@@ -3630,6 +5262,12 @@
    "Peru",
    "Boliwia",
    "Urugwaj"
+  ],
+  "en": [
+   "Colombia",
+   "Peru",
+   "Bolivia",
+   "Uruguay"
   ]
  },
  {
@@ -3641,6 +5279,12 @@
    "Surinam",
    "Wenezuela",
    "Urugwaj"
+  ],
+  "en": [
+   "Peru",
+   "Suriname",
+   "Venezuela",
+   "Uruguay"
   ]
  },
  {
@@ -3652,6 +5296,12 @@
    "Boliwia",
    "Brazylia",
    "Kolumbia"
+  ],
+  "en": [
+   "Venezuela",
+   "Bolivia",
+   "Brazil",
+   "Colombia"
   ]
  },
  {
@@ -3663,6 +5313,12 @@
    "Gujana",
    "Surinam",
    "Argentyna"
+  ],
+  "en": [
+   "Ecuador",
+   "Guyana",
+   "Suriname",
+   "Argentina"
   ]
  },
  {
@@ -3672,6 +5328,12 @@
   "options": [
    "Nikaragua",
    "Kostaryka",
+   "Honduras",
+   "Panama"
+  ],
+  "en": [
+   "Nicaragua",
+   "Costa Rica",
    "Honduras",
    "Panama"
   ]
@@ -3685,6 +5347,12 @@
    "Honduras",
    "Salwador",
    "Gwatemala"
+  ],
+  "en": [
+   "Nicaragua",
+   "Honduras",
+   "El Salvador",
+   "Guatemala"
   ]
  },
  {
@@ -3695,6 +5363,12 @@
    "Indonezja",
    "Brunei",
    "Wietnam",
+   "Laos"
+  ],
+  "en": [
+   "Indonesia",
+   "Brunei",
+   "Vietnam",
    "Laos"
   ]
  },
@@ -3707,6 +5381,12 @@
    "Kambodża",
    "Tajlandia",
    "Tadżykistan"
+  ],
+  "en": [
+   "Myanmar",
+   "Cambodia",
+   "Thailand",
+   "Tajikistan"
   ]
  },
  {
@@ -3718,6 +5398,12 @@
    "Timor Wschodni",
    "Tajlandia",
    "Mjanma (Birma)"
+  ],
+  "en": [
+   "Laos",
+   "Timor-Leste",
+   "Thailand",
+   "Myanmar"
   ]
  },
  {
@@ -3726,6 +5412,12 @@
   "prompt": "Bangladesz: który z tych krajów graniczy z tym krajem?",
   "options": [
    "Mjanma (Birma)",
+   "Bhutan",
+   "Nepal",
+   "Iran"
+  ],
+  "en": [
+   "Myanmar",
    "Bhutan",
    "Nepal",
    "Iran"
@@ -3740,6 +5432,12 @@
    "Nepal",
    "Bangladesz",
    "Wietnam"
+  ],
+  "en": [
+   "Malaysia",
+   "Nepal",
+   "Bangladesh",
+   "Vietnam"
   ]
  },
  {
@@ -3751,6 +5449,12 @@
    "Tajlandia",
    "Mjanma (Birma)",
    "Timor Wschodni"
+  ],
+  "en": [
+   "Malaysia",
+   "Thailand",
+   "Myanmar",
+   "Timor-Leste"
   ]
  },
  {
@@ -3760,6 +5464,12 @@
   "options": [
    "Zambia",
    "Erytrea",
+   "Uganda",
+   "Burundi"
+  ],
+  "en": [
+   "Zambia",
+   "Eritrea",
    "Uganda",
    "Burundi"
   ]
@@ -3773,6 +5483,12 @@
    "Etiopia",
    "Zimbabwe",
    "Namibia"
+  ],
+  "en": [
+   "Mozambique",
+   "Ethiopia",
+   "Zimbabwe",
+   "Namibia"
   ]
  },
  {
@@ -3784,6 +5500,12 @@
    "Togo",
    "Burkina Faso",
    "Kamerun"
+  ],
+  "en": [
+   "Mali",
+   "Togo",
+   "Burkina Faso",
+   "Cameroon"
   ]
  },
  {
@@ -3791,6 +5513,12 @@
   "lang": "pl",
   "prompt": "Ghana: który z tych krajów graniczy z tym krajem?",
   "options": [
+   "Benin",
+   "Togo",
+   "Niger",
+   "Mali"
+  ],
+  "en": [
    "Benin",
    "Togo",
    "Niger",
@@ -3806,6 +5534,12 @@
    "Wybrzeże Kości Słoniowej",
    "Gambia",
    "Niger"
+  ],
+  "en": [
+   "Liberia",
+   "Ivory Coast",
+   "Gambia",
+   "Niger"
   ]
  },
  {
@@ -3813,6 +5547,12 @@
   "lang": "pl",
   "prompt": "Republika Południowej Afryki: który z tych krajów graniczy z tym krajem?",
   "options": [
+   "Botswana",
+   "Zambia",
+   "Malawi",
+   "Tanzania"
+  ],
+  "en": [
    "Botswana",
    "Zambia",
    "Malawi",
@@ -3828,6 +5568,12 @@
    "Lesotho",
    "Malawi",
    "Angola"
+  ],
+  "en": [
+   "Eswatini",
+   "Lesotho",
+   "Malawi",
+   "Angola"
   ]
  },
  {
@@ -3835,6 +5581,12 @@
   "lang": "pl",
   "prompt": "Zimbabwe: który z tych krajów graniczy z tym krajem?",
   "options": [
+   "Tanzania",
+   "Zambia",
+   "Malawi",
+   "Lesotho"
+  ],
+  "en": [
    "Tanzania",
    "Zambia",
    "Malawi",
@@ -3850,6 +5602,12 @@
    "Mauretania",
    "Libia",
    "Niger"
+  ],
+  "en": [
+   "Egypt",
+   "Mauritania",
+   "Libya",
+   "Niger"
   ]
  },
  {
@@ -3859,6 +5617,12 @@
   "options": [
    "Tunezja",
    "Egipt",
+   "Senegal",
+   "Nigeria"
+  ],
+  "en": [
+   "Tunisia",
+   "Egypt",
    "Senegal",
    "Nigeria"
   ]
@@ -3872,6 +5636,12 @@
    "Węgry",
    "Rumunia",
    "Litwa"
+  ],
+  "en": [
+   "Austria",
+   "Hungary",
+   "Romania",
+   "Lithuania"
   ]
  },
  {
@@ -3883,6 +5653,12 @@
    "Słowacja",
    "Słowenia",
    "Białoruś"
+  ],
+  "en": [
+   "Hungary",
+   "Slovakia",
+   "Slovenia",
+   "Belarus"
   ]
  },
  {
@@ -3894,6 +5670,12 @@
    "Czechy",
    "Rumunia",
    "Włochy"
+  ],
+  "en": [
+   "Poland",
+   "Czechia",
+   "Romania",
+   "Italy"
   ]
  },
  {
@@ -3905,6 +5687,12 @@
    "Bośnia i Hercegowina",
    "Macedonia Północna",
    "Chorwacja"
+  ],
+  "en": [
+   "Bulgaria",
+   "Bosnia & Herzegovina",
+   "North Macedonia",
+   "Croatia"
   ]
  },
  {
@@ -3916,6 +5704,12 @@
    "Bośnia i Hercegowina",
    "Albania",
    "Grecja"
+  ],
+  "en": [
+   "Montenegro",
+   "Bosnia & Herzegovina",
+   "Albania",
+   "Greece"
   ]
  },
  {
@@ -3927,6 +5721,12 @@
    "Albania",
    "Włochy",
    "Watykan"
+  ],
+  "en": [
+   "Spain",
+   "Albania",
+   "Italy",
+   "Vatican City"
   ]
  },
  {
@@ -3938,6 +5738,12 @@
    "Bułgaria",
    "Słowenia",
    "Rumunia"
+  ],
+  "en": [
+   "North Macedonia",
+   "Bulgaria",
+   "Slovenia",
+   "Romania"
   ]
  },
  {
@@ -3949,6 +5755,12 @@
    "Estonia",
    "Łotwa",
    "Litwa"
+  ],
+  "en": [
+   "Sweden",
+   "Estonia",
+   "Latvia",
+   "Lithuania"
   ]
  },
  {
@@ -3960,6 +5772,12 @@
    "Szwajcaria",
    "Luksemburg",
    "Niemcy"
+  ],
+  "en": [
+   "Netherlands",
+   "Switzerland",
+   "Luxembourg",
+   "Germany"
   ]
  },
  {
@@ -3971,6 +5789,12 @@
    "Finlandia",
    "Łotwa",
    "Wielka Brytania"
+  ],
+  "en": [
+   "Poland",
+   "Finland",
+   "Latvia",
+   "United Kingdom"
   ]
  },
  {
@@ -3982,6 +5806,12 @@
    "Arabia Saudyjska",
    "Bułgaria",
    "Liban"
+  ],
+  "en": [
+   "Kuwait",
+   "Saudi Arabia",
+   "Bulgaria",
+   "Lebanon"
   ]
  },
  {
@@ -3993,6 +5823,12 @@
    "Oman",
    "Jemen",
    "Liban"
+  ],
+  "en": [
+   "Iran",
+   "Oman",
+   "Yemen",
+   "Lebanon"
   ]
  },
  {
@@ -4004,6 +5840,12 @@
    "Liban",
    "Iran",
    "Jemen"
+  ],
+  "en": [
+   "Turkey",
+   "Lebanon",
+   "Iran",
+   "Yemen"
   ]
  },
  {
@@ -4014,6 +5856,12 @@
    "Norwegia",
    "Wielka Brytania",
    "Łotwa",
+   "Estonia"
+  ],
+  "en": [
+   "Norway",
+   "United Kingdom",
+   "Latvia",
    "Estonia"
   ]
  },
@@ -4026,6 +5874,12 @@
    "Zjednoczone Emiraty Arabskie",
    "Arabia Saudyjska",
    "Jordania"
+  ],
+  "en": [
+   "Oman",
+   "United Arab Emirates",
+   "Saudi Arabia",
+   "Jordan"
   ]
  },
  {
@@ -4036,6 +5890,12 @@
    "Polska",
    "Słowenia",
    "Mołdawia",
+   "Liechtenstein"
+  ],
+  "en": [
+   "Poland",
+   "Slovenia",
+   "Moldova",
    "Liechtenstein"
   ]
  },
@@ -4048,6 +5908,12 @@
    "Finlandia",
    "Norwegia",
    "Łotwa"
+  ],
+  "en": [
+   "Estonia",
+   "Finland",
+   "Norway",
+   "Latvia"
   ]
  },
  {
@@ -4058,6 +5924,12 @@
    "Boliwia",
    "Surinam",
    "Argentyna",
+   "Peru"
+  ],
+  "en": [
+   "Bolivia",
+   "Suriname",
+   "Argentina",
    "Peru"
   ]
  },
@@ -4070,6 +5942,12 @@
    "Peru",
    "Gujana",
    "Boliwia"
+  ],
+  "en": [
+   "Colombia",
+   "Peru",
+   "Guyana",
+   "Bolivia"
   ]
  },
  {
@@ -4080,6 +5958,12 @@
    "Salwador",
    "Belize",
    "Kostaryka",
+   "Panama"
+  ],
+  "en": [
+   "El Salvador",
+   "Belize",
+   "Costa Rica",
    "Panama"
   ]
  },
@@ -4092,6 +5976,12 @@
    "Gwatemala",
    "Salwador",
    "Kostaryka"
+  ],
+  "en": [
+   "Panama",
+   "Guatemala",
+   "El Salvador",
+   "Costa Rica"
   ]
  },
  {
@@ -4103,6 +5993,12 @@
    "Gwatemala",
    "Nikaragua",
    "Kostaryka"
+  ],
+  "en": [
+   "Belize",
+   "Guatemala",
+   "Nicaragua",
+   "Costa Rica"
   ]
  },
  {
@@ -4114,6 +6010,12 @@
    "Salwador",
    "Gwatemala",
    "Panama"
+  ],
+  "en": [
+   "Honduras",
+   "El Salvador",
+   "Guatemala",
+   "Panama"
   ]
  },
  {
@@ -4123,6 +6025,12 @@
   "options": [
    "Uzbekistan",
    "Tadżykistan",
+   "Mongolia",
+   "Bhutan"
+  ],
+  "en": [
+   "Uzbekistan",
+   "Tajikistan",
    "Mongolia",
    "Bhutan"
   ]
@@ -4136,6 +6044,12 @@
    "Mjanma (Birma)",
    "Turcja",
    "Tadżykistan"
+  ],
+  "en": [
+   "Iran",
+   "Myanmar",
+   "Turkey",
+   "Tajikistan"
   ]
  },
  {
@@ -4145,6 +6059,12 @@
   "options": [
    "Turkmenistan",
    "Kazachstan",
+   "Laos",
+   "Bhutan"
+  ],
+  "en": [
+   "Turkmenistan",
+   "Kazakhstan",
    "Laos",
    "Bhutan"
   ]
@@ -4158,6 +6078,12 @@
    "Kazachstan",
    "Kirgistan",
    "Mjanma (Birma)"
+  ],
+  "en": [
+   "Turkmenistan",
+   "Kazakhstan",
+   "Kyrgyzstan",
+   "Myanmar"
   ]
  },
  {
@@ -4169,6 +6095,12 @@
    "Kirgistan",
    "Tadżykistan",
    "Irak"
+  ],
+  "en": [
+   "Iran",
+   "Kyrgyzstan",
+   "Tajikistan",
+   "Iraq"
   ]
  },
  {
@@ -4179,6 +6111,12 @@
    "Bhutan",
    "Nepal",
    "Bangladesz",
+   "Turkmenistan"
+  ],
+  "en": [
+   "Bhutan",
+   "Nepal",
+   "Bangladesh",
    "Turkmenistan"
   ]
  },
@@ -4191,6 +6129,12 @@
    "Jemen",
    "Irak",
    "Kuwejt"
+  ],
+  "en": [
+   "Jordan",
+   "Yemen",
+   "Iraq",
+   "Kuwait"
   ]
  },
  {
@@ -4202,6 +6146,12 @@
    "Tajlandia",
    "Malezja",
    "Wietnam"
+  ],
+  "en": [
+   "Indonesia",
+   "Thailand",
+   "Malaysia",
+   "Vietnam"
   ]
  },
  {
@@ -4213,6 +6163,12 @@
    "Filipiny",
    "Fidżi",
    "Nowa Zelandia"
+  ],
+  "en": [
+   "Indonesia",
+   "Philippines",
+   "Fiji",
+   "New Zealand"
   ]
  },
  {
@@ -4224,6 +6180,12 @@
    "Brunei",
    "Laos",
    "Indonezja"
+  ],
+  "en": [
+   "Malaysia",
+   "Brunei",
+   "Laos",
+   "Indonesia"
   ]
  },
  {
@@ -4234,6 +6196,12 @@
    "Ghana",
    "Niger",
    "Wybrzeże Kości Słoniowej",
+   "Mali"
+  ],
+  "en": [
+   "Ghana",
+   "Niger",
+   "Ivory Coast",
    "Mali"
   ]
  },
@@ -4246,6 +6214,12 @@
    "Nigeria",
    "Benin",
    "Wybrzeże Kości Słoniowej"
+  ],
+  "en": [
+   "Niger",
+   "Nigeria",
+   "Benin",
+   "Ivory Coast"
   ]
  },
  {
@@ -4257,6 +6231,12 @@
    "Senegal",
    "Mauretania",
    "Niger"
+  ],
+  "en": [
+   "Liberia",
+   "Senegal",
+   "Mauritania",
+   "Niger"
   ]
  },
  {
@@ -4264,6 +6244,12 @@
   "lang": "pl",
   "prompt": "Gwinea: który z tych krajów graniczy z tym krajem?",
   "options": [
+   "Gambia",
+   "Niger",
+   "Ghana",
+   "Sierra Leone"
+  ],
+  "en": [
    "Gambia",
    "Niger",
    "Ghana",
@@ -4279,6 +6265,12 @@
    "Gabon",
    "Demokratyczna Republika Konga",
    "Libia"
+  ],
+  "en": [
+   "Angola",
+   "Gabon",
+   "DR Congo",
+   "Libya"
   ]
  },
  {
@@ -4289,6 +6281,12 @@
    "Czad",
    "Demokratyczna Republika Konga",
    "Kongo",
+   "Angola"
+  ],
+  "en": [
+   "Chad",
+   "DR Congo",
+   "Republic of the Congo",
    "Angola"
   ]
  },
@@ -4301,6 +6299,12 @@
    "Czad",
    "Gabon",
    "Kamerun"
+  ],
+  "en": [
+   "Rwanda",
+   "Chad",
+   "Gabon",
+   "Cameroon"
   ]
  },
  {
@@ -4309,6 +6313,12 @@
   "prompt": "Rwanda: który z tych krajów graniczy z tym krajem?",
   "options": [
    "Mozambik",
+   "Malawi",
+   "Zambia",
+   "Burundi"
+  ],
+  "en": [
+   "Mozambique",
    "Malawi",
    "Zambia",
    "Burundi"
@@ -4323,6 +6333,12 @@
    "Tanzania",
    "Mozambik",
    "Malawi"
+  ],
+  "en": [
+   "Zambia",
+   "Tanzania",
+   "Mozambique",
+   "Malawi"
   ]
  },
  {
@@ -4334,6 +6350,12 @@
    "Rwanda",
    "Mozambik",
    "Uganda"
+  ],
+  "en": [
+   "Kenya",
+   "Rwanda",
+   "Mozambique",
+   "Uganda"
   ]
  },
  {
@@ -4341,6 +6363,12 @@
   "lang": "pl",
   "prompt": "Mozambik: który z tych krajów graniczy z tym krajem?",
   "options": [
+   "Malawi",
+   "Rwanda",
+   "Uganda",
+   "Burundi"
+  ],
+  "en": [
    "Malawi",
    "Rwanda",
    "Uganda",
@@ -4356,6 +6384,12 @@
    "Rwanda",
    "Kenia",
    "Malawi"
+  ],
+  "en": [
+   "Uganda",
+   "Rwanda",
+   "Kenya",
+   "Malawi"
   ]
  },
  {
@@ -4363,6 +6397,12 @@
   "lang": "pl",
   "prompt": "Botswana: który z tych krajów graniczy z tym krajem?",
   "options": [
+   "Eswatini",
+   "Zimbabwe",
+   "Lesotho",
+   "Angola"
+  ],
+  "en": [
    "Eswatini",
    "Zimbabwe",
    "Lesotho",
@@ -4378,6 +6418,12 @@
    "Gabon",
    "Zambia",
    "Republika Środkowoafrykańska"
+  ],
+  "en": [
+   "Cameroon",
+   "Gabon",
+   "Zambia",
+   "Central African Republic"
   ]
  },
  {
@@ -4389,6 +6435,12 @@
    "Gwinea Równikowa",
    "Demokratyczna Republika Konga",
    "Kongo"
+  ],
+  "en": [
+   "Niger",
+   "Equatorial Guinea",
+   "DR Congo",
+   "Republic of the Congo"
   ]
  },
  {
@@ -4400,6 +6452,12 @@
    "Gwinea Równikowa",
    "Gabon",
    "Kamerun"
+  ],
+  "en": [
+   "Angola",
+   "Equatorial Guinea",
+   "Gabon",
+   "Cameroon"
   ]
  },
  {
@@ -4411,6 +6469,12 @@
    "Dżibuti",
    "Tanzania",
    "Libia"
+  ],
+  "en": [
+   "Uganda",
+   "Djibouti",
+   "Tanzania",
+   "Libya"
   ]
  },
  {
@@ -4421,6 +6485,12 @@
    "Kenia",
    "Zimbabwe",
    "Dżibuti",
+   "Tanzania"
+  ],
+  "en": [
+   "Kenya",
+   "Zimbabwe",
+   "Djibouti",
    "Tanzania"
   ]
  },
@@ -4433,6 +6503,12 @@
    "Gwinea",
    "Wybrzeże Kości Słoniowej",
    "Gambia"
+  ],
+  "en": [
+   "Mali",
+   "Guinea",
+   "Ivory Coast",
+   "Gambia"
   ]
  },
  {
@@ -4442,6 +6518,12 @@
   "options": [
    "Senegal",
    "Gwinea Bissau",
+   "Mali",
+   "Sierra Leone"
+  ],
+  "en": [
+   "Senegal",
+   "Guinea-Bissau",
    "Mali",
    "Sierra Leone"
   ]
@@ -4455,6 +6537,12 @@
    "Łotwa",
    "Norwegia",
    "Litwa"
+  ],
+  "en": [
+   "Finland",
+   "Latvia",
+   "Norway",
+   "Lithuania"
   ]
  },
  {
@@ -4466,6 +6554,12 @@
    "Norwegia",
    "Estonia",
    "Wielka Brytania"
+  ],
+  "en": [
+   "Finland",
+   "Norway",
+   "Estonia",
+   "United Kingdom"
   ]
  },
  {
@@ -4477,6 +6571,12 @@
    "Słowacja",
    "Czechy",
    "Czarnogóra"
+  ],
+  "en": [
+   "Croatia",
+   "Slovakia",
+   "Czechia",
+   "Montenegro"
   ]
  },
  {
@@ -4488,6 +6588,12 @@
    "Bułgaria",
    "Węgry",
    "Rumunia"
+  ],
+  "en": [
+   "Belarus",
+   "Bulgaria",
+   "Hungary",
+   "Romania"
   ]
  },
  {
@@ -4499,6 +6605,12 @@
    "Macedonia Północna",
    "Chorwacja",
    "Bośnia i Hercegowina"
+  ],
+  "en": [
+   "Bulgaria",
+   "North Macedonia",
+   "Croatia",
+   "Bosnia & Herzegovina"
   ]
  },
  {
@@ -4510,6 +6622,12 @@
    "Czarnogóra",
    "Bułgaria",
    "Rumunia"
+  ],
+  "en": [
+   "Bosnia & Herzegovina",
+   "Montenegro",
+   "Bulgaria",
+   "Romania"
   ]
  },
  {
@@ -4521,6 +6639,12 @@
    "Szwajcaria",
    "Monako",
    "Holandia"
+  ],
+  "en": [
+   "Belgium",
+   "Switzerland",
+   "Monaco",
+   "Netherlands"
   ]
  },
  {
@@ -4532,6 +6656,12 @@
    "Rumunia",
    "Macedonia Północna",
    "Czarnogóra"
+  ],
+  "en": [
+   "Bulgaria",
+   "Romania",
+   "North Macedonia",
+   "Montenegro"
   ]
  },
  {
@@ -4543,6 +6673,12 @@
    "Portugalski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "French",
+   "Portuguese",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4554,6 +6690,12 @@
    "Francuski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4565,6 +6707,12 @@
    "Portugalski",
    "Francuski",
    "Niderlandzki"
+  ],
+  "en": [
+   "Spanish",
+   "Portuguese",
+   "French",
+   "Dutch"
   ]
  },
  {
@@ -4576,6 +6724,12 @@
    "Francuski",
    "Angielski",
    "Hiszpański"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "English",
+   "Spanish"
   ]
  },
  {
@@ -4586,6 +6740,12 @@
    "Perski",
    "Arabski",
    "Turecki",
+   "Urdu"
+  ],
+  "en": [
+   "Persian",
+   "Arabic",
+   "Turkish",
    "Urdu"
   ]
  },
@@ -4598,6 +6758,12 @@
    "Hiszpański",
    "Niemiecki",
    "Angielski"
+  ],
+  "en": [
+   "Italian",
+   "Spanish",
+   "German",
+   "English"
   ]
  },
  {
@@ -4609,6 +6775,12 @@
    "Portugalski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "French",
+   "Portuguese",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4620,6 +6792,12 @@
    "Turecki",
    "Urdu",
    "Arabski"
+  ],
+  "en": [
+   "Persian",
+   "Turkish",
+   "Urdu",
+   "Arabic"
   ]
  },
  {
@@ -4631,6 +6809,12 @@
    "Portugalski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "French",
+   "Portuguese",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4642,6 +6826,12 @@
    "Hiszpański",
    "Portugalski",
    "Angielski"
+  ],
+  "en": [
+   "French",
+   "Spanish",
+   "Portuguese",
+   "English"
   ]
  },
  {
@@ -4653,6 +6843,12 @@
    "Hiszpański",
    "Angielski",
    "Niderlandzki"
+  ],
+  "en": [
+   "Portuguese",
+   "Spanish",
+   "English",
+   "Dutch"
   ]
  },
  {
@@ -4664,6 +6860,12 @@
    "Francuski",
    "Angielski",
    "Hiszpański"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "English",
+   "Spanish"
   ]
  },
  {
@@ -4675,6 +6877,12 @@
    "Francuski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4686,6 +6894,12 @@
    "Hiszpański",
    "Francuski",
    "Angielski"
+  ],
+  "en": [
+   "Portuguese",
+   "Spanish",
+   "French",
+   "English"
   ]
  },
  {
@@ -4697,6 +6911,12 @@
    "Portugalski",
    "Hiszpański",
    "Niderlandzki"
+  ],
+  "en": [
+   "French",
+   "Portuguese",
+   "Spanish",
+   "Dutch"
   ]
  },
  {
@@ -4708,6 +6928,12 @@
    "Hiszpański",
    "Angielski",
    "Francuski"
+  ],
+  "en": [
+   "Portuguese",
+   "Spanish",
+   "English",
+   "French"
   ]
  },
  {
@@ -4719,6 +6945,12 @@
    "Angielski",
    "Francuski",
    "Hiszpański"
+  ],
+  "en": [
+   "Portuguese",
+   "English",
+   "French",
+   "Spanish"
   ]
  },
  {
@@ -4730,6 +6962,12 @@
    "Francuski",
    "Angielski",
    "Hiszpański"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "English",
+   "Spanish"
   ]
  },
  {
@@ -4741,6 +6979,12 @@
    "Portugalski",
    "Francuski",
    "Hiszpański"
+  ],
+  "en": [
+   "English",
+   "Portuguese",
+   "French",
+   "Spanish"
   ]
  },
  {
@@ -4752,6 +6996,12 @@
    "Hiszpański",
    "Angielski",
    "Francuski"
+  ],
+  "en": [
+   "Portuguese",
+   "Spanish",
+   "English",
+   "French"
   ]
  },
  {
@@ -4762,6 +7012,12 @@
    "Perski",
    "Arabski",
    "Turecki",
+   "Urdu"
+  ],
+  "en": [
+   "Persian",
+   "Arabic",
+   "Turkish",
    "Urdu"
   ]
  },
@@ -4774,6 +7030,12 @@
    "Turecki",
    "Arabski",
    "Urdu"
+  ],
+  "en": [
+   "Persian",
+   "Turkish",
+   "Arabic",
+   "Urdu"
   ]
  },
  {
@@ -4784,6 +7046,12 @@
    "Arabski",
    "Perski",
    "Turecki",
+   "Urdu"
+  ],
+  "en": [
+   "Arabic",
+   "Persian",
+   "Turkish",
    "Urdu"
   ]
  },
@@ -4796,6 +7064,12 @@
    "Turecki",
    "Urdu",
    "Arabski"
+  ],
+  "en": [
+   "Persian",
+   "Turkish",
+   "Urdu",
+   "Arabic"
   ]
  },
  {
@@ -4807,6 +7081,12 @@
    "Hiszpański",
    "Francuski",
    "Angielski"
+  ],
+  "en": [
+   "Portuguese",
+   "Spanish",
+   "French",
+   "English"
   ]
  },
  {
@@ -4817,6 +7097,12 @@
    "Perski",
    "Turecki",
    "Arabski",
+   "Urdu"
+  ],
+  "en": [
+   "Persian",
+   "Turkish",
+   "Arabic",
    "Urdu"
   ]
  },
@@ -4829,6 +7115,12 @@
    "Francuski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4840,6 +7132,12 @@
    "Hiszpański",
    "Angielski",
    "Portugalski"
+  ],
+  "en": [
+   "French",
+   "Spanish",
+   "English",
+   "Portuguese"
   ]
  },
  {
@@ -4851,6 +7149,12 @@
    "Portugalski",
    "Hiszpański",
    "Niderlandzki"
+  ],
+  "en": [
+   "French",
+   "Portuguese",
+   "Spanish",
+   "Dutch"
   ]
  },
  {
@@ -4862,6 +7166,12 @@
    "Niderlandzki",
    "Hiszpański",
    "Niemiecki"
+  ],
+  "en": [
+   "English",
+   "Dutch",
+   "Spanish",
+   "German"
   ]
  },
  {
@@ -4873,6 +7183,12 @@
    "Portugalski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "French",
+   "Portuguese",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4884,6 +7200,12 @@
    "Hiszpański",
    "Angielski",
    "Francuski"
+  ],
+  "en": [
+   "Portuguese",
+   "Spanish",
+   "English",
+   "French"
   ]
  },
  {
@@ -4895,6 +7217,12 @@
    "Francuski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4906,6 +7234,12 @@
    "Hiszpański",
    "Francuski",
    "Angielski"
+  ],
+  "en": [
+   "Portuguese",
+   "Spanish",
+   "French",
+   "English"
   ]
  },
  {
@@ -4917,6 +7251,12 @@
    "Portugalski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "French",
+   "Portuguese",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4928,6 +7268,12 @@
    "Hiszpański",
    "Angielski",
    "Francuski"
+  ],
+  "en": [
+   "Portuguese",
+   "Spanish",
+   "English",
+   "French"
   ]
  },
  {
@@ -4939,6 +7285,12 @@
    "Angielski",
    "Francuski",
    "Hiszpański"
+  ],
+  "en": [
+   "Portuguese",
+   "English",
+   "French",
+   "Spanish"
   ]
  },
  {
@@ -4950,6 +7302,12 @@
    "Francuski",
    "Angielski",
    "Hiszpański"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "English",
+   "Spanish"
   ]
  },
  {
@@ -4961,6 +7319,12 @@
    "Portugalski",
    "Francuski",
    "Hiszpański"
+  ],
+  "en": [
+   "English",
+   "Portuguese",
+   "French",
+   "Spanish"
   ]
  },
  {
@@ -4972,6 +7336,12 @@
    "Francuski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -4983,6 +7353,12 @@
    "Angielski",
    "Francuski",
    "Hiszpański"
+  ],
+  "en": [
+   "Portuguese",
+   "English",
+   "French",
+   "Spanish"
   ]
  },
  {
@@ -4994,6 +7370,12 @@
    "Francuski",
    "Angielski",
    "Hiszpański"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "English",
+   "Spanish"
   ]
  },
  {
@@ -5005,6 +7387,12 @@
    "Angielski",
    "Francuski",
    "Hiszpański"
+  ],
+  "en": [
+   "Dutch",
+   "English",
+   "French",
+   "Spanish"
   ]
  },
  {
@@ -5016,6 +7404,12 @@
    "Turecki",
    "Urdu",
    "Arabski"
+  ],
+  "en": [
+   "Persian",
+   "Turkish",
+   "Urdu",
+   "Arabic"
   ]
  },
  {
@@ -5026,6 +7420,12 @@
    "Perski",
    "Arabski",
    "Turecki",
+   "Urdu"
+  ],
+  "en": [
+   "Persian",
+   "Arabic",
+   "Turkish",
    "Urdu"
   ]
  },
@@ -5038,6 +7438,12 @@
    "Hiszpański",
    "Niemiecki",
    "Angielski"
+  ],
+  "en": [
+   "Italian",
+   "Spanish",
+   "German",
+   "English"
   ]
  },
  {
@@ -5049,6 +7455,12 @@
    "Włoski",
    "Hiszpański",
    "Angielski"
+  ],
+  "en": [
+   "German",
+   "Italian",
+   "Spanish",
+   "English"
   ]
  },
  {
@@ -5060,6 +7472,12 @@
    "Portugalski",
    "Niderlandzki",
    "Włoski"
+  ],
+  "en": [
+   "Spanish",
+   "Portuguese",
+   "Dutch",
+   "Italian"
   ]
  },
  {
@@ -5071,6 +7489,12 @@
    "Włoski",
    "Portugalski",
    "Niderlandzki"
+  ],
+  "en": [
+   "Spanish",
+   "Italian",
+   "Portuguese",
+   "Dutch"
   ]
  },
  {
@@ -5082,6 +7506,12 @@
    "Hiszpański",
    "Francuski",
    "Niderlandzki"
+  ],
+  "en": [
+   "Portuguese",
+   "Spanish",
+   "French",
+   "Dutch"
   ]
  },
  {
@@ -5093,6 +7523,12 @@
    "Portugalski",
    "Hiszpański",
    "Niderlandzki"
+  ],
+  "en": [
+   "French",
+   "Portuguese",
+   "Spanish",
+   "Dutch"
   ]
  },
  {
@@ -5104,6 +7540,12 @@
    "Francuski",
    "Niderlandzki",
    "Angielski"
+  ],
+  "en": [
+   "Portuguese",
+   "French",
+   "Dutch",
+   "English"
   ]
  },
  {
@@ -5115,6 +7557,12 @@
    "Ameryka Południowa",
    "Oceania",
    "Azja"
+  ],
+  "en": [
+   "Africa",
+   "South America",
+   "Oceania",
+   "Asia"
   ]
  },
  {
@@ -5126,6 +7574,12 @@
    "Ameryka Północna",
    "Ameryka Południowa",
    "Azja"
+  ],
+  "en": [
+   "Oceania",
+   "North America",
+   "South America",
+   "Asia"
   ]
  },
  {
@@ -5137,6 +7591,12 @@
    "Ameryka Południowa",
    "Europa",
    "Afryka"
+  ],
+  "en": [
+   "North America",
+   "South America",
+   "Europe",
+   "Africa"
   ]
  },
  {
@@ -5148,6 +7608,12 @@
    "Ameryka Południowa",
    "Azja",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Africa",
+   "South America",
+   "Asia",
+   "North America"
   ]
  },
  {
@@ -5159,6 +7625,12 @@
    "Azja",
    "Ameryka Północna",
    "Europa"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "North America",
+   "Europe"
   ]
  },
  {
@@ -5170,6 +7642,12 @@
    "Ameryka Południowa",
    "Azja",
    "Europa"
+  ],
+  "en": [
+   "Oceania",
+   "South America",
+   "Asia",
+   "Europe"
   ]
  },
  {
@@ -5181,6 +7659,12 @@
    "Europa",
    "Oceania",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "Oceania",
+   "South America"
   ]
  },
  {
@@ -5192,6 +7676,12 @@
    "Ameryka Południowa",
    "Azja",
    "Afryka"
+  ],
+  "en": [
+   "North America",
+   "South America",
+   "Asia",
+   "Africa"
   ]
  },
  {
@@ -5203,6 +7693,12 @@
    "Afryka",
    "Europa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Oceania",
+   "Africa",
+   "Europe",
+   "North America"
   ]
  },
  {
@@ -5213,6 +7709,12 @@
    "Azja",
    "Ameryka Południowa",
    "Afryka",
+   "Oceania"
+  ],
+  "en": [
+   "Asia",
+   "South America",
+   "Africa",
    "Oceania"
   ]
  },
@@ -5225,6 +7727,12 @@
    "Ameryka Północna",
    "Azja",
    "Europa"
+  ],
+  "en": [
+   "Africa",
+   "North America",
+   "Asia",
+   "Europe"
   ]
  },
  {
@@ -5236,6 +7744,12 @@
    "Afryka",
    "Azja",
    "Europa"
+  ],
+  "en": [
+   "North America",
+   "Africa",
+   "Asia",
+   "Europe"
   ]
  },
  {
@@ -5247,6 +7761,12 @@
    "Europa",
    "Oceania",
    "Afryka"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "Oceania",
+   "Africa"
   ]
  },
  {
@@ -5258,6 +7778,12 @@
    "Ameryka Północna",
    "Europa",
    "Afryka"
+  ],
+  "en": [
+   "Asia",
+   "North America",
+   "Europe",
+   "Africa"
   ]
  },
  {
@@ -5269,6 +7795,12 @@
    "Azja",
    "Oceania",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Europe",
+   "Asia",
+   "Oceania",
+   "North America"
   ]
  },
  {
@@ -5279,6 +7811,12 @@
    "Ameryka Północna",
    "Afryka",
    "Azja",
+   "Oceania"
+  ],
+  "en": [
+   "North America",
+   "Africa",
+   "Asia",
    "Oceania"
   ]
  },
@@ -5291,6 +7829,12 @@
    "Oceania",
    "Azja",
    "Afryka"
+  ],
+  "en": [
+   "North America",
+   "Oceania",
+   "Asia",
+   "Africa"
   ]
  },
  {
@@ -5301,6 +7845,12 @@
    "Afryka",
    "Azja",
    "Ameryka Południowa",
+   "Oceania"
+  ],
+  "en": [
+   "Africa",
+   "Asia",
+   "South America",
    "Oceania"
   ]
  },
@@ -5313,6 +7863,12 @@
    "Afryka",
    "Ameryka Południowa",
    "Oceania"
+  ],
+  "en": [
+   "North America",
+   "Africa",
+   "South America",
+   "Oceania"
   ]
  },
  {
@@ -5324,6 +7880,12 @@
    "Ameryka Północna",
    "Azja",
    "Europa"
+  ],
+  "en": [
+   "Africa",
+   "North America",
+   "Asia",
+   "Europe"
   ]
  },
  {
@@ -5335,6 +7897,12 @@
    "Ameryka Południowa",
    "Azja",
    "Europa"
+  ],
+  "en": [
+   "Oceania",
+   "South America",
+   "Asia",
+   "Europe"
   ]
  },
  {
@@ -5345,6 +7913,12 @@
    "Europa",
    "Azja",
    "Ameryka Południowa",
+   "Oceania"
+  ],
+  "en": [
+   "Europe",
+   "Asia",
+   "South America",
    "Oceania"
   ]
  },
@@ -5357,6 +7931,12 @@
    "Afryka",
    "Europa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "South America",
+   "Africa",
+   "Europe",
+   "North America"
   ]
  },
  {
@@ -5368,6 +7948,12 @@
    "Afryka",
    "Europa",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "North America",
+   "Africa",
+   "Europe",
+   "South America"
   ]
  },
  {
@@ -5379,6 +7965,12 @@
    "Azja",
    "Ameryka Północna",
    "Afryka"
+  ],
+  "en": [
+   "Oceania",
+   "Asia",
+   "North America",
+   "Africa"
   ]
  },
  {
@@ -5390,6 +7982,12 @@
    "Oceania",
    "Azja",
    "Afryka"
+  ],
+  "en": [
+   "Europe",
+   "Oceania",
+   "Asia",
+   "Africa"
   ]
  },
  {
@@ -5401,6 +7999,12 @@
    "Oceania",
    "Europa",
    "Afryka"
+  ],
+  "en": [
+   "Asia",
+   "Oceania",
+   "Europe",
+   "Africa"
   ]
  },
  {
@@ -5412,6 +8016,12 @@
    "Oceania",
    "Ameryka Północna",
    "Azja"
+  ],
+  "en": [
+   "Europe",
+   "Oceania",
+   "North America",
+   "Asia"
   ]
  },
  {
@@ -5423,6 +8033,12 @@
    "Azja",
    "Europa",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Oceania",
+   "Asia",
+   "Europe",
+   "South America"
   ]
  },
  {
@@ -5434,6 +8050,12 @@
    "Ameryka Północna",
    "Azja",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "North America",
+   "Asia",
+   "South America"
   ]
  },
  {
@@ -5445,6 +8067,12 @@
    "Ameryka Południowa",
    "Oceania",
    "Azja"
+  ],
+  "en": [
+   "Africa",
+   "South America",
+   "Oceania",
+   "Asia"
   ]
  },
  {
@@ -5456,6 +8084,12 @@
    "Azja",
    "Oceania",
    "Afryka"
+  ],
+  "en": [
+   "North America",
+   "Asia",
+   "Oceania",
+   "Africa"
   ]
  },
  {
@@ -5467,6 +8101,12 @@
    "Afryka",
    "Ameryka Południowa",
    "Azja"
+  ],
+  "en": [
+   "North America",
+   "Africa",
+   "South America",
+   "Asia"
   ]
  },
  {
@@ -5478,6 +8118,12 @@
    "Europa",
    "Afryka",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "Africa",
+   "North America"
   ]
  },
  {
@@ -5489,6 +8135,12 @@
    "Oceania",
    "Azja",
    "Afryka"
+  ],
+  "en": [
+   "Europe",
+   "Oceania",
+   "Asia",
+   "Africa"
   ]
  },
  {
@@ -5500,6 +8152,12 @@
    "Afryka",
    "Ameryka Północna",
    "Europa"
+  ],
+  "en": [
+   "Asia",
+   "Africa",
+   "North America",
+   "Europe"
   ]
  },
  {
@@ -5510,6 +8168,12 @@
    "Ameryka Południowa",
    "Europa",
    "Azja",
+   "Oceania"
+  ],
+  "en": [
+   "South America",
+   "Europe",
+   "Asia",
    "Oceania"
   ]
  },
@@ -5522,6 +8186,12 @@
    "Ameryka Północna",
    "Oceania",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Asia",
+   "North America",
+   "Oceania",
+   "South America"
   ]
  },
  {
@@ -5533,6 +8203,12 @@
    "Ameryka Południowa",
    "Europa",
    "Afryka"
+  ],
+  "en": [
+   "North America",
+   "South America",
+   "Europe",
+   "Africa"
   ]
  },
  {
@@ -5544,6 +8220,12 @@
    "Afryka",
    "Azja",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Oceania",
+   "Africa",
+   "Asia",
+   "North America"
   ]
  },
  {
@@ -5555,6 +8237,12 @@
    "Ameryka Północna",
    "Oceania",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "North America",
+   "Oceania",
+   "South America"
   ]
  },
  {
@@ -5565,6 +8253,12 @@
    "Afryka",
    "Europa",
    "Ameryka Północna",
+   "Oceania"
+  ],
+  "en": [
+   "Africa",
+   "Europe",
+   "North America",
    "Oceania"
   ]
  },
@@ -5577,6 +8271,12 @@
    "Europa",
    "Afryka",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "Africa",
+   "North America"
   ]
  },
  {
@@ -5588,6 +8288,12 @@
    "Ameryka Południowa",
    "Oceania",
    "Azja"
+  ],
+  "en": [
+   "Europe",
+   "South America",
+   "Oceania",
+   "Asia"
   ]
  },
  {
@@ -5599,6 +8305,12 @@
    "Ameryka Południowa",
    "Oceania",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Europe",
+   "South America",
+   "Oceania",
+   "North America"
   ]
  },
  {
@@ -5610,6 +8322,12 @@
    "Ameryka Północna",
    "Ameryka Południowa",
    "Azja"
+  ],
+  "en": [
+   "Oceania",
+   "North America",
+   "South America",
+   "Asia"
   ]
  },
  {
@@ -5621,6 +8339,12 @@
    "Ameryka Północna",
    "Oceania",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Asia",
+   "North America",
+   "Oceania",
+   "South America"
   ]
  },
  {
@@ -5632,6 +8356,12 @@
    "Ameryka Południowa",
    "Oceania",
    "Azja"
+  ],
+  "en": [
+   "Africa",
+   "South America",
+   "Oceania",
+   "Asia"
   ]
  },
  {
@@ -5643,6 +8373,12 @@
    "Azja",
    "Europa",
    "Afryka"
+  ],
+  "en": [
+   "North America",
+   "Asia",
+   "Europe",
+   "Africa"
   ]
  },
  {
@@ -5654,6 +8390,12 @@
    "Ameryka Północna",
    "Azja",
    "Europa"
+  ],
+  "en": [
+   "Oceania",
+   "North America",
+   "Asia",
+   "Europe"
   ]
  },
  {
@@ -5665,6 +8407,12 @@
    "Oceania",
    "Ameryka Północna",
    "Europa"
+  ],
+  "en": [
+   "Africa",
+   "Oceania",
+   "North America",
+   "Europe"
   ]
  },
  {
@@ -5676,6 +8424,12 @@
    "Ameryka Południowa",
    "Ameryka Północna",
    "Afryka"
+  ],
+  "en": [
+   "Asia",
+   "South America",
+   "North America",
+   "Africa"
   ]
  },
  {
@@ -5687,6 +8441,12 @@
    "Afryka",
    "Ameryka Północna",
    "Europa"
+  ],
+  "en": [
+   "Asia",
+   "Africa",
+   "North America",
+   "Europe"
   ]
  },
  {
@@ -5698,6 +8458,12 @@
    "Ameryka Południowa",
    "Afryka",
    "Europa"
+  ],
+  "en": [
+   "North America",
+   "South America",
+   "Africa",
+   "Europe"
   ]
  },
  {
@@ -5709,6 +8475,12 @@
    "Ameryka Północna",
    "Azja",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Africa",
+   "North America",
+   "Asia",
+   "South America"
   ]
  },
  {
@@ -5720,6 +8492,12 @@
    "Oceania",
    "Ameryka Południowa",
    "Europa"
+  ],
+  "en": [
+   "Asia",
+   "Oceania",
+   "South America",
+   "Europe"
   ]
  },
  {
@@ -5731,6 +8509,12 @@
    "Europa",
    "Ameryka Południowa",
    "Afryka"
+  ],
+  "en": [
+   "Asia",
+   "Europe",
+   "South America",
+   "Africa"
   ]
  },
  {
@@ -5742,6 +8526,12 @@
    "Afryka",
    "Europa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Asia",
+   "Africa",
+   "Europe",
+   "North America"
   ]
  },
  {
@@ -5753,6 +8543,12 @@
    "Ameryka Południowa",
    "Europa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Oceania",
+   "South America",
+   "Europe",
+   "North America"
   ]
  },
  {
@@ -5763,6 +8559,12 @@
    "Europa",
    "Azja",
    "Afryka",
+   "Oceania"
+  ],
+  "en": [
+   "Europe",
+   "Asia",
+   "Africa",
    "Oceania"
   ]
  },
@@ -5775,6 +8577,12 @@
    "Oceania",
    "Ameryka Południowa",
    "Ameryka Północna"
+  ],
+  "en": [
+   "Asia",
+   "Oceania",
+   "South America",
+   "North America"
   ]
  },
  {
@@ -5786,6 +8594,12 @@
    "Europa",
    "Oceania",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "North America",
+   "Europe",
+   "Oceania",
+   "South America"
   ]
  },
  {
@@ -5797,6 +8611,12 @@
    "Azja",
    "Europa",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "Oceania",
+   "Asia",
+   "Europe",
+   "South America"
   ]
  },
  {
@@ -5807,6 +8627,12 @@
    "Afryka",
    "Ameryka Północna",
    "Ameryka Południowa",
+   "Oceania"
+  ],
+  "en": [
+   "Africa",
+   "North America",
+   "South America",
    "Oceania"
   ]
  },
@@ -5819,6 +8645,12 @@
    "Ameryka Północna",
    "Afryka",
    "Azja"
+  ],
+  "en": [
+   "South America",
+   "North America",
+   "Africa",
+   "Asia"
   ]
  },
  {
@@ -5830,6 +8662,12 @@
    "Azja",
    "Ameryka Północna",
    "Afryka"
+  ],
+  "en": [
+   "Europe",
+   "Asia",
+   "North America",
+   "Africa"
   ]
  },
  {
@@ -5841,6 +8679,12 @@
    "Europa",
    "Afryka",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "North America",
+   "Europe",
+   "Africa",
+   "South America"
   ]
  },
  {
@@ -5852,6 +8696,12 @@
    "Ameryka Północna",
    "Europa",
    "Azja"
+  ],
+  "en": [
+   "Oceania",
+   "North America",
+   "Europe",
+   "Asia"
   ]
  },
  {
@@ -5863,6 +8713,12 @@
    "Afryka",
    "Oceania",
    "Ameryka Południowa"
+  ],
+  "en": [
+   "North America",
+   "Africa",
+   "Oceania",
+   "South America"
   ]
  },
  {
@@ -5870,6 +8726,12 @@
   "lang": "pl",
   "prompt": "Który z tych krajów afrykańskich nie ma dostępu do morza?",
   "options": [
+   "Ghana",
+   "Angola",
+   "Zambia",
+   "Tanzania"
+  ],
+  "en": [
    "Ghana",
    "Angola",
    "Zambia",
@@ -5885,6 +8747,12 @@
    "Ekwador",
    "Peru",
    "Urugwaj"
+  ],
+  "en": [
+   "Bolivia",
+   "Ecuador",
+   "Peru",
+   "Uruguay"
   ]
  },
  {
@@ -5895,6 +8763,12 @@
    "Kambodża",
    "Wietnam",
    "Tajlandia",
+   "Laos"
+  ],
+  "en": [
+   "Cambodia",
+   "Vietnam",
+   "Thailand",
    "Laos"
   ]
  },
@@ -5907,6 +8781,12 @@
    "Szwajcaria",
    "Chorwacja",
    "Polska"
+  ],
+  "en": [
+   "Belgium",
+   "Switzerland",
+   "Croatia",
+   "Poland"
   ]
  },
  {
@@ -5918,6 +8798,12 @@
    "Francja",
    "Grecja",
    "Hiszpania"
+  ],
+  "en": [
+   "Italy",
+   "France",
+   "Greece",
+   "Spain"
   ]
  },
  {
@@ -5929,6 +8815,12 @@
    "Japonia",
    "Tajlandia",
    "Filipiny"
+  ],
+  "en": [
+   "China",
+   "Japan",
+   "Thailand",
+   "Philippines"
   ]
  },
  {
@@ -5940,6 +8832,12 @@
    "Włochy",
    "Portugalia",
    "Norwegia"
+  ],
+  "en": [
+   "Hungary",
+   "Italy",
+   "Portugal",
+   "Norway"
   ]
  },
  {
@@ -5951,6 +8849,12 @@
    "Polska",
    "Szwajcaria",
    "Irlandia"
+  ],
+  "en": [
+   "Spain",
+   "Poland",
+   "Switzerland",
+   "Ireland"
   ]
  },
  {
@@ -5962,6 +8866,12 @@
    "Indonezja",
    "Indie",
    "Wietnam"
+  ],
+  "en": [
+   "Japan",
+   "Indonesia",
+   "India",
+   "Vietnam"
   ]
  },
  {
@@ -5973,6 +8883,12 @@
    "Grecja",
    "Irlandia",
    "Francja"
+  ],
+  "en": [
+   "Spain",
+   "Greece",
+   "Ireland",
+   "France"
   ]
  },
  {
@@ -5983,6 +8899,12 @@
    "Kanada",
    "Stany Zjednoczone",
    "Wielka Brytania",
+   "Australia"
+  ],
+  "en": [
+   "Canada",
+   "United States",
+   "United Kingdom",
    "Australia"
   ]
  },
@@ -5995,6 +8917,12 @@
    "Francja",
    "Wielka Brytania",
    "Włochy"
+  ],
+  "en": [
+   "Germany",
+   "France",
+   "United Kingdom",
+   "Italy"
   ]
  },
  {
@@ -6006,6 +8934,12 @@
    "Argentyna",
    "Hiszpania",
    "Meksyk"
+  ],
+  "en": [
+   "Brazil",
+   "Argentina",
+   "Spain",
+   "Mexico"
   ]
  },
  {
@@ -6017,6 +8951,12 @@
    "Korea Południowa",
    "Chiny",
    "Wietnam"
+  ],
+  "en": [
+   "Japan",
+   "South Korea",
+   "China",
+   "Vietnam"
   ]
  },
  {
@@ -6026,6 +8966,12 @@
   "options": [
    "Maroko",
    "Turcja",
+   "Senegal",
+   "Pakistan"
+  ],
+  "en": [
+   "Morocco",
+   "Turkey",
    "Senegal",
    "Pakistan"
   ]
@@ -6039,6 +8985,12 @@
    "Hiszpania",
    "Austria",
    "Szwecja"
+  ],
+  "en": [
+   "France",
+   "Spain",
+   "Austria",
+   "Sweden"
   ]
  },
  {
@@ -6050,6 +9002,12 @@
    "Węgry",
    "Polska",
    "Portugalia"
+  ],
+  "en": [
+   "Germany",
+   "Hungary",
+   "Poland",
+   "Portugal"
   ]
  },
  {
@@ -6060,6 +9018,12 @@
    "Argentyna",
    "Brazylia",
    "Kolumbia",
+   "Chile"
+  ],
+  "en": [
+   "Argentina",
+   "Brazil",
+   "Colombia",
    "Chile"
   ]
  },
@@ -6072,6 +9036,12 @@
    "Meksyk",
    "Peru",
    "Kuba"
+  ],
+  "en": [
+   "Argentina",
+   "Mexico",
+   "Peru",
+   "Cuba"
   ]
  },
  {
@@ -6083,6 +9053,12 @@
    "Korea Południowa",
    "Indonezja",
    "Japonia"
+  ],
+  "en": [
+   "India",
+   "South Korea",
+   "Indonesia",
+   "Japan"
   ]
  },
  {
@@ -6094,6 +9070,12 @@
    "Indie",
    "Filipiny",
    "Indonezja"
+  ],
+  "en": [
+   "Thailand",
+   "India",
+   "Philippines",
+   "Indonesia"
   ]
  },
  {
@@ -6105,6 +9087,12 @@
    "Malezja",
    "Indie",
    "Korea Południowa"
+  ],
+  "en": [
+   "Vietnam",
+   "Malaysia",
+   "India",
+   "South Korea"
   ]
  },
  {
@@ -6115,6 +9103,12 @@
    "Filipiny",
    "Kambodża",
    "Japonia",
+   "Laos"
+  ],
+  "en": [
+   "Philippines",
+   "Cambodia",
+   "Japan",
    "Laos"
   ]
  },
@@ -6127,6 +9121,12 @@
    "Holandia",
    "Wielka Brytania",
    "Dania"
+  ],
+  "en": [
+   "Iceland",
+   "Netherlands",
+   "United Kingdom",
+   "Denmark"
   ]
  },
  {
@@ -6138,6 +9138,12 @@
    "Portugalia",
    "Węgry",
    "Szwecja"
+  ],
+  "en": [
+   "Italy",
+   "Portugal",
+   "Hungary",
+   "Sweden"
   ]
  },
  {
@@ -6149,6 +9155,12 @@
    "Niemcy",
    "Wielka Brytania",
    "Hiszpania"
+  ],
+  "en": [
+   "Italy",
+   "Germany",
+   "United Kingdom",
+   "Spain"
   ]
  },
  {
@@ -6160,6 +9172,12 @@
    "Polska",
    "Norwegia",
    "Grecja"
+  ],
+  "en": [
+   "France",
+   "Poland",
+   "Norway",
+   "Greece"
   ]
  },
  {
@@ -6170,6 +9188,12 @@
    "Hiszpania",
    "Peru",
    "Meksyk",
+   "Chile"
+  ],
+  "en": [
+   "Spain",
+   "Peru",
+   "Mexico",
    "Chile"
   ]
  },
@@ -6182,6 +9206,12 @@
    "Szwecja",
    "Portugalia",
    "Szwajcaria"
+  ],
+  "en": [
+   "Hungary",
+   "Sweden",
+   "Portugal",
+   "Switzerland"
   ]
  },
  {
@@ -6193,6 +9223,12 @@
    "Korea Południowa",
    "Mongolia",
    "Wietnam"
+  ],
+  "en": [
+   "Thailand",
+   "South Korea",
+   "Mongolia",
+   "Vietnam"
   ]
  },
  {
@@ -6204,6 +9240,12 @@
    "Turcja",
    "Grecja",
    "Bułgaria"
+  ],
+  "en": [
+   "Georgia",
+   "Turkey",
+   "Greece",
+   "Bulgaria"
   ]
  },
  {
@@ -6215,6 +9257,12 @@
    "Szwecja",
    "Polska",
    "Włochy"
+  ],
+  "en": [
+   "France",
+   "Sweden",
+   "Poland",
+   "Italy"
   ]
  },
  {
@@ -6226,6 +9274,12 @@
    "Dominikana",
    "Gwatemala",
    "Kolumbia"
+  ],
+  "en": [
+   "Argentina",
+   "Dominican Republic",
+   "Guatemala",
+   "Colombia"
   ]
  },
  {
@@ -6237,6 +9291,12 @@
    "Laos",
    "Indonezja",
    "Japonia"
+  ],
+  "en": [
+   "Philippines",
+   "Laos",
+   "Indonesia",
+   "Japan"
   ]
  },
  {
@@ -6248,6 +9308,12 @@
    "Indie",
    "Indonezja",
    "Filipiny"
+  ],
+  "en": [
+   "Cambodia",
+   "India",
+   "Indonesia",
+   "Philippines"
   ]
  },
  {
@@ -6259,6 +9325,12 @@
    "Szwecja",
    "Islandia",
    "Finlandia"
+  ],
+  "en": [
+   "Norway",
+   "Sweden",
+   "Iceland",
+   "Finland"
   ]
  },
  {
@@ -6270,6 +9342,12 @@
    "Holandia",
    "Irlandia",
    "Norwegia"
+  ],
+  "en": [
+   "Finland",
+   "Netherlands",
+   "Ireland",
+   "Norway"
   ]
  },
  {
@@ -6281,6 +9359,12 @@
    "Holandia",
    "Austria",
    "Czechy"
+  ],
+  "en": [
+   "Denmark",
+   "Netherlands",
+   "Austria",
+   "Czechia"
   ]
  },
  {
@@ -6290,6 +9374,12 @@
   "options": [
    "Republika Południowej Afryki",
    "Kenia",
+   "Nigeria",
+   "Australia"
+  ],
+  "en": [
+   "South Africa",
+   "Kenya",
    "Nigeria",
    "Australia"
   ]
@@ -6303,6 +9393,12 @@
    "Nigeria",
    "Republika Zielonego Przylądka",
    "Kenia"
+  ],
+  "en": [
+   "Morocco",
+   "Nigeria",
+   "Cape Verde",
+   "Kenya"
   ]
  },
  {
@@ -6313,6 +9409,12 @@
    "Meksyk",
    "Brazylia",
    "Kostaryka",
+   "Chile"
+  ],
+  "en": [
+   "Mexico",
+   "Brazil",
+   "Costa Rica",
    "Chile"
   ]
  },
@@ -6325,6 +9427,12 @@
    "Niemcy",
    "Hiszpania",
    "Dania"
+  ],
+  "en": [
+   "France",
+   "Germany",
+   "Spain",
+   "Denmark"
   ]
  },
  {
@@ -6336,6 +9444,12 @@
    "Włochy",
    "Portugalia",
    "Francja"
+  ],
+  "en": [
+   "Spain",
+   "Italy",
+   "Portugal",
+   "France"
   ]
  },
  {
@@ -6347,6 +9461,12 @@
    "Grecja",
    "Hiszpania",
    "Portugalia"
+  ],
+  "en": [
+   "Italy",
+   "Greece",
+   "Spain",
+   "Portugal"
   ]
  },
  {
@@ -6358,6 +9478,12 @@
    "Włochy",
    "Francja",
    "Hiszpania"
+  ],
+  "en": [
+   "Greece",
+   "Italy",
+   "France",
+   "Spain"
   ]
  },
  {
@@ -6369,6 +9495,12 @@
    "Portugalia",
    "Włochy",
    "Francja"
+  ],
+  "en": [
+   "Spain",
+   "Portugal",
+   "Italy",
+   "France"
   ]
  },
  {
@@ -6380,6 +9512,12 @@
    "Niemcy",
    "Włochy",
    "Słowenia"
+  ],
+  "en": [
+   "Austria",
+   "Germany",
+   "Italy",
+   "Slovenia"
   ]
  },
  {
@@ -6391,6 +9529,12 @@
    "Czechy",
    "Węgry",
    "Rumunia"
+  ],
+  "en": [
+   "Poland",
+   "Czechia",
+   "Hungary",
+   "Romania"
   ]
  },
  {
@@ -6402,6 +9546,12 @@
    "Włochy",
    "Portugalia",
    "Hiszpania"
+  ],
+  "en": [
+   "Greece",
+   "Italy",
+   "Portugal",
+   "Spain"
   ]
  },
  {
@@ -6413,6 +9563,12 @@
    "Hiszpania",
    "Węgry",
    "Włochy"
+  ],
+  "en": [
+   "Portugal",
+   "Spain",
+   "Hungary",
+   "Italy"
   ]
  },
  {
@@ -6424,6 +9580,12 @@
    "Hiszpania",
    "Rumunia",
    "Bułgaria"
+  ],
+  "en": [
+   "Hungary",
+   "Spain",
+   "Romania",
+   "Bulgaria"
   ]
  },
  {
@@ -6435,6 +9597,12 @@
    "Słowenia",
    "Chorwacja",
    "Węgry"
+  ],
+  "en": [
+   "Italy",
+   "Slovenia",
+   "Croatia",
+   "Hungary"
   ]
  },
  {
@@ -6446,6 +9614,12 @@
    "Węgry",
    "Czechy",
    "Chorwacja"
+  ],
+  "en": [
+   "Slovenia",
+   "Hungary",
+   "Czechia",
+   "Croatia"
   ]
  },
  {
@@ -6457,6 +9631,12 @@
    "Rumunia",
    "Grecja",
    "Węgry"
+  ],
+  "en": [
+   "Bulgaria",
+   "Romania",
+   "Greece",
+   "Hungary"
   ]
  },
  {
@@ -6468,6 +9648,12 @@
    "Hiszpania",
    "Włochy",
    "Cypr"
+  ],
+  "en": [
+   "Greece",
+   "Spain",
+   "Italy",
+   "Cyprus"
   ]
  },
  {
@@ -6479,6 +9665,12 @@
    "Francja",
    "Portugalia",
    "Włochy"
+  ],
+  "en": [
+   "Spain",
+   "France",
+   "Portugal",
+   "Italy"
   ]
  },
  {
@@ -6488,6 +9680,12 @@
   "options": [
    "Meksyk",
    "Boliwia",
+   "Chile",
+   "Peru"
+  ],
+  "en": [
+   "Mexico",
+   "Bolivia",
    "Chile",
    "Peru"
   ]
@@ -6501,6 +9699,12 @@
    "Jordania",
    "Arabia Saudyjska",
    "Oman"
+  ],
+  "en": [
+   "Egypt",
+   "Jordan",
+   "Saudi Arabia",
+   "Oman"
   ]
  },
  {
@@ -6512,6 +9716,12 @@
    "Tajlandia",
    "Wietnam",
    "Indonezja"
+  ],
+  "en": [
+   "Cambodia",
+   "Thailand",
+   "Vietnam",
+   "Indonesia"
   ]
  },
  {
@@ -6523,6 +9733,12 @@
    "Nepal",
    "Indie",
    "Turcja"
+  ],
+  "en": [
+   "Iran",
+   "Nepal",
+   "India",
+   "Turkey"
   ]
  },
  {
@@ -6534,6 +9750,12 @@
    "Hiszpania",
    "Tunezja",
    "Włochy"
+  ],
+  "en": [
+   "Greece",
+   "Spain",
+   "Tunisia",
+   "Italy"
   ]
  },
  {
@@ -6545,6 +9767,12 @@
    "Wielka Brytania",
    "Irlandia",
    "Dania"
+  ],
+  "en": [
+   "France",
+   "United Kingdom",
+   "Ireland",
+   "Denmark"
   ]
  },
  {
@@ -6556,6 +9784,12 @@
    "Peru",
    "Gwatemala",
    "Kolumbia"
+  ],
+  "en": [
+   "Mexico",
+   "Peru",
+   "Guatemala",
+   "Colombia"
   ]
  },
  {
@@ -6567,6 +9801,12 @@
    "Libia",
    "Egipt",
    "Jordania"
+  ],
+  "en": [
+   "Sudan",
+   "Libya",
+   "Egypt",
+   "Jordan"
   ]
  },
  {
@@ -6578,6 +9818,12 @@
    "Portugalia",
    "Francja",
    "Hiszpania"
+  ],
+  "en": [
+   "Italy",
+   "Portugal",
+   "France",
+   "Spain"
   ]
  },
  {
@@ -6589,6 +9835,12 @@
    "Francja",
    "Wielka Brytania",
    "Portugalia"
+  ],
+  "en": [
+   "Belgium",
+   "France",
+   "United Kingdom",
+   "Portugal"
   ]
  },
  {
@@ -6600,6 +9852,12 @@
    "Szwajcaria",
    "Włochy",
    "Belgia"
+  ],
+  "en": [
+   "France",
+   "Switzerland",
+   "Italy",
+   "Belgium"
   ]
  },
  {
@@ -6611,6 +9869,12 @@
    "Francja",
    "Stany Zjednoczone",
    "Kanada"
+  ],
+  "en": [
+   "United Kingdom",
+   "France",
+   "United States",
+   "Canada"
   ]
  },
  {
@@ -6622,6 +9886,12 @@
    "Chorwacja",
    "Turcja",
    "Włochy"
+  ],
+  "en": [
+   "Greece",
+   "Croatia",
+   "Turkey",
+   "Italy"
   ]
  },
  {
@@ -6632,6 +9902,12 @@
    "Peru",
    "Meksyk",
    "Boliwia",
+   "Honduras"
+  ],
+  "en": [
+   "Peru",
+   "Mexico",
+   "Bolivia",
    "Honduras"
   ]
  },
@@ -6644,6 +9920,12 @@
    "Tajlandia",
    "Mjanma (Birma)",
    "Kambodża"
+  ],
+  "en": [
+   "Indonesia",
+   "Thailand",
+   "Myanmar",
+   "Cambodia"
   ]
  },
  {
@@ -6655,6 +9937,12 @@
    "Iran",
    "Turcja",
    "Bułgaria"
+  ],
+  "en": [
+   "Greece",
+   "Iran",
+   "Turkey",
+   "Bulgaria"
   ]
  },
  {
@@ -6666,6 +9954,12 @@
    "Tajlandia",
    "Laos",
    "Wietnam"
+  ],
+  "en": [
+   "China",
+   "Thailand",
+   "Laos",
+   "Vietnam"
   ]
  },
  {
@@ -6677,6 +9971,12 @@
    "Maroko",
    "Senegal",
    "Turcja"
+  ],
+  "en": [
+   "Tunisia",
+   "Morocco",
+   "Senegal",
+   "Turkey"
   ]
  },
  {
@@ -6688,6 +9988,12 @@
    "Norwegia",
    "Irlandia",
    "Finlandia"
+  ],
+  "en": [
+   "Iceland",
+   "Norway",
+   "Ireland",
+   "Finland"
   ]
  },
  {
@@ -6699,6 +10005,12 @@
    "Korea Południowa",
    "Japonia",
    "Wietnam"
+  ],
+  "en": [
+   "China",
+   "South Korea",
+   "Japan",
+   "Vietnam"
   ]
  },
  {
@@ -6710,6 +10022,12 @@
    "Sudan",
    "Jordania",
    "Egipt"
+  ],
+  "en": [
+   "Libya",
+   "Sudan",
+   "Jordan",
+   "Egypt"
   ]
  },
  {
@@ -6720,6 +10038,12 @@
    "Iran",
    "Afganistan",
    "Indie",
+   "Nepal"
+  ],
+  "en": [
+   "Iran",
+   "Afghanistan",
+   "India",
    "Nepal"
   ]
  },
@@ -6732,6 +10056,12 @@
    "Egipt",
    "Tunezja",
    "Arabia Saudyjska"
+  ],
+  "en": [
+   "Syria",
+   "Egypt",
+   "Tunisia",
+   "Saudi Arabia"
   ]
  },
  {
@@ -6740,6 +10070,12 @@
   "prompt": "W którym kraju znajduje się Dolina Katmandu?",
   "options": [
    "Indie",
+   "Bhutan",
+   "Nepal",
+   "Sri Lanka"
+  ],
+  "en": [
+   "India",
    "Bhutan",
    "Nepal",
    "Sri Lanka"
@@ -6754,6 +10090,12 @@
    "Sudan",
    "Nigeria",
    "Etiopia"
+  ],
+  "en": [
+   "Kenya",
+   "Sudan",
+   "Nigeria",
+   "Ethiopia"
   ]
  },
  {
@@ -6761,6 +10103,12 @@
   "lang": "pl",
   "prompt": "W którym kraju znajduje się miasto Dżenne?",
   "options": [
+   "Senegal",
+   "Mali",
+   "Ghana",
+   "Nigeria"
+  ],
+  "en": [
    "Senegal",
    "Mali",
    "Ghana",
@@ -6776,6 +10124,12 @@
    "Włochy",
    "Bułgaria",
    "Rumunia"
+  ],
+  "en": [
+   "Greece",
+   "Italy",
+   "Bulgaria",
+   "Romania"
   ]
  },
  {
@@ -6787,6 +10141,12 @@
    "Włochy",
    "Portugalia",
    "Francja"
+  ],
+  "en": [
+   "Spain",
+   "Italy",
+   "Portugal",
+   "France"
   ]
  },
  {
@@ -6797,6 +10157,12 @@
    "Iran",
    "Mongolia",
    "Kazachstan",
+   "Uzbekistan"
+  ],
+  "en": [
+   "Iran",
+   "Mongolia",
+   "Kazakhstan",
    "Uzbekistan"
   ]
  },
@@ -6809,6 +10175,12 @@
    "Norwegia",
    "Dania",
    "Holandia"
+  ],
+  "en": [
+   "Sweden",
+   "Norway",
+   "Denmark",
+   "Netherlands"
   ]
  },
  {
@@ -6819,6 +10191,12 @@
    "Sudan",
    "Etiopia",
    "Libia",
+   "Somalia"
+  ],
+  "en": [
+   "Sudan",
+   "Ethiopia",
+   "Libya",
    "Somalia"
   ]
  },
@@ -6831,6 +10209,12 @@
    "Islandia",
    "Irlandia",
    "Norwegia"
+  ],
+  "en": [
+   "United Kingdom",
+   "Iceland",
+   "Ireland",
+   "Norway"
   ]
  },
  {
@@ -6842,6 +10226,12 @@
    "Węgry",
    "Austria",
    "Słowacja"
+  ],
+  "en": [
+   "Poland",
+   "Hungary",
+   "Austria",
+   "Slovakia"
   ]
  },
  {
@@ -6853,6 +10243,12 @@
    "Mongolia",
    "Chiny",
    "Kirgistan"
+  ],
+  "en": [
+   "Kazakhstan",
+   "Mongolia",
+   "China",
+   "Kyrgyzstan"
   ]
  },
  {
@@ -6863,6 +10259,12 @@
    "Stany Zjednoczone",
    "Meksyk",
    "Kanada",
+   "Peru"
+  ],
+  "en": [
+   "United States",
+   "Mexico",
+   "Canada",
    "Peru"
   ]
  },
@@ -6875,6 +10277,12 @@
    "Grecja",
    "Włochy",
    "Malta"
+  ],
+  "en": [
+   "Spain",
+   "Greece",
+   "Italy",
+   "Malta"
   ]
  },
  {
@@ -6886,6 +10294,12 @@
    "Iran",
    "Włochy",
    "Egipt"
+  ],
+  "en": [
+   "Iraq",
+   "Iran",
+   "Italy",
+   "Egypt"
   ]
  },
  {
@@ -6897,6 +10311,12 @@
    "Egipt",
    "Irak",
    "Grecja"
+  ],
+  "en": [
+   "Iran",
+   "Egypt",
+   "Iraq",
+   "Greece"
   ]
  },
  {
@@ -6908,6 +10328,12 @@
    "Wielka Brytania",
    "Hiszpania",
    "Niemcy"
+  ],
+  "en": [
+   "France",
+   "United Kingdom",
+   "Spain",
+   "Germany"
   ]
  },
  {
@@ -6919,6 +10345,12 @@
    "Austria",
    "Francja",
    "Rosja"
+  ],
+  "en": [
+   "Spain",
+   "Austria",
+   "France",
+   "Russia"
   ]
  },
  {
@@ -6930,6 +10362,12 @@
    "Niemcy",
    "Wielka Brytania",
    "Francja"
+  ],
+  "en": [
+   "Belgium",
+   "Germany",
+   "United Kingdom",
+   "France"
   ]
  },
  {
@@ -6941,6 +10379,12 @@
    "Stany Zjednoczone",
    "Kanada",
    "Francja"
+  ],
+  "en": [
+   "United Kingdom",
+   "United States",
+   "Canada",
+   "France"
   ]
  },
  {
@@ -6951,6 +10395,12 @@
    "Stany Zjednoczone",
    "Wielka Brytania",
    "Irlandia",
+   "Australia"
+  ],
+  "en": [
+   "United States",
+   "United Kingdom",
+   "Ireland",
    "Australia"
   ]
  },
@@ -6963,6 +10413,12 @@
    "Sri Lanka",
    "Indie",
    "Nepal"
+  ],
+  "en": [
+   "Pakistan",
+   "Sri Lanka",
+   "India",
+   "Nepal"
   ]
  },
  {
@@ -6974,6 +10430,12 @@
    "Ghana",
    "Nigeria",
    "Republika Południowej Afryki"
+  ],
+  "en": [
+   "Kenya",
+   "Ghana",
+   "Nigeria",
+   "South Africa"
   ]
  },
  {
@@ -6984,6 +10446,12 @@
    "Stany Zjednoczone",
    "Wielka Brytania",
    "Kanada",
+   "Australia"
+  ],
+  "en": [
+   "United States",
+   "United Kingdom",
+   "Canada",
    "Australia"
   ]
  },
@@ -6996,6 +10464,12 @@
    "Niemcy",
    "Holandia",
    "Dania"
+  ],
+  "en": [
+   "United Kingdom",
+   "Germany",
+   "Netherlands",
+   "Denmark"
   ]
  },
  {
@@ -7007,6 +10481,12 @@
    "Hiszpania",
    "Wielka Brytania",
    "Holandia"
+  ],
+  "en": [
+   "France",
+   "Spain",
+   "United Kingdom",
+   "Netherlands"
   ]
  },
  {
@@ -7018,6 +10498,12 @@
    "Irlandia",
    "Nowa Zelandia",
    "Wielka Brytania"
+  ],
+  "en": [
+   "United States",
+   "Ireland",
+   "New Zealand",
+   "United Kingdom"
   ]
  },
  {
@@ -7028,6 +10514,12 @@
    "Korea Południowa",
    "Mongolia",
    "Japonia",
+   "Iran"
+  ],
+  "en": [
+   "South Korea",
+   "Mongolia",
+   "Japan",
    "Iran"
   ]
  },
@@ -7040,6 +10532,12 @@
    "Dania",
    "Szwecja",
    "Austria"
+  ],
+  "en": [
+   "Russia",
+   "Denmark",
+   "Sweden",
+   "Austria"
   ]
  },
  {
@@ -7051,6 +10549,12 @@
    "Iran",
    "Turcja",
    "Egipt"
+  ],
+  "en": [
+   "Iraq",
+   "Iran",
+   "Turkey",
+   "Egypt"
   ]
  },
  {
@@ -7062,6 +10566,12 @@
    "Kanada",
    "Holandia",
    "Stany Zjednoczone"
+  ],
+  "en": [
+   "United Kingdom",
+   "Canada",
+   "Netherlands",
+   "United States"
   ]
  },
  {
@@ -7073,6 +10583,12 @@
    "Wenezuela",
    "Chile",
    "Meksyk"
+  ],
+  "en": [
+   "Argentina",
+   "Venezuela",
+   "Chile",
+   "Mexico"
   ]
  },
  {
@@ -7084,6 +10600,12 @@
    "Austria",
    "Holandia",
    "Polska"
+  ],
+  "en": [
+   "Germany",
+   "Austria",
+   "Netherlands",
+   "Poland"
   ]
  },
  {
@@ -7095,6 +10617,12 @@
    "Grecja",
    "Włochy",
    "Portugalia"
+  ],
+  "en": [
+   "Spain",
+   "Greece",
+   "Italy",
+   "Portugal"
   ]
  },
  {
@@ -7106,6 +10634,12 @@
    "Nigeria",
    "Etiopia",
    "Republika Południowej Afryki"
+  ],
+  "en": [
+   "Kenya",
+   "Nigeria",
+   "Ethiopia",
+   "South Africa"
   ]
  },
  {
@@ -7117,6 +10651,12 @@
    "Indie",
    "Sri Lanka",
    "Malezja"
+  ],
+  "en": [
+   "Bangladesh",
+   "India",
+   "Sri Lanka",
+   "Malaysia"
   ]
  },
  {
@@ -7128,6 +10668,12 @@
    "Nepal",
    "Indonezja",
    "Tajlandia"
+  ],
+  "en": [
+   "India",
+   "Nepal",
+   "Indonesia",
+   "Thailand"
   ]
  },
  {
@@ -7139,6 +10685,12 @@
    "Japonia",
    "Chiny",
    "Wietnam"
+  ],
+  "en": [
+   "South Korea",
+   "Japan",
+   "China",
+   "Vietnam"
   ]
  },
  {
@@ -7150,6 +10702,12 @@
    "Francja",
    "Szwecja",
    "Wielka Brytania"
+  ],
+  "en": [
+   "Netherlands",
+   "France",
+   "Sweden",
+   "United Kingdom"
   ]
  },
  {
@@ -7161,6 +10719,12 @@
    "Rosja",
    "Polska",
    "Finlandia"
+  ],
+  "en": [
+   "Germany",
+   "Russia",
+   "Poland",
+   "Finland"
   ]
  },
  {
@@ -7172,6 +10736,12 @@
    "Włochy",
    "Turcja",
    "Egipt"
+  ],
+  "en": [
+   "Greece",
+   "Italy",
+   "Turkey",
+   "Egypt"
   ]
  },
  {
@@ -7183,6 +10753,12 @@
    "Grecja",
    "Iran",
    "Egipt"
+  ],
+  "en": [
+   "India",
+   "Greece",
+   "Iran",
+   "Egypt"
   ]
  },
  {
@@ -7194,6 +10770,12 @@
    "Grecja",
    "Etiopia",
    "Egipt"
+  ],
+  "en": [
+   "Sudan",
+   "Greece",
+   "Ethiopia",
+   "Egypt"
   ]
  },
  {
@@ -7205,6 +10787,12 @@
    "Wietnam",
    "Korea Południowa",
    "Filipiny"
+  ],
+  "en": [
+   "Thailand",
+   "Vietnam",
+   "South Korea",
+   "Philippines"
   ]
  },
  {
@@ -7216,6 +10804,12 @@
    "Meksyk",
    "Wenezuela",
    "Brazylia"
+  ],
+  "en": [
+   "Argentina",
+   "Mexico",
+   "Venezuela",
+   "Brazil"
   ]
  },
  {
@@ -7227,6 +10821,12 @@
    "Sri Lanka",
    "Indie",
    "Mjanma (Birma)"
+  ],
+  "en": [
+   "Iran",
+   "Sri Lanka",
+   "India",
+   "Myanmar"
   ]
  },
  {
@@ -7236,6 +10836,12 @@
   "options": [
    "Nigeria",
    "Kenia",
+   "Senegal",
+   "Ghana"
+  ],
+  "en": [
+   "Nigeria",
+   "Kenya",
    "Senegal",
    "Ghana"
   ]
@@ -7249,6 +10855,12 @@
    "Ghana",
    "Republika Południowej Afryki",
    "Angola"
+  ],
+  "en": [
+   "Ethiopia",
+   "Ghana",
+   "South Africa",
+   "Angola"
   ]
  },
  {
@@ -7260,6 +10872,12 @@
    "Maroko",
    "Nigeria",
    "Etiopia"
+  ],
+  "en": [
+   "Mali",
+   "Morocco",
+   "Nigeria",
+   "Ethiopia"
   ]
  },
  {
@@ -7269,6 +10887,12 @@
   "options": [
    "Ghana",
    "Etiopia",
+   "Angola",
+   "Senegal"
+  ],
+  "en": [
+   "Ghana",
+   "Ethiopia",
    "Angola",
    "Senegal"
   ]
@@ -7282,6 +10906,12 @@
    "Bangladesz",
    "Nepal",
    "Sri Lanka"
+  ],
+  "en": [
+   "India",
+   "Bangladesh",
+   "Nepal",
+   "Sri Lanka"
   ]
  },
  {
@@ -7293,6 +10923,12 @@
    "Mars",
    "Neptun",
    "Merkury"
+  ],
+  "en": [
+   "Venus",
+   "Mars",
+   "Neptune",
+   "Mercury"
   ]
  },
  {
@@ -7304,6 +10940,12 @@
    "Wenus",
    "Mars",
    "Jowisz"
+  ],
+  "en": [
+   "Mercury",
+   "Venus",
+   "Mars",
+   "Jupiter"
   ]
  },
  {
@@ -7315,6 +10957,12 @@
    "Wenus",
    "Mars",
    "Jowisz"
+  ],
+  "en": [
+   "Earth",
+   "Venus",
+   "Mars",
+   "Jupiter"
   ]
  },
  {
@@ -7324,6 +10972,12 @@
   "options": [
    "Wenus",
    "Jowisz",
+   "Mars",
+   "Saturn"
+  ],
+  "en": [
+   "Venus",
+   "Jupiter",
    "Mars",
    "Saturn"
   ]
@@ -7337,6 +10991,12 @@
    "Saturn",
    "Uran",
    "Jowisz"
+  ],
+  "en": [
+   "Mars",
+   "Saturn",
+   "Uranus",
+   "Jupiter"
   ]
  },
  {
@@ -7348,6 +11008,12 @@
    "Saturn",
    "Uran",
    "Neptun"
+  ],
+  "en": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
+   "Neptune"
   ]
  },
  {
@@ -7359,6 +11025,12 @@
    "Saturn",
    "Neptun",
    "Jowisz"
+  ],
+  "en": [
+   "Uranus",
+   "Saturn",
+   "Neptune",
+   "Jupiter"
   ]
  },
  {
@@ -7370,6 +11042,12 @@
    "Saturn",
    "Neptun",
    "Merkury"
+  ],
+  "en": [
+   "Uranus",
+   "Saturn",
+   "Neptune",
+   "Mercury"
   ]
  },
  {
@@ -7380,6 +11058,12 @@
    "Jowisz",
    "Saturn",
    "Neptun",
+   "Mars"
+  ],
+  "en": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
    "Mars"
   ]
  },
@@ -7392,6 +11076,12 @@
    "Mars",
    "Saturn",
    "Jowisz"
+  ],
+  "en": [
+   "Uranus",
+   "Mars",
+   "Saturn",
+   "Jupiter"
   ]
  },
  {
@@ -7403,6 +11093,12 @@
    "Saturn",
    "Mars",
    "Uran"
+  ],
+  "en": [
+   "Jupiter",
+   "Saturn",
+   "Mars",
+   "Uranus"
   ]
  },
  {
@@ -7413,6 +11109,12 @@
    "Neptun",
    "Saturn",
    "Jowisz",
+   "Mars"
+  ],
+  "en": [
+   "Neptune",
+   "Saturn",
+   "Jupiter",
    "Mars"
   ]
  },
@@ -7425,6 +11127,12 @@
    "Neptun",
    "Saturn",
    "Jowisz"
+  ],
+  "en": [
+   "Uranus",
+   "Neptune",
+   "Saturn",
+   "Jupiter"
   ]
  },
  {
@@ -7435,6 +11143,12 @@
    "Jowisz",
    "Saturn",
    "Uran",
+   "Mars"
+  ],
+  "en": [
+   "Jupiter",
+   "Saturn",
+   "Uranus",
    "Mars"
   ]
  },
@@ -7447,6 +11161,12 @@
    "Neptun",
    "Jowisz",
    "Uran"
+  ],
+  "en": [
+   "Saturn",
+   "Neptune",
+   "Jupiter",
+   "Uranus"
   ]
  },
  {
@@ -7458,6 +11178,12 @@
    "Neptun",
    "Uran",
    "Jowisz"
+  ],
+  "en": [
+   "Saturn",
+   "Neptune",
+   "Uranus",
+   "Jupiter"
   ]
  },
  {
@@ -7469,6 +11195,12 @@
    "Mars",
    "Neptun",
    "Uran"
+  ],
+  "en": [
+   "Jupiter",
+   "Mars",
+   "Neptune",
+   "Uranus"
   ]
  },
  {
@@ -7480,6 +11212,12 @@
    "Neptun",
    "Saturn",
    "Jowisz"
+  ],
+  "en": [
+   "Uranus",
+   "Neptune",
+   "Saturn",
+   "Jupiter"
   ]
  },
  {
@@ -7491,6 +11229,12 @@
    "Saturn",
    "Neptun",
    "Ziemia"
+  ],
+  "en": [
+   "Jupiter",
+   "Saturn",
+   "Neptune",
+   "Earth"
   ]
  },
  {
@@ -7502,6 +11246,12 @@
    "Neptun",
    "Saturn",
    "Ziemia"
+  ],
+  "en": [
+   "Uranus",
+   "Neptune",
+   "Saturn",
+   "Earth"
   ]
  },
  {
@@ -7513,6 +11263,12 @@
    "Wenus",
    "Ziemia",
    "Merkury"
+  ],
+  "en": [
+   "Mars",
+   "Venus",
+   "Earth",
+   "Mercury"
   ]
  },
  {
@@ -7524,6 +11280,12 @@
    "Wenus",
    "Mars",
    "Jowisz"
+  ],
+  "en": [
+   "Mercury",
+   "Venus",
+   "Mars",
+   "Jupiter"
   ]
  },
  {
@@ -7535,6 +11297,12 @@
    "Ziemia",
    "Mars",
    "Neptun"
+  ],
+  "en": [
+   "Jupiter",
+   "Earth",
+   "Mars",
+   "Neptune"
   ]
  },
  {
@@ -7546,6 +11314,12 @@
    "Saturn",
    "Wenus",
    "Ziemia"
+  ],
+  "en": [
+   "Mars",
+   "Saturn",
+   "Venus",
+   "Earth"
   ]
  },
  {
@@ -7556,6 +11330,12 @@
    "Mars",
    "Neptun",
    "Ziemia",
+   "Saturn"
+  ],
+  "en": [
+   "Mars",
+   "Neptune",
+   "Earth",
    "Saturn"
   ]
  },
@@ -7568,6 +11348,12 @@
    "Mars",
    "Merkury",
    "Ziemia"
+  ],
+  "en": [
+   "Venus",
+   "Mars",
+   "Mercury",
+   "Earth"
   ]
  },
  {
@@ -7579,6 +11365,12 @@
    "Tytan",
    "Księżyc",
    "Tryton"
+  ],
+  "en": [
+   "Ganymede",
+   "Titan",
+   "The Moon",
+   "Triton"
   ]
  },
  {
@@ -7590,6 +11382,12 @@
    "Ocean Indyjski",
    "Ocean Spokojny",
    "Ocean Arktyczny"
+  ],
+  "en": [
+   "Atlantic Ocean",
+   "Indian Ocean",
+   "Pacific Ocean",
+   "Arctic Ocean"
   ]
  },
  {
@@ -7601,6 +11399,12 @@
    "Ocean Atlantycki",
    "Ocean Południowy",
    "Ocean Arktyczny"
+  ],
+  "en": [
+   "Indian Ocean",
+   "Atlantic Ocean",
+   "Southern Ocean",
+   "Arctic Ocean"
   ]
  },
  {
@@ -7612,6 +11416,12 @@
    "Ocean Atlantycki",
    "Ocean Arktyczny",
    "Ocean Południowy"
+  ],
+  "en": [
+   "Indian Ocean",
+   "Atlantic Ocean",
+   "Arctic Ocean",
+   "Southern Ocean"
   ]
  },
  {
@@ -7623,6 +11433,12 @@
    "Ocean Atlantycki",
    "Ocean Indyjski",
    "Ocean Arktyczny"
+  ],
+  "en": [
+   "Pacific Ocean",
+   "Atlantic Ocean",
+   "Indian Ocean",
+   "Arctic Ocean"
   ]
  },
  {
@@ -7634,6 +11450,12 @@
    "Rekin wielorybi",
    "Płetwal błękitny",
    "Hipopotam"
+  ],
+  "en": [
+   "African elephant",
+   "Whale shark",
+   "Blue whale",
+   "Hippopotamus"
   ]
  },
  {
@@ -7645,6 +11467,12 @@
    "Nosorożec biały",
    "Koń",
    "Słoń afrykański"
+  ],
+  "en": [
+   "Hippopotamus",
+   "White rhinoceros",
+   "Horse",
+   "African elephant"
   ]
  },
  {
@@ -7656,6 +11484,12 @@
    "Żyrafa",
    "Struś",
    "Koń"
+  ],
+  "en": [
+   "African elephant",
+   "Giraffe",
+   "Ostrich",
+   "Horse"
   ]
  },
  {
@@ -7667,6 +11501,12 @@
    "Emu",
    "Kondor wielki",
    "Pingwin cesarski"
+  ],
+  "en": [
+   "Ostrich",
+   "Emu",
+   "Andean condor",
+   "Emperor penguin"
   ]
  },
  {
@@ -7678,6 +11518,12 @@
    "Tuńczyk błękitnopłetwy",
    "Rekin wielorybi",
    "Manta"
+  ],
+  "en": [
+   "Great white shark",
+   "Bluefin tuna",
+   "Whale shark",
+   "Manta ray"
   ]
  },
  {
@@ -7689,6 +11535,12 @@
    "Kameleon",
    "Gekon",
    "Waran z Komodo"
+  ],
+  "en": [
+   "Green iguana",
+   "Chameleon",
+   "Gecko",
+   "Komodo dragon"
   ]
  },
  {
@@ -7700,6 +11552,12 @@
    "Kapibara",
    "Jeżozwierz",
    "Szczur"
+  ],
+  "en": [
+   "Beaver",
+   "Capybara",
+   "Porcupine",
+   "Rat"
   ]
  },
  {
@@ -7711,6 +11569,12 @@
    "Lew",
    "Koń",
    "Struś"
+  ],
+  "en": [
+   "Cheetah",
+   "Lion",
+   "Horse",
+   "Ostrich"
   ]
  },
  {
@@ -7722,6 +11586,12 @@
    "Pelikan",
    "Sokół wędrowny",
    "Kondor wielki"
+  ],
+  "en": [
+   "Owl",
+   "Pelican",
+   "Peregrine falcon",
+   "Andean condor"
   ]
  },
  {
@@ -7733,6 +11603,12 @@
    "Dwutlenek węgla",
    "Argon",
    "Azot"
+  ],
+  "en": [
+   "Oxygen",
+   "Carbon dioxide",
+   "Argon",
+   "Nitrogen"
   ]
  },
  {
@@ -7743,6 +11619,12 @@
    "Dwutlenek węgla",
    "Argon",
    "Hel",
+   "Neon"
+  ],
+  "en": [
+   "Carbon dioxide",
+   "Argon",
+   "Helium",
    "Neon"
   ]
  },
@@ -7755,6 +11637,12 @@
    "Troposfera",
    "Mezosfera",
    "Termosfera"
+  ],
+  "en": [
+   "Stratosphere",
+   "Troposphere",
+   "Mesosphere",
+   "Thermosphere"
   ]
  },
  {
@@ -7766,6 +11654,12 @@
    "Mezosfera",
    "Troposfera",
    "Termosfera"
+  ],
+  "en": [
+   "Stratosphere",
+   "Mesosphere",
+   "Troposphere",
+   "Thermosphere"
   ]
  },
  {
@@ -7777,6 +11671,12 @@
    "Płaszcz",
    "Jądro wewnętrzne",
    "Jądro zewnętrzne"
+  ],
+  "en": [
+   "The crust",
+   "The mantle",
+   "The inner core",
+   "The outer core"
   ]
  },
  {
@@ -7788,6 +11688,12 @@
    "Płaszcz",
    "Jądro zewnętrzne",
    "Jądro wewnętrzne"
+  ],
+  "en": [
+   "The crust",
+   "The mantle",
+   "The outer core",
+   "The inner core"
   ]
  },
  {
@@ -7799,6 +11705,12 @@
    "Żelazo",
    "Krzem",
    "Glin (aluminium)"
+  ],
+  "en": [
+   "Oxygen",
+   "Iron",
+   "Silicon",
+   "Aluminium"
   ]
  },
  {
@@ -7820,6 +11732,12 @@
    "Miedź",
    "Glin (aluminium)",
    "Złoto"
+  ],
+  "en": [
+   "Silver",
+   "Copper",
+   "Aluminium",
+   "Gold"
   ]
  },
  {
@@ -7830,6 +11748,12 @@
    "Złoto",
    "Srebro",
    "Glin (aluminium)",
+   "Argon"
+  ],
+  "en": [
+   "Gold",
+   "Silver",
+   "Aluminium",
    "Argon"
   ]
  },
@@ -7842,6 +11766,12 @@
    "Ołów",
    "Miedź",
    "Cynk"
+  ],
+  "en": [
+   "Iron",
+   "Lead",
+   "Copper",
+   "Zinc"
   ]
  },
  {
@@ -7853,6 +11783,12 @@
    "Neon",
    "Sód",
    "Nikiel"
+  ],
+  "en": [
+   "Nitrogen",
+   "Neon",
+   "Sodium",
+   "Nickel"
   ]
  },
  {
@@ -7864,6 +11800,12 @@
    "Węgiel",
    "Fosfor",
    "Potas"
+  ],
+  "en": [
+   "Calcium",
+   "Carbon",
+   "Phosphorus",
+   "Potassium"
   ]
  },
  {
@@ -7875,6 +11817,12 @@
    "Ołów",
    "Cyna",
    "Żelazo"
+  ],
+  "en": [
+   "Phosphorus",
+   "Lead",
+   "Tin",
+   "Iron"
   ]
  },
  {
@@ -7886,6 +11834,12 @@
    "Magnez",
    "Wodór",
    "Mangan"
+  ],
+  "en": [
+   "Mercury",
+   "Magnesium",
+   "Hydrogen",
+   "Manganese"
   ]
  },
  {
@@ -7897,6 +11851,12 @@
    "Sód",
    "Cyna",
    "Cynk"
+  ],
+  "en": [
+   "Silicon",
+   "Sodium",
+   "Tin",
+   "Zinc"
   ]
  },
  {
@@ -7908,6 +11868,12 @@
    "Węgiel",
    "Żelazo",
    "Miedź"
+  ],
+  "en": [
+   "Cobalt",
+   "Carbon",
+   "Iron",
+   "Copper"
   ]
  },
  {
@@ -7919,6 +11885,12 @@
    "Wolfram",
    "Cynk",
    "Ołów"
+  ],
+  "en": [
+   "Uranium",
+   "Tungsten",
+   "Zinc",
+   "Lead"
   ]
  },
  {
@@ -7930,6 +11902,12 @@
    "Cyna",
    "Krzem",
    "Sód"
+  ],
+  "en": [
+   "Antimony",
+   "Tin",
+   "Silicon",
+   "Sodium"
   ]
  },
  {
@@ -7940,6 +11918,12 @@
    "Wodór",
    "Rtęć",
    "Hel",
+   "Neon"
+  ],
+  "en": [
+   "Hydrogen",
+   "Mercury",
+   "Helium",
    "Neon"
   ]
  },
@@ -7952,6 +11936,12 @@
    "Azot",
    "Wodór",
    "Tlen"
+  ],
+  "en": [
+   "Gold",
+   "Nitrogen",
+   "Hydrogen",
+   "Oxygen"
   ]
  },
  {
@@ -7963,6 +11953,12 @@
    "Węgiel",
    "Miedź",
    "Chlor"
+  ],
+  "en": [
+   "Calcium",
+   "Carbon",
+   "Copper",
+   "Chlorine"
   ]
  },
  {
@@ -7974,6 +11970,12 @@
    "Mangan",
    "Rtęć",
    "Srebro"
+  ],
+  "en": [
+   "Magnesium",
+   "Manganese",
+   "Mercury",
+   "Silver"
   ]
  },
  {
@@ -7985,6 +11987,12 @@
    "Potas",
    "Wapń",
    "Kobalt"
+  ],
+  "en": [
+   "Carbon",
+   "Potassium",
+   "Calcium",
+   "Cobalt"
   ]
  },
  {
@@ -7996,6 +12004,12 @@
    "Sód",
    "Cyna",
    "Krzem"
+  ],
+  "en": [
+   "Silver",
+   "Sodium",
+   "Tin",
+   "Silicon"
   ]
  },
  {
@@ -8007,6 +12021,12 @@
    "Chlor",
    "Wapń",
    "Miedź"
+  ],
+  "en": [
+   "Carbon",
+   "Chlorine",
+   "Calcium",
+   "Copper"
   ]
  },
  {
@@ -8018,6 +12038,12 @@
    "Hel",
    "Tlen",
    "Węgiel"
+  ],
+  "en": [
+   "Hydrogen",
+   "Helium",
+   "Oxygen",
+   "Carbon"
   ]
  },
  {
@@ -8028,6 +12054,12 @@
    "Wodór",
    "Azot",
    "Hel",
+   "Neon"
+  ],
+  "en": [
+   "Hydrogen",
+   "Nitrogen",
+   "Helium",
    "Neon"
   ]
  },
@@ -8040,6 +12072,12 @@
    "Azot",
    "Krzem",
    "Węgiel"
+  ],
+  "en": [
+   "Oxygen",
+   "Nitrogen",
+   "Silicon",
+   "Carbon"
   ]
  },
  {
@@ -8051,6 +12089,12 @@
    "Tlen",
    "Węgiel",
    "Hel"
+  ],
+  "en": [
+   "Nitrogen",
+   "Oxygen",
+   "Carbon",
+   "Helium"
   ]
  },
  {
@@ -8062,6 +12106,12 @@
    "Srebro",
    "Ołów",
    "Żelazo"
+  ],
+  "en": [
+   "Gold",
+   "Silver",
+   "Lead",
+   "Iron"
   ]
  },
  {
@@ -8073,6 +12123,12 @@
    "Glin (aluminium)",
    "Żelazo",
    "Cynk"
+  ],
+  "en": [
+   "Copper",
+   "Aluminium",
+   "Iron",
+   "Zinc"
   ]
  },
  {
@@ -8084,6 +12140,12 @@
    "Energia",
    "Temperatura",
    "Siła"
+  ],
+  "en": [
+   "Pressure",
+   "Energy",
+   "Temperature",
+   "Force"
   ]
  },
  {
@@ -8095,6 +12157,12 @@
    "Ciśnienie",
    "Moc",
    "Napięcie elektryczne"
+  ],
+  "en": [
+   "Force",
+   "Pressure",
+   "Power",
+   "Voltage"
   ]
  },
  {
@@ -8106,6 +12174,12 @@
    "Siła",
    "Częstotliwość",
    "Ciśnienie"
+  ],
+  "en": [
+   "Energy",
+   "Force",
+   "Frequency",
+   "Pressure"
   ]
  },
  {
@@ -8117,6 +12191,12 @@
    "Ciśnienie",
    "Moc",
    "Ładunek elektryczny"
+  ],
+  "en": [
+   "Speed",
+   "Pressure",
+   "Power",
+   "Electric charge"
   ]
  },
  {
@@ -8128,6 +12208,12 @@
    "Prędkość",
    "Temperatura",
    "Częstotliwość"
+  ],
+  "en": [
+   "Voltage",
+   "Speed",
+   "Temperature",
+   "Frequency"
   ]
  },
  {
@@ -8139,6 +12225,12 @@
    "Opór elektryczny",
    "Natężenie prądu",
    "Moc"
+  ],
+  "en": [
+   "Electric charge",
+   "Electrical resistance",
+   "Electric current",
+   "Power"
   ]
  },
  {
@@ -8150,6 +12242,12 @@
    "Opór elektryczny",
    "Napięcie elektryczne",
    "Częstotliwość"
+  ],
+  "en": [
+   "Electric charge",
+   "Electrical resistance",
+   "Voltage",
+   "Frequency"
   ]
  },
  {
@@ -8161,6 +12259,12 @@
    "Siła",
    "Napięcie elektryczne",
    "Prędkość"
+  ],
+  "en": [
+   "Temperature",
+   "Force",
+   "Voltage",
+   "Speed"
   ]
  },
  {
@@ -8172,6 +12276,12 @@
    "Światłość",
    "Energia",
    "Pojemność elektryczna"
+  ],
+  "en": [
+   "Electrical resistance",
+   "Luminous intensity",
+   "Energy",
+   "Electrical capacitance"
   ]
  },
  {
@@ -8183,6 +12293,12 @@
    "Indukcja magnetyczna",
    "Pojemność elektryczna",
    "Liczność materii"
+  ],
+  "en": [
+   "Pressure",
+   "Magnetic flux density",
+   "Electrical capacitance",
+   "Amount of substance"
   ]
  },
  {
@@ -8194,6 +12310,12 @@
    "Ciśnienie",
    "Energia",
    "Prędkość"
+  ],
+  "en": [
+   "Temperature",
+   "Pressure",
+   "Energy",
+   "Speed"
   ]
  },
  {
@@ -8205,6 +12327,12 @@
    "Częstotliwość",
    "Natężenie prądu",
    "Ciśnienie"
+  ],
+  "en": [
+   "Force",
+   "Frequency",
+   "Electric current",
+   "Pressure"
   ]
  },
  {
@@ -8216,6 +12344,12 @@
    "Prędkość",
    "Liczność materii",
    "Światłość"
+  ],
+  "en": [
+   "Electric current",
+   "Speed",
+   "Amount of substance",
+   "Luminous intensity"
   ]
  },
  {
@@ -8227,6 +12361,12 @@
    "Liczność materii",
    "Siła",
    "Światłość"
+  ],
+  "en": [
+   "Energy",
+   "Amount of substance",
+   "Force",
+   "Luminous intensity"
   ]
  },
  {
@@ -8238,6 +12378,12 @@
    "Wątroba",
    "Płuca",
    "Mózg"
+  ],
+  "en": [
+   "The skin",
+   "The liver",
+   "The lungs",
+   "The brain"
   ]
  },
  {
@@ -8249,6 +12395,12 @@
    "Nerki",
    "Trzustka",
    "Śledziona"
+  ],
+  "en": [
+   "The liver",
+   "The kidneys",
+   "The pancreas",
+   "The spleen"
   ]
  },
  {
@@ -8260,6 +12412,12 @@
    "W plecach",
    "W stopie",
    "W udzie"
+  ],
+  "en": [
+   "In the arm",
+   "In the back",
+   "In the foot",
+   "In the thigh"
   ]
  },
  {
@@ -8271,6 +12429,12 @@
    "W uchu",
    "W dłoni",
    "W stopie"
+  ],
+  "en": [
+   "In the nose",
+   "In the ear",
+   "In the hand",
+   "In the foot"
   ]
  },
  {
@@ -8302,6 +12466,12 @@
    "Kwarc",
    "Topaz",
    "Korund"
+  ],
+  "en": [
+   "Diamond",
+   "Quartz",
+   "Topaz",
+   "Corundum"
   ]
  },
  {
@@ -8312,6 +12482,12 @@
    "Gips",
    "Kwarc",
    "Talk",
+   "Topaz"
+  ],
+  "en": [
+   "Gypsum",
+   "Quartz",
+   "Talc",
    "Topaz"
   ]
  },
@@ -8324,6 +12500,12 @@
    "Prędkość wiatru",
    "Kwasowość cieczy",
    "Twardość minerałów"
+  ],
+  "en": [
+   "The strength of earthquakes",
+   "Wind speed",
+   "The acidity of liquids",
+   "The hardness of minerals"
   ]
  },
  {
@@ -8335,6 +12517,12 @@
    "Jen",
    "Baht",
    "Rupia"
+  ],
+  "en": [
+   "Yuan",
+   "Yen",
+   "Baht",
+   "Rupee"
   ]
  },
  {
@@ -8346,6 +12534,12 @@
    "Rupia",
    "Jen",
    "Juan"
+  ],
+  "en": [
+   "Won",
+   "Rupee",
+   "Yen",
+   "Yuan"
   ]
  },
  {
@@ -8357,6 +12551,12 @@
    "Frank",
    "Korona (krona)",
    "Rubel"
+  ],
+  "en": [
+   "Pound",
+   "Franc",
+   "Krona",
+   "Ruble"
   ]
  },
  {
@@ -8368,6 +12568,12 @@
    "Rubel",
    "Frank",
    "Funt"
+  ],
+  "en": [
+   "Krona",
+   "Ruble",
+   "Franc",
+   "Pound"
   ]
  },
  {
@@ -8379,6 +12585,12 @@
    "Rubel",
    "Frank",
    "Złoty"
+  ],
+  "en": [
+   "Krona",
+   "Ruble",
+   "Franc",
+   "Zloty"
   ]
  },
  {
@@ -8390,6 +12602,12 @@
    "Juan",
    "Jen",
    "Rupia"
+  ],
+  "en": [
+   "Baht",
+   "Yuan",
+   "Yen",
+   "Rupee"
   ]
  },
  {
@@ -8401,6 +12619,12 @@
    "Real",
    "Jen",
    "Funt"
+  ],
+  "en": [
+   "Peso",
+   "Real",
+   "Yen",
+   "Pound"
   ]
  },
  {
@@ -8410,6 +12634,12 @@
   "options": [
    "Rupia",
    "Jen",
+   "Lira",
+   "Baht"
+  ],
+  "en": [
+   "Rupee",
+   "Yen",
    "Lira",
    "Baht"
   ]
@@ -8423,6 +12653,12 @@
    "Dolar",
    "Real",
    "Baht"
+  ],
+  "en": [
+   "Peso",
+   "Dollar",
+   "Real",
+   "Baht"
   ]
  },
  {
@@ -8434,6 +12670,12 @@
    "Rupia",
    "Jen",
    "Dolar"
+  ],
+  "en": [
+   "Yuan",
+   "Rupee",
+   "Yen",
+   "Dollar"
   ]
  },
  {
@@ -8445,6 +12687,12 @@
    "Real",
    "Peso",
    "Rupia"
+  ],
+  "en": [
+   "Dollar",
+   "Real",
+   "Peso",
+   "Rupee"
   ]
  },
  {
@@ -8456,6 +12704,12 @@
    "Korona (krona)",
    "Euro",
    "Złoty"
+  ],
+  "en": [
+   "Ruble",
+   "Krona",
+   "Euro",
+   "Zloty"
   ]
  },
  {
@@ -8467,6 +12721,12 @@
    "Euro",
    "Rubel",
    "Złoty"
+  ],
+  "en": [
+   "Krona",
+   "Euro",
+   "Ruble",
+   "Zloty"
   ]
  },
  {
@@ -8477,6 +12737,12 @@
    "Rubel",
    "Korona (krona)",
    "Frank",
+   "Euro"
+  ],
+  "en": [
+   "Ruble",
+   "Krona",
+   "Franc",
    "Euro"
   ]
  },
@@ -8489,6 +12755,12 @@
    "Funt",
    "Frank",
    "Rubel"
+  ],
+  "en": [
+   "Euro",
+   "Pound",
+   "Franc",
+   "Ruble"
   ]
  },
  {
@@ -8500,6 +12772,12 @@
    "Rubel",
    "Euro",
    "Korona (krona)"
+  ],
+  "en": [
+   "Pound",
+   "Ruble",
+   "Euro",
+   "Krona"
   ]
  },
  {
@@ -8510,6 +12788,12 @@
    "Rupia",
    "Baht",
    "Juan",
+   "Won"
+  ],
+  "en": [
+   "Rupee",
+   "Baht",
+   "Yuan",
    "Won"
   ]
  },
@@ -8522,6 +12806,12 @@
    "Juan",
    "Jen",
    "Won"
+  ],
+  "en": [
+   "Baht",
+   "Yuan",
+   "Yen",
+   "Won"
   ]
  },
  {
@@ -8533,6 +12823,12 @@
    "Funt",
    "Euro",
    "Frank"
+  ],
+  "en": [
+   "Krona",
+   "Pound",
+   "Euro",
+   "Franc"
   ]
  },
  {
@@ -8543,6 +12839,12 @@
    "Funt",
    "Korona (krona)",
    "Złoty",
+   "Euro"
+  ],
+  "en": [
+   "Pound",
+   "Krona",
+   "Zloty",
    "Euro"
   ]
  },
@@ -8555,6 +12857,12 @@
    "Rand",
    "Peso",
    "Rupia"
+  ],
+  "en": [
+   "Ruble",
+   "Rand",
+   "Peso",
+   "Rupee"
   ]
  },
  {
@@ -8566,6 +12874,12 @@
    "Boliwar",
    "Gourde",
    "Real"
+  ],
+  "en": [
+   "Quetzal",
+   "Bolívar",
+   "Gourde",
+   "Real"
   ]
  },
  {
@@ -8573,6 +12887,12 @@
   "lang": "pl",
   "prompt": "Argentyna: jaka jest waluta tego kraju?",
   "options": [
+   "Peso",
+   "Lempira",
+   "Guarani",
+   "Quetzal"
+  ],
+  "en": [
    "Peso",
    "Lempira",
    "Guarani",
@@ -8588,6 +12908,12 @@
    "Guarani",
    "Peso",
    "Gourde"
+  ],
+  "en": [
+   "Colón",
+   "Guarani",
+   "Peso",
+   "Gourde"
   ]
  },
  {
@@ -8595,6 +12921,12 @@
   "lang": "pl",
   "prompt": "Chile: jaka jest waluta tego kraju?",
   "options": [
+   "Guarani",
+   "Peso",
+   "Quetzal",
+   "Real"
+  ],
+  "en": [
    "Guarani",
    "Peso",
    "Quetzal",
@@ -8610,6 +12942,12 @@
    "Rubel",
    "Euro",
    "Korona (krone)"
+  ],
+  "en": [
+   "Franc",
+   "Ruble",
+   "Euro",
+   "Krone"
   ]
  },
  {
@@ -8621,6 +12959,12 @@
    "Lej",
    "Hrywna",
    "Funt"
+  ],
+  "en": [
+   "Krone",
+   "Leu",
+   "Hryvnia",
+   "Pound"
   ]
  },
  {
@@ -8632,6 +12976,12 @@
    "Lej",
    "Korona (koruna)",
    "Frank"
+  ],
+  "en": [
+   "Ruble",
+   "Leu",
+   "Koruna",
+   "Franc"
   ]
  },
  {
@@ -8643,6 +12993,12 @@
    "Forint",
    "Euro",
    "Lej"
+  ],
+  "en": [
+   "Pound",
+   "Forint",
+   "Euro",
+   "Leu"
   ]
  },
  {
@@ -8654,6 +13010,12 @@
    "Złoty",
    "Frank",
    "Lej"
+  ],
+  "en": [
+   "Lira",
+   "Zloty",
+   "Franc",
+   "Leu"
   ]
  },
  {
@@ -8665,6 +13027,12 @@
    "Forint",
    "Rubel",
    "Lira"
+  ],
+  "en": [
+   "Hryvnia",
+   "Forint",
+   "Ruble",
+   "Lira"
   ]
  },
  {
@@ -8674,6 +13042,12 @@
   "options": [
    "Tenge",
    "Juan",
+   "Dong",
+   "Dram"
+  ],
+  "en": [
+   "Tenge",
+   "Yuan",
    "Dong",
    "Dram"
   ]
@@ -8687,6 +13061,12 @@
    "Ringgit",
    "Kip",
    "Juan"
+  ],
+  "en": [
+   "Lari",
+   "Ringgit",
+   "Kip",
+   "Yuan"
   ]
  },
  {
@@ -8696,6 +13076,12 @@
   "options": [
    "Taka",
    "Rupia",
+   "Ringgit",
+   "Peso"
+  ],
+  "en": [
+   "Taka",
+   "Rupee",
    "Ringgit",
    "Peso"
   ]
@@ -8709,6 +13095,12 @@
    "Won",
    "Tenge",
    "Juan"
+  ],
+  "en": [
+   "Dollar",
+   "Won",
+   "Tenge",
+   "Yuan"
   ]
  },
  {
@@ -8720,6 +13112,12 @@
    "Dirham",
    "Rial",
    "Złoty"
+  ],
+  "en": [
+   "Dinar",
+   "Dirham",
+   "Riyal",
+   "Zloty"
   ]
  },
  {
@@ -8728,6 +13126,12 @@
   "prompt": "Zjednoczone Emiraty Arabskie: jaka jest waluta tego kraju?",
   "options": [
    "Rial",
+   "Dirham",
+   "Dinar",
+   "Gourde"
+  ],
+  "en": [
+   "Riyal",
    "Dirham",
    "Dinar",
    "Gourde"
@@ -8742,6 +13146,12 @@
    "Rial",
    "Birr",
    "Dirham"
+  ],
+  "en": [
+   "Dinar",
+   "Riyal",
+   "Birr",
+   "Dirham"
   ]
  },
  {
@@ -8752,6 +13162,12 @@
    "Dinar",
    "Dirham",
    "Rial",
+   "Guarani"
+  ],
+  "en": [
+   "Dinar",
+   "Dirham",
+   "Riyal",
    "Guarani"
   ]
  },
@@ -8764,6 +13180,12 @@
    "Dirham",
    "Dinar",
    "Szyling (shilling)"
+  ],
+  "en": [
+   "Riyal",
+   "Dirham",
+   "Dinar",
+   "Shilling"
   ]
  },
  {
@@ -8771,6 +13193,12 @@
   "lang": "pl",
   "prompt": "Nigeria: jaka jest waluta tego kraju?",
   "options": [
+   "Rand",
+   "Naira",
+   "Pula",
+   "Birr"
+  ],
+  "en": [
    "Rand",
    "Naira",
    "Pula",
@@ -8786,6 +13214,12 @@
    "Kwanza",
    "Ariary",
    "Szyling (shilling)"
+  ],
+  "en": [
+   "Kwacha",
+   "Kwanza",
+   "Ariary",
+   "Shilling"
   ]
  },
  {
@@ -8793,6 +13227,12 @@
   "lang": "pl",
   "prompt": "Kuba: jaka jest waluta tego kraju?",
   "options": [
+   "Peso",
+   "Real",
+   "Quetzal",
+   "Colón"
+  ],
+  "en": [
    "Peso",
    "Real",
    "Quetzal",
@@ -8808,6 +13248,12 @@
    "Złoty",
    "Euro",
    "Hrywna"
+  ],
+  "en": [
+   "Lek",
+   "Zloty",
+   "Euro",
+   "Hryvnia"
   ]
  },
  {
@@ -8819,6 +13265,12 @@
    "Euro",
    "Hrywna",
    "Frank"
+  ],
+  "en": [
+   "Leu",
+   "Euro",
+   "Hryvnia",
+   "Franc"
   ]
  },
  {
@@ -8828,6 +13280,12 @@
   "options": [
    "Forint",
    "Korona (koruna)",
+   "Lek",
+   "Euro"
+  ],
+  "en": [
+   "Forint",
+   "Koruna",
    "Lek",
    "Euro"
   ]
@@ -8841,6 +13299,12 @@
    "Korona (koruna)",
    "Rubel",
    "Hrywna"
+  ],
+  "en": [
+   "Euro",
+   "Koruna",
+   "Ruble",
+   "Hryvnia"
   ]
  },
  {
@@ -8852,6 +13316,12 @@
    "Forint",
    "Euro",
    "Korona (krone)"
+  ],
+  "en": [
+   "Lek",
+   "Forint",
+   "Euro",
+   "Krone"
   ]
  },
  {
@@ -8862,6 +13332,12 @@
    "Forint",
    "Euro",
    "Rubel",
+   "Lira"
+  ],
+  "en": [
+   "Forint",
+   "Euro",
+   "Ruble",
    "Lira"
   ]
  },
@@ -8874,6 +13350,12 @@
    "Gourde",
    "Boliwar",
    "Sol"
+  ],
+  "en": [
+   "Quetzal",
+   "Gourde",
+   "Bolívar",
+   "Sol"
   ]
  },
  {
@@ -8881,6 +13363,12 @@
   "lang": "pl",
   "prompt": "Kostaryka: jaka jest waluta tego kraju?",
   "options": [
+   "Colón",
+   "Guarani",
+   "Quetzal",
+   "Lempira"
+  ],
+  "en": [
    "Colón",
    "Guarani",
    "Quetzal",
@@ -8896,6 +13384,12 @@
    "Tugrik",
    "Taka",
    "Riel"
+  ],
+  "en": [
+   "Dram",
+   "Tugrik",
+   "Taka",
+   "Riel"
   ]
  },
  {
@@ -8903,6 +13397,12 @@
   "lang": "pl",
   "prompt": "Kazachstan: jaka jest waluta tego kraju?",
   "options": [
+   "Lari",
+   "Tenge",
+   "Dram",
+   "Won"
+  ],
+  "en": [
    "Lari",
    "Tenge",
    "Dram",
@@ -8918,6 +13418,12 @@
    "Lari",
    "Tenge",
    "Tugrik"
+  ],
+  "en": [
+   "Taka",
+   "Lari",
+   "Tenge",
+   "Tugrik"
   ]
  },
  {
@@ -8927,6 +13433,12 @@
   "options": [
    "Lari",
    "Jen",
+   "Ringgit",
+   "Taka"
+  ],
+  "en": [
+   "Lari",
+   "Yen",
    "Ringgit",
    "Taka"
   ]
@@ -8940,6 +13452,12 @@
    "Kiat",
    "Dram",
    "Juan"
+  ],
+  "en": [
+   "Yen",
+   "Kyat",
+   "Dram",
+   "Yuan"
   ]
  },
  {
@@ -8951,6 +13469,12 @@
    "Kip",
    "Dong",
    "Juan"
+  ],
+  "en": [
+   "Ringgit",
+   "Kip",
+   "Dong",
+   "Yuan"
   ]
  },
  {
@@ -8958,6 +13482,12 @@
   "lang": "pl",
   "prompt": "Kambodża: jaka jest waluta tego kraju?",
   "options": [
+   "Won",
+   "Dong",
+   "Lari",
+   "Riel"
+  ],
+  "en": [
    "Won",
    "Dong",
    "Lari",
@@ -8973,6 +13503,12 @@
    "Rupia",
    "Riel",
    "Baht"
+  ],
+  "en": [
+   "Kyat",
+   "Rupee",
+   "Riel",
+   "Baht"
   ]
  },
  {
@@ -8984,6 +13520,12 @@
    "Ariary",
    "Pula",
    "Szyling (shilling)"
+  ],
+  "en": [
+   "Rand",
+   "Ariary",
+   "Pula",
+   "Shilling"
   ]
  },
  {
@@ -8991,6 +13533,12 @@
   "lang": "pl",
   "prompt": "Zambia: jaka jest waluta tego kraju?",
   "options": [
+   "Rand",
+   "Kwacha",
+   "Birr",
+   "Metical"
+  ],
+  "en": [
    "Rand",
    "Kwacha",
    "Birr",
@@ -9006,6 +13554,12 @@
    "Kwanza",
    "Naira",
    "Metical"
+  ],
+  "en": [
+   "Rand",
+   "Kwanza",
+   "Naira",
+   "Metical"
   ]
  },
  {
@@ -9013,6 +13567,12 @@
   "lang": "pl",
   "prompt": "Madagaskar: jaka jest waluta tego kraju?",
   "options": [
+   "Ariary",
+   "Kwanza",
+   "Rand",
+   "Kwacha"
+  ],
+  "en": [
    "Ariary",
    "Kwanza",
    "Rand",
@@ -9028,6 +13588,12 @@
    "Cedi",
    "Kwanza",
    "Metical"
+  ],
+  "en": [
+   "Rand",
+   "Cedi",
+   "Kwanza",
+   "Metical"
   ]
  },
  {
@@ -9035,6 +13601,12 @@
   "lang": "pl",
   "prompt": "Haiti: jaka jest waluta tego kraju?",
   "options": [
+   "Lempira",
+   "Gourde",
+   "Peso",
+   "Real"
+  ],
+  "en": [
    "Lempira",
    "Gourde",
    "Peso",
@@ -9050,6 +13622,12 @@
    "Hrywna",
    "Funt",
    "Lek"
+  ],
+  "en": [
+   "Leu",
+   "Hryvnia",
+   "Pound",
+   "Lek"
   ]
  },
  {
@@ -9057,6 +13635,12 @@
   "lang": "pl",
   "prompt": "Ghana: jaka jest waluta tego kraju?",
   "options": [
+   "Cedi",
+   "Ariary",
+   "Rand",
+   "Naira"
+  ],
+  "en": [
    "Cedi",
    "Ariary",
    "Rand",
@@ -9072,6 +13656,12 @@
    "Szyling (shilling)",
    "Birr",
    "Kwacha"
+  ],
+  "en": [
+   "Rand",
+   "Shilling",
+   "Birr",
+   "Kwacha"
   ]
  },
  {
@@ -9079,6 +13669,12 @@
   "lang": "pl",
   "prompt": "Paragwaj: jaka jest waluta tego kraju?",
   "options": [
+   "Quetzal",
+   "Guarani",
+   "Real",
+   "Lempira"
+  ],
+  "en": [
    "Quetzal",
    "Guarani",
    "Real",
@@ -9094,6 +13690,12 @@
    "Boliwar",
    "Real",
    "Quetzal"
+  ],
+  "en": [
+   "Gourde",
+   "Bolívar",
+   "Real",
+   "Quetzal"
   ]
  },
  {
@@ -9101,6 +13703,12 @@
   "lang": "pl",
   "prompt": "Honduras: jaka jest waluta tego kraju?",
   "options": [
+   "Lempira",
+   "Sol",
+   "Gourde",
+   "Peso"
+  ],
+  "en": [
    "Lempira",
    "Sol",
    "Gourde",
@@ -9116,6 +13724,12 @@
    "Quetzal",
    "Boliwar",
    "Guarani"
+  ],
+  "en": [
+   "Real",
+   "Quetzal",
+   "Bolívar",
+   "Guarani"
   ]
  },
  {
@@ -9124,6 +13738,12 @@
   "prompt": "Jordania: jaka jest waluta tego kraju?",
   "options": [
    "Rial",
+   "Dinar",
+   "Dirham",
+   "Pula"
+  ],
+  "en": [
+   "Riyal",
    "Dinar",
    "Dirham",
    "Pula"
@@ -9138,6 +13758,12 @@
    "Rial",
    "Gourde",
    "Dinar"
+  ],
+  "en": [
+   "Dirham",
+   "Riyal",
+   "Gourde",
+   "Dinar"
   ]
  },
  {
@@ -9146,6 +13772,12 @@
   "prompt": "Tanzania: jaka jest waluta tego kraju?",
   "options": [
    "Szyling (shilling)",
+   "Birr",
+   "Pula",
+   "Kwacha"
+  ],
+  "en": [
+   "Shilling",
    "Birr",
    "Pula",
    "Kwacha"
@@ -9160,6 +13792,12 @@
    "Kwacha",
    "Szyling (shilling)",
    "Ariary"
+  ],
+  "en": [
+   "Metical",
+   "Kwacha",
+   "Shilling",
+   "Ariary"
   ]
  },
  {
@@ -9171,6 +13809,12 @@
    "Rial",
    "Dinar",
    "Sol"
+  ],
+  "en": [
+   "Dirham",
+   "Riyal",
+   "Dinar",
+   "Sol"
   ]
  },
  {
@@ -9178,6 +13822,12 @@
   "lang": "pl",
   "prompt": "Urugwaj: jaka jest waluta tego kraju?",
   "options": [
+   "Gourde",
+   "Guarani",
+   "Quetzal",
+   "Peso"
+  ],
+  "en": [
    "Gourde",
    "Guarani",
    "Quetzal",
@@ -9193,6 +13843,12 @@
    "Lempira",
    "Guarani",
    "Colón"
+  ],
+  "en": [
+   "Peso",
+   "Lempira",
+   "Guarani",
+   "Colón"
   ]
  },
  {
@@ -9204,6 +13860,12 @@
    "Won",
    "Rupia",
    "Juan"
+  ],
+  "en": [
+   "Dram",
+   "Won",
+   "Rupee",
+   "Yuan"
   ]
  },
  {
@@ -9213,6 +13875,12 @@
   "options": [
    "Riel",
    "Rupia",
+   "Dong",
+   "Lari"
+  ],
+  "en": [
+   "Riel",
+   "Rupee",
    "Dong",
    "Lari"
   ]
@@ -9226,6 +13894,12 @@
    "Lira",
    "Hrywna",
    "Euro"
+  ],
+  "en": [
+   "Krone",
+   "Lira",
+   "Hryvnia",
+   "Euro"
   ]
  },
  {
@@ -9237,6 +13911,12 @@
    "Złoty",
    "Lira",
    "Rubel"
+  ],
+  "en": [
+   "Euro",
+   "Zloty",
+   "Lira",
+   "Ruble"
   ]
  },
  {
@@ -9245,6 +13925,12 @@
   "prompt": "Słowacja: jaka jest waluta tego kraju?",
   "options": [
    "Hrywna",
+   "Lira",
+   "Euro",
+   "Forint"
+  ],
+  "en": [
+   "Hryvnia",
    "Lira",
    "Euro",
    "Forint"
@@ -9259,6 +13945,12 @@
    "Euro",
    "Korona (koruna)",
    "Lira"
+  ],
+  "en": [
+   "Forint",
+   "Euro",
+   "Koruna",
+   "Lira"
   ]
  },
  {
@@ -9269,6 +13961,12 @@
    "Funt",
    "Forint",
    "Frank",
+   "Euro"
+  ],
+  "en": [
+   "Pound",
+   "Forint",
+   "Franc",
    "Euro"
   ]
  },
@@ -9281,6 +13979,12 @@
    "Złoty",
    "Forint",
    "Hrywna"
+  ],
+  "en": [
+   "Euro",
+   "Zloty",
+   "Forint",
+   "Hryvnia"
   ]
  },
  {
@@ -9292,6 +13996,12 @@
    "Bangladesz",
    "Japonia",
    "Filipiny"
+  ],
+  "en": [
+   "Sri Lanka",
+   "Bangladesh",
+   "Japan",
+   "Philippines"
   ]
  },
  {
@@ -9303,6 +14013,12 @@
    "Chiny",
    "Filipiny",
    "Indonezja"
+  ],
+  "en": [
+   "Vietnam",
+   "China",
+   "Philippines",
+   "Indonesia"
   ]
  },
  {
@@ -9314,6 +14030,12 @@
    "Chiny",
    "Bangladesz",
    "Indie"
+  ],
+  "en": [
+   "Kazakhstan",
+   "China",
+   "Bangladesh",
+   "India"
   ]
  },
  {
@@ -9325,6 +14047,12 @@
    "Japonia",
    "Laos",
    "Indonezja"
+  ],
+  "en": [
+   "Thailand",
+   "Japan",
+   "Laos",
+   "Indonesia"
   ]
  },
  {
@@ -9336,6 +14064,12 @@
    "Hiszpania",
    "Szwajcaria",
    "Szwecja"
+  ],
+  "en": [
+   "Poland",
+   "Spain",
+   "Switzerland",
+   "Sweden"
   ]
  },
  {
@@ -9346,6 +14080,12 @@
    "Portugalia",
    "Rosja",
    "Irlandia",
+   "Austria"
+  ],
+  "en": [
+   "Portugal",
+   "Russia",
+   "Ireland",
    "Austria"
   ]
  },
@@ -9358,6 +14098,12 @@
    "Etiopia",
    "Zambia",
    "Republika Południowej Afryki"
+  ],
+  "en": [
+   "Uganda",
+   "Ethiopia",
+   "Zambia",
+   "South Africa"
   ]
  },
  {
@@ -9368,6 +14114,12 @@
    "Meksyk",
    "Wenezuela",
    "Brazylia",
+   "Haiti"
+  ],
+  "en": [
+   "Mexico",
+   "Venezuela",
+   "Brazil",
    "Haiti"
   ]
  },
@@ -9380,6 +14132,12 @@
    "Urugwaj",
    "Brazylia",
    "Kostaryka"
+  ],
+  "en": [
+   "Chile",
+   "Uruguay",
+   "Brazil",
+   "Costa Rica"
   ]
  },
  {
@@ -9391,6 +14149,12 @@
    "Korea Południowa",
    "Mjanma (Birma)",
    "Malezja"
+  ],
+  "en": [
+   "Nepal",
+   "South Korea",
+   "Myanmar",
+   "Malaysia"
   ]
  },
  {
@@ -9402,6 +14166,12 @@
    "Rumunia",
    "Portugalia",
    "Polska"
+  ],
+  "en": [
+   "Hungary",
+   "Romania",
+   "Portugal",
+   "Poland"
   ]
  },
  {
@@ -9412,6 +14182,12 @@
    "Szwecja",
    "Portugalia",
    "Węgry",
+   "Austria"
+  ],
+  "en": [
+   "Sweden",
+   "Portugal",
+   "Hungary",
    "Austria"
   ]
  },
@@ -9424,6 +14200,12 @@
    "Polska",
    "Wielka Brytania",
    "Francja"
+  ],
+  "en": [
+   "Sweden",
+   "Poland",
+   "United Kingdom",
+   "France"
   ]
  },
  {
@@ -9435,6 +14217,12 @@
    "Australia",
    "Szwajcaria",
    "Brazylia"
+  ],
+  "en": [
+   "Thailand",
+   "Australia",
+   "Switzerland",
+   "Brazil"
   ]
  },
  {
@@ -9446,6 +14234,12 @@
    "Bangladesz",
    "Korea Południowa",
    "Malezja"
+  ],
+  "en": [
+   "Kazakhstan",
+   "Bangladesh",
+   "South Korea",
+   "Malaysia"
   ]
  },
  {
@@ -9455,6 +14249,12 @@
   "options": [
    "Wietnam",
    "Malezja",
+   "Sri Lanka",
+   "Laos"
+  ],
+  "en": [
+   "Vietnam",
+   "Malaysia",
    "Sri Lanka",
    "Laos"
   ]
@@ -9468,6 +14268,12 @@
    "Rumunia",
    "Węgry",
    "Chorwacja"
+  ],
+  "en": [
+   "Albania",
+   "Romania",
+   "Hungary",
+   "Croatia"
   ]
  },
  {
@@ -9479,6 +14285,12 @@
    "Rumunia",
    "Norwegia",
    "Hiszpania"
+  ],
+  "en": [
+   "Portugal",
+   "Romania",
+   "Norway",
+   "Spain"
   ]
  },
  {
@@ -9490,6 +14302,12 @@
    "Austria",
    "Portugalia",
    "Ukraina"
+  ],
+  "en": [
+   "Finland",
+   "Austria",
+   "Portugal",
+   "Ukraine"
   ]
  },
  {
@@ -9501,6 +14319,12 @@
    "Irak",
    "Jordania",
    "Turcja"
+  ],
+  "en": [
+   "Morocco",
+   "Iraq",
+   "Jordan",
+   "Turkey"
   ]
  },
  {
@@ -9512,6 +14336,12 @@
    "Angola",
    "Nigeria",
    "Republika Południowej Afryki"
+  ],
+  "en": [
+   "Cameroon",
+   "Angola",
+   "Nigeria",
+   "South Africa"
   ]
  },
  {
@@ -9522,6 +14352,12 @@
    "Kamerun",
    "Kenia",
    "Republika Południowej Afryki",
+   "Angola"
+  ],
+  "en": [
+   "Cameroon",
+   "Kenya",
+   "South Africa",
    "Angola"
   ]
  },
@@ -9534,6 +14370,12 @@
    "Urugwaj",
    "Wenezuela",
    "Peru"
+  ],
+  "en": [
+   "Paraguay",
+   "Uruguay",
+   "Venezuela",
+   "Peru"
   ]
  },
  {
@@ -9545,6 +14387,12 @@
    "Grecja",
    "Włochy",
    "Finlandia"
+  ],
+  "en": [
+   "Norway",
+   "Greece",
+   "Italy",
+   "Finland"
   ]
  },
  {
@@ -9556,6 +14404,12 @@
    "Irlandia",
    "Czechy",
    "Portugalia"
+  ],
+  "en": [
+   "France",
+   "Ireland",
+   "Czechia",
+   "Portugal"
   ]
  },
  {
@@ -9567,6 +14421,12 @@
    "Arabia Saudyjska",
    "Zjednoczone Emiraty Arabskie",
    "Jordania"
+  ],
+  "en": [
+   "Iraq",
+   "Saudi Arabia",
+   "United Arab Emirates",
+   "Jordan"
   ]
  },
  {
@@ -9578,6 +14438,12 @@
    "Republika Południowej Afryki",
    "Madagaskar",
    "Etiopia"
+  ],
+  "en": [
+   "Nigeria",
+   "South Africa",
+   "Madagascar",
+   "Ethiopia"
   ]
  },
  {
@@ -9589,6 +14455,12 @@
    "Senegal",
    "Tanzania",
    "Kenia"
+  ],
+  "en": [
+   "Ghana",
+   "Senegal",
+   "Tanzania",
+   "Kenya"
   ]
  },
  {
@@ -9600,6 +14472,12 @@
    "Turcja",
    "Tunezja",
    "Arabia Saudyjska"
+  ],
+  "en": [
+   "United Arab Emirates",
+   "Turkey",
+   "Tunisia",
+   "Saudi Arabia"
   ]
  },
  {
@@ -9609,6 +14487,12 @@
   "options": [
    "Wenezuela",
    "Kostaryka",
+   "Peru",
+   "Chile"
+  ],
+  "en": [
+   "Venezuela",
+   "Costa Rica",
    "Peru",
    "Chile"
   ]
@@ -9622,6 +14506,12 @@
    "Węgry",
    "Rumunia",
    "Turcja"
+  ],
+  "en": [
+   "Greece",
+   "Hungary",
+   "Romania",
+   "Turkey"
   ]
  },
  {
@@ -9633,6 +14523,12 @@
    "Dania",
    "Szwajcaria",
    "Norwegia"
+  ],
+  "en": [
+   "Ireland",
+   "Denmark",
+   "Switzerland",
+   "Norway"
   ]
  },
  {
@@ -9644,6 +14540,12 @@
    "Korea Południowa",
    "Bangladesz",
    "Japonia"
+  ],
+  "en": [
+   "Nepal",
+   "South Korea",
+   "Bangladesh",
+   "Japan"
   ]
  },
  {
@@ -9655,6 +14557,12 @@
    "Kazachstan",
    "Nepal",
    "Tajlandia"
+  ],
+  "en": [
+   "Laos",
+   "Kazakhstan",
+   "Nepal",
+   "Thailand"
   ]
  },
  {
@@ -9665,6 +14573,12 @@
    "Tajlandia",
    "Filipiny",
    "Kazachstan",
+   "Mongolia"
+  ],
+  "en": [
+   "Thailand",
+   "Philippines",
+   "Kazakhstan",
    "Mongolia"
   ]
  },
@@ -9677,6 +14591,12 @@
    "Sri Lanka",
    "Malezja",
    "Nepal"
+  ],
+  "en": [
+   "Georgia",
+   "Sri Lanka",
+   "Malaysia",
+   "Nepal"
   ]
  },
  {
@@ -9688,6 +14608,12 @@
    "Sri Lanka",
    "Armenia",
    "Bangladesz"
+  ],
+  "en": [
+   "Thailand",
+   "Sri Lanka",
+   "Armenia",
+   "Bangladesh"
   ]
  },
  {
@@ -9699,6 +14625,12 @@
    "Laos",
    "Korea Południowa",
    "Indonezja"
+  ],
+  "en": [
+   "Kazakhstan",
+   "Laos",
+   "South Korea",
+   "Indonesia"
   ]
  },
  {
@@ -9710,6 +14642,12 @@
    "Kazachstan",
    "Nepal",
    "Kambodża"
+  ],
+  "en": [
+   "Indonesia",
+   "Kazakhstan",
+   "Nepal",
+   "Cambodia"
   ]
  },
  {
@@ -9721,6 +14659,12 @@
    "Nepal",
    "Korea Południowa",
    "Japonia"
+  ],
+  "en": [
+   "Myanmar",
+   "Nepal",
+   "South Korea",
+   "Japan"
   ]
  },
  {
@@ -9732,6 +14676,12 @@
    "Republika Południowej Afryki",
    "Botswana",
    "Tanzania"
+  ],
+  "en": [
+   "Angola",
+   "South Africa",
+   "Botswana",
+   "Tanzania"
   ]
  },
  {
@@ -9739,6 +14689,12 @@
   "lang": "pl",
   "prompt": "Kwacha: który z tych krajów ma tę walutę?",
   "options": [
+   "Uganda",
+   "Zambia",
+   "Senegal",
+   "Ghana"
+  ],
+  "en": [
    "Uganda",
    "Zambia",
    "Senegal",
@@ -9754,6 +14710,12 @@
    "Tanzania",
    "Nigeria",
    "Mozambik"
+  ],
+  "en": [
+   "Cameroon",
+   "Tanzania",
+   "Nigeria",
+   "Mozambique"
   ]
  },
  {
@@ -9765,6 +14727,12 @@
    "Kamerun",
    "Etiopia",
    "Mozambik"
+  ],
+  "en": [
+   "Madagascar",
+   "Cameroon",
+   "Ethiopia",
+   "Mozambique"
   ]
  },
  {
@@ -9774,6 +14742,12 @@
   "options": [
    "Botswana",
    "Kenia",
+   "Angola",
+   "Nigeria"
+  ],
+  "en": [
+   "Botswana",
+   "Kenya",
    "Angola",
    "Nigeria"
   ]
@@ -9787,6 +14761,12 @@
    "Haiti",
    "Kostaryka",
    "Kolumbia"
+  ],
+  "en": [
+   "Peru",
+   "Haiti",
+   "Costa Rica",
+   "Colombia"
   ]
  },
  {
@@ -9797,6 +14777,12 @@
    "Francja",
    "Norwegia",
    "Irlandia",
+   "Albania"
+  ],
+  "en": [
+   "France",
+   "Norway",
+   "Ireland",
    "Albania"
   ]
  },
@@ -9809,6 +14795,12 @@
    "Gwatemala",
    "Urugwaj",
    "Kuba"
+  ],
+  "en": [
+   "Paraguay",
+   "Guatemala",
+   "Uruguay",
+   "Cuba"
   ]
  },
  {
@@ -9820,6 +14812,12 @@
    "Kolumbia",
    "Gwatemala",
    "Kuba"
+  ],
+  "en": [
+   "Argentina",
+   "Colombia",
+   "Guatemala",
+   "Cuba"
   ]
  },
  {
@@ -9830,6 +14828,12 @@
    "Peru",
    "Honduras",
    "Urugwaj",
+   "Chile"
+  ],
+  "en": [
+   "Peru",
+   "Honduras",
+   "Uruguay",
    "Chile"
   ]
  },
@@ -9842,6 +14846,12 @@
    "Haiti",
    "Kolumbia",
    "Wenezuela"
+  ],
+  "en": [
+   "Cuba",
+   "Haiti",
+   "Colombia",
+   "Venezuela"
   ]
  },
  {
@@ -9853,6 +14863,12 @@
    "Lira",
    "Marka (mark)",
    "Gulden"
+  ],
+  "en": [
+   "Franc",
+   "Lira",
+   "Mark",
+   "Guilder"
   ]
  },
  {
@@ -9863,6 +14879,12 @@
    "Drachma",
    "Gulden",
    "Marka (mark)",
+   "Lira"
+  ],
+  "en": [
+   "Drachma",
+   "Guilder",
+   "Mark",
    "Lira"
   ]
  },
@@ -9875,6 +14897,12 @@
    "Lira",
    "Marka (mark)",
    "Escudo"
+  ],
+  "en": [
+   "Peseta",
+   "Lira",
+   "Mark",
+   "Escudo"
   ]
  },
  {
@@ -9885,6 +14913,12 @@
    "Gulden",
    "Frank",
    "Marka (mark)",
+   "Peseta"
+  ],
+  "en": [
+   "Guilder",
+   "Franc",
+   "Mark",
    "Peseta"
   ]
  },
@@ -9897,6 +14931,12 @@
    "Funt",
    "Marka (mark)",
    "Korona (koruna)"
+  ],
+  "en": [
+   "Escudo",
+   "Pound",
+   "Mark",
+   "Koruna"
   ]
  },
  {
@@ -9908,6 +14948,12 @@
    "Funt",
    "Gulden",
    "Marka (markka)"
+  ],
+  "en": [
+   "Peseta",
+   "Pound",
+   "Guilder",
+   "Markka"
   ]
  },
  {
@@ -9918,6 +14964,12 @@
    "Marka (markka)",
    "Drachma",
    "Frank",
+   "Tolar"
+  ],
+  "en": [
+   "Markka",
+   "Drachma",
+   "Franc",
    "Tolar"
   ]
  },
@@ -9930,6 +14982,12 @@
    "Escudo",
    "Kuna",
    "Funt"
+  ],
+  "en": [
+   "Lats",
+   "Escudo",
+   "Kuna",
+   "Pound"
   ]
  },
  {
@@ -9940,6 +14998,12 @@
    "Frank",
    "Lew",
    "Funt",
+   "Kuna"
+  ],
+  "en": [
+   "Franc",
+   "Lev",
+   "Pound",
    "Kuna"
   ]
  },
@@ -9952,6 +15016,12 @@
    "Peseta",
    "Szyling (schilling)",
    "Marka (markka)"
+  ],
+  "en": [
+   "Drachma",
+   "Peseta",
+   "Schilling",
+   "Markka"
   ]
  },
  {
@@ -9963,6 +15033,12 @@
    "Marka (markka)",
    "Łat",
    "Korona (koruna)"
+  ],
+  "en": [
+   "Lira",
+   "Markka",
+   "Lats",
+   "Koruna"
   ]
  },
  {
@@ -9972,6 +15048,12 @@
   "options": [
    "Tolar",
    "Szyling (schilling)",
+   "Drachma",
+   "Kuna"
+  ],
+  "en": [
+   "Tolar",
+   "Schilling",
    "Drachma",
    "Kuna"
   ]
@@ -9985,6 +15067,12 @@
    "Korona (kroon)",
    "Marka (mark)",
    "Peseta"
+  ],
+  "en": [
+   "Lev",
+   "Kroon",
+   "Mark",
+   "Peseta"
   ]
  },
  {
@@ -9995,6 +15083,12 @@
    "Lit",
    "Szyling (schilling)",
    "Frank",
+   "Peseta"
+  ],
+  "en": [
+   "Litas",
+   "Schilling",
+   "Franc",
    "Peseta"
   ]
  },
@@ -10007,6 +15101,12 @@
    "Tolar",
    "Gulden",
    "Frank"
+  ],
+  "en": [
+   "Lev",
+   "Tolar",
+   "Guilder",
+   "Franc"
   ]
  },
  {
@@ -10018,6 +15118,12 @@
    "Lew",
    "Szyling (schilling)",
    "Korona (koruna)"
+  ],
+  "en": [
+   "Tolar",
+   "Lev",
+   "Schilling",
+   "Koruna"
   ]
  },
  {
@@ -10028,6 +15134,12 @@
    "Korona (kroon)",
    "Gulden",
    "Frank",
+   "Peseta"
+  ],
+  "en": [
+   "Kroon",
+   "Guilder",
+   "Franc",
    "Peseta"
   ]
  },
@@ -10040,6 +15152,12 @@
    "Szyling (schilling)",
    "Łat",
    "Gulden"
+  ],
+  "en": [
+   "Lira",
+   "Schilling",
+   "Lats",
+   "Guilder"
   ]
  },
  {
@@ -10050,6 +15168,12 @@
    "Korona (kroon)",
    "Lit",
    "Łat",
+   "Kuna"
+  ],
+  "en": [
+   "Kroon",
+   "Litas",
+   "Lats",
    "Kuna"
   ]
  },
@@ -10062,6 +15186,12 @@
    "Korona (koruna)",
    "Szyling (schilling)",
    "Lira"
+  ],
+  "en": [
+   "Peseta",
+   "Koruna",
+   "Schilling",
+   "Lira"
   ]
  },
  {
@@ -10073,6 +15203,12 @@
    "Frank",
    "Peseta",
    "Lit"
+  ],
+  "en": [
+   "Pound",
+   "Franc",
+   "Peseta",
+   "Litas"
   ]
  },
  {
@@ -10084,6 +15220,12 @@
    "Portugalia",
    "Hiszpania",
    "Belgia"
+  ],
+  "en": [
+   "Ireland",
+   "Portugal",
+   "Spain",
+   "Belgium"
   ]
  },
  {
@@ -10095,6 +15237,12 @@
    "Niemcy",
    "Portugalia",
    "Holandia"
+  ],
+  "en": [
+   "Italy",
+   "Germany",
+   "Portugal",
+   "Netherlands"
   ]
  },
  {
@@ -10106,6 +15254,12 @@
    "Hiszpania",
    "Belgia",
    "Włochy"
+  ],
+  "en": [
+   "Portugal",
+   "Spain",
+   "Belgium",
+   "Italy"
   ]
  },
  {
@@ -10116,6 +15270,12 @@
    "Grecja",
    "Irlandia",
    "Holandia",
+   "Austria"
+  ],
+  "en": [
+   "Greece",
+   "Ireland",
+   "Netherlands",
    "Austria"
   ]
  },
@@ -10128,6 +15288,12 @@
    "Holandia",
    "Francja",
    "Hiszpania"
+  ],
+  "en": [
+   "Portugal",
+   "Netherlands",
+   "France",
+   "Spain"
   ]
  },
  {
@@ -10139,6 +15305,12 @@
    "Portugalia",
    "Austria",
    "Belgia"
+  ],
+  "en": [
+   "Ireland",
+   "Portugal",
+   "Austria",
+   "Belgium"
   ]
  },
  {
@@ -10150,6 +15322,12 @@
    "Niemcy",
    "Hiszpania",
    "Holandia"
+  ],
+  "en": [
+   "France",
+   "Germany",
+   "Spain",
+   "Netherlands"
   ]
  },
  {
@@ -10161,6 +15339,12 @@
    "Francja",
    "Niemcy",
    "Holandia"
+  ],
+  "en": [
+   "Austria",
+   "France",
+   "Germany",
+   "Netherlands"
   ]
  },
  {
@@ -10172,6 +15356,12 @@
    "Belgia",
    "Irlandia",
    "Francja"
+  ],
+  "en": [
+   "Netherlands",
+   "Belgium",
+   "Ireland",
+   "France"
   ]
  },
  {
@@ -10183,6 +15373,12 @@
    "Chorwacja",
    "Hiszpania",
    "Grecja"
+  ],
+  "en": [
+   "Portugal",
+   "Croatia",
+   "Spain",
+   "Greece"
   ]
  },
  {
@@ -10194,6 +15390,12 @@
    "Niemcy",
    "Austria",
    "Bułgaria"
+  ],
+  "en": [
+   "Italy",
+   "Germany",
+   "Austria",
+   "Bulgaria"
   ]
  },
  {
@@ -10205,6 +15407,12 @@
    "Malta",
    "Słowacja",
    "Bułgaria"
+  ],
+  "en": [
+   "Finland",
+   "Malta",
+   "Slovakia",
+   "Bulgaria"
   ]
  },
  {
@@ -10216,6 +15424,12 @@
    "Litwa",
    "Słowenia",
    "Niemcy"
+  ],
+  "en": [
+   "Malta",
+   "Lithuania",
+   "Slovenia",
+   "Germany"
   ]
  },
  {
@@ -10227,6 +15441,12 @@
    "Łotwa",
    "Portugalia",
    "Holandia"
+  ],
+  "en": [
+   "Finland",
+   "Latvia",
+   "Portugal",
+   "Netherlands"
   ]
  },
  {
@@ -10238,6 +15458,12 @@
    "Irlandia",
    "Chorwacja",
    "Litwa"
+  ],
+  "en": [
+   "Latvia",
+   "Ireland",
+   "Croatia",
+   "Lithuania"
   ]
  },
  {
@@ -10249,6 +15475,12 @@
    "Malta",
    "Bułgaria",
    "Luksemburg"
+  ],
+  "en": [
+   "Estonia",
+   "Malta",
+   "Bulgaria",
+   "Luxembourg"
   ]
  },
  {
@@ -10259,6 +15491,12 @@
    "Francja",
    "Belgia",
    "Słowacja",
+   "Malta"
+  ],
+  "en": [
+   "France",
+   "Belgium",
+   "Slovakia",
    "Malta"
   ]
  }
