@@ -1,0 +1,3446 @@
+[
+{
+"theme": "history",
+"question": "Suleiman the Magnificent: which empire did this ruler lead?",
+"options": [
+"Mongol Empire",
+"Inca Empire",
+"Ottoman Empire",
+"Russian Empire"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, Suleiman the Magnificent",
+"i18n": {
+"fr": {
+"question": "Soliman le Magnifique : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire mongol",
+"Empire inca",
+"Empire ottoman",
+"Empire russe"
+]
+},
+"es": {
+"question": "Solimán el Magnífico: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio mongol",
+"Imperio inca",
+"Imperio otomano",
+"Imperio ruso"
+]
+},
+"pt": {
+"question": "Solimão, o Magnífico: que império este soberano governou?",
+"options": [
+"Império Mongol",
+"Império Inca",
+"Império Otomano",
+"Império Russo"
+]
+},
+"it": {
+"question": "Solimano il Magnifico: quale impero governò questo sovrano?",
+"options": [
+"Impero mongolo",
+"Impero inca",
+"Impero ottomano",
+"Impero russo"
+]
+},
+"ru": {
+"question": "Сулейман Великолепный: какой империей правил этот монарх?",
+"options": [
+"Монгольская империя",
+"Империя инков",
+"Османская империя",
+"Российская империя"
+]
+},
+"zh": {
+"question": "苏莱曼大帝统治的是哪个帝国？",
+"options": [
+"蒙古帝国",
+"印加帝国",
+"奥斯曼帝国",
+"俄罗斯帝国"
+]
+},
+"ja": {
+"question": "スレイマン1世が治めた帝国はどれ？",
+"options": [
+"モンゴル帝国",
+"インカ帝国",
+"オスマン帝国",
+"ロシア帝国"
+]
+},
+"tr": {
+"question": "Kanuni Sultan Süleyman: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Moğol İmparatorluğu",
+"İnka İmparatorluğu",
+"Osmanlı İmparatorluğu",
+"Rus İmparatorluğu"
+]
+},
+"de": {
+"question": "Süleyman der Prächtige: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Mongolisches Reich",
+"Inkareich",
+"Osmanisches Reich",
+"Russisches Kaiserreich"
+]
+},
+"id": {
+"question": "Suleiman yang Agung: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kekaisaran Mongol",
+"Kekaisaran Inka",
+"Kesultanan Utsmaniyah",
+"Kekaisaran Rusia"
+]
+},
+"el": {
+"question": "Σουλεϊμάν ο Μεγαλοπρεπής: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Μογγολική Αυτοκρατορία",
+"Αυτοκρατορία των Ίνκας",
+"Οθωμανική Αυτοκρατορία",
+"Ρωσική Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Sulejman Wspaniały: którym imperium władał ten władca?",
+"options": [
+"Imperium Mongolskie",
+"Imperium Inków",
+"Imperium Osmańskie",
+"Imperium Rosyjskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Mehmed the Conqueror: which empire did this ruler lead?",
+"options": [
+"Mongol Empire",
+"Russian Empire",
+"Persian Empire",
+"Ottoman Empire"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Mehmed II",
+"i18n": {
+"fr": {
+"question": "Mehmed II le Conquérant : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire mongol",
+"Empire russe",
+"Empire perse",
+"Empire ottoman"
+]
+},
+"es": {
+"question": "Mehmed II el Conquistador: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio mongol",
+"Imperio ruso",
+"Imperio persa",
+"Imperio otomano"
+]
+},
+"pt": {
+"question": "Mehmed II, o Conquistador: que império este soberano governou?",
+"options": [
+"Império Mongol",
+"Império Russo",
+"Império Persa",
+"Império Otomano"
+]
+},
+"it": {
+"question": "Maometto II il Conquistatore: quale impero governò questo sovrano?",
+"options": [
+"Impero mongolo",
+"Impero russo",
+"Impero persiano",
+"Impero ottomano"
+]
+},
+"ru": {
+"question": "Мехмед II Завоеватель: какой империей правил этот монарх?",
+"options": [
+"Монгольская империя",
+"Российская империя",
+"Персидская империя",
+"Османская империя"
+]
+},
+"zh": {
+"question": "穆罕默德二世（征服者）统治的是哪个帝国？",
+"options": [
+"蒙古帝国",
+"俄罗斯帝国",
+"波斯帝国",
+"奥斯曼帝国"
+]
+},
+"ja": {
+"question": "メフメト2世が治めた帝国はどれ？",
+"options": [
+"モンゴル帝国",
+"ロシア帝国",
+"ペルシア帝国",
+"オスマン帝国"
+]
+},
+"tr": {
+"question": "Fatih Sultan Mehmed: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Moğol İmparatorluğu",
+"Rus İmparatorluğu",
+"Pers İmparatorluğu",
+"Osmanlı İmparatorluğu"
+]
+},
+"de": {
+"question": "Mehmed II. der Eroberer: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Mongolisches Reich",
+"Russisches Kaiserreich",
+"Perserreich",
+"Osmanisches Reich"
+]
+},
+"id": {
+"question": "Mehmed II Sang Penakluk: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kekaisaran Mongol",
+"Kekaisaran Rusia",
+"Kekaisaran Persia",
+"Kesultanan Utsmaniyah"
+]
+},
+"el": {
+"question": "Μωάμεθ Β΄ ο Πορθητής: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Μογγολική Αυτοκρατορία",
+"Ρωσική Αυτοκρατορία",
+"Περσική Αυτοκρατορία",
+"Οθωμανική Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Mehmed II Zdobywca: którym imperium władał ten władca?",
+"options": [
+"Imperium Mongolskie",
+"Imperium Rosyjskie",
+"Imperium Perskie",
+"Imperium Osmańskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Augustus: which empire did this ruler lead?",
+"options": [
+"Roman Empire",
+"Persian Empire",
+"Inca Empire",
+"Mongol Empire"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, Augustus",
+"i18n": {
+"fr": {
+"question": "Auguste : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire romain",
+"Empire perse",
+"Empire inca",
+"Empire mongol"
+]
+},
+"es": {
+"question": "Augusto: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio romano",
+"Imperio persa",
+"Imperio inca",
+"Imperio mongol"
+]
+},
+"pt": {
+"question": "Augusto: que império este soberano governou?",
+"options": [
+"Império Romano",
+"Império Persa",
+"Império Inca",
+"Império Mongol"
+]
+},
+"it": {
+"question": "Augusto: quale impero governò questo sovrano?",
+"options": [
+"Impero romano",
+"Impero persiano",
+"Impero inca",
+"Impero mongolo"
+]
+},
+"ru": {
+"question": "Октавиан Август: какой империей правил этот монарх?",
+"options": [
+"Римская империя",
+"Персидская империя",
+"Империя инков",
+"Монгольская империя"
+]
+},
+"zh": {
+"question": "奥古斯都统治的是哪个帝国？",
+"options": [
+"罗马帝国",
+"波斯帝国",
+"印加帝国",
+"蒙古帝国"
+]
+},
+"ja": {
+"question": "アウグストゥスが治めた帝国はどれ？",
+"options": [
+"ローマ帝国",
+"ペルシア帝国",
+"インカ帝国",
+"モンゴル帝国"
+]
+},
+"tr": {
+"question": "Augustus: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Roma İmparatorluğu",
+"Pers İmparatorluğu",
+"İnka İmparatorluğu",
+"Moğol İmparatorluğu"
+]
+},
+"de": {
+"question": "Augustus: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Römisches Reich",
+"Perserreich",
+"Inkareich",
+"Mongolisches Reich"
+]
+},
+"id": {
+"question": "Augustus: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kekaisaran Romawi",
+"Kekaisaran Persia",
+"Kekaisaran Inka",
+"Kekaisaran Mongol"
+]
+},
+"el": {
+"question": "Αύγουστος: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Ρωμαϊκή Αυτοκρατορία",
+"Περσική Αυτοκρατορία",
+"Αυτοκρατορία των Ίνκας",
+"Μογγολική Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Oktawian August: którym imperium władał ten władca?",
+"options": [
+"Cesarstwo Rzymskie",
+"Imperium Perskie",
+"Imperium Inków",
+"Imperium Mongolskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Justinian I: which empire did this ruler lead?",
+"options": [
+"Mongol Empire",
+"Byzantine Empire",
+"Persian Empire",
+"Russian Empire"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Justinian I",
+"i18n": {
+"fr": {
+"question": "Justinien Ier : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire mongol",
+"Empire byzantin",
+"Empire perse",
+"Empire russe"
+]
+},
+"es": {
+"question": "Justiniano I: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio mongol",
+"Imperio bizantino",
+"Imperio persa",
+"Imperio ruso"
+]
+},
+"pt": {
+"question": "Justiniano I: que império este soberano governou?",
+"options": [
+"Império Mongol",
+"Império Bizantino",
+"Império Persa",
+"Império Russo"
+]
+},
+"it": {
+"question": "Giustiniano I: quale impero governò questo sovrano?",
+"options": [
+"Impero mongolo",
+"Impero bizantino",
+"Impero persiano",
+"Impero russo"
+]
+},
+"ru": {
+"question": "Юстиниан I: какой империей правил этот монарх?",
+"options": [
+"Монгольская империя",
+"Византийская империя",
+"Персидская империя",
+"Российская империя"
+]
+},
+"zh": {
+"question": "查士丁尼一世统治的是哪个帝国？",
+"options": [
+"蒙古帝国",
+"拜占庭帝国",
+"波斯帝国",
+"俄罗斯帝国"
+]
+},
+"ja": {
+"question": "ユスティニアヌス1世が治めた帝国はどれ？",
+"options": [
+"モンゴル帝国",
+"ビザンツ帝国",
+"ペルシア帝国",
+"ロシア帝国"
+]
+},
+"tr": {
+"question": "I. Justinianus: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Moğol İmparatorluğu",
+"Bizans İmparatorluğu",
+"Pers İmparatorluğu",
+"Rus İmparatorluğu"
+]
+},
+"de": {
+"question": "Justinian I.: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Mongolisches Reich",
+"Byzantinisches Reich",
+"Perserreich",
+"Russisches Kaiserreich"
+]
+},
+"id": {
+"question": "Yustinianus I: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kekaisaran Mongol",
+"Kekaisaran Bizantium",
+"Kekaisaran Persia",
+"Kekaisaran Rusia"
+]
+},
+"el": {
+"question": "Ιουστινιανός Α΄: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Μογγολική Αυτοκρατορία",
+"Βυζαντινή Αυτοκρατορία",
+"Περσική Αυτοκρατορία",
+"Ρωσική Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Justynian I Wielki: którym imperium władał ten władca?",
+"options": [
+"Imperium Mongolskie",
+"Cesarstwo Bizantyńskie",
+"Imperium Perskie",
+"Imperium Rosyjskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Darius the Great: which empire did this ruler lead?",
+"options": [
+"Ottoman Empire",
+"Persian Empire",
+"Roman Empire",
+"Inca Empire"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Darius the Great",
+"i18n": {
+"fr": {
+"question": "Darius le Grand : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire ottoman",
+"Empire perse",
+"Empire romain",
+"Empire inca"
+]
+},
+"es": {
+"question": "Darío el Grande: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio otomano",
+"Imperio persa",
+"Imperio romano",
+"Imperio inca"
+]
+},
+"pt": {
+"question": "Dario, o Grande: que império este soberano governou?",
+"options": [
+"Império Otomano",
+"Império Persa",
+"Império Romano",
+"Império Inca"
+]
+},
+"it": {
+"question": "Dario il Grande: quale impero governò questo sovrano?",
+"options": [
+"Impero ottomano",
+"Impero persiano",
+"Impero romano",
+"Impero inca"
+]
+},
+"ru": {
+"question": "Дарий Великий: какой империей правил этот монарх?",
+"options": [
+"Османская империя",
+"Персидская империя",
+"Римская империя",
+"Империя инков"
+]
+},
+"zh": {
+"question": "大流士大帝统治的是哪个帝国？",
+"options": [
+"奥斯曼帝国",
+"波斯帝国",
+"罗马帝国",
+"印加帝国"
+]
+},
+"ja": {
+"question": "ダレイオス1世が治めた帝国はどれ？",
+"options": [
+"オスマン帝国",
+"ペルシア帝国",
+"ローマ帝国",
+"インカ帝国"
+]
+},
+"tr": {
+"question": "Büyük Darius: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Osmanlı İmparatorluğu",
+"Pers İmparatorluğu",
+"Roma İmparatorluğu",
+"İnka İmparatorluğu"
+]
+},
+"de": {
+"question": "Dareios der Große: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Osmanisches Reich",
+"Perserreich",
+"Römisches Reich",
+"Inkareich"
+]
+},
+"id": {
+"question": "Darius Agung: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kesultanan Utsmaniyah",
+"Kekaisaran Persia",
+"Kekaisaran Romawi",
+"Kekaisaran Inka"
+]
+},
+"el": {
+"question": "Δαρείος ο Μέγας: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Οθωμανική Αυτοκρατορία",
+"Περσική Αυτοκρατορία",
+"Ρωμαϊκή Αυτοκρατορία",
+"Αυτοκρατορία των Ίνκας"
+]
+},
+"pl": {
+"question": "Dariusz Wielki: którym imperium władał ten władca?",
+"options": [
+"Imperium Osmańskie",
+"Imperium Perskie",
+"Cesarstwo Rzymskie",
+"Imperium Inków"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Moctezuma II: which empire did this ruler lead?",
+"options": [
+"Mongol Empire",
+"Roman Empire",
+"Aztec Empire",
+"Inca Empire"
+],
+"answer": 2,
+"level": 1,
+"source": "Wikipedia, Moctezuma II",
+"i18n": {
+"fr": {
+"question": "Moctezuma II : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire mongol",
+"Empire romain",
+"Empire aztèque",
+"Empire inca"
+]
+},
+"es": {
+"question": "Moctezuma II: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio mongol",
+"Imperio romano",
+"Imperio azteca",
+"Imperio inca"
+]
+},
+"pt": {
+"question": "Moctezuma II: que império este soberano governou?",
+"options": [
+"Império Mongol",
+"Império Romano",
+"Império Asteca",
+"Império Inca"
+]
+},
+"it": {
+"question": "Montezuma II: quale impero governò questo sovrano?",
+"options": [
+"Impero mongolo",
+"Impero romano",
+"Impero azteco",
+"Impero inca"
+]
+},
+"ru": {
+"question": "Монтесума II: какой империей правил этот монарх?",
+"options": [
+"Монгольская империя",
+"Римская империя",
+"Империя ацтеков",
+"Империя инков"
+]
+},
+"zh": {
+"question": "蒙特祖马二世统治的是哪个帝国？",
+"options": [
+"蒙古帝国",
+"罗马帝国",
+"阿兹特克帝国",
+"印加帝国"
+]
+},
+"ja": {
+"question": "モクテスマ2世が治めた帝国はどれ？",
+"options": [
+"モンゴル帝国",
+"ローマ帝国",
+"アステカ帝国",
+"インカ帝国"
+]
+},
+"tr": {
+"question": "II. Moctezuma: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Moğol İmparatorluğu",
+"Roma İmparatorluğu",
+"Aztek İmparatorluğu",
+"İnka İmparatorluğu"
+]
+},
+"de": {
+"question": "Moctezuma II.: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Mongolisches Reich",
+"Römisches Reich",
+"Aztekenreich",
+"Inkareich"
+]
+},
+"id": {
+"question": "Moctezuma II: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kekaisaran Mongol",
+"Kekaisaran Romawi",
+"Kekaisaran Aztek",
+"Kekaisaran Inka"
+]
+},
+"el": {
+"question": "Μοντεζούμα Β΄: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Μογγολική Αυτοκρατορία",
+"Ρωμαϊκή Αυτοκρατορία",
+"Αυτοκρατορία των Αζτέκων",
+"Αυτοκρατορία των Ίνκας"
+]
+},
+"pl": {
+"question": "Montezuma II: którym imperium władał ten władca?",
+"options": [
+"Imperium Mongolskie",
+"Cesarstwo Rzymskie",
+"Imperium Azteków",
+"Imperium Inków"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Atahualpa: which empire did this ruler lead?",
+"options": [
+"Aztec Empire",
+"Inca Empire",
+"Persian Empire",
+"Mongol Empire"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Atahualpa",
+"i18n": {
+"fr": {
+"question": "Atahualpa : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire aztèque",
+"Empire inca",
+"Empire perse",
+"Empire mongol"
+]
+},
+"es": {
+"question": "Atahualpa: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio azteca",
+"Imperio inca",
+"Imperio persa",
+"Imperio mongol"
+]
+},
+"pt": {
+"question": "Atahualpa: que império este soberano governou?",
+"options": [
+"Império Asteca",
+"Império Inca",
+"Império Persa",
+"Império Mongol"
+]
+},
+"it": {
+"question": "Atahualpa: quale impero governò questo sovrano?",
+"options": [
+"Impero azteco",
+"Impero inca",
+"Impero persiano",
+"Impero mongolo"
+]
+},
+"ru": {
+"question": "Атауальпа: какой империей правил этот монарх?",
+"options": [
+"Империя ацтеков",
+"Империя инков",
+"Персидская империя",
+"Монгольская империя"
+]
+},
+"zh": {
+"question": "阿塔瓦尔帕统治的是哪个帝国？",
+"options": [
+"阿兹特克帝国",
+"印加帝国",
+"波斯帝国",
+"蒙古帝国"
+]
+},
+"ja": {
+"question": "アタワルパが治めた帝国はどれ？",
+"options": [
+"アステカ帝国",
+"インカ帝国",
+"ペルシア帝国",
+"モンゴル帝国"
+]
+},
+"tr": {
+"question": "Atahualpa: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Aztek İmparatorluğu",
+"İnka İmparatorluğu",
+"Pers İmparatorluğu",
+"Moğol İmparatorluğu"
+]
+},
+"de": {
+"question": "Atahualpa: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Aztekenreich",
+"Inkareich",
+"Perserreich",
+"Mongolisches Reich"
+]
+},
+"id": {
+"question": "Atahualpa: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kekaisaran Aztek",
+"Kekaisaran Inka",
+"Kekaisaran Persia",
+"Kekaisaran Mongol"
+]
+},
+"el": {
+"question": "Αταουάλπα: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Αυτοκρατορία των Αζτέκων",
+"Αυτοκρατορία των Ίνκας",
+"Περσική Αυτοκρατορία",
+"Μογγολική Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Atahualpa: którym imperium władał ten władca?",
+"options": [
+"Imperium Azteków",
+"Imperium Inków",
+"Imperium Perskie",
+"Imperium Mongolskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Akbar the Great: which empire did this ruler lead?",
+"options": [
+"Byzantine Empire",
+"Ottoman Empire",
+"Khmer Empire",
+"Mughal Empire"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Akbar",
+"i18n": {
+"fr": {
+"question": "Akbar le Grand : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire byzantin",
+"Empire ottoman",
+"Empire khmer",
+"Empire moghol"
+]
+},
+"es": {
+"question": "Akbar el Grande: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio bizantino",
+"Imperio otomano",
+"Imperio jemer",
+"Imperio mogol"
+]
+},
+"pt": {
+"question": "Akbar, o Grande: que império este soberano governou?",
+"options": [
+"Império Bizantino",
+"Império Otomano",
+"Império Khmer",
+"Império Mogol"
+]
+},
+"it": {
+"question": "Akbar il Grande: quale impero governò questo sovrano?",
+"options": [
+"Impero bizantino",
+"Impero ottomano",
+"Impero Khmer",
+"Impero Moghul"
+]
+},
+"ru": {
+"question": "Акбар Великий: какой империей правил этот монарх?",
+"options": [
+"Византийская империя",
+"Османская империя",
+"Кхмерская империя",
+"Империя Великих Моголов"
+]
+},
+"zh": {
+"question": "阿克巴大帝统治的是哪个帝国？",
+"options": [
+"拜占庭帝国",
+"奥斯曼帝国",
+"高棉帝国",
+"莫卧儿帝国"
+]
+},
+"ja": {
+"question": "アクバル大帝が治めた帝国はどれ？",
+"options": [
+"ビザンツ帝国",
+"オスマン帝国",
+"クメール王朝",
+"ムガル帝国"
+]
+},
+"tr": {
+"question": "Ekber Şah: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Bizans İmparatorluğu",
+"Osmanlı İmparatorluğu",
+"Kmer İmparatorluğu",
+"Babür İmparatorluğu"
+]
+},
+"de": {
+"question": "Akbar der Große: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Byzantinisches Reich",
+"Osmanisches Reich",
+"Khmer-Reich",
+"Mogulreich"
+]
+},
+"id": {
+"question": "Akbar Agung: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kekaisaran Bizantium",
+"Kesultanan Utsmaniyah",
+"Kekaisaran Khmer",
+"Kesultanan Mughal"
+]
+},
+"el": {
+"question": "Άκμπαρ ο Μέγας: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Βυζαντινή Αυτοκρατορία",
+"Οθωμανική Αυτοκρατορία",
+"Αυτοκρατορία των Χμερ",
+"Αυτοκρατορία των Μουγκάλ"
+]
+},
+"pl": {
+"question": "Akbar Wielki: którym imperium władał ten władca?",
+"options": [
+"Cesarstwo Bizantyńskie",
+"Imperium Osmańskie",
+"Imperium Khmerskie",
+"Imperium Wielkich Mogołów"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Kublai Khan: which empire did this ruler lead?",
+"options": [
+"Roman Empire",
+"Khmer Empire",
+"Ottoman Empire",
+"Mongol Empire"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Kublai Khan",
+"i18n": {
+"fr": {
+"question": "Kubilai Khan : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire romain",
+"Empire khmer",
+"Empire ottoman",
+"Empire mongol"
+]
+},
+"es": {
+"question": "Kublai Kan: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio romano",
+"Imperio jemer",
+"Imperio otomano",
+"Imperio mongol"
+]
+},
+"pt": {
+"question": "Kublai Khan: que império este soberano governou?",
+"options": [
+"Império Romano",
+"Império Khmer",
+"Império Otomano",
+"Império Mongol"
+]
+},
+"it": {
+"question": "Kublai Khan: quale impero governò questo sovrano?",
+"options": [
+"Impero romano",
+"Impero Khmer",
+"Impero ottomano",
+"Impero mongolo"
+]
+},
+"ru": {
+"question": "Хубилай: какой империей правил этот монарх?",
+"options": [
+"Римская империя",
+"Кхмерская империя",
+"Османская империя",
+"Монгольская империя"
+]
+},
+"zh": {
+"question": "忽必烈统治的是哪个帝国？",
+"options": [
+"罗马帝国",
+"高棉帝国",
+"奥斯曼帝国",
+"蒙古帝国"
+]
+},
+"ja": {
+"question": "クビライ・ハーンが治めた帝国はどれ？",
+"options": [
+"ローマ帝国",
+"クメール王朝",
+"オスマン帝国",
+"モンゴル帝国"
+]
+},
+"tr": {
+"question": "Kubilay Han: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Roma İmparatorluğu",
+"Kmer İmparatorluğu",
+"Osmanlı İmparatorluğu",
+"Moğol İmparatorluğu"
+]
+},
+"de": {
+"question": "Kublai Khan: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Römisches Reich",
+"Khmer-Reich",
+"Osmanisches Reich",
+"Mongolisches Reich"
+]
+},
+"id": {
+"question": "Kubilai Khan: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kekaisaran Romawi",
+"Kekaisaran Khmer",
+"Kesultanan Utsmaniyah",
+"Kekaisaran Mongol"
+]
+},
+"el": {
+"question": "Κουμπλάι Χαν: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Ρωμαϊκή Αυτοκρατορία",
+"Αυτοκρατορία των Χμερ",
+"Οθωμανική Αυτοκρατορία",
+"Μογγολική Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Kubilaj-chan: którym imperium władał ten władca?",
+"options": [
+"Cesarstwo Rzymskie",
+"Imperium Khmerskie",
+"Imperium Osmańskie",
+"Imperium Mongolskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Hammurabi: which empire did this ruler lead?",
+"options": [
+"Ottoman Empire",
+"Mongol Empire",
+"Roman Empire",
+"Babylonian Empire"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Hammurabi",
+"i18n": {
+"fr": {
+"question": "Hammurabi : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire ottoman",
+"Empire mongol",
+"Empire romain",
+"Empire babylonien"
+]
+},
+"es": {
+"question": "Hammurabi: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio otomano",
+"Imperio mongol",
+"Imperio romano",
+"Imperio babilónico"
+]
+},
+"pt": {
+"question": "Hamurabi: que império este soberano governou?",
+"options": [
+"Império Otomano",
+"Império Mongol",
+"Império Romano",
+"Império Babilônico"
+]
+},
+"it": {
+"question": "Hammurabi: quale impero governò questo sovrano?",
+"options": [
+"Impero ottomano",
+"Impero mongolo",
+"Impero romano",
+"Impero babilonese"
+]
+},
+"ru": {
+"question": "Хаммурапи: какой империей правил этот монарх?",
+"options": [
+"Османская империя",
+"Монгольская империя",
+"Римская империя",
+"Вавилонское царство"
+]
+},
+"zh": {
+"question": "汉谟拉比统治的是哪个帝国？",
+"options": [
+"奥斯曼帝国",
+"蒙古帝国",
+"罗马帝国",
+"巴比伦帝国"
+]
+},
+"ja": {
+"question": "ハンムラビが治めた帝国はどれ？",
+"options": [
+"オスマン帝国",
+"モンゴル帝国",
+"ローマ帝国",
+"バビロニア"
+]
+},
+"tr": {
+"question": "Hammurabi: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Osmanlı İmparatorluğu",
+"Moğol İmparatorluğu",
+"Roma İmparatorluğu",
+"Babil İmparatorluğu"
+]
+},
+"de": {
+"question": "Hammurabi: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Osmanisches Reich",
+"Mongolisches Reich",
+"Römisches Reich",
+"Babylonisches Reich"
+]
+},
+"id": {
+"question": "Hammurabi: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kesultanan Utsmaniyah",
+"Kekaisaran Mongol",
+"Kekaisaran Romawi",
+"Kekaisaran Babilonia"
+]
+},
+"el": {
+"question": "Χαμουραμπί: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Οθωμανική Αυτοκρατορία",
+"Μογγολική Αυτοκρατορία",
+"Ρωμαϊκή Αυτοκρατορία",
+"Βαβυλωνιακή Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Hammurabi: którym imperium władał ten władca?",
+"options": [
+"Imperium Osmańskie",
+"Imperium Mongolskie",
+"Cesarstwo Rzymskie",
+"Imperium Babilońskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Peter the Great: which empire did this ruler lead?",
+"options": [
+"Mongol Empire",
+"Inca Empire",
+"Ottoman Empire",
+"Russian Empire"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Peter the Great",
+"i18n": {
+"fr": {
+"question": "Pierre le Grand : quel empire ce souverain a-t-il dirigé ?",
+"options": [
+"Empire mongol",
+"Empire inca",
+"Empire ottoman",
+"Empire russe"
+]
+},
+"es": {
+"question": "Pedro el Grande: ¿qué imperio gobernó este soberano?",
+"options": [
+"Imperio mongol",
+"Imperio inca",
+"Imperio otomano",
+"Imperio ruso"
+]
+},
+"pt": {
+"question": "Pedro, o Grande: que império este soberano governou?",
+"options": [
+"Império Mongol",
+"Império Inca",
+"Império Otomano",
+"Império Russo"
+]
+},
+"it": {
+"question": "Pietro il Grande: quale impero governò questo sovrano?",
+"options": [
+"Impero mongolo",
+"Impero inca",
+"Impero ottomano",
+"Impero russo"
+]
+},
+"ru": {
+"question": "Пётр Великий: какой империей правил этот монарх?",
+"options": [
+"Монгольская империя",
+"Империя инков",
+"Османская империя",
+"Российская империя"
+]
+},
+"zh": {
+"question": "彼得大帝统治的是哪个帝国？",
+"options": [
+"蒙古帝国",
+"印加帝国",
+"奥斯曼帝国",
+"俄罗斯帝国"
+]
+},
+"ja": {
+"question": "ピョートル大帝が治めた帝国はどれ？",
+"options": [
+"モンゴル帝国",
+"インカ帝国",
+"オスマン帝国",
+"ロシア帝国"
+]
+},
+"tr": {
+"question": "Büyük Petro: Bu hükümdar hangi imparatorluğu yönetti?",
+"options": [
+"Moğol İmparatorluğu",
+"İnka İmparatorluğu",
+"Osmanlı İmparatorluğu",
+"Rus İmparatorluğu"
+]
+},
+"de": {
+"question": "Peter der Große: Welches Reich regierte dieser Herrscher?",
+"options": [
+"Mongolisches Reich",
+"Inkareich",
+"Osmanisches Reich",
+"Russisches Kaiserreich"
+]
+},
+"id": {
+"question": "Pyotr yang Agung: kekaisaran mana yang dipimpin penguasa ini?",
+"options": [
+"Kekaisaran Mongol",
+"Kekaisaran Inka",
+"Kesultanan Utsmaniyah",
+"Kekaisaran Rusia"
+]
+},
+"el": {
+"question": "Πέτρος ο Μέγας: ποια αυτοκρατορία κυβέρνησε αυτός ο ηγεμόνας;",
+"options": [
+"Μογγολική Αυτοκρατορία",
+"Αυτοκρατορία των Ίνκας",
+"Οθωμανική Αυτοκρατορία",
+"Ρωσική Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Piotr Wielki: którym imperium władał ten władca?",
+"options": [
+"Imperium Mongolskie",
+"Imperium Inków",
+"Imperium Osmańskie",
+"Imperium Rosyjskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Tenochtitlan: which empire had this city as its capital?",
+"options": [
+"Inca Empire",
+"Aztec Empire",
+"Mongol Empire",
+"Khmer Empire"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Tenochtitlan",
+"i18n": {
+"fr": {
+"question": "Tenochtitlan : de quel empire cette ville était-elle la capitale ?",
+"options": [
+"Empire inca",
+"Empire aztèque",
+"Empire mongol",
+"Empire khmer"
+]
+},
+"es": {
+"question": "Tenochtitlan: ¿de qué imperio fue capital esta ciudad?",
+"options": [
+"Imperio inca",
+"Imperio azteca",
+"Imperio mongol",
+"Imperio jemer"
+]
+},
+"pt": {
+"question": "Tenochtitlán: de que império esta cidade foi capital?",
+"options": [
+"Império Inca",
+"Império Asteca",
+"Império Mongol",
+"Império Khmer"
+]
+},
+"it": {
+"question": "Tenochtitlan: di quale impero fu capitale questa città?",
+"options": [
+"Impero inca",
+"Impero azteco",
+"Impero mongolo",
+"Impero Khmer"
+]
+},
+"ru": {
+"question": "Теночтитлан: столицей какой империи был этот город?",
+"options": [
+"Империя инков",
+"Империя ацтеков",
+"Монгольская империя",
+"Кхмерская империя"
+]
+},
+"zh": {
+"question": "特诺奇蒂特兰曾是哪个帝国的首都？",
+"options": [
+"印加帝国",
+"阿兹特克帝国",
+"蒙古帝国",
+"高棉帝国"
+]
+},
+"ja": {
+"question": "テノチティトランはどの帝国の都だった？",
+"options": [
+"インカ帝国",
+"アステカ帝国",
+"モンゴル帝国",
+"クメール王朝"
+]
+},
+"tr": {
+"question": "Tenochtitlan: Bu şehir hangi imparatorluğun başkentiydi?",
+"options": [
+"İnka İmparatorluğu",
+"Aztek İmparatorluğu",
+"Moğol İmparatorluğu",
+"Kmer İmparatorluğu"
+]
+},
+"de": {
+"question": "Tenochtitlan: Von welchem Reich war diese Stadt die Hauptstadt?",
+"options": [
+"Inkareich",
+"Aztekenreich",
+"Mongolisches Reich",
+"Khmer-Reich"
+]
+},
+"id": {
+"question": "Tenochtitlan: kota ini pernah menjadi ibu kota kekaisaran mana?",
+"options": [
+"Kekaisaran Inka",
+"Kekaisaran Aztek",
+"Kekaisaran Mongol",
+"Kekaisaran Khmer"
+]
+},
+"el": {
+"question": "Τενοτστιτλάν: ποιας αυτοκρατορίας ήταν πρωτεύουσα αυτή η πόλη;",
+"options": [
+"Αυτοκρατορία των Ίνκας",
+"Αυτοκρατορία των Αζτέκων",
+"Μογγολική Αυτοκρατορία",
+"Αυτοκρατορία των Χμερ"
+]
+},
+"pl": {
+"question": "Tenochtitlán: stolicą którego imperium było to miasto?",
+"options": [
+"Imperium Inków",
+"Imperium Azteków",
+"Imperium Mongolskie",
+"Imperium Khmerskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Cusco: which empire had this city as its capital?",
+"options": [
+"Mongol Empire",
+"Aztec Empire",
+"Roman Empire",
+"Inca Empire"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Cusco",
+"i18n": {
+"fr": {
+"question": "Cuzco : de quel empire cette ville était-elle la capitale ?",
+"options": [
+"Empire mongol",
+"Empire aztèque",
+"Empire romain",
+"Empire inca"
+]
+},
+"es": {
+"question": "Cuzco: ¿de qué imperio fue capital esta ciudad?",
+"options": [
+"Imperio mongol",
+"Imperio azteca",
+"Imperio romano",
+"Imperio inca"
+]
+},
+"pt": {
+"question": "Cusco: de que império esta cidade foi capital?",
+"options": [
+"Império Mongol",
+"Império Asteca",
+"Império Romano",
+"Império Inca"
+]
+},
+"it": {
+"question": "Cusco: di quale impero fu capitale questa città?",
+"options": [
+"Impero mongolo",
+"Impero azteco",
+"Impero romano",
+"Impero inca"
+]
+},
+"ru": {
+"question": "Куско: столицей какой империи был этот город?",
+"options": [
+"Монгольская империя",
+"Империя ацтеков",
+"Римская империя",
+"Империя инков"
+]
+},
+"zh": {
+"question": "库斯科曾是哪个帝国的首都？",
+"options": [
+"蒙古帝国",
+"阿兹特克帝国",
+"罗马帝国",
+"印加帝国"
+]
+},
+"ja": {
+"question": "クスコはどの帝国の都だった？",
+"options": [
+"モンゴル帝国",
+"アステカ帝国",
+"ローマ帝国",
+"インカ帝国"
+]
+},
+"tr": {
+"question": "Cusco: Bu şehir hangi imparatorluğun başkentiydi?",
+"options": [
+"Moğol İmparatorluğu",
+"Aztek İmparatorluğu",
+"Roma İmparatorluğu",
+"İnka İmparatorluğu"
+]
+},
+"de": {
+"question": "Cusco: Von welchem Reich war diese Stadt die Hauptstadt?",
+"options": [
+"Mongolisches Reich",
+"Aztekenreich",
+"Römisches Reich",
+"Inkareich"
+]
+},
+"id": {
+"question": "Cusco: kota ini pernah menjadi ibu kota kekaisaran mana?",
+"options": [
+"Kekaisaran Mongol",
+"Kekaisaran Aztek",
+"Kekaisaran Romawi",
+"Kekaisaran Inka"
+]
+},
+"el": {
+"question": "Κούσκο: ποιας αυτοκρατορίας ήταν πρωτεύουσα αυτή η πόλη;",
+"options": [
+"Μογγολική Αυτοκρατορία",
+"Αυτοκρατορία των Αζτέκων",
+"Ρωμαϊκή Αυτοκρατορία",
+"Αυτοκρατορία των Ίνκας"
+]
+},
+"pl": {
+"question": "Cuzco: stolicą którego imperium było to miasto?",
+"options": [
+"Imperium Mongolskie",
+"Imperium Azteków",
+"Cesarstwo Rzymskie",
+"Imperium Inków"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Karakorum: which empire had this city as its capital?",
+"options": [
+"Roman Empire",
+"Ottoman Empire",
+"Mongol Empire",
+"Khmer Empire"
+],
+"answer": 2,
+"level": 3,
+"source": "Wikipedia, Karakorum",
+"i18n": {
+"fr": {
+"question": "Karakorum : de quel empire cette ville était-elle la capitale ?",
+"options": [
+"Empire romain",
+"Empire ottoman",
+"Empire mongol",
+"Empire khmer"
+]
+},
+"es": {
+"question": "Karakórum: ¿de qué imperio fue capital esta ciudad?",
+"options": [
+"Imperio romano",
+"Imperio otomano",
+"Imperio mongol",
+"Imperio jemer"
+]
+},
+"pt": {
+"question": "Caracórum: de que império esta cidade foi capital?",
+"options": [
+"Império Romano",
+"Império Otomano",
+"Império Mongol",
+"Império Khmer"
+]
+},
+"it": {
+"question": "Karakorum: di quale impero fu capitale questa città?",
+"options": [
+"Impero romano",
+"Impero ottomano",
+"Impero mongolo",
+"Impero Khmer"
+]
+},
+"ru": {
+"question": "Каракорум: столицей какой империи был этот город?",
+"options": [
+"Римская империя",
+"Османская империя",
+"Монгольская империя",
+"Кхмерская империя"
+]
+},
+"zh": {
+"question": "哈拉和林曾是哪个帝国的首都？",
+"options": [
+"罗马帝国",
+"奥斯曼帝国",
+"蒙古帝国",
+"高棉帝国"
+]
+},
+"ja": {
+"question": "カラコルムはどの帝国の都だった？",
+"options": [
+"ローマ帝国",
+"オスマン帝国",
+"モンゴル帝国",
+"クメール王朝"
+]
+},
+"tr": {
+"question": "Karakurum: Bu şehir hangi imparatorluğun başkentiydi?",
+"options": [
+"Roma İmparatorluğu",
+"Osmanlı İmparatorluğu",
+"Moğol İmparatorluğu",
+"Kmer İmparatorluğu"
+]
+},
+"de": {
+"question": "Karakorum: Von welchem Reich war diese Stadt die Hauptstadt?",
+"options": [
+"Römisches Reich",
+"Osmanisches Reich",
+"Mongolisches Reich",
+"Khmer-Reich"
+]
+},
+"id": {
+"question": "Karakorum: kota ini pernah menjadi ibu kota kekaisaran mana?",
+"options": [
+"Kekaisaran Romawi",
+"Kesultanan Utsmaniyah",
+"Kekaisaran Mongol",
+"Kekaisaran Khmer"
+]
+},
+"el": {
+"question": "Καρακορούμ: ποιας αυτοκρατορίας ήταν πρωτεύουσα αυτή η πόλη;",
+"options": [
+"Ρωμαϊκή Αυτοκρατορία",
+"Οθωμανική Αυτοκρατορία",
+"Μογγολική Αυτοκρατορία",
+"Αυτοκρατορία των Χμερ"
+]
+},
+"pl": {
+"question": "Karakorum: stolicą którego imperium było to miasto?",
+"options": [
+"Cesarstwo Rzymskie",
+"Imperium Osmańskie",
+"Imperium Mongolskie",
+"Imperium Khmerskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Nineveh: which empire had this city as its capital?",
+"options": [
+"Ottoman Empire",
+"Roman Empire",
+"Mongol Empire",
+"Assyrian Empire"
+],
+"answer": 3,
+"level": 3,
+"source": "Wikipedia, Nineveh",
+"i18n": {
+"fr": {
+"question": "Ninive : de quel empire cette ville était-elle la capitale ?",
+"options": [
+"Empire ottoman",
+"Empire romain",
+"Empire mongol",
+"Empire assyrien"
+]
+},
+"es": {
+"question": "Nínive: ¿de qué imperio fue capital esta ciudad?",
+"options": [
+"Imperio otomano",
+"Imperio romano",
+"Imperio mongol",
+"Imperio asirio"
+]
+},
+"pt": {
+"question": "Nínive: de que império esta cidade foi capital?",
+"options": [
+"Império Otomano",
+"Império Romano",
+"Império Mongol",
+"Império Assírio"
+]
+},
+"it": {
+"question": "Ninive: di quale impero fu capitale questa città?",
+"options": [
+"Impero ottomano",
+"Impero romano",
+"Impero mongolo",
+"Impero assiro"
+]
+},
+"ru": {
+"question": "Ниневия: столицей какой империи был этот город?",
+"options": [
+"Османская империя",
+"Римская империя",
+"Монгольская империя",
+"Ассирийская империя"
+]
+},
+"zh": {
+"question": "尼尼微曾是哪个帝国的首都？",
+"options": [
+"奥斯曼帝国",
+"罗马帝国",
+"蒙古帝国",
+"亚述帝国"
+]
+},
+"ja": {
+"question": "ニネヴェはどの帝国の都だった？",
+"options": [
+"オスマン帝国",
+"ローマ帝国",
+"モンゴル帝国",
+"アッシリア帝国"
+]
+},
+"tr": {
+"question": "Ninova: Bu şehir hangi imparatorluğun başkentiydi?",
+"options": [
+"Osmanlı İmparatorluğu",
+"Roma İmparatorluğu",
+"Moğol İmparatorluğu",
+"Asur İmparatorluğu"
+]
+},
+"de": {
+"question": "Ninive: Von welchem Reich war diese Stadt die Hauptstadt?",
+"options": [
+"Osmanisches Reich",
+"Römisches Reich",
+"Mongolisches Reich",
+"Assyrisches Reich"
+]
+},
+"id": {
+"question": "Niniwe: kota ini pernah menjadi ibu kota kekaisaran mana?",
+"options": [
+"Kesultanan Utsmaniyah",
+"Kekaisaran Romawi",
+"Kekaisaran Mongol",
+"Kekaisaran Asiria"
+]
+},
+"el": {
+"question": "Νινευή: ποιας αυτοκρατορίας ήταν πρωτεύουσα αυτή η πόλη;",
+"options": [
+"Οθωμανική Αυτοκρατορία",
+"Ρωμαϊκή Αυτοκρατορία",
+"Μογγολική Αυτοκρατορία",
+"Ασσυριακή Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Niniwa: stolicą którego imperium było to miasto?",
+"options": [
+"Imperium Osmańskie",
+"Cesarstwo Rzymskie",
+"Imperium Mongolskie",
+"Imperium Asyryjskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Hagia Sophia: which empire or civilization built this monument?",
+"options": [
+"Inca Empire",
+"Mongol Empire",
+"Byzantine Empire",
+"Persian Empire"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, Hagia Sophia",
+"i18n": {
+"fr": {
+"question": "Sainte-Sophie (Istanbul) : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Empire inca",
+"Empire mongol",
+"Empire byzantin",
+"Empire perse"
+]
+},
+"es": {
+"question": "Santa Sofía (Estambul): ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Imperio inca",
+"Imperio mongol",
+"Imperio bizantino",
+"Imperio persa"
+]
+},
+"pt": {
+"question": "Santa Sofia (Istambul): que império ou civilização construiu este monumento?",
+"options": [
+"Império Inca",
+"Império Mongol",
+"Império Bizantino",
+"Império Persa"
+]
+},
+"it": {
+"question": "Santa Sofia (Istanbul): quale impero o civiltà costruì questo monumento?",
+"options": [
+"Impero inca",
+"Impero mongolo",
+"Impero bizantino",
+"Impero persiano"
+]
+},
+"ru": {
+"question": "Собор Святой Софии (Стамбул): какая империя или цивилизация построила этот памятник?",
+"options": [
+"Империя инков",
+"Монгольская империя",
+"Византийская империя",
+"Персидская империя"
+]
+},
+"zh": {
+"question": "圣索菲亚大教堂（伊斯坦布尔）是哪个帝国或文明建造的？",
+"options": [
+"印加帝国",
+"蒙古帝国",
+"拜占庭帝国",
+"波斯帝国"
+]
+},
+"ja": {
+"question": "アヤソフィアを建てたのはどの帝国・文明？",
+"options": [
+"インカ帝国",
+"モンゴル帝国",
+"ビザンツ帝国",
+"ペルシア帝国"
+]
+},
+"tr": {
+"question": "Ayasofya: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"İnka İmparatorluğu",
+"Moğol İmparatorluğu",
+"Bizans İmparatorluğu",
+"Pers İmparatorluğu"
+]
+},
+"de": {
+"question": "Die Hagia Sophia: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Inkareich",
+"Mongolisches Reich",
+"Byzantinisches Reich",
+"Perserreich"
+]
+},
+"id": {
+"question": "Hagia Sophia: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Kekaisaran Inka",
+"Kekaisaran Mongol",
+"Kekaisaran Bizantium",
+"Kekaisaran Persia"
+]
+},
+"el": {
+"question": "Η Αγία Σοφία: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Αυτοκρατορία των Ίνκας",
+"Μογγολική Αυτοκρατορία",
+"Βυζαντινή Αυτοκρατορία",
+"Περσική Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Hagia Sophia: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Imperium Inków",
+"Imperium Mongolskie",
+"Cesarstwo Bizantyńskie",
+"Imperium Perskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Machu Picchu: which empire or civilization built this monument?",
+"options": [
+"Aztec Empire",
+"Roman Empire",
+"Inca Empire",
+"Maya civilization"
+],
+"answer": 2,
+"level": 1,
+"source": "Wikipedia, Machu Picchu",
+"i18n": {
+"fr": {
+"question": "Le Machu Picchu : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Empire aztèque",
+"Empire romain",
+"Empire inca",
+"Civilisation maya"
+]
+},
+"es": {
+"question": "Machu Picchu: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Imperio azteca",
+"Imperio romano",
+"Imperio inca",
+"Civilización maya"
+]
+},
+"pt": {
+"question": "Machu Picchu: que império ou civilização construiu este monumento?",
+"options": [
+"Império Asteca",
+"Império Romano",
+"Império Inca",
+"Civilização maia"
+]
+},
+"it": {
+"question": "Machu Picchu: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Impero azteco",
+"Impero romano",
+"Impero inca",
+"Civiltà maya"
+]
+},
+"ru": {
+"question": "Мачу-Пикчу: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Империя ацтеков",
+"Римская империя",
+"Империя инков",
+"Цивилизация майя"
+]
+},
+"zh": {
+"question": "马丘比丘是哪个帝国或文明建造的？",
+"options": [
+"阿兹特克帝国",
+"罗马帝国",
+"印加帝国",
+"玛雅文明"
+]
+},
+"ja": {
+"question": "マチュ・ピチュを建てたのはどの帝国・文明？",
+"options": [
+"アステカ帝国",
+"ローマ帝国",
+"インカ帝国",
+"マヤ文明"
+]
+},
+"tr": {
+"question": "Machu Picchu: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Aztek İmparatorluğu",
+"Roma İmparatorluğu",
+"İnka İmparatorluğu",
+"Maya uygarlığı"
+]
+},
+"de": {
+"question": "Machu Picchu: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Aztekenreich",
+"Römisches Reich",
+"Inkareich",
+"Maya-Kultur"
+]
+},
+"id": {
+"question": "Machu Picchu: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Kekaisaran Aztek",
+"Kekaisaran Romawi",
+"Kekaisaran Inka",
+"Peradaban Maya"
+]
+},
+"el": {
+"question": "Το Μάτσου Πίτσου: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Αυτοκρατορία των Αζτέκων",
+"Ρωμαϊκή Αυτοκρατορία",
+"Αυτοκρατορία των Ίνκας",
+"Πολιτισμός των Μάγια"
+]
+},
+"pl": {
+"question": "Machu Picchu: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Imperium Azteków",
+"Cesarstwo Rzymskie",
+"Imperium Inków",
+"Cywilizacja Majów"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Chichén Itzá: which empire or civilization built this monument?",
+"options": [
+"Maya civilization",
+"Ancient Egypt",
+"Inca Empire",
+"Aztec Empire"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Chichen Itza",
+"i18n": {
+"fr": {
+"question": "Chichén Itzá : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Civilisation maya",
+"Égypte antique",
+"Empire inca",
+"Empire aztèque"
+]
+},
+"es": {
+"question": "Chichén Itzá: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Civilización maya",
+"Antiguo Egipto",
+"Imperio inca",
+"Imperio azteca"
+]
+},
+"pt": {
+"question": "Chichén Itzá: que império ou civilização construiu este monumento?",
+"options": [
+"Civilização maia",
+"Antigo Egito",
+"Império Inca",
+"Império Asteca"
+]
+},
+"it": {
+"question": "Chichén Itzá: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Civiltà maya",
+"Antico Egitto",
+"Impero inca",
+"Impero azteco"
+]
+},
+"ru": {
+"question": "Чичен-Ица: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Цивилизация майя",
+"Древний Египет",
+"Империя инков",
+"Империя ацтеков"
+]
+},
+"zh": {
+"question": "奇琴伊察是哪个帝国或文明建造的？",
+"options": [
+"玛雅文明",
+"古埃及",
+"印加帝国",
+"阿兹特克帝国"
+]
+},
+"ja": {
+"question": "チチェン・イッツァを建てたのはどの帝国・文明？",
+"options": [
+"マヤ文明",
+"古代エジプト",
+"インカ帝国",
+"アステカ帝国"
+]
+},
+"tr": {
+"question": "Chichén Itzá: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Maya uygarlığı",
+"Antik Mısır",
+"İnka İmparatorluğu",
+"Aztek İmparatorluğu"
+]
+},
+"de": {
+"question": "Chichén Itzá: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Maya-Kultur",
+"Altes Ägypten",
+"Inkareich",
+"Aztekenreich"
+]
+},
+"id": {
+"question": "Chichén Itzá: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Peradaban Maya",
+"Mesir Kuno",
+"Kekaisaran Inka",
+"Kekaisaran Aztek"
+]
+},
+"el": {
+"question": "Το Τσιτσέν Ιτζά: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Πολιτισμός των Μάγια",
+"Αρχαία Αίγυπτος",
+"Αυτοκρατορία των Ίνκας",
+"Αυτοκρατορία των Αζτέκων"
+]
+},
+"pl": {
+"question": "Chichén Itzá: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Cywilizacja Majów",
+"Starożytny Egipt",
+"Imperium Inków",
+"Imperium Azteków"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "The Colosseum: which empire or civilization built this monument?",
+"options": [
+"Persian Empire",
+"Mongol Empire",
+"Ancient Egypt",
+"Roman Empire"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Colosseum",
+"i18n": {
+"fr": {
+"question": "Le Colisée : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Empire perse",
+"Empire mongol",
+"Égypte antique",
+"Empire romain"
+]
+},
+"es": {
+"question": "El Coliseo: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Imperio persa",
+"Imperio mongol",
+"Antiguo Egipto",
+"Imperio romano"
+]
+},
+"pt": {
+"question": "O Coliseu: que império ou civilização construiu este monumento?",
+"options": [
+"Império Persa",
+"Império Mongol",
+"Antigo Egito",
+"Império Romano"
+]
+},
+"it": {
+"question": "Il Colosseo: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Impero persiano",
+"Impero mongolo",
+"Antico Egitto",
+"Impero romano"
+]
+},
+"ru": {
+"question": "Колизей: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Персидская империя",
+"Монгольская империя",
+"Древний Египет",
+"Римская империя"
+]
+},
+"zh": {
+"question": "科洛西姆竞技场是哪个帝国或文明建造的？",
+"options": [
+"波斯帝国",
+"蒙古帝国",
+"古埃及",
+"罗马帝国"
+]
+},
+"ja": {
+"question": "コロッセオを建てたのはどの帝国・文明？",
+"options": [
+"ペルシア帝国",
+"モンゴル帝国",
+"古代エジプト",
+"ローマ帝国"
+]
+},
+"tr": {
+"question": "Kolezyum: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Pers İmparatorluğu",
+"Moğol İmparatorluğu",
+"Antik Mısır",
+"Roma İmparatorluğu"
+]
+},
+"de": {
+"question": "Das Kolosseum: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Perserreich",
+"Mongolisches Reich",
+"Altes Ägypten",
+"Römisches Reich"
+]
+},
+"id": {
+"question": "Koloseum: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Kekaisaran Persia",
+"Kekaisaran Mongol",
+"Mesir Kuno",
+"Kekaisaran Romawi"
+]
+},
+"el": {
+"question": "Το Κολοσσαίο: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Περσική Αυτοκρατορία",
+"Μογγολική Αυτοκρατορία",
+"Αρχαία Αίγυπτος",
+"Ρωμαϊκή Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Koloseum: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Imperium Perskie",
+"Imperium Mongolskie",
+"Starożytny Egipt",
+"Cesarstwo Rzymskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "The Parthenon: which empire or civilization built this monument?",
+"options": [
+"Ancient Greece",
+"Persian Empire",
+"Ancient Egypt",
+"Maya civilization"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, Parthenon",
+"i18n": {
+"fr": {
+"question": "Le Parthénon : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Grèce antique",
+"Empire perse",
+"Égypte antique",
+"Civilisation maya"
+]
+},
+"es": {
+"question": "El Partenón: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Antigua Grecia",
+"Imperio persa",
+"Antiguo Egipto",
+"Civilización maya"
+]
+},
+"pt": {
+"question": "O Partenon: que império ou civilização construiu este monumento?",
+"options": [
+"Grécia Antiga",
+"Império Persa",
+"Antigo Egito",
+"Civilização maia"
+]
+},
+"it": {
+"question": "Il Partenone: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Antica Grecia",
+"Impero persiano",
+"Antico Egitto",
+"Civiltà maya"
+]
+},
+"ru": {
+"question": "Парфенон: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Древняя Греция",
+"Персидская империя",
+"Древний Египет",
+"Цивилизация майя"
+]
+},
+"zh": {
+"question": "帕特农神庙是哪个帝国或文明建造的？",
+"options": [
+"古希腊",
+"波斯帝国",
+"古埃及",
+"玛雅文明"
+]
+},
+"ja": {
+"question": "パルテノン神殿を建てたのはどの帝国・文明？",
+"options": [
+"古代ギリシア",
+"ペルシア帝国",
+"古代エジプト",
+"マヤ文明"
+]
+},
+"tr": {
+"question": "Parthenon: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Antik Yunanistan",
+"Pers İmparatorluğu",
+"Antik Mısır",
+"Maya uygarlığı"
+]
+},
+"de": {
+"question": "Der Parthenon: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Antikes Griechenland",
+"Perserreich",
+"Altes Ägypten",
+"Maya-Kultur"
+]
+},
+"id": {
+"question": "Parthenon: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Yunani Kuno",
+"Kekaisaran Persia",
+"Mesir Kuno",
+"Peradaban Maya"
+]
+},
+"el": {
+"question": "Ο Παρθενώνας: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Αρχαία Ελλάδα",
+"Περσική Αυτοκρατορία",
+"Αρχαία Αίγυπτος",
+"Πολιτισμός των Μάγια"
+]
+},
+"pl": {
+"question": "Partenon: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Starożytna Grecja",
+"Imperium Perskie",
+"Starożytny Egipt",
+"Cywilizacja Majów"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Angkor Wat: which empire or civilization built this monument?",
+"options": [
+"Maya civilization",
+"Mughal Empire",
+"Roman Empire",
+"Khmer Empire"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Angkor Wat",
+"i18n": {
+"fr": {
+"question": "Angkor Vat : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Civilisation maya",
+"Empire moghol",
+"Empire romain",
+"Empire khmer"
+]
+},
+"es": {
+"question": "Angkor Wat: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Civilización maya",
+"Imperio mogol",
+"Imperio romano",
+"Imperio jemer"
+]
+},
+"pt": {
+"question": "Angkor Wat: que império ou civilização construiu este monumento?",
+"options": [
+"Civilização maia",
+"Império Mogol",
+"Império Romano",
+"Império Khmer"
+]
+},
+"it": {
+"question": "Angkor Wat: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Civiltà maya",
+"Impero Moghul",
+"Impero romano",
+"Impero Khmer"
+]
+},
+"ru": {
+"question": "Ангкор-Ват: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Цивилизация майя",
+"Империя Великих Моголов",
+"Римская империя",
+"Кхмерская империя"
+]
+},
+"zh": {
+"question": "吴哥窟是哪个帝国或文明建造的？",
+"options": [
+"玛雅文明",
+"莫卧儿帝国",
+"罗马帝国",
+"高棉帝国"
+]
+},
+"ja": {
+"question": "アンコール・ワットを建てたのはどの帝国・文明？",
+"options": [
+"マヤ文明",
+"ムガル帝国",
+"ローマ帝国",
+"クメール王朝"
+]
+},
+"tr": {
+"question": "Angkor Wat: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Maya uygarlığı",
+"Babür İmparatorluğu",
+"Roma İmparatorluğu",
+"Kmer İmparatorluğu"
+]
+},
+"de": {
+"question": "Angkor Wat: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Maya-Kultur",
+"Mogulreich",
+"Römisches Reich",
+"Khmer-Reich"
+]
+},
+"id": {
+"question": "Angkor Wat: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Peradaban Maya",
+"Kesultanan Mughal",
+"Kekaisaran Romawi",
+"Kekaisaran Khmer"
+]
+},
+"el": {
+"question": "Το Ανγκόρ Βατ: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Πολιτισμός των Μάγια",
+"Αυτοκρατορία των Μουγκάλ",
+"Ρωμαϊκή Αυτοκρατορία",
+"Αυτοκρατορία των Χμερ"
+]
+},
+"pl": {
+"question": "Angkor Wat: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Cywilizacja Majów",
+"Imperium Wielkich Mogołów",
+"Cesarstwo Rzymskie",
+"Imperium Khmerskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "The Taj Mahal: which empire or civilization built this monument?",
+"options": [
+"Byzantine Empire",
+"Mughal Empire",
+"Ottoman Empire",
+"Khmer Empire"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Taj Mahal",
+"i18n": {
+"fr": {
+"question": "Le Taj Mahal : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Empire byzantin",
+"Empire moghol",
+"Empire ottoman",
+"Empire khmer"
+]
+},
+"es": {
+"question": "El Taj Mahal: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Imperio bizantino",
+"Imperio mogol",
+"Imperio otomano",
+"Imperio jemer"
+]
+},
+"pt": {
+"question": "O Taj Mahal: que império ou civilização construiu este monumento?",
+"options": [
+"Império Bizantino",
+"Império Mogol",
+"Império Otomano",
+"Império Khmer"
+]
+},
+"it": {
+"question": "Il Taj Mahal: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Impero bizantino",
+"Impero Moghul",
+"Impero ottomano",
+"Impero Khmer"
+]
+},
+"ru": {
+"question": "Тадж-Махал: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Византийская империя",
+"Империя Великих Моголов",
+"Османская империя",
+"Кхмерская империя"
+]
+},
+"zh": {
+"question": "泰姬陵是哪个帝国或文明建造的？",
+"options": [
+"拜占庭帝国",
+"莫卧儿帝国",
+"奥斯曼帝国",
+"高棉帝国"
+]
+},
+"ja": {
+"question": "タージ・マハルを建てたのはどの帝国・文明？",
+"options": [
+"ビザンツ帝国",
+"ムガル帝国",
+"オスマン帝国",
+"クメール王朝"
+]
+},
+"tr": {
+"question": "Tac Mahal: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Bizans İmparatorluğu",
+"Babür İmparatorluğu",
+"Osmanlı İmparatorluğu",
+"Kmer İmparatorluğu"
+]
+},
+"de": {
+"question": "Der Taj Mahal: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Byzantinisches Reich",
+"Mogulreich",
+"Osmanisches Reich",
+"Khmer-Reich"
+]
+},
+"id": {
+"question": "Taj Mahal: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Kekaisaran Bizantium",
+"Kesultanan Mughal",
+"Kesultanan Utsmaniyah",
+"Kekaisaran Khmer"
+]
+},
+"el": {
+"question": "Το Ταζ Μαχάλ: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Βυζαντινή Αυτοκρατορία",
+"Αυτοκρατορία των Μουγκάλ",
+"Οθωμανική Αυτοκρατορία",
+"Αυτοκρατορία των Χμερ"
+]
+},
+"pl": {
+"question": "Tadż Mahal: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Cesarstwo Bizantyńskie",
+"Imperium Wielkich Mogołów",
+"Imperium Osmańskie",
+"Imperium Khmerskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "The Great Pyramid of Giza: which empire or civilization built this monument?",
+"options": [
+"Persian Empire",
+"Maya civilization",
+"Roman Empire",
+"Ancient Egypt"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Great Pyramid of Giza",
+"i18n": {
+"fr": {
+"question": "La grande pyramide de Gizeh : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Empire perse",
+"Civilisation maya",
+"Empire romain",
+"Égypte antique"
+]
+},
+"es": {
+"question": "La Gran Pirámide de Guiza: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Imperio persa",
+"Civilización maya",
+"Imperio romano",
+"Antiguo Egipto"
+]
+},
+"pt": {
+"question": "A Grande Pirâmide de Gizé: que império ou civilização construiu este monumento?",
+"options": [
+"Império Persa",
+"Civilização maia",
+"Império Romano",
+"Antigo Egito"
+]
+},
+"it": {
+"question": "La Grande Piramide di Giza: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Impero persiano",
+"Civiltà maya",
+"Impero romano",
+"Antico Egitto"
+]
+},
+"ru": {
+"question": "Великая пирамида Гизы: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Персидская империя",
+"Цивилизация майя",
+"Римская империя",
+"Древний Египет"
+]
+},
+"zh": {
+"question": "吉萨大金字塔是哪个帝国或文明建造的？",
+"options": [
+"波斯帝国",
+"玛雅文明",
+"罗马帝国",
+"古埃及"
+]
+},
+"ja": {
+"question": "ギザの大ピラミッドを建てたのはどの帝国・文明？",
+"options": [
+"ペルシア帝国",
+"マヤ文明",
+"ローマ帝国",
+"古代エジプト"
+]
+},
+"tr": {
+"question": "Gize Büyük Piramidi: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Pers İmparatorluğu",
+"Maya uygarlığı",
+"Roma İmparatorluğu",
+"Antik Mısır"
+]
+},
+"de": {
+"question": "Die Große Pyramide von Gizeh: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Perserreich",
+"Maya-Kultur",
+"Römisches Reich",
+"Altes Ägypten"
+]
+},
+"id": {
+"question": "Piramida Agung Giza: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Kekaisaran Persia",
+"Peradaban Maya",
+"Kekaisaran Romawi",
+"Mesir Kuno"
+]
+},
+"el": {
+"question": "Η Μεγάλη Πυραμίδα της Γκίζας: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Περσική Αυτοκρατορία",
+"Πολιτισμός των Μάγια",
+"Ρωμαϊκή Αυτοκρατορία",
+"Αρχαία Αίγυπτος"
+]
+},
+"pl": {
+"question": "Wielka Piramida w Gizie: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Imperium Perskie",
+"Cywilizacja Majów",
+"Cesarstwo Rzymskie",
+"Starożytny Egipt"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "The Templo Mayor: which empire or civilization built this monument?",
+"options": [
+"Aztec Empire",
+"Inca Empire",
+"Roman Empire",
+"Maya civilization"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Templo Mayor",
+"i18n": {
+"fr": {
+"question": "Le Templo Mayor : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Empire aztèque",
+"Empire inca",
+"Empire romain",
+"Civilisation maya"
+]
+},
+"es": {
+"question": "El Templo Mayor: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Imperio azteca",
+"Imperio inca",
+"Imperio romano",
+"Civilización maya"
+]
+},
+"pt": {
+"question": "O Templo Mayor: que império ou civilização construiu este monumento?",
+"options": [
+"Império Asteca",
+"Império Inca",
+"Império Romano",
+"Civilização maia"
+]
+},
+"it": {
+"question": "Il Templo Mayor: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Impero azteco",
+"Impero inca",
+"Impero romano",
+"Civiltà maya"
+]
+},
+"ru": {
+"question": "Темпло Майор: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Империя ацтеков",
+"Империя инков",
+"Римская империя",
+"Цивилизация майя"
+]
+},
+"zh": {
+"question": "大神庙（Templo Mayor）是哪个帝国或文明建造的？",
+"options": [
+"阿兹特克帝国",
+"印加帝国",
+"罗马帝国",
+"玛雅文明"
+]
+},
+"ja": {
+"question": "テンプロ・マヨールを建てたのはどの帝国・文明？",
+"options": [
+"アステカ帝国",
+"インカ帝国",
+"ローマ帝国",
+"マヤ文明"
+]
+},
+"tr": {
+"question": "Templo Mayor: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Aztek İmparatorluğu",
+"İnka İmparatorluğu",
+"Roma İmparatorluğu",
+"Maya uygarlığı"
+]
+},
+"de": {
+"question": "Der Templo Mayor: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Aztekenreich",
+"Inkareich",
+"Römisches Reich",
+"Maya-Kultur"
+]
+},
+"id": {
+"question": "Templo Mayor: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Kekaisaran Aztek",
+"Kekaisaran Inka",
+"Kekaisaran Romawi",
+"Peradaban Maya"
+]
+},
+"el": {
+"question": "Το Τέμπλο Μαγιόρ: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Αυτοκρατορία των Αζτέκων",
+"Αυτοκρατορία των Ίνκας",
+"Ρωμαϊκή Αυτοκρατορία",
+"Πολιτισμός των Μάγια"
+]
+},
+"pl": {
+"question": "Templo Mayor: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Imperium Azteków",
+"Imperium Inków",
+"Cesarstwo Rzymskie",
+"Cywilizacja Majów"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Topkapı Palace: which empire or civilization built this monument?",
+"options": [
+"Ottoman Empire",
+"Persian Empire",
+"Khmer Empire",
+"Russian Empire"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Topkapı Palace",
+"i18n": {
+"fr": {
+"question": "Le palais de Topkapı : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Empire ottoman",
+"Empire perse",
+"Empire khmer",
+"Empire russe"
+]
+},
+"es": {
+"question": "El palacio de Topkapı: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Imperio otomano",
+"Imperio persa",
+"Imperio jemer",
+"Imperio ruso"
+]
+},
+"pt": {
+"question": "O Palácio de Topkapı: que império ou civilização construiu este monumento?",
+"options": [
+"Império Otomano",
+"Império Persa",
+"Império Khmer",
+"Império Russo"
+]
+},
+"it": {
+"question": "Il palazzo di Topkapı: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Impero ottomano",
+"Impero persiano",
+"Impero Khmer",
+"Impero russo"
+]
+},
+"ru": {
+"question": "Дворец Топкапы: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Османская империя",
+"Персидская империя",
+"Кхмерская империя",
+"Российская империя"
+]
+},
+"zh": {
+"question": "托普卡帕宫是哪个帝国或文明建造的？",
+"options": [
+"奥斯曼帝国",
+"波斯帝国",
+"高棉帝国",
+"俄罗斯帝国"
+]
+},
+"ja": {
+"question": "トプカプ宮殿を建てたのはどの帝国・文明？",
+"options": [
+"オスマン帝国",
+"ペルシア帝国",
+"クメール王朝",
+"ロシア帝国"
+]
+},
+"tr": {
+"question": "Topkapı Sarayı: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Osmanlı İmparatorluğu",
+"Pers İmparatorluğu",
+"Kmer İmparatorluğu",
+"Rus İmparatorluğu"
+]
+},
+"de": {
+"question": "Der Topkapı-Palast: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Osmanisches Reich",
+"Perserreich",
+"Khmer-Reich",
+"Russisches Kaiserreich"
+]
+},
+"id": {
+"question": "Istana Topkapı: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Kesultanan Utsmaniyah",
+"Kekaisaran Persia",
+"Kekaisaran Khmer",
+"Kekaisaran Rusia"
+]
+},
+"el": {
+"question": "Το ανάκτορο Τοπ Καπί: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Οθωμανική Αυτοκρατορία",
+"Περσική Αυτοκρατορία",
+"Αυτοκρατορία των Χμερ",
+"Ρωσική Αυτοκρατορία"
+]
+},
+"pl": {
+"question": "Pałac Topkapı: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Imperium Osmańskie",
+"Imperium Perskie",
+"Imperium Khmerskie",
+"Imperium Rosyjskie"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "The Ishtar Gate: which empire or civilization built this monument?",
+"options": [
+"Babylonian Empire",
+"Roman Empire",
+"Mongol Empire",
+"Ancient Egypt"
+],
+"answer": 0,
+"level": 3,
+"source": "Wikipedia, Ishtar Gate",
+"i18n": {
+"fr": {
+"question": "La porte d’Ishtar : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Empire babylonien",
+"Empire romain",
+"Empire mongol",
+"Égypte antique"
+]
+},
+"es": {
+"question": "La puerta de Istar: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Imperio babilónico",
+"Imperio romano",
+"Imperio mongol",
+"Antiguo Egipto"
+]
+},
+"pt": {
+"question": "O Portão de Ishtar: que império ou civilização construiu este monumento?",
+"options": [
+"Império Babilônico",
+"Império Romano",
+"Império Mongol",
+"Antigo Egito"
+]
+},
+"it": {
+"question": "La porta di Ishtar: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Impero babilonese",
+"Impero romano",
+"Impero mongolo",
+"Antico Egitto"
+]
+},
+"ru": {
+"question": "Ворота Иштар: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Вавилонское царство",
+"Римская империя",
+"Монгольская империя",
+"Древний Египет"
+]
+},
+"zh": {
+"question": "伊什塔尔城门是哪个帝国或文明建造的？",
+"options": [
+"巴比伦帝国",
+"罗马帝国",
+"蒙古帝国",
+"古埃及"
+]
+},
+"ja": {
+"question": "イシュタル門を建てたのはどの帝国・文明？",
+"options": [
+"バビロニア",
+"ローマ帝国",
+"モンゴル帝国",
+"古代エジプト"
+]
+},
+"tr": {
+"question": "İştar Kapısı: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Babil İmparatorluğu",
+"Roma İmparatorluğu",
+"Moğol İmparatorluğu",
+"Antik Mısır"
+]
+},
+"de": {
+"question": "Das Ischtar-Tor: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Babylonisches Reich",
+"Römisches Reich",
+"Mongolisches Reich",
+"Altes Ägypten"
+]
+},
+"id": {
+"question": "Gerbang Ishtar: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Kekaisaran Babilonia",
+"Kekaisaran Romawi",
+"Kekaisaran Mongol",
+"Mesir Kuno"
+]
+},
+"el": {
+"question": "Η Πύλη της Ιστάρ: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Βαβυλωνιακή Αυτοκρατορία",
+"Ρωμαϊκή Αυτοκρατορία",
+"Μογγολική Αυτοκρατορία",
+"Αρχαία Αίγυπτος"
+]
+},
+"pl": {
+"question": "Brama Isztar: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Imperium Babilońskie",
+"Cesarstwo Rzymskie",
+"Imperium Mongolskie",
+"Starożytny Egipt"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Hadrian’s Wall: which empire or civilization built this monument?",
+"options": [
+"Mongol Empire",
+"Roman Empire",
+"Persian Empire",
+"Ancient Egypt"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Hadrian's Wall",
+"i18n": {
+"fr": {
+"question": "Le mur d’Hadrien : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Empire mongol",
+"Empire romain",
+"Empire perse",
+"Égypte antique"
+]
+},
+"es": {
+"question": "El muro de Adriano: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Imperio mongol",
+"Imperio romano",
+"Imperio persa",
+"Antiguo Egipto"
+]
+},
+"pt": {
+"question": "A Muralha de Adriano: que império ou civilização construiu este monumento?",
+"options": [
+"Império Mongol",
+"Império Romano",
+"Império Persa",
+"Antigo Egito"
+]
+},
+"it": {
+"question": "Il Vallo di Adriano: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Impero mongolo",
+"Impero romano",
+"Impero persiano",
+"Antico Egitto"
+]
+},
+"ru": {
+"question": "Вал Адриана: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Монгольская империя",
+"Римская империя",
+"Персидская империя",
+"Древний Египет"
+]
+},
+"zh": {
+"question": "哈德良长城是哪个帝国或文明建造的？",
+"options": [
+"蒙古帝国",
+"罗马帝国",
+"波斯帝国",
+"古埃及"
+]
+},
+"ja": {
+"question": "ハドリアヌスの長城を建てたのはどの帝国・文明？",
+"options": [
+"モンゴル帝国",
+"ローマ帝国",
+"ペルシア帝国",
+"古代エジプト"
+]
+},
+"tr": {
+"question": "Hadrian Duvarı: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Moğol İmparatorluğu",
+"Roma İmparatorluğu",
+"Pers İmparatorluğu",
+"Antik Mısır"
+]
+},
+"de": {
+"question": "Der Hadrianswall: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Mongolisches Reich",
+"Römisches Reich",
+"Perserreich",
+"Altes Ägypten"
+]
+},
+"id": {
+"question": "Tembok Hadrianus: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Kekaisaran Mongol",
+"Kekaisaran Romawi",
+"Kekaisaran Persia",
+"Mesir Kuno"
+]
+},
+"el": {
+"question": "Το Τείχος του Αδριανού: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Μογγολική Αυτοκρατορία",
+"Ρωμαϊκή Αυτοκρατορία",
+"Περσική Αυτοκρατορία",
+"Αρχαία Αίγυπτος"
+]
+},
+"pl": {
+"question": "Wał Hadriana: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Imperium Mongolskie",
+"Cesarstwo Rzymskie",
+"Imperium Perskie",
+"Starożytny Egipt"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "The Great Sphinx of Giza: which empire or civilization built this monument?",
+"options": [
+"Ancient Egypt",
+"Persian Empire",
+"Roman Empire",
+"Maya civilization"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, Great Sphinx of Giza",
+"i18n": {
+"fr": {
+"question": "Le Grand Sphinx de Gizeh : quel empire ou quelle civilisation a construit ce monument ?",
+"options": [
+"Égypte antique",
+"Empire perse",
+"Empire romain",
+"Civilisation maya"
+]
+},
+"es": {
+"question": "La Gran Esfinge de Guiza: ¿qué imperio o civilización construyó este monumento?",
+"options": [
+"Antiguo Egipto",
+"Imperio persa",
+"Imperio romano",
+"Civilización maya"
+]
+},
+"pt": {
+"question": "A Grande Esfinge de Gizé: que império ou civilização construiu este monumento?",
+"options": [
+"Antigo Egito",
+"Império Persa",
+"Império Romano",
+"Civilização maia"
+]
+},
+"it": {
+"question": "La Grande Sfinge di Giza: quale impero o civiltà costruì questo monumento?",
+"options": [
+"Antico Egitto",
+"Impero persiano",
+"Impero romano",
+"Civiltà maya"
+]
+},
+"ru": {
+"question": "Большой сфинкс в Гизе: какая империя или цивилизация построила этот памятник?",
+"options": [
+"Древний Египет",
+"Персидская империя",
+"Римская империя",
+"Цивилизация майя"
+]
+},
+"zh": {
+"question": "吉萨狮身人面像是哪个帝国或文明建造的？",
+"options": [
+"古埃及",
+"波斯帝国",
+"罗马帝国",
+"玛雅文明"
+]
+},
+"ja": {
+"question": "ギザの大スフィンクスを建てたのはどの帝国・文明？",
+"options": [
+"古代エジプト",
+"ペルシア帝国",
+"ローマ帝国",
+"マヤ文明"
+]
+},
+"tr": {
+"question": "Gize Büyük Sfenksi: Bu yapıyı hangi imparatorluk veya uygarlık inşa etti?",
+"options": [
+"Antik Mısır",
+"Pers İmparatorluğu",
+"Roma İmparatorluğu",
+"Maya uygarlığı"
+]
+},
+"de": {
+"question": "Die Große Sphinx von Gizeh: Welches Reich oder welche Kultur hat dieses Bauwerk errichtet?",
+"options": [
+"Altes Ägypten",
+"Perserreich",
+"Römisches Reich",
+"Maya-Kultur"
+]
+},
+"id": {
+"question": "Sfinks Agung Giza: kekaisaran atau peradaban mana yang membangun monumen ini?",
+"options": [
+"Mesir Kuno",
+"Kekaisaran Persia",
+"Kekaisaran Romawi",
+"Peradaban Maya"
+]
+},
+"el": {
+"question": "Η Μεγάλη Σφίγγα της Γκίζας: ποια αυτοκρατορία ή ποιος πολιτισμός έχτισε αυτό το μνημείο;",
+"options": [
+"Αρχαία Αίγυπτος",
+"Περσική Αυτοκρατορία",
+"Ρωμαϊκή Αυτοκρατορία",
+"Πολιτισμός των Μάγια"
+]
+},
+"pl": {
+"question": "Wielki Sfinks w Gizie: które imperium lub która cywilizacja zbudowała ten zabytek?",
+"options": [
+"Starożytny Egipt",
+"Imperium Perskie",
+"Cesarstwo Rzymskie",
+"Cywilizacja Majów"
+]
+}
+}
+}
+]
