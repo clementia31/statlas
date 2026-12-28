@@ -110,6 +110,15 @@
      "Leonardo DiCaprio",
      "Tom Hanks"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Zjawa”?",
+    "options": [
+     "Brad Pitt",
+     "Tom Cruise",
+     "Leonardo DiCaprio",
+     "Tom Hanks"
+    ]
    }
   }
  },
@@ -218,6 +227,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Joker»;",
+    "options": [
+     "Joaquin Phoenix",
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Jack Nicholson"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Joker”?",
     "options": [
      "Joaquin Phoenix",
      "Leonardo DiCaprio",
@@ -338,6 +356,15 @@
      "Tom Cruise",
      "Russell Crowe"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Gladiator”?",
+    "options": [
+     "Mel Gibson",
+     "Brad Pitt",
+     "Tom Cruise",
+     "Russell Crowe"
+    ]
    }
   }
  },
@@ -446,6 +473,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Φόρεστ Γκαμπ»;",
+    "options": [
+     "Tom Cruise",
+     "Tom Hanks",
+     "Dustin Hoffman",
+     "Nicolas Cage"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Forrest Gump”?",
     "options": [
      "Tom Cruise",
      "Tom Hanks",
@@ -566,6 +602,15 @@
      "Anthony Hopkins",
      "Al Pacino"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Milczenie owiec”?",
+    "options": [
+     "Jack Nicholson",
+     "Gary Oldman",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
    }
   }
  },
@@ -674,6 +719,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Ο Νονός»;",
+    "options": [
+     "Marlon Brando",
+     "Robert De Niro",
+     "Jack Nicholson",
+     "Dustin Hoffman"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Ojciec chrzestny”?",
     "options": [
      "Marlon Brando",
      "Robert De Niro",
@@ -794,6 +848,15 @@
      "Colin Firth",
      "Rami Malek"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Bohemian Rhapsody”?",
+    "options": [
+     "Eddie Redmayne",
+     "Cillian Murphy",
+     "Colin Firth",
+     "Rami Malek"
+    ]
    }
   }
  },
@@ -902,6 +965,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Οπενχάιμερ»;",
+    "options": [
+     "Matthew McConaughey",
+     "Cillian Murphy",
+     "Gary Oldman",
+     "Joaquin Phoenix"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Oppenheimer”?",
     "options": [
      "Matthew McConaughey",
      "Cillian Murphy",
@@ -1022,6 +1094,15 @@
      "Brendan Fraser",
      "Nicolas Cage"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Wieloryb”?",
+    "options": [
+     "Russell Crowe",
+     "Will Smith",
+     "Brendan Fraser",
+     "Nicolas Cage"
+    ]
    }
   }
  },
@@ -1130,6 +1211,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Ο Λόγος του Βασιλιά»;",
+    "options": [
+     "Colin Firth",
+     "Eddie Redmayne",
+     "Gary Oldman",
+     "Anthony Hopkins"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Jak zostać królem”?",
     "options": [
      "Colin Firth",
      "Eddie Redmayne",
@@ -1250,6 +1340,15 @@
      "Rami Malek",
      "Adrien Brody"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Pianista”?",
+    "options": [
+     "Jean Dujardin",
+     "Daniel Day-Lewis",
+     "Rami Malek",
+     "Adrien Brody"
+    ]
    }
   }
  },
@@ -1358,6 +1457,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Στη Φωλιά του Κούκου»;",
+    "options": [
+     "Al Pacino",
+     "Jack Nicholson",
+     "Robert De Niro",
+     "Dustin Hoffman"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Lot nad kukułczym gniazdem”?",
     "options": [
      "Al Pacino",
      "Jack Nicholson",
@@ -1478,6 +1586,15 @@
      "Dustin Hoffman",
      "Tom Hanks"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Rain Man”?",
+    "options": [
+     "Tom Cruise",
+     "Robert De Niro",
+     "Dustin Hoffman",
+     "Tom Hanks"
+    ]
    }
   }
  },
@@ -1586,6 +1703,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Η Πιο Σκοτεινή Ώρα»;",
+    "options": [
+     "Gary Oldman",
+     "Colin Firth",
+     "Anthony Hopkins",
+     "Ben Kingsley"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Czas mroku”?",
     "options": [
      "Gary Oldman",
      "Colin Firth",
@@ -1706,6 +1832,15 @@
      "Daniel Day-Lewis",
      "Jean Dujardin"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Artysta”?",
+    "options": [
+     "Adrien Brody",
+     "Colin Firth",
+     "Daniel Day-Lewis",
+     "Jean Dujardin"
+    ]
    }
   }
  },
@@ -1814,6 +1949,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Γκάντι»;",
+    "options": [
+     "Daniel Day-Lewis",
+     "Ben Kingsley",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Gandhi”?",
     "options": [
      "Daniel Day-Lewis",
      "Ben Kingsley",
@@ -1934,6 +2078,15 @@
      "Tom Hanks",
      "Daniel Day-Lewis"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego za film „Filadelfia”?",
+    "options": [
+     "Al Pacino",
+     "Nicolas Cage",
+     "Tom Hanks",
+     "Daniel Day-Lewis"
+    ]
    }
   }
  },
@@ -2042,6 +2195,15 @@
    },
    "el": {
     "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Μαύρος Κύκνος»;",
+    "options": [
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone",
+     "Angelina Jolie"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Czarny łabędź”?",
     "options": [
      "Natalie Portman",
      "Scarlett Johansson",
@@ -2162,6 +2324,15 @@
      "Scarlett Johansson",
      "Emma Stone"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „La La Land”?",
+    "options": [
+     "Jennifer Lawrence",
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone"
+    ]
    }
   }
  },
@@ -2270,6 +2441,15 @@
    },
    "el": {
     "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Έριν Μπρόκοβιτς»;",
+    "options": [
+     "Sandra Bullock",
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Angelina Jolie"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Erin Brockovich”?",
     "options": [
      "Sandra Bullock",
      "Julia Roberts",
@@ -2390,6 +2570,15 @@
      "Marion Cotillard",
      "Natalie Portman"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Niczego nie żałuję – Edith Piaf”?",
+    "options": [
+     "Penélope Cruz",
+     "Kate Winslet",
+     "Marion Cotillard",
+     "Natalie Portman"
+    ]
    }
   }
  },
@@ -2498,6 +2687,15 @@
    },
    "el": {
     "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Τα Πάντα Όλα»;",
+    "options": [
+     "Michelle Yeoh",
+     "Frances McDormand",
+     "Sandra Bullock",
+     "Cate Blanchett"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Wszystko wszędzie naraz”?",
     "options": [
      "Michelle Yeoh",
      "Frances McDormand",
@@ -2618,6 +2816,15 @@
      "Cate Blanchett",
      "Helen Mirren"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Królowa”?",
+    "options": [
+     "Meryl Streep",
+     "Kate Winslet",
+     "Cate Blanchett",
+     "Helen Mirren"
+    ]
    }
   }
  },
@@ -2726,6 +2933,15 @@
    },
    "el": {
     "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Η Σιωπή των Αμνών»;",
+    "options": [
+     "Julia Roberts",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Nicole Kidman"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Milczenie owiec”?",
     "options": [
      "Julia Roberts",
      "Jodie Foster",
@@ -2846,6 +3062,15 @@
      "Charlize Theron",
      "Nicole Kidman"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Monster”?",
+    "options": [
+     "Hilary Swank",
+     "Angelina Jolie",
+     "Charlize Theron",
+     "Nicole Kidman"
+    ]
    }
   }
  },
@@ -2954,6 +3179,15 @@
    },
    "el": {
     "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Μίζερι»;",
+    "options": [
+     "Kathy Bates",
+     "Jodie Foster",
+     "Meryl Streep",
+     "Frances McDormand"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Misery”?",
     "options": [
      "Kathy Bates",
      "Jodie Foster",
@@ -3074,6 +3308,15 @@
      "Sandra Bullock",
      "Hilary Swank"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Za wszelką cenę”?",
+    "options": [
+     "Charlize Theron",
+     "Jennifer Lawrence",
+     "Sandra Bullock",
+     "Hilary Swank"
+    ]
    }
   }
  },
@@ -3182,6 +3425,15 @@
    },
    "el": {
     "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Οι Ώρες»;",
+    "options": [
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Gwyneth Paltrow",
+     "Charlize Theron"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Godziny”?",
     "options": [
      "Julia Roberts",
      "Nicole Kidman",
@@ -3302,6 +3554,15 @@
      "Gwyneth Paltrow",
      "Helen Mirren"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Zakochany Szekspir”?",
+    "options": [
+     "Cate Blanchett",
+     "Kate Winslet",
+     "Gwyneth Paltrow",
+     "Helen Mirren"
+    ]
    }
   }
  },
@@ -3410,6 +3671,15 @@
    },
    "el": {
     "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Nomadland»;",
+    "options": [
+     "Frances McDormand",
+     "Meryl Streep",
+     "Kathy Bates",
+     "Jodie Foster"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Nomadland”?",
     "options": [
      "Frances McDormand",
      "Meryl Streep",
@@ -3530,6 +3800,15 @@
      "Kathy Bates",
      "Liza Minnelli"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Kabaret”?",
+    "options": [
+     "Meryl Streep",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Liza Minnelli"
+    ]
    }
   }
  },
@@ -3638,6 +3917,15 @@
    },
    "el": {
     "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Fargo»;",
+    "options": [
+     "Hilary Swank",
+     "Frances McDormand",
+     "Jodie Foster",
+     "Gwyneth Paltrow"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej za film „Fargo”?",
     "options": [
      "Hilary Swank",
      "Frances McDormand",
@@ -3758,6 +4046,15 @@
      "James Cameron",
      "Ridley Scott"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Titanic”?",
+    "options": [
+     "Steven Spielberg",
+     "George Lucas",
+     "James Cameron",
+     "Ridley Scott"
+    ]
    }
   }
  },
@@ -3866,6 +4163,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Η Λίστα του Σίντλερ»;",
+    "options": [
+     "Steven Spielberg",
+     "Martin Scorsese",
+     "Stanley Kubrick",
+     "Clint Eastwood"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Lista Schindlera”?",
     "options": [
      "Steven Spielberg",
      "Martin Scorsese",
@@ -3986,6 +4292,15 @@
      "Christopher Nolan",
      "Peter Jackson"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Władca Pierścieni: Powrót króla”?",
+    "options": [
+     "George Lucas",
+     "James Cameron",
+     "Christopher Nolan",
+     "Peter Jackson"
+    ]
    }
   }
  },
@@ -4094,6 +4409,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Οπενχάιμερ»;",
+    "options": [
+     "Quentin Tarantino",
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Oppenheimer”?",
     "options": [
      "Quentin Tarantino",
      "Christopher Nolan",
@@ -4214,6 +4538,15 @@
      "Steven Spielberg",
      "Ridley Scott"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Szeregowiec Ryan”?",
+    "options": [
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ]
    }
   }
  },
@@ -4322,6 +4655,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Παράσιτα»;",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Quentin Tarantino",
+     "Guillermo del Toro"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Parasite”?",
     "options": [
      "Bong Joon-ho",
      "Ang Lee",
@@ -4442,6 +4784,15 @@
      "Clint Eastwood",
      "Mel Gibson"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Braveheart. Waleczne serce”?",
+    "options": [
+     "Kevin Costner",
+     "Ridley Scott",
+     "Clint Eastwood",
+     "Mel Gibson"
+    ]
    }
   }
  },
@@ -4550,6 +4901,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Φόρεστ Γκαμπ»;",
+    "options": [
+     "Steven Spielberg",
+     "Robert Zemeckis",
+     "James Cameron",
+     "Quentin Tarantino"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Forrest Gump”?",
     "options": [
      "Steven Spielberg",
      "Robert Zemeckis",
@@ -4670,6 +5030,15 @@
      "Martin Scorsese",
      "Christopher Nolan"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Infiltracja”?",
+    "options": [
+     "Quentin Tarantino",
+     "Clint Eastwood",
+     "Martin Scorsese",
+     "Christopher Nolan"
+    ]
    }
   }
  },
@@ -4778,6 +5147,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Η Μορφή του Νερού»;",
+    "options": [
+     "Guillermo del Toro",
+     "Alfonso Cuarón",
+     "Peter Jackson",
+     "Damien Chazelle"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Kształt wody”?",
     "options": [
      "Guillermo del Toro",
      "Alfonso Cuarón",
@@ -4898,6 +5276,15 @@
      "Ang Lee",
      "Damien Chazelle"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „La La Land”?",
+    "options": [
+     "Christopher Nolan",
+     "Quentin Tarantino",
+     "Ang Lee",
+     "Damien Chazelle"
+    ]
    }
   }
  },
@@ -5006,6 +5393,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Η Ζωή του Πι»;",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Peter Jackson",
+     "James Cameron"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Życie Pi”?",
     "options": [
      "Bong Joon-ho",
      "Ang Lee",
@@ -5126,6 +5522,15 @@
      "Alfonso Cuarón",
      "James Cameron"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Grawitacja”?",
+    "options": [
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Alfonso Cuarón",
+     "James Cameron"
+    ]
    }
   }
  },
@@ -5234,6 +5639,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Χορεύοντας με τους Λύκους»;",
+    "options": [
+     "Kevin Costner",
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Martin Scorsese"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Tańczący z wilkami”?",
     "options": [
      "Kevin Costner",
      "Clint Eastwood",
@@ -5354,6 +5768,15 @@
      "Robert Zemeckis",
      "Clint Eastwood"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara za reżyserię filmu „Za wszelką cenę”?",
+    "options": [
+     "Martin Scorsese",
+     "Kevin Costner",
+     "Robert Zemeckis",
+     "Clint Eastwood"
+    ]
    }
   }
  },
@@ -5467,6 +5890,15 @@
      "Τιτανικός",
      "Μονομάχος",
      "Braveheart"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 1998 roku?",
+    "options": [
+     "Forrest Gump",
+     "Titanic",
+     "Gladiator",
+     "Braveheart. Waleczne serce"
     ]
    }
   }
@@ -5582,6 +6014,15 @@
      "Ο Άρχοντας των Δαχτυλιδιών: Η Επιστροφή του Βασιλιά",
      "Σικάγο"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2004 roku?",
+    "options": [
+     "Gladiator",
+     "Titanic",
+     "Władca Pierścieni: Powrót króla",
+     "Chicago"
+    ]
    }
   }
  },
@@ -5693,6 +6134,15 @@
     "options": [
      "Παράσιτα",
      "Το Πράσινο Βιβλίο",
+     "Nomadland",
+     "Moonlight"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2020 roku?",
+    "options": [
+     "Parasite",
+     "Green Book",
      "Nomadland",
      "Moonlight"
     ]
@@ -5810,6 +6260,15 @@
      "CODA",
      "Οπενχάιμερ"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2024 roku?",
+    "options": [
+     "Anora",
+     "Wszystko wszędzie naraz",
+     "CODA",
+     "Oppenheimer"
+    ]
    }
   }
  },
@@ -5922,6 +6381,15 @@
      "Ο Άνθρωπος της Βροχής",
      "Η Λίστα του Σίντλερ",
      "Τιτανικός",
+     "American Beauty"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 1994 roku?",
+    "options": [
+     "Rain Man",
+     "Lista Schindlera",
+     "Titanic",
      "American Beauty"
     ]
    }
@@ -6038,6 +6506,15 @@
      "Φόρεστ Γκαμπ",
      "Χορεύοντας με τους Λύκους"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 1995 roku?",
+    "options": [
+     "Milczenie owiec",
+     "Titanic",
+     "Forrest Gump",
+     "Tańczący z wilkami"
+    ]
    }
   }
  },
@@ -6151,6 +6628,15 @@
      "Ένας Υπέροχος Άνθρωπος",
      "Braveheart",
      "Τιτανικός"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2001 roku?",
+    "options": [
+     "Gladiator",
+     "Piękny umysł",
+     "Braveheart. Waleczne serce",
+     "Titanic"
     ]
    }
   }
@@ -6266,6 +6752,15 @@
      "Πλατούν",
      "Η Σιωπή των Αμνών"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 1992 roku?",
+    "options": [
+     "Lista Schindlera",
+     "Rain Man",
+     "Pluton",
+     "Milczenie owiec"
+    ]
    }
   }
  },
@@ -6380,6 +6875,15 @@
      "Οπενχάιμερ",
      "Τα Πάντα Όλα"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2026 roku?",
+    "options": [
+     "Anora",
+     "Jedna bitwa po drugiej",
+     "Oppenheimer",
+     "Wszystko wszędzie naraz"
+    ]
    }
   }
  },
@@ -6491,6 +6995,15 @@
     "options": [
      "Οπενχάιμερ",
      "Τα Πάντα Όλα",
+     "Anora",
+     "CODA"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2025 roku?",
+    "options": [
+     "Oppenheimer",
+     "Wszystko wszędzie naraz",
      "Anora",
      "CODA"
     ]
@@ -6608,6 +7121,15 @@
      "Οπενχάιμερ",
      "Παράσιτα"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2023 roku?",
+    "options": [
+     "Wszystko wszędzie naraz",
+     "Nomadland",
+     "Oppenheimer",
+     "Parasite"
+    ]
    }
   }
  },
@@ -6722,6 +7244,15 @@
      "The Artist",
      "Slumdog Millionaire"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2009 roku?",
+    "options": [
+     "Infiltracja",
+     "Jak zostać królem",
+     "Artysta",
+     "Slumdog. Milioner z ulicy"
+    ]
    }
   }
  },
@@ -6831,9 +7362,18 @@
    "el": {
     "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2012;",
     "options": [
-     "Argo",
+     "Επιχείρηση: Argo",
      "The Artist",
      "Ο Λόγος του Βασιλιά",
+     "Birdman"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2012 roku?",
+    "options": [
+     "Operacja Argo",
+     "Artysta",
+     "Jak zostać królem",
      "Birdman"
     ]
    }
@@ -6950,6 +7490,15 @@
      "Ο Νονός",
      "Αμαντέους"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 1973 roku?",
+    "options": [
+     "Rocky",
+     "Lot nad kukułczym gniazdem",
+     "Ojciec chrzestny",
+     "Amadeusz"
+    ]
    }
   }
  },
@@ -7064,6 +7613,15 @@
      "Στη Φωλιά του Κούκου",
      "Γκάντι"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 1977 roku?",
+    "options": [
+     "Rocky",
+     "Ojciec chrzestny",
+     "Lot nad kukułczym gniazdem",
+     "Gandhi"
+    ]
    }
   }
  },
@@ -7176,6 +7734,15 @@
      "Ερωτευμένος Σαίξπηρ",
      "Ένας Υπέροχος Άνθρωπος",
      "Σικάγο",
+     "American Beauty"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2000 roku?",
+    "options": [
+     "Zakochany Szekspir",
+     "Piękny umysł",
+     "Chicago",
      "American Beauty"
     ]
    }
@@ -7292,6 +7859,15 @@
      "American Beauty",
      "Ερωτευμένος Σαίξπηρ"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2002 roku?",
+    "options": [
+     "Chicago",
+     "Piękny umysł",
+     "American Beauty",
+     "Zakochany Szekspir"
+    ]
    }
   }
  },
@@ -7406,6 +7982,15 @@
      "Ο Πληροφοριοδότης",
      "Slumdog Millionaire"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2007 roku?",
+    "options": [
+     "To nie jest kraj dla starych ludzi",
+     "Za wszelką cenę",
+     "Infiltracja",
+     "Slumdog. Milioner z ulicy"
+    ]
    }
   }
  },
@@ -7515,9 +8100,18 @@
    "el": {
     "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2013;",
     "options": [
-     "Argo",
+     "Επιχείρηση: Argo",
      "12 Χρόνια Σκλάβος",
      "Ο Λόγος του Βασιλιά",
+     "Spotlight"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2013 roku?",
+    "options": [
+     "Operacja Argo",
+     "Zniewolony. 12 Years a Slave",
+     "Jak zostać królem",
      "Spotlight"
     ]
    }
@@ -7634,6 +8228,15 @@
      "Το Πράσινο Βιβλίο",
      "Spotlight"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2016 roku?",
+    "options": [
+     "Moonlight",
+     "Birdman",
+     "Green Book",
+     "Spotlight"
+    ]
    }
   }
  },
@@ -7746,6 +8349,15 @@
      "Moonlight",
      "Η Μορφή του Νερού",
      "Το Πράσινο Βιβλίο",
+     "Birdman"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 2018 roku?",
+    "options": [
+     "Moonlight",
+     "Kształt wody",
+     "Green Book",
      "Birdman"
     ]
    }
@@ -7862,6 +8474,15 @@
      "Αμαντέους",
      "Ο Άνθρωπος της Βροχής"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał Oscara dla najlepszego filmu na gali w 1985 roku?",
+    "options": [
+     "Gandhi",
+     "Pluton",
+     "Amadeusz",
+     "Rain Man"
+    ]
    }
   }
  },
@@ -7970,6 +8591,15 @@
    },
    "el": {
     "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου στην τελετή του 2026;",
+    "options": [
+     "Michael B. Jordan",
+     "Leonardo DiCaprio",
+     "Adrien Brody",
+     "Cillian Murphy"
+    ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszego aktora pierwszoplanowego na gali w 2026 roku?",
     "options": [
      "Michael B. Jordan",
      "Leonardo DiCaprio",
@@ -8090,6 +8720,15 @@
      "Jennifer Lawrence",
      "Jessie Buckley"
     ]
+   },
+   "pl": {
+    "question": "Kto otrzymał Oscara dla najlepszej aktorki pierwszoplanowej na gali w 2026 roku?",
+    "options": [
+     "Emma Stone",
+     "Michelle Yeoh",
+     "Jennifer Lawrence",
+     "Jessie Buckley"
+    ]
    }
   }
  },
@@ -8203,6 +8842,15 @@
      "Αμελί",
      "Ο Πιανίστας",
      "Αγάπη (Amour)"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 2002 roku?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Amelia",
+     "Pianista",
+     "Miłość"
     ]
    }
   }
@@ -8318,6 +8966,15 @@
      "Ανατομία μιας Πτώσης",
      "Οι Άθλιοι"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 2024 roku?",
+    "options": [
+     "Emilia Pérez",
+     "Stracone złudzenia",
+     "Anatomia upadku",
+     "Nędznicy"
+    ]
    }
   }
  },
@@ -8431,6 +9088,15 @@
      "Αγάπη (Amour)",
      "Ένας Προφήτης",
      "Τιμπουκτού"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 2012 roku?",
+    "options": [
+     "Artysta",
+     "Miłość",
+     "Prorok",
+     "Timbuktu"
     ]
    }
   }
@@ -8546,6 +9212,15 @@
      "Αμελί",
      "Σιρανό ντε Μπερζεράκ"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 1991 roku?",
+    "options": [
+     "Nienawiść",
+     "Do zobaczenia, chłopcy",
+     "Amelia",
+     "Cyrano de Bergerac"
+    ]
    }
   }
  },
@@ -8659,6 +9334,15 @@
      "Το Μίσος",
      "Αμελί",
      "Αντίο, Παιδιά"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 1996 roku?",
+    "options": [
+     "Cyrano de Bergerac",
+     "Nienawiść",
+     "Amelia",
+     "Do zobaczenia, chłopcy"
     ]
    }
   }
@@ -8774,6 +9458,15 @@
      "Ο Πιανίστας",
      "Ένας Προφήτης"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 2003 roku?",
+    "options": [
+     "Amelia",
+     "Artysta",
+     "Pianista",
+     "Prorok"
+    ]
    }
   }
  },
@@ -8887,6 +9580,15 @@
      "The Artist",
      "Αγάπη (Amour)",
      "Ο Πιανίστας"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 2010 roku?",
+    "options": [
+     "Prorok",
+     "Artysta",
+     "Miłość",
+     "Pianista"
     ]
    }
   }
@@ -9002,6 +9704,15 @@
      "Ανατομία μιας Πτώσης",
      "Οι Άθλιοι"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 2020 roku?",
+    "options": [
+     "Stracone złudzenia",
+     "Timbuktu",
+     "Anatomia upadku",
+     "Nędznicy"
+    ]
    }
   }
  },
@@ -9116,6 +9827,15 @@
      "Χαμένες Ψευδαισθήσεις",
      "Οι Άθλιοι"
     ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 2025 roku?",
+    "options": [
+     "Anatomia upadku",
+     "Emilia Pérez",
+     "Stracone złudzenia",
+     "Nędznicy"
+    ]
    }
   }
  },
@@ -9229,6 +9949,15 @@
      "Σιρανό ντε Μπερζεράκ",
      "Το Τελευταίο Μετρό",
      "Το Μίσος"
+    ]
+   },
+   "pl": {
+    "question": "Który film otrzymał francuskiego Cezara dla najlepszego filmu na gali w 1981 roku?",
+    "options": [
+     "Do zobaczenia, chłopcy",
+     "Cyrano de Bergerac",
+     "Ostatnie metro",
+     "Nienawiść"
     ]
    }
   }

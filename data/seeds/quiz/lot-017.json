@@ -110,6 +110,15 @@
 "Μπατ",
 "Ρουπία"
 ]
+},
+"pl": {
+"question": "Japonia: jaka jest waluta tego kraju?",
+"options": [
+"Juan",
+"Jen",
+"Baht",
+"Rupia"
+]
 }
 }
 },
@@ -223,6 +232,15 @@
 "Ρουπία",
 "Γιεν",
 "Γιουάν"
+]
+},
+"pl": {
+"question": "Chiny: jaka jest waluta tego kraju?",
+"options": [
+"Won",
+"Rupia",
+"Jen",
+"Juan"
 ]
 }
 }
@@ -338,6 +356,15 @@
 "Κορόνα (krona)",
 "Ρούβλι"
 ]
+},
+"pl": {
+"question": "Wielka Brytania: jaka jest waluta tego kraju?",
+"options": [
+"Funt",
+"Frank",
+"Korona (krona)",
+"Rubel"
+]
 }
 }
 },
@@ -451,6 +478,15 @@
 "Ρούβλι",
 "Φράγκο",
 "Λίρα (pound)"
+]
+},
+"pl": {
+"question": "Szwajcaria: jaka jest waluta tego kraju?",
+"options": [
+"Korona (krona)",
+"Rubel",
+"Frank",
+"Funt"
 ]
 }
 }
@@ -566,6 +602,15 @@
 "Φράγκο",
 "Ζλότι"
 ]
+},
+"pl": {
+"question": "Rosja: jaka jest waluta tego kraju?",
+"options": [
+"Korona (krona)",
+"Rubel",
+"Frank",
+"Złoty"
+]
 }
 }
 },
@@ -679,6 +724,15 @@
 "Γιουάν",
 "Γιεν",
 "Ρουπία"
+]
+},
+"pl": {
+"question": "Indie: jaka jest waluta tego kraju?",
+"options": [
+"Baht",
+"Juan",
+"Jen",
+"Rupia"
 ]
 }
 }
@@ -794,6 +848,15 @@
 "Γιεν",
 "Λίρα (pound)"
 ]
+},
+"pl": {
+"question": "Meksyk: jaka jest waluta tego kraju?",
+"options": [
+"Peso",
+"Real",
+"Jen",
+"Funt"
+]
 }
 }
 },
@@ -907,6 +970,15 @@
 "Γιεν",
 "Λίρα (lira)",
 "Μπατ"
+]
+},
+"pl": {
+"question": "Turcja: jaka jest waluta tego kraju?",
+"options": [
+"Rupia",
+"Jen",
+"Lira",
+"Baht"
 ]
 }
 }
@@ -1022,6 +1094,15 @@
 "Ρεάλ",
 "Μπατ"
 ]
+},
+"pl": {
+"question": "Kanada: jaka jest waluta tego kraju?",
+"options": [
+"Peso",
+"Dolar",
+"Real",
+"Baht"
+]
 }
 }
 },
@@ -1135,6 +1216,15 @@
 "Ρουπία",
 "Γιεν",
 "Δολάριο"
+]
+},
+"pl": {
+"question": "Australia: jaka jest waluta tego kraju?",
+"options": [
+"Juan",
+"Rupia",
+"Jen",
+"Dolar"
 ]
 }
 }
@@ -1250,6 +1340,15 @@
 "Πέσο",
 "Ρουπία"
 ]
+},
+"pl": {
+"question": "Stany Zjednoczone: jaka jest waluta tego kraju?",
+"options": [
+"Dolar",
+"Real",
+"Peso",
+"Rupia"
+]
 }
 }
 },
@@ -1363,6 +1462,15 @@
 "Κορόνα (krona)",
 "Ευρώ",
 "Ζλότι"
+]
+},
+"pl": {
+"question": "Irlandia: jaka jest waluta tego kraju?",
+"options": [
+"Rubel",
+"Korona (krona)",
+"Euro",
+"Złoty"
 ]
 }
 }
@@ -1478,6 +1586,15 @@
 "Ρούβλι",
 "Ζλότι"
 ]
+},
+"pl": {
+"question": "Niemcy: jaka jest waluta tego kraju?",
+"options": [
+"Korona (krona)",
+"Euro",
+"Rubel",
+"Złoty"
+]
 }
 }
 },
@@ -1591,6 +1708,15 @@
 "Κορόνα (krona)",
 "Φράγκο",
 "Ευρώ"
+]
+},
+"pl": {
+"question": "Włochy: jaka jest waluta tego kraju?",
+"options": [
+"Rubel",
+"Korona (krona)",
+"Frank",
+"Euro"
 ]
 }
 }
@@ -1706,6 +1832,15 @@
 "Φράγκο",
 "Ρούβλι"
 ]
+},
+"pl": {
+"question": "Hiszpania: jaka jest waluta tego kraju?",
+"options": [
+"Euro",
+"Funt",
+"Frank",
+"Rubel"
+]
 }
 }
 },
@@ -1819,6 +1954,15 @@
 "Ρούβλι",
 "Ευρώ",
 "Κορόνα (krona)"
+]
+},
+"pl": {
+"question": "Francja: jaka jest waluta tego kraju?",
+"options": [
+"Funt",
+"Rubel",
+"Euro",
+"Korona (krona)"
 ]
 }
 }
@@ -1934,6 +2078,15 @@
 "Γιουάν",
 "Γουόν"
 ]
+},
+"pl": {
+"question": "Tajlandia: jaka jest waluta tego kraju?",
+"options": [
+"Rupia",
+"Baht",
+"Juan",
+"Won"
+]
 }
 }
 },
@@ -2047,6 +2200,15 @@
 "Γιουάν",
 "Γιεν",
 "Γουόν"
+]
+},
+"pl": {
+"question": "Korea Południowa: jaka jest waluta tego kraju?",
+"options": [
+"Baht",
+"Juan",
+"Jen",
+"Won"
 ]
 }
 }
@@ -2162,6 +2324,15 @@
 "Ευρώ",
 "Φράγκο"
 ]
+},
+"pl": {
+"question": "Szwecja: jaka jest waluta tego kraju?",
+"options": [
+"Korona (krona)",
+"Funt",
+"Euro",
+"Frank"
+]
 }
 }
 },
@@ -2275,6 +2446,15 @@
 "Κορόνα (krona)",
 "Ζλότι",
 "Ευρώ"
+]
+},
+"pl": {
+"question": "Polska: jaka jest waluta tego kraju?",
+"options": [
+"Funt",
+"Korona (krona)",
+"Złoty",
+"Euro"
 ]
 }
 }
@@ -2390,6 +2570,15 @@
 "Πέσο",
 "Ρουπία"
 ]
+},
+"pl": {
+"question": "Republika Południowej Afryki: jaka jest waluta tego kraju?",
+"options": [
+"Rubel",
+"Rand",
+"Peso",
+"Rupia"
+]
 }
 }
 },
@@ -2503,6 +2692,15 @@
 "Μπολίβαρ",
 "Γκουρντ",
 "Ρεάλ"
+]
+},
+"pl": {
+"question": "Brazylia: jaka jest waluta tego kraju?",
+"options": [
+"Quetzal",
+"Boliwar",
+"Gourde",
+"Real"
 ]
 }
 }
@@ -2618,6 +2816,15 @@
 "Γκουαρανί",
 "Κετσάλ"
 ]
+},
+"pl": {
+"question": "Argentyna: jaka jest waluta tego kraju?",
+"options": [
+"Peso",
+"Lempira",
+"Guarani",
+"Quetzal"
+]
 }
 }
 },
@@ -2731,6 +2938,15 @@
 "Γκουαρανί",
 "Πέσο",
 "Γκουρντ"
+]
+},
+"pl": {
+"question": "Kolumbia: jaka jest waluta tego kraju?",
+"options": [
+"Colón",
+"Guarani",
+"Peso",
+"Gourde"
 ]
 }
 }
@@ -2846,6 +3062,15 @@
 "Κετσάλ",
 "Ρεάλ"
 ]
+},
+"pl": {
+"question": "Chile: jaka jest waluta tego kraju?",
+"options": [
+"Guarani",
+"Peso",
+"Quetzal",
+"Real"
+]
 }
 }
 },
@@ -2959,6 +3184,15 @@
 "Ρούβλι",
 "Ευρώ",
 "Κορόνα (krone)"
+]
+},
+"pl": {
+"question": "Norwegia: jaka jest waluta tego kraju?",
+"options": [
+"Frank",
+"Rubel",
+"Euro",
+"Korona (krone)"
 ]
 }
 }
@@ -3074,6 +3308,15 @@
 "Γρίβνα",
 "Λίρα (pound)"
 ]
+},
+"pl": {
+"question": "Dania: jaka jest waluta tego kraju?",
+"options": [
+"Korona (krone)",
+"Lej",
+"Hrywna",
+"Funt"
+]
 }
 }
 },
@@ -3187,6 +3430,15 @@
 "Λέου",
 "Κορόνα (koruna)",
 "Φράγκο"
+]
+},
+"pl": {
+"question": "Czechy: jaka jest waluta tego kraju?",
+"options": [
+"Rubel",
+"Lej",
+"Korona (koruna)",
+"Frank"
 ]
 }
 }
@@ -3302,6 +3554,15 @@
 "Ευρώ",
 "Λέου"
 ]
+},
+"pl": {
+"question": "Węgry: jaka jest waluta tego kraju?",
+"options": [
+"Funt",
+"Forint",
+"Euro",
+"Lej"
+]
 }
 }
 },
@@ -3415,6 +3676,15 @@
 "Ζλότι",
 "Φράγκο",
 "Λέου"
+]
+},
+"pl": {
+"question": "Rumunia: jaka jest waluta tego kraju?",
+"options": [
+"Lira",
+"Złoty",
+"Frank",
+"Lej"
 ]
 }
 }
@@ -3530,6 +3800,15 @@
 "Ρούβλι",
 "Λίρα (lira)"
 ]
+},
+"pl": {
+"question": "Ukraina: jaka jest waluta tego kraju?",
+"options": [
+"Hrywna",
+"Forint",
+"Rubel",
+"Lira"
+]
 }
 }
 },
@@ -3643,6 +3922,15 @@
 "Γιουάν",
 "Ντονγκ",
 "Ντραμ"
+]
+},
+"pl": {
+"question": "Wietnam: jaka jest waluta tego kraju?",
+"options": [
+"Tenge",
+"Juan",
+"Dong",
+"Dram"
 ]
 }
 }
@@ -3758,6 +4046,15 @@
 "Κιπ",
 "Γιουάν"
 ]
+},
+"pl": {
+"question": "Malezja: jaka jest waluta tego kraju?",
+"options": [
+"Lari",
+"Ringgit",
+"Kip",
+"Juan"
+]
 }
 }
 },
@@ -3871,6 +4168,15 @@
 "Ρουπία",
 "Ρινγκίτ",
 "Πέσο"
+]
+},
+"pl": {
+"question": "Filipiny: jaka jest waluta tego kraju?",
+"options": [
+"Taka",
+"Rupia",
+"Ringgit",
+"Peso"
 ]
 }
 }
@@ -3986,6 +4292,15 @@
 "Τένγκε",
 "Γιουάν"
 ]
+},
+"pl": {
+"question": "Nowa Zelandia: jaka jest waluta tego kraju?",
+"options": [
+"Dolar",
+"Won",
+"Tenge",
+"Juan"
+]
 }
 }
 },
@@ -4099,6 +4414,15 @@
 "Ντιρχάμ",
 "Ριάλ",
 "Ζλότι"
+]
+},
+"pl": {
+"question": "Arabia Saudyjska: jaka jest waluta tego kraju?",
+"options": [
+"Dinar",
+"Dirham",
+"Rial",
+"Złoty"
 ]
 }
 }
@@ -4214,6 +4538,15 @@
 "Δηνάριο",
 "Γκουρντ"
 ]
+},
+"pl": {
+"question": "Zjednoczone Emiraty Arabskie: jaka jest waluta tego kraju?",
+"options": [
+"Rial",
+"Dirham",
+"Dinar",
+"Gourde"
+]
 }
 }
 },
@@ -4327,6 +4660,15 @@
 "Ριάλ",
 "Μπιρ",
 "Ντιρχάμ"
+]
+},
+"pl": {
+"question": "Maroko: jaka jest waluta tego kraju?",
+"options": [
+"Dinar",
+"Rial",
+"Birr",
+"Dirham"
 ]
 }
 }
@@ -4442,6 +4784,15 @@
 "Ριάλ",
 "Γκουαρανί"
 ]
+},
+"pl": {
+"question": "Algieria: jaka jest waluta tego kraju?",
+"options": [
+"Dinar",
+"Dirham",
+"Rial",
+"Guarani"
+]
 }
 }
 },
@@ -4555,6 +4906,15 @@
 "Ντιρχάμ",
 "Δηνάριο",
 "Σελίνι (shilling)"
+]
+},
+"pl": {
+"question": "Tunezja: jaka jest waluta tego kraju?",
+"options": [
+"Rial",
+"Dirham",
+"Dinar",
+"Szyling (shilling)"
 ]
 }
 }
@@ -4670,6 +5030,15 @@
 "Πούλα",
 "Μπιρ"
 ]
+},
+"pl": {
+"question": "Nigeria: jaka jest waluta tego kraju?",
+"options": [
+"Rand",
+"Naira",
+"Pula",
+"Birr"
+]
 }
 }
 },
@@ -4783,6 +5152,15 @@
 "Κουάνζα",
 "Αριάρι",
 "Σελίνι (shilling)"
+]
+},
+"pl": {
+"question": "Kenia: jaka jest waluta tego kraju?",
+"options": [
+"Kwacha",
+"Kwanza",
+"Ariary",
+"Szyling (shilling)"
 ]
 }
 }
@@ -4898,6 +5276,15 @@
 "Κετσάλ",
 "Κολόν"
 ]
+},
+"pl": {
+"question": "Kuba: jaka jest waluta tego kraju?",
+"options": [
+"Peso",
+"Real",
+"Quetzal",
+"Colón"
+]
 }
 }
 },
@@ -5011,6 +5398,15 @@
 "Ζλότι",
 "Ευρώ",
 "Γρίβνα"
+]
+},
+"pl": {
+"question": "Grecja: jaka jest waluta tego kraju?",
+"options": [
+"Lek",
+"Złoty",
+"Euro",
+"Hrywna"
 ]
 }
 }
@@ -5126,6 +5522,15 @@
 "Γρίβνα",
 "Φράγκο"
 ]
+},
+"pl": {
+"question": "Finlandia: jaka jest waluta tego kraju?",
+"options": [
+"Lej",
+"Euro",
+"Hrywna",
+"Frank"
+]
 }
 }
 },
@@ -5239,6 +5644,15 @@
 "Κορόνα (koruna)",
 "Λεκ",
 "Ευρώ"
+]
+},
+"pl": {
+"question": "Portugalia: jaka jest waluta tego kraju?",
+"options": [
+"Forint",
+"Korona (koruna)",
+"Lek",
+"Euro"
 ]
 }
 }
@@ -5354,6 +5768,15 @@
 "Ρούβλι",
 "Γρίβνα"
 ]
+},
+"pl": {
+"question": "Holandia: jaka jest waluta tego kraju?",
+"options": [
+"Euro",
+"Korona (koruna)",
+"Rubel",
+"Hrywna"
+]
 }
 }
 },
@@ -5467,6 +5890,15 @@
 "Φιορίνι (forint)",
 "Ευρώ",
 "Κορόνα (krone)"
+]
+},
+"pl": {
+"question": "Austria: jaka jest waluta tego kraju?",
+"options": [
+"Lek",
+"Forint",
+"Euro",
+"Korona (krone)"
 ]
 }
 }
@@ -5582,6 +6014,15 @@
 "Ρούβλι",
 "Λίρα (lira)"
 ]
+},
+"pl": {
+"question": "Belgia: jaka jest waluta tego kraju?",
+"options": [
+"Forint",
+"Euro",
+"Rubel",
+"Lira"
+]
 }
 }
 },
@@ -5695,6 +6136,15 @@
 "Γκουρντ",
 "Μπολίβαρ",
 "Σολ"
+]
+},
+"pl": {
+"question": "Peru: jaka jest waluta tego kraju?",
+"options": [
+"Quetzal",
+"Gourde",
+"Boliwar",
+"Sol"
 ]
 }
 }
@@ -5810,6 +6260,15 @@
 "Κετσάλ",
 "Λεμπίρα"
 ]
+},
+"pl": {
+"question": "Kostaryka: jaka jest waluta tego kraju?",
+"options": [
+"Colón",
+"Guarani",
+"Quetzal",
+"Lempira"
+]
 }
 }
 },
@@ -5923,6 +6382,15 @@
 "Τουγκρίκ",
 "Τάκα",
 "Ριέλ"
+]
+},
+"pl": {
+"question": "Bangladesz: jaka jest waluta tego kraju?",
+"options": [
+"Dram",
+"Tugrik",
+"Taka",
+"Riel"
 ]
 }
 }
@@ -6038,6 +6506,15 @@
 "Ντραμ",
 "Γουόν"
 ]
+},
+"pl": {
+"question": "Kazachstan: jaka jest waluta tego kraju?",
+"options": [
+"Lari",
+"Tenge",
+"Dram",
+"Won"
+]
 }
 }
 },
@@ -6151,6 +6628,15 @@
 "Λάρι",
 "Τένγκε",
 "Τουγκρίκ"
+]
+},
+"pl": {
+"question": "Mongolia: jaka jest waluta tego kraju?",
+"options": [
+"Taka",
+"Lari",
+"Tenge",
+"Tugrik"
 ]
 }
 }
@@ -6266,6 +6752,15 @@
 "Ρινγκίτ",
 "Τάκα"
 ]
+},
+"pl": {
+"question": "Gruzja: jaka jest waluta tego kraju?",
+"options": [
+"Lari",
+"Jen",
+"Ringgit",
+"Taka"
+]
 }
 }
 },
@@ -6379,6 +6874,15 @@
 "Κιάτ",
 "Ντραμ",
 "Γιουάν"
+]
+},
+"pl": {
+"question": "Armenia: jaka jest waluta tego kraju?",
+"options": [
+"Jen",
+"Kiat",
+"Dram",
+"Juan"
 ]
 }
 }
@@ -6494,6 +6998,15 @@
 "Ντονγκ",
 "Γιουάν"
 ]
+},
+"pl": {
+"question": "Laos: jaka jest waluta tego kraju?",
+"options": [
+"Ringgit",
+"Kip",
+"Dong",
+"Juan"
+]
 }
 }
 },
@@ -6607,6 +7120,15 @@
 "Ντονγκ",
 "Λάρι",
 "Ριέλ"
+]
+},
+"pl": {
+"question": "Kambodża: jaka jest waluta tego kraju?",
+"options": [
+"Won",
+"Dong",
+"Lari",
+"Riel"
 ]
 }
 }
@@ -6722,6 +7244,15 @@
 "Ριέλ",
 "Μπατ"
 ]
+},
+"pl": {
+"question": "Mjanma (Birma): jaka jest waluta tego kraju?",
+"options": [
+"Kiat",
+"Rupia",
+"Riel",
+"Baht"
+]
 }
 }
 },
@@ -6835,6 +7366,15 @@
 "Αριάρι",
 "Πούλα",
 "Σελίνι (shilling)"
+]
+},
+"pl": {
+"question": "Botswana: jaka jest waluta tego kraju?",
+"options": [
+"Rand",
+"Ariary",
+"Pula",
+"Szyling (shilling)"
 ]
 }
 }
@@ -6950,6 +7490,15 @@
 "Μπιρ",
 "Μετικάλ"
 ]
+},
+"pl": {
+"question": "Zambia: jaka jest waluta tego kraju?",
+"options": [
+"Rand",
+"Kwacha",
+"Birr",
+"Metical"
+]
 }
 }
 },
@@ -7063,6 +7612,15 @@
 "Κουάνζα",
 "Νάιρα",
 "Μετικάλ"
+]
+},
+"pl": {
+"question": "Mozambik: jaka jest waluta tego kraju?",
+"options": [
+"Rand",
+"Kwanza",
+"Naira",
+"Metical"
 ]
 }
 }
@@ -7178,6 +7736,15 @@
 "Ραντ",
 "Κουάτσα"
 ]
+},
+"pl": {
+"question": "Madagaskar: jaka jest waluta tego kraju?",
+"options": [
+"Ariary",
+"Kwanza",
+"Rand",
+"Kwacha"
+]
 }
 }
 },
@@ -7291,6 +7858,15 @@
 "Σέντι",
 "Κουάνζα",
 "Μετικάλ"
+]
+},
+"pl": {
+"question": "Angola: jaka jest waluta tego kraju?",
+"options": [
+"Rand",
+"Cedi",
+"Kwanza",
+"Metical"
 ]
 }
 }
@@ -7406,6 +7982,15 @@
 "Πέσο",
 "Ρεάλ"
 ]
+},
+"pl": {
+"question": "Haiti: jaka jest waluta tego kraju?",
+"options": [
+"Lempira",
+"Gourde",
+"Peso",
+"Real"
+]
 }
 }
 },
@@ -7519,6 +8104,15 @@
 "Γρίβνα",
 "Λίρα (pound)",
 "Λεκ"
+]
+},
+"pl": {
+"question": "Albania: jaka jest waluta tego kraju?",
+"options": [
+"Lej",
+"Hrywna",
+"Funt",
+"Lek"
 ]
 }
 }
@@ -7634,6 +8228,15 @@
 "Ραντ",
 "Νάιρα"
 ]
+},
+"pl": {
+"question": "Ghana: jaka jest waluta tego kraju?",
+"options": [
+"Cedi",
+"Ariary",
+"Rand",
+"Naira"
+]
 }
 }
 },
@@ -7747,6 +8350,15 @@
 "Σελίνι (shilling)",
 "Μπιρ",
 "Κουάτσα"
+]
+},
+"pl": {
+"question": "Etiopia: jaka jest waluta tego kraju?",
+"options": [
+"Rand",
+"Szyling (shilling)",
+"Birr",
+"Kwacha"
 ]
 }
 }
@@ -7862,6 +8474,15 @@
 "Ρεάλ",
 "Λεμπίρα"
 ]
+},
+"pl": {
+"question": "Paragwaj: jaka jest waluta tego kraju?",
+"options": [
+"Quetzal",
+"Guarani",
+"Real",
+"Lempira"
+]
 }
 }
 },
@@ -7975,6 +8596,15 @@
 "Μπολίβαρ",
 "Ρεάλ",
 "Κετσάλ"
+]
+},
+"pl": {
+"question": "Gwatemala: jaka jest waluta tego kraju?",
+"options": [
+"Gourde",
+"Boliwar",
+"Real",
+"Quetzal"
 ]
 }
 }
@@ -8090,6 +8720,15 @@
 "Γκουρντ",
 "Πέσο"
 ]
+},
+"pl": {
+"question": "Honduras: jaka jest waluta tego kraju?",
+"options": [
+"Lempira",
+"Sol",
+"Gourde",
+"Peso"
+]
 }
 }
 },
@@ -8203,6 +8842,15 @@
 "Κετσάλ",
 "Μπολίβαρ",
 "Γκουαρανί"
+]
+},
+"pl": {
+"question": "Wenezuela: jaka jest waluta tego kraju?",
+"options": [
+"Real",
+"Quetzal",
+"Boliwar",
+"Guarani"
 ]
 }
 }
@@ -8318,6 +8966,15 @@
 "Ντιρχάμ",
 "Πούλα"
 ]
+},
+"pl": {
+"question": "Jordania: jaka jest waluta tego kraju?",
+"options": [
+"Rial",
+"Dinar",
+"Dirham",
+"Pula"
+]
 }
 }
 },
@@ -8431,6 +9088,15 @@
 "Ριάλ",
 "Γκουρντ",
 "Δηνάριο"
+]
+},
+"pl": {
+"question": "Irak: jaka jest waluta tego kraju?",
+"options": [
+"Dirham",
+"Rial",
+"Gourde",
+"Dinar"
 ]
 }
 }
@@ -8546,6 +9212,15 @@
 "Πούλα",
 "Κουάτσα"
 ]
+},
+"pl": {
+"question": "Tanzania: jaka jest waluta tego kraju?",
+"options": [
+"Szyling (shilling)",
+"Birr",
+"Pula",
+"Kwacha"
+]
 }
 }
 },
@@ -8659,6 +9334,15 @@
 "Κουάτσα",
 "Σελίνι (shilling)",
 "Αριάρι"
+]
+},
+"pl": {
+"question": "Uganda: jaka jest waluta tego kraju?",
+"options": [
+"Metical",
+"Kwacha",
+"Szyling (shilling)",
+"Ariary"
 ]
 }
 }
@@ -8774,6 +9458,15 @@
 "Δηνάριο",
 "Σολ"
 ]
+},
+"pl": {
+"question": "Katar: jaka jest waluta tego kraju?",
+"options": [
+"Dirham",
+"Rial",
+"Dinar",
+"Sol"
+]
 }
 }
 },
@@ -8887,6 +9580,15 @@
 "Γκουαρανί",
 "Κετσάλ",
 "Πέσο"
+]
+},
+"pl": {
+"question": "Urugwaj: jaka jest waluta tego kraju?",
+"options": [
+"Gourde",
+"Guarani",
+"Quetzal",
+"Peso"
 ]
 }
 }
@@ -9002,6 +9704,15 @@
 "Γκουαρανί",
 "Κολόν"
 ]
+},
+"pl": {
+"question": "Dominikana: jaka jest waluta tego kraju?",
+"options": [
+"Peso",
+"Lempira",
+"Guarani",
+"Colón"
+]
 }
 }
 },
@@ -9115,6 +9826,15 @@
 "Γουόν",
 "Ρουπία",
 "Γιουάν"
+]
+},
+"pl": {
+"question": "Sri Lanka: jaka jest waluta tego kraju?",
+"options": [
+"Dram",
+"Won",
+"Rupia",
+"Juan"
 ]
 }
 }
@@ -9230,6 +9950,15 @@
 "Ντονγκ",
 "Λάρι"
 ]
+},
+"pl": {
+"question": "Nepal: jaka jest waluta tego kraju?",
+"options": [
+"Riel",
+"Rupia",
+"Dong",
+"Lari"
+]
 }
 }
 },
@@ -9343,6 +10072,15 @@
 "Λίρα (lira)",
 "Γρίβνα",
 "Ευρώ"
+]
+},
+"pl": {
+"question": "Łotwa: jaka jest waluta tego kraju?",
+"options": [
+"Korona (krone)",
+"Lira",
+"Hrywna",
+"Euro"
 ]
 }
 }
@@ -9458,6 +10196,15 @@
 "Λίρα (lira)",
 "Ρούβλι"
 ]
+},
+"pl": {
+"question": "Litwa: jaka jest waluta tego kraju?",
+"options": [
+"Euro",
+"Złoty",
+"Lira",
+"Rubel"
+]
 }
 }
 },
@@ -9571,6 +10318,15 @@
 "Λίρα (lira)",
 "Ευρώ",
 "Φιορίνι (forint)"
+]
+},
+"pl": {
+"question": "Słowacja: jaka jest waluta tego kraju?",
+"options": [
+"Hrywna",
+"Lira",
+"Euro",
+"Forint"
 ]
 }
 }
@@ -9686,6 +10442,15 @@
 "Κορόνα (koruna)",
 "Λίρα (lira)"
 ]
+},
+"pl": {
+"question": "Słowenia: jaka jest waluta tego kraju?",
+"options": [
+"Forint",
+"Euro",
+"Korona (koruna)",
+"Lira"
+]
 }
 }
 },
@@ -9799,6 +10564,15 @@
 "Φιορίνι (forint)",
 "Φράγκο",
 "Ευρώ"
+]
+},
+"pl": {
+"question": "Estonia: jaka jest waluta tego kraju?",
+"options": [
+"Funt",
+"Forint",
+"Frank",
+"Euro"
 ]
 }
 }
@@ -9914,6 +10688,15 @@
 "Φιορίνι (forint)",
 "Γρίβνα"
 ]
+},
+"pl": {
+"question": "Malta: jaka jest waluta tego kraju?",
+"options": [
+"Euro",
+"Złoty",
+"Forint",
+"Hrywna"
+]
 }
 }
 },
@@ -10027,6 +10810,15 @@
 "Μπανγκλαντές",
 "Ιαπωνία",
 "Φιλιππίνες"
+]
+},
+"pl": {
+"question": "Jen: który z tych krajów ma tę walutę?",
+"options": [
+"Sri Lanka",
+"Bangladesz",
+"Japonia",
+"Filipiny"
 ]
 }
 }
@@ -10142,6 +10934,15 @@
 "Φιλιππίνες",
 "Ινδονησία"
 ]
+},
+"pl": {
+"question": "Juan: który z tych krajów ma tę walutę?",
+"options": [
+"Wietnam",
+"Chiny",
+"Filipiny",
+"Indonezja"
+]
 }
 }
 },
@@ -10255,6 +11056,15 @@
 "Κίνα",
 "Μπανγκλαντές",
 "Ινδία"
+]
+},
+"pl": {
+"question": "Rupia: który z tych krajów ma tę walutę?",
+"options": [
+"Kazachstan",
+"Chiny",
+"Bangladesz",
+"Indie"
 ]
 }
 }
@@ -10370,6 +11180,15 @@
 "Λάος",
 "Ινδονησία"
 ]
+},
+"pl": {
+"question": "Baht: który z tych krajów ma tę walutę?",
+"options": [
+"Tajlandia",
+"Japonia",
+"Laos",
+"Indonezja"
+]
 }
 }
 },
@@ -10483,6 +11302,15 @@
 "Ισπανία",
 "Ελβετία",
 "Σουηδία"
+]
+},
+"pl": {
+"question": "Frank: który z tych krajów ma tę walutę?",
+"options": [
+"Polska",
+"Hiszpania",
+"Szwajcaria",
+"Szwecja"
 ]
 }
 }
@@ -10598,6 +11426,15 @@
 "Ιρλανδία",
 "Αυστρία"
 ]
+},
+"pl": {
+"question": "Rubel: który z tych krajów ma tę walutę?",
+"options": [
+"Portugalia",
+"Rosja",
+"Irlandia",
+"Austria"
+]
 }
 }
 },
@@ -10711,6 +11548,15 @@
 "Αιθιοπία",
 "Ζάμπια",
 "Νότια Αφρική"
+]
+},
+"pl": {
+"question": "Rand: który z tych krajów ma tę walutę?",
+"options": [
+"Uganda",
+"Etiopia",
+"Zambia",
+"Republika Południowej Afryki"
 ]
 }
 }
@@ -10826,6 +11672,15 @@
 "Βραζιλία",
 "Αϊτή"
 ]
+},
+"pl": {
+"question": "Peso: który z tych krajów ma tę walutę?",
+"options": [
+"Meksyk",
+"Wenezuela",
+"Brazylia",
+"Haiti"
+]
 }
 }
 },
@@ -10939,6 +11794,15 @@
 "Ουρουγουάη",
 "Βραζιλία",
 "Κόστα Ρίκα"
+]
+},
+"pl": {
+"question": "Real: który z tych krajów ma tę walutę?",
+"options": [
+"Chile",
+"Urugwaj",
+"Brazylia",
+"Kostaryka"
 ]
 }
 }
@@ -11054,6 +11918,15 @@
 "Μιανμάρ (Βιρμανία)",
 "Μαλαισία"
 ]
+},
+"pl": {
+"question": "Won: który z tych krajów ma tę walutę?",
+"options": [
+"Nepal",
+"Korea Południowa",
+"Mjanma (Birma)",
+"Malezja"
+]
 }
 }
 },
@@ -11167,6 +12040,15 @@
 "Ρουμανία",
 "Πορτογαλία",
 "Πολωνία"
+]
+},
+"pl": {
+"question": "Złoty: który z tych krajów ma tę walutę?",
+"options": [
+"Węgry",
+"Rumunia",
+"Portugalia",
+"Polska"
 ]
 }
 }
@@ -11282,6 +12164,15 @@
 "Ουγγαρία",
 "Αυστρία"
 ]
+},
+"pl": {
+"question": "Korona (krona): który z tych krajów ma tę walutę?",
+"options": [
+"Szwecja",
+"Portugalia",
+"Węgry",
+"Austria"
+]
 }
 }
 },
@@ -11395,6 +12286,15 @@
 "Πολωνία",
 "Ηνωμένο Βασίλειο",
 "Γαλλία"
+]
+},
+"pl": {
+"question": "Funt: który z tych krajów ma tę walutę?",
+"options": [
+"Szwecja",
+"Polska",
+"Wielka Brytania",
+"Francja"
 ]
 }
 }
@@ -11510,6 +12410,15 @@
 "Ελβετία",
 "Βραζιλία"
 ]
+},
+"pl": {
+"question": "Dolar: który z tych krajów ma tę walutę?",
+"options": [
+"Tajlandia",
+"Australia",
+"Szwajcaria",
+"Brazylia"
+]
 }
 }
 },
@@ -11623,6 +12532,15 @@
 "Μπανγκλαντές",
 "Νότια Κορέα",
 "Μαλαισία"
+]
+},
+"pl": {
+"question": "Ringgit: który z tych krajów ma tę walutę?",
+"options": [
+"Kazachstan",
+"Bangladesz",
+"Korea Południowa",
+"Malezja"
 ]
 }
 }
@@ -11738,6 +12656,15 @@
 "Σρι Λάνκα",
 "Λάος"
 ]
+},
+"pl": {
+"question": "Dong: który z tych krajów ma tę walutę?",
+"options": [
+"Wietnam",
+"Malezja",
+"Sri Lanka",
+"Laos"
+]
 }
 }
 },
@@ -11851,6 +12778,15 @@
 "Ρουμανία",
 "Ουγγαρία",
 "Κροατία"
+]
+},
+"pl": {
+"question": "Forint: który z tych krajów ma tę walutę?",
+"options": [
+"Albania",
+"Rumunia",
+"Węgry",
+"Chorwacja"
 ]
 }
 }
@@ -11966,6 +12902,15 @@
 "Νορβηγία",
 "Ισπανία"
 ]
+},
+"pl": {
+"question": "Lej: który z tych krajów ma tę walutę?",
+"options": [
+"Portugalia",
+"Rumunia",
+"Norwegia",
+"Hiszpania"
+]
 }
 }
 },
@@ -12079,6 +13024,15 @@
 "Αυστρία",
 "Πορτογαλία",
 "Ουκρανία"
+]
+},
+"pl": {
+"question": "Hrywna: który z tych krajów ma tę walutę?",
+"options": [
+"Finlandia",
+"Austria",
+"Portugalia",
+"Ukraina"
 ]
 }
 }
@@ -12194,6 +13148,15 @@
 "Ιορδανία",
 "Τουρκία"
 ]
+},
+"pl": {
+"question": "Dirham: który z tych krajów ma tę walutę?",
+"options": [
+"Maroko",
+"Irak",
+"Jordania",
+"Turcja"
+]
 }
 }
 },
@@ -12307,6 +13270,15 @@
 "Αγκόλα",
 "Νιγηρία",
 "Νότια Αφρική"
+]
+},
+"pl": {
+"question": "Naira: który z tych krajów ma tę walutę?",
+"options": [
+"Kamerun",
+"Angola",
+"Nigeria",
+"Republika Południowej Afryki"
 ]
 }
 }
@@ -12422,6 +13394,15 @@
 "Νότια Αφρική",
 "Αγκόλα"
 ]
+},
+"pl": {
+"question": "Szyling (shilling): który z tych krajów ma tę walutę?",
+"options": [
+"Kamerun",
+"Kenia",
+"Republika Południowej Afryki",
+"Angola"
+]
 }
 }
 },
@@ -12535,6 +13516,15 @@
 "Ουρουγουάη",
 "Βενεζουέλα",
 "Περού"
+]
+},
+"pl": {
+"question": "Sol: który z tych krajów ma tę walutę?",
+"options": [
+"Paragwaj",
+"Urugwaj",
+"Wenezuela",
+"Peru"
 ]
 }
 }
@@ -12650,6 +13640,15 @@
 "Ιταλία",
 "Φινλανδία"
 ]
+},
+"pl": {
+"question": "Korona (krone): który z tych krajów ma tę walutę?",
+"options": [
+"Norwegia",
+"Grecja",
+"Włochy",
+"Finlandia"
+]
 }
 }
 },
@@ -12763,6 +13762,15 @@
 "Ιρλανδία",
 "Τσεχία",
 "Πορτογαλία"
+]
+},
+"pl": {
+"question": "Korona (koruna): który z tych krajów ma tę walutę?",
+"options": [
+"Francja",
+"Irlandia",
+"Czechy",
+"Portugalia"
 ]
 }
 }
@@ -12878,6 +13886,15 @@
 "Ηνωμένα Αραβικά Εμιράτα",
 "Ιορδανία"
 ]
+},
+"pl": {
+"question": "Rial: który z tych krajów ma tę walutę?",
+"options": [
+"Irak",
+"Arabia Saudyjska",
+"Zjednoczone Emiraty Arabskie",
+"Jordania"
+]
 }
 }
 },
@@ -12991,6 +14008,15 @@
 "Νότια Αφρική",
 "Μαδαγασκάρη",
 "Αιθιοπία"
+]
+},
+"pl": {
+"question": "Birr: który z tych krajów ma tę walutę?",
+"options": [
+"Nigeria",
+"Republika Południowej Afryki",
+"Madagaskar",
+"Etiopia"
 ]
 }
 }
@@ -13106,6 +14132,15 @@
 "Τανζανία",
 "Κένυα"
 ]
+},
+"pl": {
+"question": "Cedi: który z tych krajów ma tę walutę?",
+"options": [
+"Ghana",
+"Senegal",
+"Tanzania",
+"Kenia"
+]
 }
 }
 },
@@ -13219,6 +14254,15 @@
 "Τουρκία",
 "Τυνησία",
 "Σαουδική Αραβία"
+]
+},
+"pl": {
+"question": "Dinar: który z tych krajów ma tę walutę?",
+"options": [
+"Zjednoczone Emiraty Arabskie",
+"Turcja",
+"Tunezja",
+"Arabia Saudyjska"
 ]
 }
 }
@@ -13334,6 +14378,15 @@
 "Περού",
 "Χιλή"
 ]
+},
+"pl": {
+"question": "Colón: który z tych krajów ma tę walutę?",
+"options": [
+"Wenezuela",
+"Kostaryka",
+"Peru",
+"Chile"
+]
 }
 }
 },
@@ -13447,6 +14500,15 @@
 "Ουγγαρία",
 "Ρουμανία",
 "Τουρκία"
+]
+},
+"pl": {
+"question": "Lira: który z tych krajów ma tę walutę?",
+"options": [
+"Grecja",
+"Węgry",
+"Rumunia",
+"Turcja"
 ]
 }
 }
@@ -13562,6 +14624,15 @@
 "Ελβετία",
 "Νορβηγία"
 ]
+},
+"pl": {
+"question": "Euro: który z tych krajów ma tę walutę?",
+"options": [
+"Irlandia",
+"Dania",
+"Szwajcaria",
+"Norwegia"
+]
 }
 }
 },
@@ -13675,6 +14746,15 @@
 "Νότια Κορέα",
 "Μπανγκλαντές",
 "Ιαπωνία"
+]
+},
+"pl": {
+"question": "Taka: który z tych krajów ma tę walutę?",
+"options": [
+"Nepal",
+"Korea Południowa",
+"Bangladesz",
+"Japonia"
 ]
 }
 }
@@ -13790,6 +14870,15 @@
 "Νεπάλ",
 "Ταϊλάνδη"
 ]
+},
+"pl": {
+"question": "Tenge: który z tych krajów ma tę walutę?",
+"options": [
+"Laos",
+"Kazachstan",
+"Nepal",
+"Tajlandia"
+]
 }
 }
 },
@@ -13903,6 +14992,15 @@
 "Φιλιππίνες",
 "Καζακστάν",
 "Μογγολία"
+]
+},
+"pl": {
+"question": "Tugrik: który z tych krajów ma tę walutę?",
+"options": [
+"Tajlandia",
+"Filipiny",
+"Kazachstan",
+"Mongolia"
 ]
 }
 }
@@ -14018,6 +15116,15 @@
 "Μαλαισία",
 "Νεπάλ"
 ]
+},
+"pl": {
+"question": "Lari: który z tych krajów ma tę walutę?",
+"options": [
+"Gruzja",
+"Sri Lanka",
+"Malezja",
+"Nepal"
+]
 }
 }
 },
@@ -14131,6 +15238,15 @@
 "Σρι Λάνκα",
 "Αρμενία",
 "Μπανγκλαντές"
+]
+},
+"pl": {
+"question": "Dram: który z tych krajów ma tę walutę?",
+"options": [
+"Tajlandia",
+"Sri Lanka",
+"Armenia",
+"Bangladesz"
 ]
 }
 }
@@ -14246,6 +15362,15 @@
 "Νότια Κορέα",
 "Ινδονησία"
 ]
+},
+"pl": {
+"question": "Kip: który z tych krajów ma tę walutę?",
+"options": [
+"Kazachstan",
+"Laos",
+"Korea Południowa",
+"Indonezja"
+]
 }
 }
 },
@@ -14359,6 +15484,15 @@
 "Καζακστάν",
 "Νεπάλ",
 "Καμπότζη"
+]
+},
+"pl": {
+"question": "Riel: który z tych krajów ma tę walutę?",
+"options": [
+"Indonezja",
+"Kazachstan",
+"Nepal",
+"Kambodża"
 ]
 }
 }
@@ -14474,6 +15608,15 @@
 "Νότια Κορέα",
 "Ιαπωνία"
 ]
+},
+"pl": {
+"question": "Kiat: który z tych krajów ma tę walutę?",
+"options": [
+"Mjanma (Birma)",
+"Nepal",
+"Korea Południowa",
+"Japonia"
+]
 }
 }
 },
@@ -14587,6 +15730,15 @@
 "Νότια Αφρική",
 "Μποτσουάνα",
 "Τανζανία"
+]
+},
+"pl": {
+"question": "Pula: który z tych krajów ma tę walutę?",
+"options": [
+"Angola",
+"Republika Południowej Afryki",
+"Botswana",
+"Tanzania"
 ]
 }
 }
@@ -14702,6 +15854,15 @@
 "Σενεγάλη",
 "Γκάνα"
 ]
+},
+"pl": {
+"question": "Kwacha: który z tych krajów ma tę walutę?",
+"options": [
+"Uganda",
+"Zambia",
+"Senegal",
+"Ghana"
+]
 }
 }
 },
@@ -14815,6 +15976,15 @@
 "Τανζανία",
 "Νιγηρία",
 "Μοζαμβίκη"
+]
+},
+"pl": {
+"question": "Metical: który z tych krajów ma tę walutę?",
+"options": [
+"Kamerun",
+"Tanzania",
+"Nigeria",
+"Mozambik"
 ]
 }
 }
@@ -14930,6 +16100,15 @@
 "Αιθιοπία",
 "Μοζαμβίκη"
 ]
+},
+"pl": {
+"question": "Ariary: który z tych krajów ma tę walutę?",
+"options": [
+"Madagaskar",
+"Kamerun",
+"Etiopia",
+"Mozambik"
+]
 }
 }
 },
@@ -15043,6 +16222,15 @@
 "Κένυα",
 "Αγκόλα",
 "Νιγηρία"
+]
+},
+"pl": {
+"question": "Kwanza: który z tych krajów ma tę walutę?",
+"options": [
+"Botswana",
+"Kenia",
+"Angola",
+"Nigeria"
 ]
 }
 }
@@ -15158,6 +16346,15 @@
 "Κόστα Ρίκα",
 "Κολομβία"
 ]
+},
+"pl": {
+"question": "Gourde: który z tych krajów ma tę walutę?",
+"options": [
+"Peru",
+"Haiti",
+"Kostaryka",
+"Kolumbia"
+]
 }
 }
 },
@@ -15271,6 +16468,15 @@
 "Νορβηγία",
 "Ιρλανδία",
 "Αλβανία"
+]
+},
+"pl": {
+"question": "Lek: który z tych krajów ma tę walutę?",
+"options": [
+"Francja",
+"Norwegia",
+"Irlandia",
+"Albania"
 ]
 }
 }
@@ -15386,6 +16592,15 @@
 "Ουρουγουάη",
 "Κούβα"
 ]
+},
+"pl": {
+"question": "Guarani: który z tych krajów ma tę walutę?",
+"options": [
+"Paragwaj",
+"Gwatemala",
+"Urugwaj",
+"Kuba"
+]
 }
 }
 },
@@ -15499,6 +16714,15 @@
 "Κολομβία",
 "Γουατεμάλα",
 "Κούβα"
+]
+},
+"pl": {
+"question": "Quetzal: który z tych krajów ma tę walutę?",
+"options": [
+"Argentyna",
+"Kolumbia",
+"Gwatemala",
+"Kuba"
 ]
 }
 }
@@ -15614,6 +16838,15 @@
 "Ουρουγουάη",
 "Χιλή"
 ]
+},
+"pl": {
+"question": "Lempira: który z tych krajów ma tę walutę?",
+"options": [
+"Peru",
+"Honduras",
+"Urugwaj",
+"Chile"
+]
 }
 }
 },
@@ -15727,6 +16960,15 @@
 "Αϊτή",
 "Κολομβία",
 "Βενεζουέλα"
+]
+},
+"pl": {
+"question": "Boliwar: który z tych krajów ma tę walutę?",
+"options": [
+"Kuba",
+"Haiti",
+"Kolumbia",
+"Wenezuela"
 ]
 }
 }
@@ -15842,6 +17084,15 @@
 "Μάρκο (mark)",
 "Φιορίνι (gulden)"
 ]
+},
+"pl": {
+"question": "Francja: jaka była waluta tego kraju przed euro?",
+"options": [
+"Frank",
+"Lira",
+"Marka (mark)",
+"Gulden"
+]
 }
 }
 },
@@ -15955,6 +17206,15 @@
 "Φιορίνι (gulden)",
 "Μάρκο (mark)",
 "Λίρα (lira)"
+]
+},
+"pl": {
+"question": "Niemcy: jaka była waluta tego kraju przed euro?",
+"options": [
+"Drachma",
+"Gulden",
+"Marka (mark)",
+"Lira"
 ]
 }
 }
@@ -16070,6 +17330,15 @@
 "Μάρκο (mark)",
 "Εσκούδο"
 ]
+},
+"pl": {
+"question": "Włochy: jaka była waluta tego kraju przed euro?",
+"options": [
+"Peseta",
+"Lira",
+"Marka (mark)",
+"Escudo"
+]
 }
 }
 },
@@ -16183,6 +17452,15 @@
 "Φράγκο",
 "Μάρκο (mark)",
 "Πεσέτα"
+]
+},
+"pl": {
+"question": "Hiszpania: jaka była waluta tego kraju przed euro?",
+"options": [
+"Gulden",
+"Frank",
+"Marka (mark)",
+"Peseta"
 ]
 }
 }
@@ -16298,6 +17576,15 @@
 "Μάρκο (mark)",
 "Κορόνα (koruna)"
 ]
+},
+"pl": {
+"question": "Portugalia: jaka była waluta tego kraju przed euro?",
+"options": [
+"Escudo",
+"Funt",
+"Marka (mark)",
+"Korona (koruna)"
+]
 }
 }
 },
@@ -16411,6 +17698,15 @@
 "Λίρα (pound)",
 "Φιορίνι (gulden)",
 "Μάρκο (markka)"
+]
+},
+"pl": {
+"question": "Holandia: jaka była waluta tego kraju przed euro?",
+"options": [
+"Peseta",
+"Funt",
+"Gulden",
+"Marka (markka)"
 ]
 }
 }
@@ -16526,6 +17822,15 @@
 "Φράγκο",
 "Τόλαρ"
 ]
+},
+"pl": {
+"question": "Grecja: jaka była waluta tego kraju przed euro?",
+"options": [
+"Marka (markka)",
+"Drachma",
+"Frank",
+"Tolar"
+]
 }
 }
 },
@@ -16639,6 +17944,15 @@
 "Εσκούδο",
 "Κούνα",
 "Λίρα (pound)"
+]
+},
+"pl": {
+"question": "Irlandia: jaka była waluta tego kraju przed euro?",
+"options": [
+"Łat",
+"Escudo",
+"Kuna",
+"Funt"
 ]
 }
 }
@@ -16754,6 +18068,15 @@
 "Λίρα (pound)",
 "Κούνα"
 ]
+},
+"pl": {
+"question": "Belgia: jaka była waluta tego kraju przed euro?",
+"options": [
+"Frank",
+"Lew",
+"Funt",
+"Kuna"
+]
 }
 }
 },
@@ -16867,6 +18190,15 @@
 "Πεσέτα",
 "Σελίνι (schilling)",
 "Μάρκο (markka)"
+]
+},
+"pl": {
+"question": "Austria: jaka była waluta tego kraju przed euro?",
+"options": [
+"Drachma",
+"Peseta",
+"Szyling (schilling)",
+"Marka (markka)"
 ]
 }
 }
@@ -16982,6 +18314,15 @@
 "Λατς",
 "Κορόνα (koruna)"
 ]
+},
+"pl": {
+"question": "Finlandia: jaka była waluta tego kraju przed euro?",
+"options": [
+"Lira",
+"Marka (markka)",
+"Łat",
+"Korona (koruna)"
+]
 }
 }
 },
@@ -17095,6 +18436,15 @@
 "Σελίνι (schilling)",
 "Δραχμή",
 "Κούνα"
+]
+},
+"pl": {
+"question": "Chorwacja: jaka była waluta tego kraju przed euro?",
+"options": [
+"Tolar",
+"Szyling (schilling)",
+"Drachma",
+"Kuna"
 ]
 }
 }
@@ -17210,6 +18560,15 @@
 "Μάρκο (mark)",
 "Πεσέτα"
 ]
+},
+"pl": {
+"question": "Bułgaria: jaka była waluta tego kraju przed euro?",
+"options": [
+"Lew",
+"Korona (kroon)",
+"Marka (mark)",
+"Peseta"
+]
 }
 }
 },
@@ -17323,6 +18682,15 @@
 "Σελίνι (schilling)",
 "Φράγκο",
 "Πεσέτα"
+]
+},
+"pl": {
+"question": "Luksemburg: jaka była waluta tego kraju przed euro?",
+"options": [
+"Lit",
+"Szyling (schilling)",
+"Frank",
+"Peseta"
 ]
 }
 }
@@ -17438,6 +18806,15 @@
 "Φιορίνι (gulden)",
 "Φράγκο"
 ]
+},
+"pl": {
+"question": "Słowenia: jaka była waluta tego kraju przed euro?",
+"options": [
+"Lew",
+"Tolar",
+"Gulden",
+"Frank"
+]
 }
 }
 },
@@ -17551,6 +18928,15 @@
 "Λεβ",
 "Σελίνι (schilling)",
 "Κορόνα (koruna)"
+]
+},
+"pl": {
+"question": "Słowacja: jaka była waluta tego kraju przed euro?",
+"options": [
+"Tolar",
+"Lew",
+"Szyling (schilling)",
+"Korona (koruna)"
 ]
 }
 }
@@ -17666,6 +19052,15 @@
 "Φράγκο",
 "Πεσέτα"
 ]
+},
+"pl": {
+"question": "Estonia: jaka była waluta tego kraju przed euro?",
+"options": [
+"Korona (kroon)",
+"Gulden",
+"Frank",
+"Peseta"
+]
 }
 }
 },
@@ -17779,6 +19174,15 @@
 "Σελίνι (schilling)",
 "Λατς",
 "Φιορίνι (gulden)"
+]
+},
+"pl": {
+"question": "Łotwa: jaka była waluta tego kraju przed euro?",
+"options": [
+"Lira",
+"Szyling (schilling)",
+"Łat",
+"Gulden"
 ]
 }
 }
@@ -17894,6 +19298,15 @@
 "Λατς",
 "Κούνα"
 ]
+},
+"pl": {
+"question": "Litwa: jaka była waluta tego kraju przed euro?",
+"options": [
+"Korona (kroon)",
+"Lit",
+"Łat",
+"Kuna"
+]
 }
 }
 },
@@ -18007,6 +19420,15 @@
 "Κορόνα (koruna)",
 "Σελίνι (schilling)",
 "Λίρα (lira)"
+]
+},
+"pl": {
+"question": "Malta: jaka była waluta tego kraju przed euro?",
+"options": [
+"Peseta",
+"Korona (koruna)",
+"Szyling (schilling)",
+"Lira"
 ]
 }
 }
@@ -18122,6 +19544,15 @@
 "Πεσέτα",
 "Λίτας"
 ]
+},
+"pl": {
+"question": "Cypr: jaka była waluta tego kraju przed euro?",
+"options": [
+"Funt",
+"Frank",
+"Peseta",
+"Lit"
+]
 }
 }
 },
@@ -18235,6 +19666,15 @@
 "Πορτογαλία",
 "Ισπανία",
 "Βέλγιο"
+]
+},
+"pl": {
+"question": "Peseta: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Irlandia",
+"Portugalia",
+"Hiszpania",
+"Belgia"
 ]
 }
 }
@@ -18350,6 +19790,15 @@
 "Πορτογαλία",
 "Κάτω Χώρες"
 ]
+},
+"pl": {
+"question": "Marka (mark): który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Włochy",
+"Niemcy",
+"Portugalia",
+"Holandia"
+]
 }
 }
 },
@@ -18463,6 +19912,15 @@
 "Ισπανία",
 "Βέλγιο",
 "Ιταλία"
+]
+},
+"pl": {
+"question": "Lira: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Portugalia",
+"Hiszpania",
+"Belgia",
+"Włochy"
 ]
 }
 }
@@ -18578,6 +20036,15 @@
 "Κάτω Χώρες",
 "Αυστρία"
 ]
+},
+"pl": {
+"question": "Drachma: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Grecja",
+"Irlandia",
+"Holandia",
+"Austria"
+]
 }
 }
 },
@@ -18691,6 +20158,15 @@
 "Κάτω Χώρες",
 "Γαλλία",
 "Ισπανία"
+]
+},
+"pl": {
+"question": "Frank: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Portugalia",
+"Holandia",
+"Francja",
+"Hiszpania"
 ]
 }
 }
@@ -18806,6 +20282,15 @@
 "Αυστρία",
 "Βέλγιο"
 ]
+},
+"pl": {
+"question": "Escudo: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Irlandia",
+"Portugalia",
+"Austria",
+"Belgia"
+]
 }
 }
 },
@@ -18919,6 +20404,15 @@
 "Γερμανία",
 "Ισπανία",
 "Κάτω Χώρες"
+]
+},
+"pl": {
+"question": "Gulden: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Francja",
+"Niemcy",
+"Hiszpania",
+"Holandia"
 ]
 }
 }
@@ -19034,6 +20528,15 @@
 "Γερμανία",
 "Κάτω Χώρες"
 ]
+},
+"pl": {
+"question": "Szyling (schilling): który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Austria",
+"Francja",
+"Niemcy",
+"Holandia"
+]
 }
 }
 },
@@ -19147,6 +20650,15 @@
 "Βέλγιο",
 "Ιρλανδία",
 "Γαλλία"
+]
+},
+"pl": {
+"question": "Funt: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Holandia",
+"Belgia",
+"Irlandia",
+"Francja"
 ]
 }
 }
@@ -19262,6 +20774,15 @@
 "Ισπανία",
 "Ελλάδα"
 ]
+},
+"pl": {
+"question": "Kuna: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Portugalia",
+"Chorwacja",
+"Hiszpania",
+"Grecja"
+]
 }
 }
 },
@@ -19375,6 +20896,15 @@
 "Γερμανία",
 "Αυστρία",
 "Βουλγαρία"
+]
+},
+"pl": {
+"question": "Lew: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Włochy",
+"Niemcy",
+"Austria",
+"Bułgaria"
 ]
 }
 }
@@ -19490,6 +21020,15 @@
 "Σλοβακία",
 "Βουλγαρία"
 ]
+},
+"pl": {
+"question": "Marka (markka): który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Finlandia",
+"Malta",
+"Słowacja",
+"Bułgaria"
+]
 }
 }
 },
@@ -19603,6 +21142,15 @@
 "Λιθουανία",
 "Σλοβενία",
 "Γερμανία"
+]
+},
+"pl": {
+"question": "Tolar: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Malta",
+"Litwa",
+"Słowenia",
+"Niemcy"
 ]
 }
 }
@@ -19718,6 +21266,15 @@
 "Πορτογαλία",
 "Κάτω Χώρες"
 ]
+},
+"pl": {
+"question": "Łat: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Finlandia",
+"Łotwa",
+"Portugalia",
+"Holandia"
+]
 }
 }
 },
@@ -19831,6 +21388,15 @@
 "Ιρλανδία",
 "Κροατία",
 "Λιθουανία"
+]
+},
+"pl": {
+"question": "Lit: który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Łotwa",
+"Irlandia",
+"Chorwacja",
+"Litwa"
 ]
 }
 }
@@ -19946,6 +21512,15 @@
 "Βουλγαρία",
 "Λουξεμβούργο"
 ]
+},
+"pl": {
+"question": "Korona (kroon): który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Estonia",
+"Malta",
+"Bułgaria",
+"Luksemburg"
+]
 }
 }
 },
@@ -20059,6 +21634,15 @@
 "Βέλγιο",
 "Σλοβακία",
 "Μάλτα"
+]
+},
+"pl": {
+"question": "Korona (koruna): który z tych krajów miał tę walutę przed euro?",
+"options": [
+"Francja",
+"Belgia",
+"Słowacja",
+"Malta"
 ]
 }
 }

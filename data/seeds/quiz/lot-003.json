@@ -110,6 +110,15 @@
      "Ελλάδα",
      "Ιταλία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Etna?",
+    "options": [
+     "Turcja",
+     "Hiszpania",
+     "Grecja",
+     "Włochy"
+    ]
    }
   }
  },
@@ -223,6 +232,15 @@
      "Γουατεμάλα",
      "Μεξικό",
      "Περού"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży wulkan Popocatépetl?",
+    "options": [
+     "Kolumbia",
+     "Gwatemala",
+     "Meksyk",
+     "Peru"
     ]
    }
   }
@@ -338,6 +356,15 @@
      "Ηνωμένο Βασίλειο",
      "Ιρλανδία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Ben Nevis?",
+    "options": [
+     "Islandia",
+     "Norwegia",
+     "Wielka Brytania",
+     "Irlandia"
+    ]
    }
   }
  },
@@ -451,6 +478,15 @@
      "Τουρκία",
      "Ρωσία",
      "Γεωργία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Elbrus?",
+    "options": [
+     "Iran",
+     "Turcja",
+     "Rosja",
+     "Gruzja"
     ]
    }
   }
@@ -566,6 +602,15 @@
      "Ελλάδα",
      "Ιράν"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Ararat?",
+    "options": [
+     "Gruzja",
+     "Turcja",
+     "Grecja",
+     "Iran"
+    ]
    }
   }
  },
@@ -679,6 +724,15 @@
      "Ισπανία",
      "Μαρόκο",
      "Πορτογαλία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży wulkan Teide?",
+    "options": [
+     "Włochy",
+     "Hiszpania",
+     "Maroko",
+     "Portugalia"
     ]
    }
   }
@@ -794,6 +848,15 @@
      "Αυστρία",
      "Κροατία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Balaton?",
+    "options": [
+     "Rumunia",
+     "Węgry",
+     "Austria",
+     "Chorwacja"
+    ]
    }
   }
  },
@@ -907,6 +970,15 @@
      "Ρωσία",
      "Νορβηγία",
      "Φινλανδία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży jezioro Ładoga?",
+    "options": [
+     "Szwecja",
+     "Rosja",
+     "Norwegia",
+     "Finlandia"
     ]
    }
   }
@@ -1022,6 +1094,15 @@
      "Δανία",
      "Ιρλανδία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Loch Ness?",
+    "options": [
+     "Islandia",
+     "Wielka Brytania",
+     "Dania",
+     "Irlandia"
+    ]
    }
   }
  },
@@ -1135,6 +1216,15 @@
      "Νέα Ζηλανδία",
      "Ηνωμένες Πολιτείες",
      "Καναδάς"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży jezioro Tahoe?",
+    "options": [
+     "Meksyk",
+     "Nowa Zelandia",
+     "Stany Zjednoczone",
+     "Kanada"
     ]
    }
   }
@@ -1250,6 +1340,15 @@
      "Νέα Ζηλανδία",
      "Χιλή"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży jezioro Taupo?",
+    "options": [
+     "Australia",
+     "Japonia",
+     "Nowa Zelandia",
+     "Chile"
+    ]
    }
   }
  },
@@ -1363,6 +1462,15 @@
      "Ταϊλάνδη",
      "Μαλαισία",
      "Καμπότζη"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży jezioro Tonle Sap?",
+    "options": [
+     "Wietnam",
+     "Tajlandia",
+     "Malezja",
+     "Kambodża"
     ]
    }
   }
@@ -1478,6 +1586,15 @@
      "Ιαπωνία",
      "Βιετνάμ"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży jezioro Biwa?",
+    "options": [
+     "Chiny",
+     "Korea Południowa",
+     "Japonia",
+     "Wietnam"
+    ]
    }
   }
  },
@@ -1591,6 +1708,15 @@
      "Καζακστάν",
      "Τουρκία",
      "Αρμενία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży jezioro Urmia?",
+    "options": [
+     "Iran",
+     "Kazachstan",
+     "Turcja",
+     "Armenia"
     ]
    }
   }
@@ -1706,6 +1832,15 @@
      "Ιράν",
      "Κιργιστάν"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży jezioro Issyk-kul?",
+    "options": [
+     "Mongolia",
+     "Kazachstan",
+     "Iran",
+     "Kirgistan"
+    ]
    }
   }
  },
@@ -1819,6 +1954,15 @@
      "Αυστραλία",
      "Ηνωμένο Βασίλειο",
      "Νέα Ζηλανδία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Tasmania?",
+    "options": [
+     "Indonezja",
+     "Australia",
+     "Wielka Brytania",
+     "Nowa Zelandia"
     ]
    }
   }
@@ -1934,6 +2078,15 @@
      "Ιταλία",
      "Κροατία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Kreta?",
+    "options": [
+     "Turcja",
+     "Grecja",
+     "Włochy",
+     "Chorwacja"
+    ]
    }
   }
  },
@@ -2047,6 +2200,15 @@
      "Ισπανία",
      "Ιταλία",
      "Γαλλία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Korsyka?",
+    "options": [
+     "Grecja",
+     "Hiszpania",
+     "Włochy",
+     "Francja"
     ]
    }
   }
@@ -2162,6 +2324,15 @@
      "Γαλλία",
      "Ιταλία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Sardynia?",
+    "options": [
+     "Grecja",
+     "Hiszpania",
+     "Francja",
+     "Włochy"
+    ]
    }
   }
  },
@@ -2275,6 +2446,15 @@
      "Μαλαισία",
      "Ινδονησία",
      "Ιαπωνία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży wyspa Luzon?",
+    "options": [
+     "Filipiny",
+     "Malezja",
+     "Indonezja",
+     "Japonia"
     ]
    }
   }
@@ -2390,6 +2570,15 @@
      "Βιετνάμ",
      "Ιαπωνία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży wyspa Hajnan?",
+    "options": [
+     "Chiny",
+     "Filipiny",
+     "Wietnam",
+     "Japonia"
+    ]
    }
   }
  },
@@ -2503,6 +2692,15 @@
      "Αυστραλία",
      "Καναδάς",
      "Ηνωμένες Πολιτείες"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży wyspa Vancouver?",
+    "options": [
+     "Wielka Brytania",
+     "Australia",
+     "Kanada",
+     "Stany Zjednoczone"
     ]
    }
   }
@@ -2618,6 +2816,15 @@
      "Νορβηγία",
      "Καναδάς"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Ziemia Baffina?",
+    "options": [
+     "Islandia",
+     "Rosja",
+     "Norwegia",
+     "Kanada"
+    ]
    }
   }
  },
@@ -2731,6 +2938,15 @@
      "Κίνα",
      "Ρωσία",
      "Ιαπωνία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży półwysep Kamczatka?",
+    "options": [
+     "Stany Zjednoczone",
+     "Chiny",
+     "Rosja",
+     "Japonia"
     ]
    }
   }
@@ -2846,6 +3062,15 @@
      "Τουρκία",
      "Ιράν"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Anatolia?",
+    "options": [
+     "Grecja",
+     "Maroko",
+     "Turcja",
+     "Iran"
+    ]
    }
   }
  },
@@ -2959,6 +3184,15 @@
      "Κροατία",
      "Τουρκία",
      "Ιταλία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Peloponez?",
+    "options": [
+     "Grecja",
+     "Chorwacja",
+     "Turcja",
+     "Włochy"
     ]
    }
   }
@@ -3074,6 +3308,15 @@
      "Πορτογαλία",
      "Γαλλία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Masyw Centralny?",
+    "options": [
+     "Hiszpania",
+     "Włochy",
+     "Portugalia",
+     "Francja"
+    ]
    }
   }
  },
@@ -3187,6 +3430,15 @@
      "Ισπανία",
      "Κολομβία",
      "Περού"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Sierra Madre Zachodnia?",
+    "options": [
+     "Meksyk",
+     "Hiszpania",
+     "Kolumbia",
+     "Peru"
     ]
    }
   }
@@ -3302,6 +3554,15 @@
      "Ισπανία",
      "Μεξικό"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Półwysep Kalifornijski?",
+    "options": [
+     "Chile",
+     "Stany Zjednoczone",
+     "Hiszpania",
+     "Meksyk"
+    ]
    }
   }
  },
@@ -3415,6 +3676,15 @@
      "Καναδάς",
      "Φινλανδία",
      "Ηνωμένες Πολιτείες"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Wielkie Jezioro Niedźwiedzie?",
+    "options": [
+     "Rosja",
+     "Kanada",
+     "Finlandia",
+     "Stany Zjednoczone"
     ]
    }
   }
@@ -3530,6 +3800,15 @@
      "Κένυα",
      "Τανζανία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży jezioro Tana?",
+    "options": [
+     "Etiopia",
+     "Maroko",
+     "Kenia",
+     "Tanzania"
+    ]
    }
   }
  },
@@ -3643,6 +3922,15 @@
      "Δανία",
      "Φινλανδία",
      "Νορβηγία"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Gotlandia?",
+    "options": [
+     "Szwecja",
+     "Dania",
+     "Finlandia",
+     "Norwegia"
     ]
    }
   }
@@ -3758,6 +4046,15 @@
      "Ιταλία",
      "Ελλάδα"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leży Majorka?",
+    "options": [
+     "Hiszpania",
+     "Portugalia",
+     "Włochy",
+     "Grecja"
+    ]
    }
   }
  },
@@ -3871,6 +4168,15 @@
      "Φιλιππίνες",
      "Ιαπωνία",
      "Κίνα"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leży wyspa Honsiu?",
+    "options": [
+     "Korea Południowa",
+     "Filipiny",
+     "Japonia",
+     "Chiny"
     ]
    }
   }
@@ -3986,6 +4292,15 @@
      "Αυστρία",
      "Ουγγαρία"
     ]
+   },
+   "pl": {
+    "question": "W którym kraju leżą Alpy Transylwańskie?",
+    "options": [
+     "Rumunia",
+     "Włochy",
+     "Austria",
+     "Węgry"
+    ]
    }
   }
  },
@@ -4099,6 +4414,15 @@
      "Ηνωμένες Πολιτείες",
      "Νέα Ζηλανδία",
      "Καναδάς"
+    ]
+   },
+   "pl": {
+    "question": "W którym kraju leżą Wielkie Góry Wododziałowe?",
+    "options": [
+     "Australia",
+     "Stany Zjednoczone",
+     "Nowa Zelandia",
+     "Kanada"
     ]
    }
   }
@@ -4214,6 +4538,15 @@
      "Ωκεανία",
      "Νότια Αμερική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Masyw Vinsona?",
+    "options": [
+     "Azja",
+     "Antarktyda",
+     "Oceania",
+     "Ameryka Południowa"
+    ]
    }
   }
  },
@@ -4328,6 +4661,15 @@
      "Κιλιμάντζαρο",
      "Όρος Στάνλεϊ"
     ]
+   },
+   "pl": {
+    "question": "Która góra jest najwyższa w Afryce?",
+    "options": [
+     "Góra Kenia",
+     "Ras Daszan",
+     "Kilimandżaro",
+     "Góra Stanleya"
+    ]
    }
   }
  },
@@ -4441,6 +4783,15 @@
      "Ελμπρούς",
      "Ακονκάγκουα",
      "Κιλιμάντζαρο"
+    ]
+   },
+   "pl": {
+    "question": "Która z tych gór jest najwyższa?",
+    "options": [
+     "Denali",
+     "Elbrus",
+     "Aconcagua",
+     "Kilimandżaro"
     ]
    }
   }

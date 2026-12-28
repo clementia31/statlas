@@ -111,6 +111,15 @@
      "Αφρική",
      "Νότια Αμερική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Syberia?",
+    "options": [
+     "Europa",
+     "Azja",
+     "Afryka",
+     "Ameryka Południowa"
+    ]
    }
   }
  },
@@ -225,6 +234,15 @@
      "Ασία",
      "Βόρεια Αμερική",
      "Νότια Αμερική"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Półwysep Arabski?",
+    "options": [
+     "Afryka",
+     "Azja",
+     "Ameryka Północna",
+     "Ameryka Południowa"
     ]
    }
   }
@@ -341,6 +359,15 @@
      "Βόρεια Αμερική",
      "Ασία"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Wyżyna Tybetańska?",
+    "options": [
+     "Europa",
+     "Ameryka Południowa",
+     "Ameryka Północna",
+     "Azja"
+    ]
    }
   }
  },
@@ -455,6 +482,15 @@
      "Ευρώπη",
      "Ασία",
      "Αφρική"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leżą góry Tienszan?",
+    "options": [
+     "Ameryka Północna",
+     "Europa",
+     "Azja",
+     "Afryka"
     ]
    }
   }
@@ -571,6 +607,15 @@
      "Ευρώπη",
      "Ασία"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Hindukusz?",
+    "options": [
+     "Ameryka Południowa",
+     "Ameryka Północna",
+     "Europa",
+     "Azja"
+    ]
    }
   }
  },
@@ -685,6 +730,15 @@
      "Νότια Αμερική",
      "Αφρική",
      "Ασία"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży pustynia Thar?",
+    "options": [
+     "Oceania",
+     "Ameryka Południowa",
+     "Afryka",
+     "Azja"
     ]
    }
   }
@@ -801,6 +855,15 @@
      "Αφρική",
      "Ευρώπη"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Skandynawia?",
+    "options": [
+     "Ameryka Północna",
+     "Oceania",
+     "Afryka",
+     "Europa"
+    ]
    }
   }
  },
@@ -915,6 +978,15 @@
      "Ωκεανία",
      "Ασία",
      "Νότια Αμερική"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Półwysep Iberyjski?",
+    "options": [
+     "Europa",
+     "Oceania",
+     "Azja",
+     "Ameryka Południowa"
     ]
    }
   }
@@ -1031,6 +1103,15 @@
      "Νότια Αμερική",
      "Ευρώπη"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Półwysep Bałkański?",
+    "options": [
+     "Oceania",
+     "Afryka",
+     "Ameryka Południowa",
+     "Europa"
+    ]
    }
   }
  },
@@ -1145,6 +1226,15 @@
      "Αφρική",
      "Βόρεια Αμερική",
      "Ωκεανία"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leżą Apeniny?",
+    "options": [
+     "Europa",
+     "Afryka",
+     "Ameryka Północna",
+     "Oceania"
     ]
    }
   }
@@ -1261,6 +1351,15 @@
      "Αφρική",
      "Ευρώπη"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Półwysep Kolski?",
+    "options": [
+     "Oceania",
+     "Ameryka Południowa",
+     "Afryka",
+     "Europa"
+    ]
    }
   }
  },
@@ -1375,6 +1474,15 @@
      "Ασία",
      "Βόρεια Αμερική",
      "Νότια Αμερική"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Alaska?",
+    "options": [
+     "Oceania",
+     "Azja",
+     "Ameryka Północna",
+     "Ameryka Południowa"
     ]
    }
   }
@@ -1491,6 +1599,15 @@
      "Ασία",
      "Βόρεια Αμερική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leżą Wielkie Równiny?",
+    "options": [
+     "Oceania",
+     "Ameryka Południowa",
+     "Azja",
+     "Ameryka Północna"
+    ]
    }
   }
  },
@@ -1605,6 +1722,15 @@
      "Βόρεια Αμερική",
      "Ευρώπη",
      "Νότια Αμερική"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży półwysep Jukatan?",
+    "options": [
+     "Afryka",
+     "Ameryka Północna",
+     "Europa",
+     "Ameryka Południowa"
     ]
    }
   }
@@ -1721,6 +1847,15 @@
      "Ωκεανία",
      "Ευρώπη"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leżą Góry Kaskadowe?",
+    "options": [
+     "Afryka",
+     "Ameryka Północna",
+     "Oceania",
+     "Europa"
+    ]
    }
   }
  },
@@ -1835,6 +1970,15 @@
      "Αφρική",
      "Βόρεια Αμερική",
      "Ωκεανία"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Wyżyna Kolorado?",
+    "options": [
+     "Azja",
+     "Afryka",
+     "Ameryka Północna",
+     "Oceania"
     ]
    }
   }
@@ -1951,6 +2095,15 @@
      "Ευρώπη",
      "Αφρική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Pampa?",
+    "options": [
+     "Ameryka Południowa",
+     "Ameryka Północna",
+     "Europa",
+     "Afryka"
+    ]
    }
   }
  },
@@ -2065,6 +2218,15 @@
      "Βόρεια Αμερική",
      "Αφρική",
      "Ευρώπη"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Pantanal?",
+    "options": [
+     "Ameryka Południowa",
+     "Ameryka Północna",
+     "Afryka",
+     "Europa"
     ]
    }
   }
@@ -2181,6 +2343,15 @@
      "Αφρική",
      "Βόρεια Αμερική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Altiplano?",
+    "options": [
+     "Azja",
+     "Ameryka Południowa",
+     "Afryka",
+     "Ameryka Północna"
+    ]
    }
   }
  },
@@ -2295,6 +2466,15 @@
      "Ευρώπη",
      "Βόρεια Αμερική",
      "Νότια Αμερική"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Gran Chaco?",
+    "options": [
+     "Azja",
+     "Europa",
+     "Ameryka Północna",
+     "Ameryka Południowa"
     ]
    }
   }
@@ -2411,6 +2591,15 @@
      "Ευρώπη",
      "Νότια Αμερική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leżą Llanos?",
+    "options": [
+     "Afryka",
+     "Ameryka Północna",
+     "Europa",
+     "Ameryka Południowa"
+    ]
    }
   }
  },
@@ -2525,6 +2714,15 @@
      "Αφρική",
      "Ωκεανία",
      "Ασία"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Wielka Pustynia Wiktorii?",
+    "options": [
+     "Ameryka Północna",
+     "Afryka",
+     "Oceania",
+     "Azja"
     ]
    }
   }
@@ -2641,6 +2839,15 @@
      "Ασία",
      "Νότια Αμερική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży równina Nullarbor?",
+    "options": [
+     "Oceania",
+     "Europa",
+     "Azja",
+     "Ameryka Południowa"
+    ]
    }
   }
  },
@@ -2756,6 +2963,15 @@
      "Ευρώπη",
      "Νότια Αμερική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży półwysep Jork?",
+    "options": [
+     "Oceania",
+     "Ameryka Północna",
+     "Europa",
+     "Ameryka Południowa"
+    ]
    }
   }
  },
@@ -2870,6 +3086,15 @@
      "Βόρεια Αμερική",
      "Ωκεανία",
      "Αφρική"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie leży Ziemia Arnhema?",
+    "options": [
+     "Azja",
+     "Ameryka Północna",
+     "Oceania",
+     "Afryka"
     ]
    }
   }

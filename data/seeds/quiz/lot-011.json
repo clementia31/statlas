@@ -110,6 +110,15 @@
      "Ελβετία",
      "Κάτω Χώρες"
     ]
+   },
+   "pl": {
+    "question": "Rogalik croissant wywodzi się od kipferla, wypieku w kształcie półksiężyca. Z którego kraju pochodzi kipferl?",
+    "options": [
+     "Belgia",
+     "Austria",
+     "Szwajcaria",
+     "Holandia"
+    ]
    }
   }
  },
@@ -224,6 +233,15 @@
      "Σενεγάλη",
      "Μαρόκο"
     ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał kuskus na listę UNESCO razem z Algierią, Mauretanią i Tunezją?",
+    "options": [
+     "Egipt",
+     "Libia",
+     "Senegal",
+     "Maroko"
+    ]
    }
   }
  },
@@ -331,12 +349,21 @@
     ]
    },
    "el": {
-    "question": "Ποια χώρα ενέγραψε στον κατάλογο άυλης κληρονομιάς της UNESCO την τέχνη του Ναπολιτάνου πιτσαδόρου;",
+    "question": "Ποια χώρα ενέγραψε στον κατάλογο άυλης κληρονομιάς της UNESCO την τέχνη των πιτσαδόρων της Νάπολης;",
     "options": [
      "Ιταλία",
      "Ελλάδα",
      "Γαλλία",
      "Ισπανία"
+    ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO sztukę neapolitańskich pizzaiolo?",
+    "options": [
+     "Włochy",
+     "Grecja",
+     "Francja",
+     "Hiszpania"
     ]
    }
   }
@@ -452,6 +479,15 @@
      "Γαλλία",
      "Ελβετία"
     ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO bagietkę?",
+    "options": [
+     "Belgia",
+     "Włochy",
+     "Francja",
+     "Szwajcaria"
+    ]
    }
   }
  },
@@ -565,6 +601,15 @@
      "Ταϊλάνδη",
      "Μαλαισία",
      "Ινδονησία"
+    ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO zupę z krewetkami tom yum kung?",
+    "options": [
+     "Wietnam",
+     "Tajlandia",
+     "Malezja",
+     "Indonezja"
     ]
    }
   }
@@ -680,6 +725,15 @@
      "Βιετνάμ",
      "Νότια Κορέα"
     ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO kimjang, czyli przygotowywanie kimchi i dzielenie się nim?",
+    "options": [
+     "Japonia",
+     "Chiny",
+     "Wietnam",
+     "Korea Południowa"
+    ]
    }
   }
  },
@@ -793,6 +847,15 @@
      "Νότια Κορέα",
      "Κίνα",
      "Ταϊλάνδη"
+    ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO washoku, swoją tradycyjną kulturę kulinarną?",
+    "options": [
+     "Japonia",
+     "Korea Południowa",
+     "Chiny",
+     "Tajlandia"
     ]
    }
   }
@@ -908,6 +971,15 @@
      "Περού",
      "Ισημερινός"
     ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO ceviche?",
+    "options": [
+     "Chile",
+     "Meksyk",
+     "Peru",
+     "Ekwador"
+    ]
    }
   }
  },
@@ -1021,6 +1093,15 @@
      "Τυνησία",
      "Αίγυπτος",
      "Λίβανος"
+    ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO harissę, ostrą pastę z papryczek chili?",
+    "options": [
+     "Libia",
+     "Tunezja",
+     "Egipt",
+     "Liban"
     ]
    }
   }
@@ -1136,6 +1217,15 @@
      "Τυνησία",
      "Αίγυπτος"
     ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO koshari, danie z ryżu, soczewicy i makaronu?",
+    "options": [
+     "Liban",
+     "Jordania",
+     "Tunezja",
+     "Egipt"
+    ]
    }
   }
  },
@@ -1249,6 +1339,15 @@
      "Ταϊλάνδη",
      "Βιετνάμ",
      "Φιλιππίνες"
+    ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO swoje centra ulicznego jedzenia (hawker centres)?",
+    "options": [
+     "Singapur",
+     "Tajlandia",
+     "Wietnam",
+     "Filipiny"
     ]
    }
   }
@@ -1364,6 +1463,15 @@
      "Τουρκία",
      "Σερβία"
     ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO keşkek, obrzędowe danie z pszenicy i mięsa?",
+    "options": [
+     "Grecja",
+     "Bułgaria",
+     "Turcja",
+     "Serbia"
+    ]
    }
   }
  },
@@ -1477,6 +1585,15 @@
      "Ιορδανία",
      "Ιράκ",
      "Αίγυπτος"
+    ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO mansaf, świąteczne danie z jagnięciny?",
+    "options": [
+     "Arabia Saudyjska",
+     "Jordania",
+     "Irak",
+     "Egipt"
     ]
    }
   }
@@ -1592,6 +1709,15 @@
      "Κούβα",
      "Αϊτή"
     ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO zupę joumou z dyni?",
+    "options": [
+     "Dominikana",
+     "Jamajka",
+     "Kuba",
+     "Haiti"
+    ]
    }
   }
  },
@@ -1705,6 +1831,15 @@
      "Κύπρος",
      "Ιταλία",
      "Ελλάδα"
+    ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO ftirę, płaski chleb na zakwasie?",
+    "options": [
+     "Malta",
+     "Cypr",
+     "Włochy",
+     "Grecja"
     ]
    }
   }
@@ -1820,6 +1955,15 @@
      "Μαλάουι",
      "Σενεγάλη"
     ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO nsimę, gęstą papkę z mąki kukurydzianej?",
+    "options": [
+     "Ghana",
+     "Egipt",
+     "Malawi",
+     "Senegal"
+    ]
    }
   }
  },
@@ -1933,6 +2077,15 @@
      "Ακτή Ελεφαντοστού",
      "Γκάνα",
      "Νιγηρία"
+    ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO attiéké, potrawę ze sfermentowanego manioku?",
+    "options": [
+     "Senegal",
+     "Wybrzeże Kości Słoniowej",
+     "Ghana",
+     "Nigeria"
     ]
    }
   }
@@ -2048,6 +2201,15 @@
      "Κολομβία",
      "Βραζιλία"
     ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO rzemieślniczy ser Minas?",
+    "options": [
+     "Portugalia",
+     "Argentyna",
+     "Kolumbia",
+     "Brazylia"
+    ]
    }
   }
  },
@@ -2161,6 +2323,15 @@
      "Ιαπωνία",
      "Κίνα",
      "Βιετνάμ"
+    ]
+   },
+   "pl": {
+    "question": "Który kraj wpisał na listę niematerialnego dziedzictwa UNESCO jang, swoje fermentowane pasty i sosy sojowe?",
+    "options": [
+     "Korea Południowa",
+     "Japonia",
+     "Chiny",
+     "Wietnam"
     ]
    }
   }
@@ -2276,6 +2447,15 @@
      "Ελλάδα",
      "Κύπρος"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Feta”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Bułgaria",
+     "Włochy",
+     "Grecja",
+     "Cypr"
+    ]
    }
   }
  },
@@ -2389,6 +2569,15 @@
      "Γαλλία",
      "Βέλγιο",
      "Ιταλία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Roquefort”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Szwajcaria",
+     "Francja",
+     "Belgia",
+     "Włochy"
     ]
    }
   }
@@ -2504,6 +2693,15 @@
      "Ισπανία",
      "Γαλλία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Camembert de Normandie”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Belgia",
+     "Szwajcaria",
+     "Hiszpania",
+     "Francja"
+    ]
    }
   }
  },
@@ -2617,6 +2815,15 @@
      "Ισπανία",
      "Ελλάδα",
      "Πορτογαλία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Parmigiano Reggiano”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Włochy",
+     "Hiszpania",
+     "Grecja",
+     "Portugalia"
     ]
    }
   }
@@ -2732,6 +2939,15 @@
      "Ιταλία",
      "Κροατία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Mozzarella di Bufala Campana”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Francja",
+     "Hiszpania",
+     "Włochy",
+     "Chorwacja"
+    ]
    }
   }
  },
@@ -2845,6 +3061,15 @@
      "Ιταλία",
      "Πορτογαλία",
      "Γαλλία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Prosciutto di Parma”. Z którego kraju pochodzi ta szynka?",
+    "options": [
+     "Hiszpania",
+     "Włochy",
+     "Portugalia",
+     "Francja"
     ]
    }
   }
@@ -2960,6 +3185,15 @@
      "Γαλλία",
      "Ισπανία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Queso Manchego”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Portugalia",
+     "Włochy",
+     "Francja",
+     "Hiszpania"
+    ]
    }
   }
  },
@@ -3073,6 +3307,15 @@
      "Αυστρία",
      "Κάτω Χώρες",
      "Πολωνία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Nürnberger Bratwürste”. Z którego kraju pochodzi ta kiełbasa?",
+    "options": [
+     "Niemcy",
+     "Austria",
+     "Holandia",
+     "Polska"
     ]
    }
   }
@@ -3188,6 +3431,15 @@
      "Ιταλία",
      "Αυστρία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Gorgonzola”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Francja",
+     "Szwajcaria",
+     "Włochy",
+     "Austria"
+    ]
    }
   }
  },
@@ -3301,6 +3553,15 @@
      "Ιταλία",
      "Ελλάδα",
      "Πορτογαλία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Aceto Balsamico di Modena”. Z którego kraju pochodzi ten ocet?",
+    "options": [
+     "Hiszpania",
+     "Włochy",
+     "Grecja",
+     "Portugalia"
     ]
    }
   }
@@ -3416,6 +3677,15 @@
      "Ιταλία",
      "Γαλλία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Comté”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Belgia",
+     "Szwajcaria",
+     "Włochy",
+     "Francja"
+    ]
    }
   }
  },
@@ -3529,6 +3799,15 @@
      "Ιταλία",
      "Ισπανία",
      "Βέλγιο"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Reblochon”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Francja",
+     "Włochy",
+     "Hiszpania",
+     "Belgia"
     ]
    }
   }
@@ -3644,6 +3923,15 @@
      "Δανία",
      "Γερμανία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Danablu”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Szwecja",
+     "Norwegia",
+     "Dania",
+     "Niemcy"
+    ]
    }
   }
  },
@@ -3757,6 +4045,15 @@
      "Αυστρία",
      "Ελβετία",
      "Σλοβενία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Tiroler Speck”. Z którego kraju pochodzi ta szynka?",
+    "options": [
+     "Niemcy",
+     "Austria",
+     "Szwajcaria",
+     "Słowenia"
     ]
    }
   }
@@ -3872,6 +4169,15 @@
      "Πολωνία",
      "Γερμανία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Lübecker Marzipan”. Z którego kraju pochodzi ten marcepan?",
+    "options": [
+     "Austria",
+     "Dania",
+     "Polska",
+     "Niemcy"
+    ]
    }
   }
  },
@@ -3985,6 +4291,15 @@
      "Ρουμανία",
      "Σερβία",
      "Σλοβακία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Szegedi szalámi”. Z którego kraju pochodzi to salami?",
+    "options": [
+     "Węgry",
+     "Rumunia",
+     "Serbia",
+     "Słowacja"
     ]
    }
   }
@@ -4100,6 +4415,15 @@
      "Ελλάδα",
      "Κύπρος"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Elia Kalamatas”. Z którego kraju pochodzi ta oliwka?",
+    "options": [
+     "Włochy",
+     "Hiszpania",
+     "Grecja",
+     "Cypr"
+    ]
    }
   }
  },
@@ -4213,6 +4537,15 @@
      "Πορτογαλία",
      "Βραζιλία",
      "Ιταλία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Queijo S. Jorge”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Hiszpania",
+     "Portugalia",
+     "Brazylia",
+     "Włochy"
     ]
    }
   }
@@ -4328,6 +4661,15 @@
      "Ουγγαρία",
      "Σλοβενία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Kranjska klobasa”. Z którego kraju pochodzi ta kiełbasa?",
+    "options": [
+     "Chorwacja",
+     "Austria",
+     "Węgry",
+     "Słowenia"
+    ]
    }
   }
  },
@@ -4441,6 +4783,15 @@
      "Βουλγαρία",
      "Ουγγαρία",
      "Σερβία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Magiun de prune Topoloveni”. Z którego kraju pochodzą te powidła śliwkowe?",
+    "options": [
+     "Rumunia",
+     "Bułgaria",
+     "Węgry",
+     "Serbia"
     ]
    }
   }
@@ -4556,6 +4907,15 @@
      "Κύπρος",
      "Βουλγαρία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Loukoumi Geroskipou”. Z którego kraju pochodzi ten przysmak?",
+    "options": [
+     "Grecja",
+     "Malta",
+     "Cypr",
+     "Bułgaria"
+    ]
    }
   }
  },
@@ -4669,6 +5029,15 @@
      "Ισπανία",
      "Γαλλία",
      "Πορτογαλία"
+    ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Jijona”. Z którego kraju pochodzi ten nugat?",
+    "options": [
+     "Włochy",
+     "Hiszpania",
+     "Francja",
+     "Portugalia"
     ]
    }
   }
@@ -4784,6 +5153,15 @@
      "Γερμανία",
      "Αυστρία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Steirisches Kürbiskernöl”. Z którego kraju pochodzi ten olej z pestek dyni?",
+    "options": [
+     "Węgry",
+     "Słowenia",
+     "Niemcy",
+     "Austria"
+    ]
    }
   }
  },
@@ -4898,6 +5276,15 @@
      "Ισπανία",
      "Ελβετία"
     ]
+   },
+   "pl": {
+    "question": "UE chroni nazwę „Asiago”. Z którego kraju pochodzi ten ser?",
+    "options": [
+     "Włochy",
+     "Francja",
+     "Hiszpania",
+     "Szwajcaria"
+    ]
    }
   }
  },
@@ -5011,6 +5398,15 @@
      "Κάτω Χώρες",
      "Γαλλία",
      "Ισπανία"
+    ]
+   },
+   "pl": {
+    "question": "Według belgijskiego historyka kulinariów Pierre’a Leclercqa, z którego kraju pochodzą frytki?",
+    "options": [
+     "Belgia",
+     "Holandia",
+     "Francja",
+     "Hiszpania"
     ]
    }
   }

@@ -110,6 +110,15 @@
 "Καναδάς",
 "Κολομβία"
 ]
+},
+"pl": {
+"question": "Stany Zjednoczone: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Gwatemala",
+"Brazylia",
+"Kanada",
+"Kolumbia"
+]
 }
 }
 },
@@ -223,6 +232,15 @@
 "Λιχτενστάιν",
 "Πολωνία",
 "Άγιος Μαρίνος"
+]
+},
+"pl": {
+"question": "Francja: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Hiszpania",
+"Liechtenstein",
+"Polska",
+"San Marino"
 ]
 }
 }
@@ -338,6 +356,15 @@
 "Βατικανό",
 "Πορτογαλία"
 ]
+},
+"pl": {
+"question": "Hiszpania: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Włochy",
+"Monako",
+"Watykan",
+"Portugalia"
+]
 }
 }
 },
@@ -451,6 +478,15 @@
 "Πολωνία",
 "Λιχτενστάιν",
 "Ισπανία"
+]
+},
+"pl": {
+"question": "Niemcy: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Monako",
+"Polska",
+"Liechtenstein",
+"Hiszpania"
 ]
 }
 }
@@ -566,6 +602,15 @@
 "Ελβετία",
 "Πορτογαλία"
 ]
+},
+"pl": {
+"question": "Włochy: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Hiszpania",
+"Andora",
+"Szwajcaria",
+"Portugalia"
+]
 }
 }
 },
@@ -679,6 +724,15 @@
 "Ισημερινός",
 "Χιλή",
 "Παναμάς"
+]
+},
+"pl": {
+"question": "Brazylia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Argentyna",
+"Ekwador",
+"Chile",
+"Panama"
 ]
 }
 }
@@ -794,6 +848,15 @@
 "Παναμάς",
 "Ηνωμένες Πολιτείες"
 ]
+},
+"pl": {
+"question": "Kanada: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Meksyk",
+"Brazylia",
+"Panama",
+"Stany Zjednoczone"
+]
 }
 }
 },
@@ -907,6 +970,15 @@
 "Ισπανία",
 "Ελλάδα",
 "Ιταλία"
+]
+},
+"pl": {
+"question": "Portugalia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Andora",
+"Hiszpania",
+"Grecja",
+"Włochy"
 ]
 }
 }
@@ -1022,6 +1094,15 @@
 "Αυστρία",
 "Βέλγιο"
 ]
+},
+"pl": {
+"question": "Szwajcaria: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Monako",
+"Luksemburg",
+"Austria",
+"Belgia"
+]
 }
 }
 },
@@ -1135,6 +1216,15 @@
 "Γουιάνα",
 "Κολομβία",
 "Βενεζουέλα"
+]
+},
+"pl": {
+"question": "Argentyna: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Chile",
+"Gujana",
+"Kolumbia",
+"Wenezuela"
 ]
 }
 }
@@ -1250,6 +1340,15 @@
 "Λιχτενστάιν",
 "Κάτω Χώρες"
 ]
+},
+"pl": {
+"question": "Belgia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Szwajcaria",
+"Monako",
+"Liechtenstein",
+"Holandia"
+]
 }
 }
 },
@@ -1363,6 +1462,15 @@
 "Γερμανία",
 "Δανία",
 "Βατικανό"
+]
+},
+"pl": {
+"question": "Austria: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Polska",
+"Niemcy",
+"Dania",
+"Watykan"
 ]
 }
 }
@@ -1478,6 +1586,15 @@
 "Ηνωμένες Πολιτείες",
 "Ονδούρα"
 ]
+},
+"pl": {
+"question": "Meksyk: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Kanada",
+"Salwador",
+"Stany Zjednoczone",
+"Honduras"
+]
 }
 }
 },
@@ -1591,6 +1708,15 @@
 "Γουιάνα",
 "Σουρινάμ",
 "Ουρουγουάη"
+]
+},
+"pl": {
+"question": "Peru: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Ekwador",
+"Gujana",
+"Surinam",
+"Urugwaj"
 ]
 }
 }
@@ -1706,6 +1832,15 @@
 "Ισημερινός",
 "Περού"
 ]
+},
+"pl": {
+"question": "Chile: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Kolumbia",
+"Brazylia",
+"Ekwador",
+"Peru"
+]
 }
 }
 },
@@ -1819,6 +1954,15 @@
 "Λιβύη",
 "Αλγερία",
 "Αιθιοπία"
+]
+},
+"pl": {
+"question": "Egipt: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Tunezja",
+"Libia",
+"Algieria",
+"Etiopia"
 ]
 }
 }
@@ -1934,6 +2078,15 @@
 "Γερμανία",
 "Μονακό"
 ]
+},
+"pl": {
+"question": "Holandia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Luksemburg",
+"Szwajcaria",
+"Niemcy",
+"Monako"
+]
 }
 }
 },
@@ -2047,6 +2200,15 @@
 "Λετονία",
 "Εσθονία",
 "Λιθουανία"
+]
+},
+"pl": {
+"question": "Norwegia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Szwecja",
+"Łotwa",
+"Estonia",
+"Litwa"
 ]
 }
 }
@@ -2162,6 +2324,15 @@
 "Ουρουγουάη",
 "Παναμάς"
 ]
+},
+"pl": {
+"question": "Kolumbia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Argentyna",
+"Chile",
+"Urugwaj",
+"Panama"
+]
 }
 }
 },
@@ -2275,6 +2446,15 @@
 "Βραζιλία",
 "Σουρινάμ",
 "Χιλή"
+]
+},
+"pl": {
+"question": "Urugwaj: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Boliwia",
+"Brazylia",
+"Surinam",
+"Chile"
 ]
 }
 }
@@ -2390,6 +2570,15 @@
 "Βολιβία",
 "Ουρουγουάη"
 ]
+},
+"pl": {
+"question": "Paragwaj: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Kolumbia",
+"Peru",
+"Boliwia",
+"Urugwaj"
+]
 }
 }
 },
@@ -2503,6 +2692,15 @@
 "Σουρινάμ",
 "Βενεζουέλα",
 "Ουρουγουάη"
+]
+},
+"pl": {
+"question": "Boliwia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Peru",
+"Surinam",
+"Wenezuela",
+"Urugwaj"
 ]
 }
 }
@@ -2618,6 +2816,15 @@
 "Βραζιλία",
 "Κολομβία"
 ]
+},
+"pl": {
+"question": "Ekwador: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Wenezuela",
+"Boliwia",
+"Brazylia",
+"Kolumbia"
+]
 }
 }
 },
@@ -2731,6 +2938,15 @@
 "Γουιάνα",
 "Σουρινάμ",
 "Αργεντινή"
+]
+},
+"pl": {
+"question": "Wenezuela: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Ekwador",
+"Gujana",
+"Surinam",
+"Argentyna"
 ]
 }
 }
@@ -2846,6 +3062,15 @@
 "Ονδούρα",
 "Παναμάς"
 ]
+},
+"pl": {
+"question": "Gwatemala: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Nikaragua",
+"Kostaryka",
+"Honduras",
+"Panama"
+]
 }
 }
 },
@@ -2959,6 +3184,15 @@
 "Ονδούρα",
 "Ελ Σαλβαδόρ",
 "Γουατεμάλα"
+]
+},
+"pl": {
+"question": "Kostaryka: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Nikaragua",
+"Honduras",
+"Salwador",
+"Gwatemala"
 ]
 }
 }
@@ -3074,6 +3308,15 @@
 "Βιετνάμ",
 "Λάος"
 ]
+},
+"pl": {
+"question": "Tajlandia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Indonezja",
+"Brunei",
+"Wietnam",
+"Laos"
+]
 }
 }
 },
@@ -3187,6 +3430,15 @@
 "Καμπότζη",
 "Ταϊλάνδη",
 "Τατζικιστάν"
+]
+},
+"pl": {
+"question": "Wietnam: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Mjanma (Birma)",
+"Kambodża",
+"Tajlandia",
+"Tadżykistan"
 ]
 }
 }
@@ -3302,6 +3554,15 @@
 "Ταϊλάνδη",
 "Μιανμάρ (Βιρμανία)"
 ]
+},
+"pl": {
+"question": "Malezja: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Laos",
+"Timor Wschodni",
+"Tajlandia",
+"Mjanma (Birma)"
+]
 }
 }
 },
@@ -3415,6 +3676,15 @@
 "Μπουτάν",
 "Νεπάλ",
 "Ιράν"
+]
+},
+"pl": {
+"question": "Bangladesz: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Mjanma (Birma)",
+"Bhutan",
+"Nepal",
+"Iran"
 ]
 }
 }
@@ -3530,6 +3800,15 @@
 "Μπανγκλαντές",
 "Βιετνάμ"
 ]
+},
+"pl": {
+"question": "Laos: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Malezja",
+"Nepal",
+"Bangladesz",
+"Wietnam"
+]
 }
 }
 },
@@ -3643,6 +3922,15 @@
 "Ταϊλάνδη",
 "Μιανμάρ (Βιρμανία)",
 "Τιμόρ-Λέστε"
+]
+},
+"pl": {
+"question": "Kambodża: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Malezja",
+"Tajlandia",
+"Mjanma (Birma)",
+"Timor Wschodni"
 ]
 }
 }
@@ -3758,6 +4046,15 @@
 "Ουγκάντα",
 "Μπουρούντι"
 ]
+},
+"pl": {
+"question": "Kenia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Zambia",
+"Erytrea",
+"Uganda",
+"Burundi"
+]
 }
 }
 },
@@ -3871,6 +4168,15 @@
 "Αιθιοπία",
 "Ζιμπάμπουε",
 "Ναμίμπια"
+]
+},
+"pl": {
+"question": "Tanzania: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Mozambik",
+"Etiopia",
+"Zimbabwe",
+"Namibia"
 ]
 }
 }
@@ -3986,6 +4292,15 @@
 "Μπουρκίνα Φάσο",
 "Καμερούν"
 ]
+},
+"pl": {
+"question": "Nigeria: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Mali",
+"Togo",
+"Burkina Faso",
+"Kamerun"
+]
 }
 }
 },
@@ -4099,6 +4414,15 @@
 "Τόγκο",
 "Νίγηρας",
 "Μάλι"
+]
+},
+"pl": {
+"question": "Ghana: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Benin",
+"Togo",
+"Niger",
+"Mali"
 ]
 }
 }
@@ -4214,6 +4538,15 @@
 "Γκάμπια",
 "Νίγηρας"
 ]
+},
+"pl": {
+"question": "Senegal: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Liberia",
+"Wybrzeże Kości Słoniowej",
+"Gambia",
+"Niger"
+]
 }
 }
 },
@@ -4327,6 +4660,15 @@
 "Ζάμπια",
 "Μαλάουι",
 "Τανζανία"
+]
+},
+"pl": {
+"question": "Republika Południowej Afryki: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Botswana",
+"Zambia",
+"Malawi",
+"Tanzania"
 ]
 }
 }
@@ -4442,6 +4784,15 @@
 "Μαλάουι",
 "Αγκόλα"
 ]
+},
+"pl": {
+"question": "Namibia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Eswatini",
+"Lesotho",
+"Malawi",
+"Angola"
+]
 }
 }
 },
@@ -4555,6 +4906,15 @@
 "Ζάμπια",
 "Μαλάουι",
 "Λεσότο"
+]
+},
+"pl": {
+"question": "Zimbabwe: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Tanzania",
+"Zambia",
+"Malawi",
+"Lesotho"
 ]
 }
 }
@@ -4670,6 +5030,15 @@
 "Λιβύη",
 "Νίγηρας"
 ]
+},
+"pl": {
+"question": "Tunezja: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Egipt",
+"Mauretania",
+"Libia",
+"Niger"
+]
 }
 }
 },
@@ -4783,6 +5152,15 @@
 "Αίγυπτος",
 "Σενεγάλη",
 "Νιγηρία"
+]
+},
+"pl": {
+"question": "Algieria: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Tunezja",
+"Egipt",
+"Senegal",
+"Nigeria"
 ]
 }
 }
@@ -4898,6 +5276,15 @@
 "Ρουμανία",
 "Λιθουανία"
 ]
+},
+"pl": {
+"question": "Polska: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Austria",
+"Węgry",
+"Rumunia",
+"Litwa"
+]
 }
 }
 },
@@ -5011,6 +5398,15 @@
 "Σλοβακία",
 "Σλοβενία",
 "Λευκορωσία"
+]
+},
+"pl": {
+"question": "Czechy: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Węgry",
+"Słowacja",
+"Słowenia",
+"Białoruś"
 ]
 }
 }
@@ -5126,6 +5522,15 @@
 "Ρουμανία",
 "Ιταλία"
 ]
+},
+"pl": {
+"question": "Węgry: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Polska",
+"Czechy",
+"Rumunia",
+"Włochy"
+]
 }
 }
 },
@@ -5239,6 +5644,15 @@
 "Βοσνία - Ερζεγοβίνη",
 "Βόρεια Μακεδονία",
 "Κροατία"
+]
+},
+"pl": {
+"question": "Rumunia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Bułgaria",
+"Bośnia i Hercegowina",
+"Macedonia Północna",
+"Chorwacja"
 ]
 }
 }
@@ -5354,6 +5768,15 @@
 "Αλβανία",
 "Ελλάδα"
 ]
+},
+"pl": {
+"question": "Bułgaria: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Czarnogóra",
+"Bośnia i Hercegowina",
+"Albania",
+"Grecja"
+]
 }
 }
 },
@@ -5467,6 +5890,15 @@
 "Αλβανία",
 "Ιταλία",
 "Βατικανό"
+]
+},
+"pl": {
+"question": "Grecja: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Hiszpania",
+"Albania",
+"Włochy",
+"Watykan"
 ]
 }
 }
@@ -5582,6 +6014,15 @@
 "Σλοβενία",
 "Ρουμανία"
 ]
+},
+"pl": {
+"question": "Chorwacja: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Macedonia Północna",
+"Bułgaria",
+"Słowenia",
+"Rumunia"
+]
 }
 }
 },
@@ -5695,6 +6136,15 @@
 "Εσθονία",
 "Λετονία",
 "Λιθουανία"
+]
+},
+"pl": {
+"question": "Finlandia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Szwecja",
+"Estonia",
+"Łotwa",
+"Litwa"
 ]
 }
 }
@@ -5810,6 +6260,15 @@
 "Λουξεμβούργο",
 "Γερμανία"
 ]
+},
+"pl": {
+"question": "Dania: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Holandia",
+"Szwajcaria",
+"Luksemburg",
+"Niemcy"
+]
 }
 }
 },
@@ -5923,6 +6382,15 @@
 "Φινλανδία",
 "Λετονία",
 "Ηνωμένο Βασίλειο"
+]
+},
+"pl": {
+"question": "Szwecja: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Polska",
+"Finlandia",
+"Łotwa",
+"Wielka Brytania"
 ]
 }
 }
@@ -6038,6 +6506,15 @@
 "Βουλγαρία",
 "Λίβανος"
 ]
+},
+"pl": {
+"question": "Turcja: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Kuwejt",
+"Arabia Saudyjska",
+"Bułgaria",
+"Liban"
+]
 }
 }
 },
@@ -6151,6 +6628,15 @@
 "Ομάν",
 "Υεμένη",
 "Λίβανος"
+]
+},
+"pl": {
+"question": "Irak: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Iran",
+"Oman",
+"Jemen",
+"Liban"
 ]
 }
 }
@@ -6266,6 +6752,15 @@
 "Ιράν",
 "Υεμένη"
 ]
+},
+"pl": {
+"question": "Arabia Saudyjska: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Turcja",
+"Liban",
+"Iran",
+"Jemen"
+]
 }
 }
 },
@@ -6379,6 +6874,15 @@
 "Ηνωμένο Βασίλειο",
 "Λετονία",
 "Εσθονία"
+]
+},
+"pl": {
+"question": "Irlandia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Norwegia",
+"Wielka Brytania",
+"Łotwa",
+"Estonia"
 ]
 }
 }
@@ -6494,6 +6998,15 @@
 "Σαουδική Αραβία",
 "Ιορδανία"
 ]
+},
+"pl": {
+"question": "Kuwejt: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Oman",
+"Zjednoczone Emiraty Arabskie",
+"Arabia Saudyjska",
+"Jordania"
+]
 }
 }
 },
@@ -6607,6 +7120,15 @@
 "Σλοβενία",
 "Μολδαβία",
 "Λιχτενστάιν"
+]
+},
+"pl": {
+"question": "Słowacja: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Polska",
+"Słowenia",
+"Mołdawia",
+"Liechtenstein"
 ]
 }
 }
@@ -6722,6 +7244,15 @@
 "Νορβηγία",
 "Λετονία"
 ]
+},
+"pl": {
+"question": "Litwa: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Estonia",
+"Finlandia",
+"Norwegia",
+"Łotwa"
+]
 }
 }
 },
@@ -6835,6 +7366,15 @@
 "Σουρινάμ",
 "Αργεντινή",
 "Περού"
+]
+},
+"pl": {
+"question": "Gujana: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Boliwia",
+"Surinam",
+"Argentyna",
+"Peru"
 ]
 }
 }
@@ -6950,6 +7490,15 @@
 "Γουιάνα",
 "Βολιβία"
 ]
+},
+"pl": {
+"question": "Surinam: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Kolumbia",
+"Peru",
+"Gujana",
+"Boliwia"
+]
 }
 }
 },
@@ -7063,6 +7612,15 @@
 "Μπελίζ",
 "Κόστα Ρίκα",
 "Παναμάς"
+]
+},
+"pl": {
+"question": "Honduras: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Salwador",
+"Belize",
+"Kostaryka",
+"Panama"
 ]
 }
 }
@@ -7178,6 +7736,15 @@
 "Ελ Σαλβαδόρ",
 "Κόστα Ρίκα"
 ]
+},
+"pl": {
+"question": "Nikaragua: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Panama",
+"Gwatemala",
+"Salwador",
+"Kostaryka"
+]
 }
 }
 },
@@ -7291,6 +7858,15 @@
 "Γουατεμάλα",
 "Νικαράγουα",
 "Κόστα Ρίκα"
+]
+},
+"pl": {
+"question": "Salwador: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Belize",
+"Gwatemala",
+"Nikaragua",
+"Kostaryka"
 ]
 }
 }
@@ -7406,6 +7982,15 @@
 "Γουατεμάλα",
 "Παναμάς"
 ]
+},
+"pl": {
+"question": "Belize: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Honduras",
+"Salwador",
+"Gwatemala",
+"Panama"
+]
 }
 }
 },
@@ -7519,6 +8104,15 @@
 "Τατζικιστάν",
 "Μογγολία",
 "Μπουτάν"
+]
+},
+"pl": {
+"question": "Kazachstan: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Uzbekistan",
+"Tadżykistan",
+"Mongolia",
+"Bhutan"
 ]
 }
 }
@@ -7634,6 +8228,15 @@
 "Τουρκία",
 "Τατζικιστάν"
 ]
+},
+"pl": {
+"question": "Uzbekistan: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Iran",
+"Mjanma (Birma)",
+"Turcja",
+"Tadżykistan"
+]
 }
 }
 },
@@ -7747,6 +8350,15 @@
 "Καζακστάν",
 "Λάος",
 "Μπουτάν"
+]
+},
+"pl": {
+"question": "Kirgistan: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Turkmenistan",
+"Kazachstan",
+"Laos",
+"Bhutan"
 ]
 }
 }
@@ -7862,6 +8474,15 @@
 "Κιργιστάν",
 "Μιανμάρ (Βιρμανία)"
 ]
+},
+"pl": {
+"question": "Tadżykistan: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Turkmenistan",
+"Kazachstan",
+"Kirgistan",
+"Mjanma (Birma)"
+]
 }
 }
 },
@@ -7975,6 +8596,15 @@
 "Κιργιστάν",
 "Τατζικιστάν",
 "Ιράκ"
+]
+},
+"pl": {
+"question": "Turkmenistan: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Iran",
+"Kirgistan",
+"Tadżykistan",
+"Irak"
 ]
 }
 }
@@ -8090,6 +8720,15 @@
 "Μπανγκλαντές",
 "Τουρκμενιστάν"
 ]
+},
+"pl": {
+"question": "Afganistan: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Bhutan",
+"Nepal",
+"Bangladesz",
+"Turkmenistan"
+]
 }
 }
 },
@@ -8203,6 +8842,15 @@
 "Υεμένη",
 "Ιράκ",
 "Κουβέιτ"
+]
+},
+"pl": {
+"question": "Oman: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Jordania",
+"Jemen",
+"Irak",
+"Kuwejt"
 ]
 }
 }
@@ -8318,6 +8966,15 @@
 "Μαλαισία",
 "Βιετνάμ"
 ]
+},
+"pl": {
+"question": "Brunei: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Indonezja",
+"Tajlandia",
+"Malezja",
+"Wietnam"
+]
 }
 }
 },
@@ -8431,6 +9088,15 @@
 "Φιλιππίνες",
 "Φίτζι",
 "Νέα Ζηλανδία"
+]
+},
+"pl": {
+"question": "Papua-Nowa Gwinea: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Indonezja",
+"Filipiny",
+"Fidżi",
+"Nowa Zelandia"
 ]
 }
 }
@@ -8546,6 +9212,15 @@
 "Λάος",
 "Ινδονησία"
 ]
+},
+"pl": {
+"question": "Timor Wschodni: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Malezja",
+"Brunei",
+"Laos",
+"Indonezja"
+]
 }
 }
 },
@@ -8659,6 +9334,15 @@
 "Νίγηρας",
 "Ακτή Ελεφαντοστού",
 "Μάλι"
+]
+},
+"pl": {
+"question": "Benin: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Ghana",
+"Niger",
+"Wybrzeże Kości Słoniowej",
+"Mali"
 ]
 }
 }
@@ -8774,6 +9458,15 @@
 "Μπενίν",
 "Ακτή Ελεφαντοστού"
 ]
+},
+"pl": {
+"question": "Togo: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Niger",
+"Nigeria",
+"Benin",
+"Wybrzeże Kości Słoniowej"
+]
 }
 }
 },
@@ -8887,6 +9580,15 @@
 "Σενεγάλη",
 "Μαυριτανία",
 "Νίγηρας"
+]
+},
+"pl": {
+"question": "Wybrzeże Kości Słoniowej: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Liberia",
+"Senegal",
+"Mauretania",
+"Niger"
 ]
 }
 }
@@ -9002,6 +9704,15 @@
 "Γκάνα",
 "Σιέρα Λεόνε"
 ]
+},
+"pl": {
+"question": "Gwinea: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Gambia",
+"Niger",
+"Ghana",
+"Sierra Leone"
+]
 }
 }
 },
@@ -9115,6 +9826,15 @@
 "Γκαμπόν",
 "Κονγκό - Κινσάσα",
 "Λιβύη"
+]
+},
+"pl": {
+"question": "Kamerun: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Angola",
+"Gabon",
+"Demokratyczna Republika Konga",
+"Libia"
 ]
 }
 }
@@ -9230,6 +9950,15 @@
 "Κονγκό - Μπραζαβίλ",
 "Αγκόλα"
 ]
+},
+"pl": {
+"question": "Gabon: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Czad",
+"Demokratyczna Republika Konga",
+"Kongo",
+"Angola"
+]
 }
 }
 },
@@ -9343,6 +10072,15 @@
 "Τσαντ",
 "Γκαμπόν",
 "Καμερούν"
+]
+},
+"pl": {
+"question": "Demokratyczna Republika Konga: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Rwanda",
+"Czad",
+"Gabon",
+"Kamerun"
 ]
 }
 }
@@ -9458,6 +10196,15 @@
 "Ζάμπια",
 "Μπουρούντι"
 ]
+},
+"pl": {
+"question": "Rwanda: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Mozambik",
+"Malawi",
+"Zambia",
+"Burundi"
+]
 }
 }
 },
@@ -9571,6 +10318,15 @@
 "Τανζανία",
 "Μοζαμβίκη",
 "Μαλάουι"
+]
+},
+"pl": {
+"question": "Uganda: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Zambia",
+"Tanzania",
+"Mozambik",
+"Malawi"
 ]
 }
 }
@@ -9686,6 +10442,15 @@
 "Μοζαμβίκη",
 "Ουγκάντα"
 ]
+},
+"pl": {
+"question": "Malawi: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Kenia",
+"Rwanda",
+"Mozambik",
+"Uganda"
+]
 }
 }
 },
@@ -9799,6 +10564,15 @@
 "Ρουάντα",
 "Ουγκάντα",
 "Μπουρούντι"
+]
+},
+"pl": {
+"question": "Mozambik: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Malawi",
+"Rwanda",
+"Uganda",
+"Burundi"
 ]
 }
 }
@@ -9914,6 +10688,15 @@
 "Κένυα",
 "Μαλάουι"
 ]
+},
+"pl": {
+"question": "Zambia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Uganda",
+"Rwanda",
+"Kenia",
+"Malawi"
+]
 }
 }
 },
@@ -10027,6 +10810,15 @@
 "Ζιμπάμπουε",
 "Λεσότο",
 "Αγκόλα"
+]
+},
+"pl": {
+"question": "Botswana: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Eswatini",
+"Zimbabwe",
+"Lesotho",
+"Angola"
 ]
 }
 }
@@ -10142,6 +10934,15 @@
 "Ζάμπια",
 "Κεντροαφρικανική Δημοκρατία"
 ]
+},
+"pl": {
+"question": "Angola: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Kamerun",
+"Gabon",
+"Zambia",
+"Republika Środkowoafrykańska"
+]
 }
 }
 },
@@ -10255,6 +11056,15 @@
 "Ισημερινή Γουινέα",
 "Κονγκό - Κινσάσα",
 "Κονγκό - Μπραζαβίλ"
+]
+},
+"pl": {
+"question": "Czad: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Niger",
+"Gwinea Równikowa",
+"Demokratyczna Republika Konga",
+"Kongo"
 ]
 }
 }
@@ -10370,6 +11180,15 @@
 "Γκαμπόν",
 "Καμερούν"
 ]
+},
+"pl": {
+"question": "Republika Środkowoafrykańska: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Angola",
+"Gwinea Równikowa",
+"Gabon",
+"Kamerun"
+]
 }
 }
 },
@@ -10483,6 +11302,15 @@
 "Τζιμπουτί",
 "Τανζανία",
 "Λιβύη"
+]
+},
+"pl": {
+"question": "Etiopia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Uganda",
+"Dżibuti",
+"Tanzania",
+"Libia"
 ]
 }
 }
@@ -10598,6 +11426,15 @@
 "Τζιμπουτί",
 "Τανζανία"
 ]
+},
+"pl": {
+"question": "Erytrea: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Kenia",
+"Zimbabwe",
+"Dżibuti",
+"Tanzania"
+]
 }
 }
 },
@@ -10711,6 +11548,15 @@
 "Γουινέα",
 "Ακτή Ελεφαντοστού",
 "Γκάμπια"
+]
+},
+"pl": {
+"question": "Mauretania: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Mali",
+"Gwinea",
+"Wybrzeże Kości Słoniowej",
+"Gambia"
 ]
 }
 }
@@ -10826,6 +11672,15 @@
 "Μάλι",
 "Σιέρα Λεόνε"
 ]
+},
+"pl": {
+"question": "Liberia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Senegal",
+"Gwinea Bissau",
+"Mali",
+"Sierra Leone"
+]
 }
 }
 },
@@ -10939,6 +11794,15 @@
 "Λετονία",
 "Νορβηγία",
 "Λιθουανία"
+]
+},
+"pl": {
+"question": "Estonia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Finlandia",
+"Łotwa",
+"Norwegia",
+"Litwa"
 ]
 }
 }
@@ -11054,6 +11918,15 @@
 "Εσθονία",
 "Ηνωμένο Βασίλειο"
 ]
+},
+"pl": {
+"question": "Łotwa: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Finlandia",
+"Norwegia",
+"Estonia",
+"Wielka Brytania"
+]
 }
 }
 },
@@ -11167,6 +12040,15 @@
 "Σλοβακία",
 "Τσεχία",
 "Μαυροβούνιο"
+]
+},
+"pl": {
+"question": "Słowenia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Chorwacja",
+"Słowacja",
+"Czechy",
+"Czarnogóra"
 ]
 }
 }
@@ -11282,6 +12164,15 @@
 "Ουγγαρία",
 "Ρουμανία"
 ]
+},
+"pl": {
+"question": "Mołdawia: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Białoruś",
+"Bułgaria",
+"Węgry",
+"Rumunia"
+]
 }
 }
 },
@@ -11395,6 +12286,15 @@
 "Βόρεια Μακεδονία",
 "Κροατία",
 "Βοσνία - Ερζεγοβίνη"
+]
+},
+"pl": {
+"question": "Albania: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Bułgaria",
+"Macedonia Północna",
+"Chorwacja",
+"Bośnia i Hercegowina"
 ]
 }
 }
@@ -11510,6 +12410,15 @@
 "Βουλγαρία",
 "Ρουμανία"
 ]
+},
+"pl": {
+"question": "Macedonia Północna: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Bośnia i Hercegowina",
+"Czarnogóra",
+"Bułgaria",
+"Rumunia"
+]
 }
 }
 },
@@ -11623,6 +12532,15 @@
 "Ελβετία",
 "Μονακό",
 "Κάτω Χώρες"
+]
+},
+"pl": {
+"question": "Luksemburg: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Belgia",
+"Szwajcaria",
+"Monako",
+"Holandia"
 ]
 }
 }
@@ -11738,6 +12656,15 @@
 "Βόρεια Μακεδονία",
 "Μαυροβούνιο"
 ]
+},
+"pl": {
+"question": "Bośnia i Hercegowina: który z tych krajów graniczy z tym krajem?",
+"options": [
+"Bułgaria",
+"Rumunia",
+"Macedonia Północna",
+"Czarnogóra"
+]
 }
 }
 },
@@ -11851,6 +12778,15 @@
 "Πορτογαλικά",
 "Ισπανικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Brazylia: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Portugalski",
+"Hiszpański",
+"Angielski"
 ]
 }
 }
@@ -11966,6 +12902,15 @@
 "Ισπανικά",
 "Αγγλικά"
 ]
+},
+"pl": {
+"question": "Kuba: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Hiszpański",
+"Angielski"
+]
 }
 }
 },
@@ -12079,6 +13024,15 @@
 "Πορτογαλικά",
 "Γαλλικά",
 "Ολλανδικά"
+]
+},
+"pl": {
+"question": "Kolumbia: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Hiszpański",
+"Portugalski",
+"Francuski",
+"Niderlandzki"
 ]
 }
 }
@@ -12194,6 +13148,15 @@
 "Αγγλικά",
 "Ισπανικά"
 ]
+},
+"pl": {
+"question": "Peru: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Angielski",
+"Hiszpański"
+]
 }
 }
 },
@@ -12307,6 +13270,15 @@
 "Αραβικά",
 "Τουρκικά",
 "Ουρντού"
+]
+},
+"pl": {
+"question": "Egipt: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Perski",
+"Arabski",
+"Turecki",
+"Urdu"
 ]
 }
 }
@@ -12422,6 +13394,15 @@
 "Γερμανικά",
 "Αγγλικά"
 ]
+},
+"pl": {
+"question": "Austria: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Włoski",
+"Hiszpański",
+"Niemiecki",
+"Angielski"
+]
 }
 }
 },
@@ -12535,6 +13516,15 @@
 "Πορτογαλικά",
 "Ισπανικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Senegal: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Portugalski",
+"Hiszpański",
+"Angielski"
 ]
 }
 }
@@ -12650,6 +13640,15 @@
 "Ουρντού",
 "Αραβικά"
 ]
+},
+"pl": {
+"question": "Arabia Saudyjska: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Perski",
+"Turecki",
+"Urdu",
+"Arabski"
+]
 }
 }
 },
@@ -12763,6 +13762,15 @@
 "Πορτογαλικά",
 "Ισπανικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Mozambik: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Portugalski",
+"Hiszpański",
+"Angielski"
 ]
 }
 }
@@ -12878,6 +13886,15 @@
 "Πορτογαλικά",
 "Αγγλικά"
 ]
+},
+"pl": {
+"question": "Angola: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Hiszpański",
+"Portugalski",
+"Angielski"
+]
 }
 }
 },
@@ -12991,6 +14008,15 @@
 "Ισπανικά",
 "Αγγλικά",
 "Ολλανδικά"
+]
+},
+"pl": {
+"question": "Republika Zielonego Przylądka: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Hiszpański",
+"Angielski",
+"Niderlandzki"
 ]
 }
 }
@@ -13106,6 +14132,15 @@
 "Αγγλικά",
 "Ισπανικά"
 ]
+},
+"pl": {
+"question": "Ekwador: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Angielski",
+"Hiszpański"
+]
 }
 }
 },
@@ -13219,6 +14254,15 @@
 "Γαλλικά",
 "Ισπανικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Wybrzeże Kości Słoniowej: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Hiszpański",
+"Angielski"
 ]
 }
 }
@@ -13334,6 +14378,15 @@
 "Γαλλικά",
 "Αγγλικά"
 ]
+},
+"pl": {
+"question": "Haiti: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Hiszpański",
+"Francuski",
+"Angielski"
+]
 }
 }
 },
@@ -13447,6 +14500,15 @@
 "Πορτογαλικά",
 "Ισπανικά",
 "Ολλανδικά"
+]
+},
+"pl": {
+"question": "Kamerun: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Portugalski",
+"Hiszpański",
+"Niderlandzki"
 ]
 }
 }
@@ -13562,6 +14624,15 @@
 "Αγγλικά",
 "Γαλλικά"
 ]
+},
+"pl": {
+"question": "Madagaskar: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Hiszpański",
+"Angielski",
+"Francuski"
+]
 }
 }
 },
@@ -13675,6 +14746,15 @@
 "Αγγλικά",
 "Γαλλικά",
 "Ισπανικά"
+]
+},
+"pl": {
+"question": "Ghana: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Angielski",
+"Francuski",
+"Hiszpański"
 ]
 }
 }
@@ -13790,6 +14870,15 @@
 "Αγγλικά",
 "Ισπανικά"
 ]
+},
+"pl": {
+"question": "Nigeria: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Angielski",
+"Hiszpański"
+]
 }
 }
 },
@@ -13903,6 +14992,15 @@
 "Πορτογαλικά",
 "Γαλλικά",
 "Ισπανικά"
+]
+},
+"pl": {
+"question": "Kenia: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Angielski",
+"Portugalski",
+"Francuski",
+"Hiszpański"
 ]
 }
 }
@@ -14018,6 +15116,15 @@
 "Αγγλικά",
 "Γαλλικά"
 ]
+},
+"pl": {
+"question": "Demokratyczna Republika Konga: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Hiszpański",
+"Angielski",
+"Francuski"
+]
 }
 }
 },
@@ -14131,6 +15238,15 @@
 "Αραβικά",
 "Τουρκικά",
 "Ουρντού"
+]
+},
+"pl": {
+"question": "Jordania: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Perski",
+"Arabski",
+"Turecki",
+"Urdu"
 ]
 }
 }
@@ -14246,6 +15362,15 @@
 "Αραβικά",
 "Ουρντού"
 ]
+},
+"pl": {
+"question": "Tunezja: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Perski",
+"Turecki",
+"Arabski",
+"Urdu"
+]
 }
 }
 },
@@ -14359,6 +15484,15 @@
 "Περσικά",
 "Τουρκικά",
 "Ουρντού"
+]
+},
+"pl": {
+"question": "Libia: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Arabski",
+"Perski",
+"Turecki",
+"Urdu"
 ]
 }
 }
@@ -14474,6 +15608,15 @@
 "Ουρντού",
 "Αραβικά"
 ]
+},
+"pl": {
+"question": "Katar: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Perski",
+"Turecki",
+"Urdu",
+"Arabski"
+]
 }
 }
 },
@@ -14587,6 +15730,15 @@
 "Ισπανικά",
 "Γαλλικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Kostaryka: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Hiszpański",
+"Francuski",
+"Angielski"
 ]
 }
 }
@@ -14702,6 +15854,15 @@
 "Αραβικά",
 "Ουρντού"
 ]
+},
+"pl": {
+"question": "Liban: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Perski",
+"Turecki",
+"Arabski",
+"Urdu"
+]
 }
 }
 },
@@ -14815,6 +15976,15 @@
 "Γαλλικά",
 "Ισπανικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Gwinea Bissau: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Hiszpański",
+"Angielski"
 ]
 }
 }
@@ -14930,6 +16100,15 @@
 "Αγγλικά",
 "Πορτογαλικά"
 ]
+},
+"pl": {
+"question": "Wyspy Świętego Tomasza i Książęca: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Hiszpański",
+"Angielski",
+"Portugalski"
+]
 }
 }
 },
@@ -15043,6 +16222,15 @@
 "Πορτογαλικά",
 "Ισπανικά",
 "Ολλανδικά"
+]
+},
+"pl": {
+"question": "Timor Wschodni: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Portugalski",
+"Hiszpański",
+"Niderlandzki"
 ]
 }
 }
@@ -15158,6 +16346,15 @@
 "Ισπανικά",
 "Γερμανικά"
 ]
+},
+"pl": {
+"question": "Gwinea Równikowa: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Angielski",
+"Niderlandzki",
+"Hiszpański",
+"Niemiecki"
+]
 }
 }
 },
@@ -15271,6 +16468,15 @@
 "Πορτογαλικά",
 "Ισπανικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Benin: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Portugalski",
+"Hiszpański",
+"Angielski"
 ]
 }
 }
@@ -15386,6 +16592,15 @@
 "Αγγλικά",
 "Γαλλικά"
 ]
+},
+"pl": {
+"question": "Togo: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Hiszpański",
+"Angielski",
+"Francuski"
+]
 }
 }
 },
@@ -15499,6 +16714,15 @@
 "Γαλλικά",
 "Ισπανικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Gabon: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Hiszpański",
+"Angielski"
 ]
 }
 }
@@ -15614,6 +16838,15 @@
 "Γαλλικά",
 "Αγγλικά"
 ]
+},
+"pl": {
+"question": "Czad: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Hiszpański",
+"Francuski",
+"Angielski"
+]
 }
 }
 },
@@ -15727,6 +16960,15 @@
 "Πορτογαλικά",
 "Ισπανικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Republika Środkowoafrykańska: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Portugalski",
+"Hiszpański",
+"Angielski"
 ]
 }
 }
@@ -15842,6 +17084,15 @@
 "Αγγλικά",
 "Γαλλικά"
 ]
+},
+"pl": {
+"question": "Kongo: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Hiszpański",
+"Angielski",
+"Francuski"
+]
 }
 }
 },
@@ -15955,6 +17206,15 @@
 "Αγγλικά",
 "Γαλλικά",
 "Ισπανικά"
+]
+},
+"pl": {
+"question": "Zambia: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Angielski",
+"Francuski",
+"Hiszpański"
 ]
 }
 }
@@ -16070,6 +17330,15 @@
 "Αγγλικά",
 "Ισπανικά"
 ]
+},
+"pl": {
+"question": "Liberia: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Angielski",
+"Hiszpański"
+]
 }
 }
 },
@@ -16183,6 +17452,15 @@
 "Πορτογαλικά",
 "Γαλλικά",
 "Ισπανικά"
+]
+},
+"pl": {
+"question": "Gujana: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Angielski",
+"Portugalski",
+"Francuski",
+"Hiszpański"
 ]
 }
 }
@@ -16298,6 +17576,15 @@
 "Ισπανικά",
 "Αγγλικά"
 ]
+},
+"pl": {
+"question": "Fidżi: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Hiszpański",
+"Angielski"
+]
 }
 }
 },
@@ -16411,6 +17698,15 @@
 "Αγγλικά",
 "Γαλλικά",
 "Ισπανικά"
+]
+},
+"pl": {
+"question": "Papua-Nowa Gwinea: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Angielski",
+"Francuski",
+"Hiszpański"
 ]
 }
 }
@@ -16526,6 +17822,15 @@
 "Αγγλικά",
 "Ισπανικά"
 ]
+},
+"pl": {
+"question": "Singapur: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Angielski",
+"Hiszpański"
+]
 }
 }
 },
@@ -16639,6 +17944,15 @@
 "Αγγλικά",
 "Γαλλικά",
 "Ισπανικά"
+]
+},
+"pl": {
+"question": "Surinam: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Niderlandzki",
+"Angielski",
+"Francuski",
+"Hiszpański"
 ]
 }
 }
@@ -16754,6 +18068,15 @@
 "Ουρντού",
 "Αραβικά"
 ]
+},
+"pl": {
+"question": "Mauretania: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Perski",
+"Turecki",
+"Urdu",
+"Arabski"
+]
 }
 }
 },
@@ -16867,6 +18190,15 @@
 "Αραβικά",
 "Τουρκικά",
 "Ουρντού"
+]
+},
+"pl": {
+"question": "Oman: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Perski",
+"Arabski",
+"Turecki",
+"Urdu"
 ]
 }
 }
@@ -16982,6 +18314,15 @@
 "Γερμανικά",
 "Αγγλικά"
 ]
+},
+"pl": {
+"question": "Belgia: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Włoski",
+"Hiszpański",
+"Niemiecki",
+"Angielski"
+]
 }
 }
 },
@@ -17095,6 +18436,15 @@
 "Ιταλικά",
 "Ισπανικά",
 "Αγγλικά"
+]
+},
+"pl": {
+"question": "Luksemburg: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Niemiecki",
+"Włoski",
+"Hiszpański",
+"Angielski"
 ]
 }
 }
@@ -17210,6 +18560,15 @@
 "Ολλανδικά",
 "Ιταλικά"
 ]
+},
+"pl": {
+"question": "Szwajcaria: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Hiszpański",
+"Portugalski",
+"Niderlandzki",
+"Włoski"
+]
 }
 }
 },
@@ -17323,6 +18682,15 @@
 "Ιταλικά",
 "Πορτογαλικά",
 "Ολλανδικά"
+]
+},
+"pl": {
+"question": "San Marino: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Hiszpański",
+"Włoski",
+"Portugalski",
+"Niderlandzki"
 ]
 }
 }
@@ -17438,6 +18806,15 @@
 "Γαλλικά",
 "Ολλανδικά"
 ]
+},
+"pl": {
+"question": "Vanuatu: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Hiszpański",
+"Francuski",
+"Niderlandzki"
+]
 }
 }
 },
@@ -17551,6 +18928,15 @@
 "Πορτογαλικά",
 "Ισπανικά",
 "Ολλανδικά"
+]
+},
+"pl": {
+"question": "Seszele: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Francuski",
+"Portugalski",
+"Hiszpański",
+"Niderlandzki"
 ]
 }
 }
@@ -17666,6 +19052,15 @@
 "Ολλανδικά",
 "Αγγλικά"
 ]
+},
+"pl": {
+"question": "Belize: który z tych języków jest tam językiem urzędowym?",
+"options": [
+"Portugalski",
+"Francuski",
+"Niderlandzki",
+"Angielski"
+]
 }
 }
 },
@@ -17779,6 +19174,15 @@
 "Νότια Αμερική",
 "Ωκεανία",
 "Ασία"
+]
+},
+"pl": {
+"question": "Brazylia: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Południowa",
+"Oceania",
+"Azja"
 ]
 }
 }
@@ -17894,6 +19298,15 @@
 "Νότια Αμερική",
 "Ασία"
 ]
+},
+"pl": {
+"question": "Peru: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Ameryka Północna",
+"Ameryka Południowa",
+"Azja"
+]
 }
 }
 },
@@ -18007,6 +19420,15 @@
 "Νότια Αμερική",
 "Ευρώπη",
 "Αφρική"
+]
+},
+"pl": {
+"question": "Kanada: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Ameryka Południowa",
+"Europa",
+"Afryka"
 ]
 }
 }
@@ -18122,6 +19544,15 @@
 "Ασία",
 "Βόρεια Αμερική"
 ]
+},
+"pl": {
+"question": "Meksyk: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Południowa",
+"Azja",
+"Ameryka Północna"
+]
 }
 }
 },
@@ -18235,6 +19666,15 @@
 "Ασία",
 "Βόρεια Αμερική",
 "Ευρώπη"
+]
+},
+"pl": {
+"question": "Japonia: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Azja",
+"Ameryka Północna",
+"Europa"
 ]
 }
 }
@@ -18350,6 +19790,15 @@
 "Ασία",
 "Ευρώπη"
 ]
+},
+"pl": {
+"question": "Tajlandia: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Ameryka Południowa",
+"Azja",
+"Europa"
+]
 }
 }
 },
@@ -18463,6 +19912,15 @@
 "Ευρώπη",
 "Ωκεανία",
 "Νότια Αμερική"
+]
+},
+"pl": {
+"question": "Wietnam: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Europa",
+"Oceania",
+"Ameryka Południowa"
 ]
 }
 }
@@ -18578,6 +20036,15 @@
 "Ασία",
 "Αφρική"
 ]
+},
+"pl": {
+"question": "Kenia: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Ameryka Południowa",
+"Azja",
+"Afryka"
+]
 }
 }
 },
@@ -18691,6 +20158,15 @@
 "Αφρική",
 "Ευρώπη",
 "Βόρεια Αμερική"
+]
+},
+"pl": {
+"question": "Nigeria: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Afryka",
+"Europa",
+"Ameryka Północna"
 ]
 }
 }
@@ -18806,6 +20282,15 @@
 "Αφρική",
 "Ωκεανία"
 ]
+},
+"pl": {
+"question": "Republika Południowej Afryki: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Ameryka Południowa",
+"Afryka",
+"Oceania"
+]
 }
 }
 },
@@ -18919,6 +20404,15 @@
 "Βόρεια Αμερική",
 "Ασία",
 "Ευρώπη"
+]
+},
+"pl": {
+"question": "Senegal: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Północna",
+"Azja",
+"Europa"
 ]
 }
 }
@@ -19034,6 +20528,15 @@
 "Ασία",
 "Ευρώπη"
 ]
+},
+"pl": {
+"question": "Włochy: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Afryka",
+"Azja",
+"Europa"
+]
 }
 }
 },
@@ -19147,6 +20650,15 @@
 "Ευρώπη",
 "Ωκεανία",
 "Αφρική"
+]
+},
+"pl": {
+"question": "Portugalia: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Europa",
+"Oceania",
+"Afryka"
 ]
 }
 }
@@ -19262,6 +20774,15 @@
 "Ευρώπη",
 "Αφρική"
 ]
+},
+"pl": {
+"question": "Norwegia: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Ameryka Północna",
+"Europa",
+"Afryka"
+]
 }
 }
 },
@@ -19375,6 +20896,15 @@
 "Ασία",
 "Ωκεανία",
 "Βόρεια Αμερική"
+]
+},
+"pl": {
+"question": "Polska: na którym kontynencie leży ten kraj?",
+"options": [
+"Europa",
+"Azja",
+"Oceania",
+"Ameryka Północna"
 ]
 }
 }
@@ -19490,6 +21020,15 @@
 "Ασία",
 "Ωκεανία"
 ]
+},
+"pl": {
+"question": "Australia: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Afryka",
+"Azja",
+"Oceania"
+]
 }
 }
 },
@@ -19603,6 +21142,15 @@
 "Ωκεανία",
 "Ασία",
 "Αφρική"
+]
+},
+"pl": {
+"question": "Nowa Zelandia: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Oceania",
+"Azja",
+"Afryka"
 ]
 }
 }
@@ -19718,6 +21266,15 @@
 "Νότια Αμερική",
 "Ωκεανία"
 ]
+},
+"pl": {
+"question": "Argentyna: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Azja",
+"Ameryka Południowa",
+"Oceania"
+]
 }
 }
 },
@@ -19831,6 +21388,15 @@
 "Αφρική",
 "Νότια Αμερική",
 "Ωκεανία"
+]
+},
+"pl": {
+"question": "Kuba: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Afryka",
+"Ameryka Południowa",
+"Oceania"
 ]
 }
 }
@@ -19946,6 +21512,15 @@
 "Ασία",
 "Ευρώπη"
 ]
+},
+"pl": {
+"question": "Irlandia: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Północna",
+"Azja",
+"Europa"
+]
 }
 }
 },
@@ -20059,6 +21634,15 @@
 "Νότια Αμερική",
 "Ασία",
 "Ευρώπη"
+]
+},
+"pl": {
+"question": "Urugwaj: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Ameryka Południowa",
+"Azja",
+"Europa"
 ]
 }
 }
@@ -20174,6 +21758,15 @@
 "Νότια Αμερική",
 "Ωκεανία"
 ]
+},
+"pl": {
+"question": "Paragwaj: na którym kontynencie leży ten kraj?",
+"options": [
+"Europa",
+"Azja",
+"Ameryka Południowa",
+"Oceania"
+]
 }
 }
 },
@@ -20287,6 +21880,15 @@
 "Αφρική",
 "Ευρώπη",
 "Βόρεια Αμερική"
+]
+},
+"pl": {
+"question": "Ekwador: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Południowa",
+"Afryka",
+"Europa",
+"Ameryka Północna"
 ]
 }
 }
@@ -20402,6 +22004,15 @@
 "Ευρώπη",
 "Νότια Αμερική"
 ]
+},
+"pl": {
+"question": "Boliwia: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Afryka",
+"Europa",
+"Ameryka Południowa"
+]
 }
 }
 },
@@ -20515,6 +22126,15 @@
 "Ασία",
 "Βόρεια Αμερική",
 "Αφρική"
+]
+},
+"pl": {
+"question": "Nepal: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Azja",
+"Ameryka Północna",
+"Afryka"
 ]
 }
 }
@@ -20630,6 +22250,15 @@
 "Ασία",
 "Αφρική"
 ]
+},
+"pl": {
+"question": "Laos: na którym kontynencie leży ten kraj?",
+"options": [
+"Europa",
+"Oceania",
+"Azja",
+"Afryka"
+]
 }
 }
 },
@@ -20743,6 +22372,15 @@
 "Ωκεανία",
 "Ευρώπη",
 "Αφρική"
+]
+},
+"pl": {
+"question": "Mongolia: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Oceania",
+"Europa",
+"Afryka"
 ]
 }
 }
@@ -20858,6 +22496,15 @@
 "Βόρεια Αμερική",
 "Ασία"
 ]
+},
+"pl": {
+"question": "Katar: na którym kontynencie leży ten kraj?",
+"options": [
+"Europa",
+"Oceania",
+"Ameryka Północna",
+"Azja"
+]
 }
 }
 },
@@ -20971,6 +22618,15 @@
 "Ασία",
 "Ευρώπη",
 "Νότια Αμερική"
+]
+},
+"pl": {
+"question": "Sri Lanka: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Azja",
+"Europa",
+"Ameryka Południowa"
 ]
 }
 }
@@ -21086,6 +22742,15 @@
 "Ασία",
 "Νότια Αμερική"
 ]
+},
+"pl": {
+"question": "Bangladesz: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Północna",
+"Azja",
+"Ameryka Południowa"
+]
 }
 }
 },
@@ -21199,6 +22864,15 @@
 "Νότια Αμερική",
 "Ωκεανία",
 "Ασία"
+]
+},
+"pl": {
+"question": "Madagaskar: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Południowa",
+"Oceania",
+"Azja"
 ]
 }
 }
@@ -21314,6 +22988,15 @@
 "Ωκεανία",
 "Αφρική"
 ]
+},
+"pl": {
+"question": "Ghana: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Azja",
+"Oceania",
+"Afryka"
+]
 }
 }
 },
@@ -21427,6 +23110,15 @@
 "Αφρική",
 "Νότια Αμερική",
 "Ασία"
+]
+},
+"pl": {
+"question": "Kamerun: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Afryka",
+"Ameryka Południowa",
+"Azja"
 ]
 }
 }
@@ -21542,6 +23234,15 @@
 "Αφρική",
 "Βόρεια Αμερική"
 ]
+},
+"pl": {
+"question": "Tunezja: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Europa",
+"Afryka",
+"Ameryka Północna"
+]
 }
 }
 },
@@ -21655,6 +23356,15 @@
 "Ωκεανία",
 "Ασία",
 "Αφρική"
+]
+},
+"pl": {
+"question": "Chorwacja: na którym kontynencie leży ten kraj?",
+"options": [
+"Europa",
+"Oceania",
+"Azja",
+"Afryka"
 ]
 }
 }
@@ -21770,6 +23480,15 @@
 "Βόρεια Αμερική",
 "Ευρώπη"
 ]
+},
+"pl": {
+"question": "Rumunia: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Afryka",
+"Ameryka Północna",
+"Europa"
+]
 }
 }
 },
@@ -21883,6 +23602,15 @@
 "Ευρώπη",
 "Ασία",
 "Ωκεανία"
+]
+},
+"pl": {
+"question": "Islandia: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Południowa",
+"Europa",
+"Azja",
+"Oceania"
 ]
 }
 }
@@ -21998,6 +23726,15 @@
 "Ωκεανία",
 "Νότια Αμερική"
 ]
+},
+"pl": {
+"question": "Fidżi: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Ameryka Północna",
+"Oceania",
+"Ameryka Południowa"
+]
 }
 }
 },
@@ -22111,6 +23848,15 @@
 "Νότια Αμερική",
 "Ευρώπη",
 "Αφρική"
+]
+},
+"pl": {
+"question": "Jamajka: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Ameryka Południowa",
+"Europa",
+"Afryka"
 ]
 }
 }
@@ -22226,6 +23972,15 @@
 "Ασία",
 "Βόρεια Αμερική"
 ]
+},
+"pl": {
+"question": "Kostaryka: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Afryka",
+"Azja",
+"Ameryka Północna"
+]
 }
 }
 },
@@ -22339,6 +24094,15 @@
 "Βόρεια Αμερική",
 "Ωκεανία",
 "Νότια Αμερική"
+]
+},
+"pl": {
+"question": "Honduras: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Północna",
+"Oceania",
+"Ameryka Południowa"
 ]
 }
 }
@@ -22454,6 +24218,15 @@
 "Βόρεια Αμερική",
 "Ωκεανία"
 ]
+},
+"pl": {
+"question": "Belize: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Europa",
+"Ameryka Północna",
+"Oceania"
+]
 }
 }
 },
@@ -22567,6 +24340,15 @@
 "Ευρώπη",
 "Αφρική",
 "Βόρεια Αμερική"
+]
+},
+"pl": {
+"question": "Kambodża: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Europa",
+"Afryka",
+"Ameryka Północna"
 ]
 }
 }
@@ -22682,6 +24464,15 @@
 "Ωκεανία",
 "Ασία"
 ]
+},
+"pl": {
+"question": "Oman: na którym kontynencie leży ten kraj?",
+"options": [
+"Europa",
+"Ameryka Południowa",
+"Oceania",
+"Azja"
+]
 }
 }
 },
@@ -22795,6 +24586,15 @@
 "Νότια Αμερική",
 "Ωκεανία",
 "Βόρεια Αμερική"
+]
+},
+"pl": {
+"question": "Surinam: na którym kontynencie leży ten kraj?",
+"options": [
+"Europa",
+"Ameryka Południowa",
+"Oceania",
+"Ameryka Północna"
 ]
 }
 }
@@ -22910,6 +24710,15 @@
 "Νότια Αμερική",
 "Ασία"
 ]
+},
+"pl": {
+"question": "Gujana: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Ameryka Północna",
+"Ameryka Południowa",
+"Azja"
+]
 }
 }
 },
@@ -23023,6 +24832,15 @@
 "Βόρεια Αμερική",
 "Ωκεανία",
 "Νότια Αμερική"
+]
+},
+"pl": {
+"question": "Bhutan: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Ameryka Północna",
+"Oceania",
+"Ameryka Południowa"
 ]
 }
 }
@@ -23138,6 +24956,15 @@
 "Ωκεανία",
 "Ασία"
 ]
+},
+"pl": {
+"question": "Brunei: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Południowa",
+"Oceania",
+"Azja"
+]
 }
 }
 },
@@ -23251,6 +25078,15 @@
 "Ασία",
 "Ευρώπη",
 "Αφρική"
+]
+},
+"pl": {
+"question": "Malediwy: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Azja",
+"Europa",
+"Afryka"
 ]
 }
 }
@@ -23366,6 +25202,15 @@
 "Ασία",
 "Ευρώπη"
 ]
+},
+"pl": {
+"question": "Kirgistan: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Ameryka Północna",
+"Azja",
+"Europa"
+]
 }
 }
 },
@@ -23479,6 +25324,15 @@
 "Ωκεανία",
 "Βόρεια Αμερική",
 "Ευρώπη"
+]
+},
+"pl": {
+"question": "Lesotho: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Oceania",
+"Ameryka Północna",
+"Europa"
 ]
 }
 }
@@ -23594,6 +25448,15 @@
 "Βόρεια Αμερική",
 "Αφρική"
 ]
+},
+"pl": {
+"question": "Erytrea: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Ameryka Południowa",
+"Ameryka Północna",
+"Afryka"
+]
 }
 }
 },
@@ -23707,6 +25570,15 @@
 "Αφρική",
 "Βόρεια Αμερική",
 "Ευρώπη"
+]
+},
+"pl": {
+"question": "Gabon: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Afryka",
+"Ameryka Północna",
+"Europa"
 ]
 }
 }
@@ -23822,6 +25694,15 @@
 "Αφρική",
 "Ευρώπη"
 ]
+},
+"pl": {
+"question": "Benin: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Ameryka Południowa",
+"Afryka",
+"Europa"
+]
 }
 }
 },
@@ -23935,6 +25816,15 @@
 "Βόρεια Αμερική",
 "Ασία",
 "Νότια Αμερική"
+]
+},
+"pl": {
+"question": "Malawi: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Północna",
+"Azja",
+"Ameryka Południowa"
 ]
 }
 }
@@ -24050,6 +25940,15 @@
 "Νότια Αμερική",
 "Ευρώπη"
 ]
+},
+"pl": {
+"question": "Mołdawia: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Oceania",
+"Ameryka Południowa",
+"Europa"
+]
 }
 }
 },
@@ -24163,6 +26062,15 @@
 "Ευρώπη",
 "Νότια Αμερική",
 "Αφρική"
+]
+},
+"pl": {
+"question": "Estonia: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Europa",
+"Ameryka Południowa",
+"Afryka"
 ]
 }
 }
@@ -24278,6 +26186,15 @@
 "Ευρώπη",
 "Βόρεια Αμερική"
 ]
+},
+"pl": {
+"question": "Słowenia: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Afryka",
+"Europa",
+"Ameryka Północna"
+]
 }
 }
 },
@@ -24391,6 +26308,15 @@
 "Νότια Αμερική",
 "Ευρώπη",
 "Βόρεια Αμερική"
+]
+},
+"pl": {
+"question": "Samoa: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Ameryka Południowa",
+"Europa",
+"Ameryka Północna"
 ]
 }
 }
@@ -24506,6 +26432,15 @@
 "Αφρική",
 "Ωκεανία"
 ]
+},
+"pl": {
+"question": "Tonga: na którym kontynencie leży ten kraj?",
+"options": [
+"Europa",
+"Azja",
+"Afryka",
+"Oceania"
+]
 }
 }
 },
@@ -24619,6 +26554,15 @@
 "Ωκεανία",
 "Νότια Αμερική",
 "Βόρεια Αμερική"
+]
+},
+"pl": {
+"question": "Vanuatu: na którym kontynencie leży ten kraj?",
+"options": [
+"Azja",
+"Oceania",
+"Ameryka Południowa",
+"Ameryka Północna"
 ]
 }
 }
@@ -24734,6 +26678,15 @@
 "Ωκεανία",
 "Νότια Αμερική"
 ]
+},
+"pl": {
+"question": "Kiribati: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Europa",
+"Oceania",
+"Ameryka Południowa"
+]
 }
 }
 },
@@ -24847,6 +26800,15 @@
 "Ασία",
 "Ευρώπη",
 "Νότια Αμερική"
+]
+},
+"pl": {
+"question": "Palau: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Azja",
+"Europa",
+"Ameryka Południowa"
 ]
 }
 }
@@ -24962,6 +26924,15 @@
 "Νότια Αμερική",
 "Ωκεανία"
 ]
+},
+"pl": {
+"question": "Nauru: na którym kontynencie leży ten kraj?",
+"options": [
+"Afryka",
+"Ameryka Północna",
+"Ameryka Południowa",
+"Oceania"
+]
 }
 }
 },
@@ -25075,6 +27046,15 @@
 "Βόρεια Αμερική",
 "Αφρική",
 "Ασία"
+]
+},
+"pl": {
+"question": "Barbados: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Południowa",
+"Ameryka Północna",
+"Afryka",
+"Azja"
 ]
 }
 }
@@ -25190,6 +27170,15 @@
 "Βόρεια Αμερική",
 "Αφρική"
 ]
+},
+"pl": {
+"question": "Saint Lucia: na którym kontynencie leży ten kraj?",
+"options": [
+"Europa",
+"Azja",
+"Ameryka Północna",
+"Afryka"
+]
 }
 }
 },
@@ -25303,6 +27292,15 @@
 "Ευρώπη",
 "Αφρική",
 "Νότια Αμερική"
+]
+},
+"pl": {
+"question": "Dominika: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Europa",
+"Afryka",
+"Ameryka Południowa"
 ]
 }
 }
@@ -25418,6 +27416,15 @@
 "Ευρώπη",
 "Ασία"
 ]
+},
+"pl": {
+"question": "Tadżykistan: na którym kontynencie leży ten kraj?",
+"options": [
+"Oceania",
+"Ameryka Północna",
+"Europa",
+"Azja"
+]
 }
 }
 },
@@ -25531,6 +27538,15 @@
 "Αφρική",
 "Ωκεανία",
 "Νότια Αμερική"
+]
+},
+"pl": {
+"question": "Rwanda: na którym kontynencie leży ten kraj?",
+"options": [
+"Ameryka Północna",
+"Afryka",
+"Oceania",
+"Ameryka Południowa"
 ]
 }
 }
@@ -25646,6 +27662,15 @@
 "Ζάμπια",
 "Τανζανία"
 ]
+},
+"pl": {
+"question": "Który z tych krajów afrykańskich nie ma dostępu do morza?",
+"options": [
+"Ghana",
+"Angola",
+"Zambia",
+"Tanzania"
+]
 }
 }
 },
@@ -25759,6 +27784,15 @@
 "Ισημερινός",
 "Περού",
 "Ουρουγουάη"
+]
+},
+"pl": {
+"question": "Który z tych krajów południowoamerykańskich nie ma dostępu do morza?",
+"options": [
+"Boliwia",
+"Ekwador",
+"Peru",
+"Urugwaj"
 ]
 }
 }
@@ -25874,6 +27908,15 @@
 "Ταϊλάνδη",
 "Λάος"
 ]
+},
+"pl": {
+"question": "Który z tych krajów azjatyckich nie ma dostępu do morza?",
+"options": [
+"Kambodża",
+"Wietnam",
+"Tajlandia",
+"Laos"
+]
 }
 }
 },
@@ -25987,6 +28030,15 @@
 "Ελβετία",
 "Κροατία",
 "Πολωνία"
+]
+},
+"pl": {
+"question": "Który z tych krajów europejskich nie ma dostępu do morza?",
+"options": [
+"Belgia",
+"Szwajcaria",
+"Chorwacja",
+"Polska"
 ]
 }
 }

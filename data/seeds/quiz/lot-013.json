@@ -110,6 +110,15 @@
 "Ελλάδα",
 "Ισπανία"
 ]
+},
+"pl": {
+"question": "Paella: którego kraju to danie narodowe?",
+"options": [
+"Włochy",
+"Francja",
+"Grecja",
+"Hiszpania"
+]
 }
 }
 },
@@ -223,6 +232,15 @@
 "Ιαπωνία",
 "Ταϊλάνδη",
 "Φιλιππίνες"
+]
+},
+"pl": {
+"question": "Sushi: którego kraju to danie narodowe?",
+"options": [
+"Chiny",
+"Japonia",
+"Tajlandia",
+"Filipiny"
 ]
 }
 }
@@ -338,6 +356,15 @@
 "Πορτογαλία",
 "Νορβηγία"
 ]
+},
+"pl": {
+"question": "Gulasz: którego kraju to danie narodowe?",
+"options": [
+"Węgry",
+"Włochy",
+"Portugalia",
+"Norwegia"
+]
 }
 }
 },
@@ -451,6 +478,15 @@
 "Πολωνία",
 "Ελβετία",
 "Ιρλανδία"
+]
+},
+"pl": {
+"question": "Fondue serowe: którego kraju to danie narodowe?",
+"options": [
+"Hiszpania",
+"Polska",
+"Szwajcaria",
+"Irlandia"
 ]
 }
 }
@@ -566,6 +602,15 @@
 "Ινδία",
 "Βιετνάμ"
 ]
+},
+"pl": {
+"question": "Zupa pho: którego kraju to danie narodowe?",
+"options": [
+"Japonia",
+"Indonezja",
+"Indie",
+"Wietnam"
+]
 }
 }
 },
@@ -679,6 +724,15 @@
 "Ελλάδα",
 "Ιρλανδία",
 "Γαλλία"
+]
+},
+"pl": {
+"question": "Musaka: którego kraju to danie narodowe?",
+"options": [
+"Hiszpania",
+"Grecja",
+"Irlandia",
+"Francja"
 ]
 }
 }
@@ -794,6 +848,15 @@
 "Ηνωμένο Βασίλειο",
 "Αυστραλία"
 ]
+},
+"pl": {
+"question": "Poutine: którego kraju to danie narodowe?",
+"options": [
+"Kanada",
+"Stany Zjednoczone",
+"Wielka Brytania",
+"Australia"
+]
 }
 }
 },
@@ -907,6 +970,15 @@
 "Γαλλία",
 "Ηνωμένο Βασίλειο",
 "Ιταλία"
+]
+},
+"pl": {
+"question": "Fish and chips: którego kraju to danie narodowe?",
+"options": [
+"Niemcy",
+"Francja",
+"Wielka Brytania",
+"Włochy"
 ]
 }
 }
@@ -1022,6 +1094,15 @@
 "Ισπανία",
 "Μεξικό"
 ]
+},
+"pl": {
+"question": "Tacos: którego kraju to danie narodowe?",
+"options": [
+"Brazylia",
+"Argentyna",
+"Hiszpania",
+"Meksyk"
+]
 }
 }
 },
@@ -1135,6 +1216,15 @@
 "Νότια Κορέα",
 "Κίνα",
 "Βιετνάμ"
+]
+},
+"pl": {
+"question": "Bibimbap: którego kraju to danie narodowe?",
+"options": [
+"Japonia",
+"Korea Południowa",
+"Chiny",
+"Wietnam"
 ]
 }
 }
@@ -1250,6 +1340,15 @@
 "Σενεγάλη",
 "Πακιστάν"
 ]
+},
+"pl": {
+"question": "Tadżin: którego kraju to danie narodowe?",
+"options": [
+"Maroko",
+"Turcja",
+"Senegal",
+"Pakistan"
+]
 }
 }
 },
@@ -1363,6 +1462,15 @@
 "Ισπανία",
 "Αυστρία",
 "Σουηδία"
+]
+},
+"pl": {
+"question": "Sznycel wiedeński: którego kraju to danie narodowe?",
+"options": [
+"Francja",
+"Hiszpania",
+"Austria",
+"Szwecja"
 ]
 }
 }
@@ -1478,6 +1586,15 @@
 "Πολωνία",
 "Πορτογαλία"
 ]
+},
+"pl": {
+"question": "Bacalhau (solony dorsz): którego kraju to danie narodowe?",
+"options": [
+"Niemcy",
+"Węgry",
+"Polska",
+"Portugalia"
+]
 }
 }
 },
@@ -1591,6 +1708,15 @@
 "Βραζιλία",
 "Κολομβία",
 "Χιλή"
+]
+},
+"pl": {
+"question": "Feijoada: którego kraju to danie narodowe?",
+"options": [
+"Argentyna",
+"Brazylia",
+"Kolumbia",
+"Chile"
 ]
 }
 }
@@ -1706,6 +1832,15 @@
 "Περού",
 "Κούβα"
 ]
+},
+"pl": {
+"question": "Asado: którego kraju to danie narodowe?",
+"options": [
+"Argentyna",
+"Meksyk",
+"Peru",
+"Kuba"
+]
 }
 }
 },
@@ -1819,6 +1954,15 @@
 "Νότια Κορέα",
 "Ινδονησία",
 "Ιαπωνία"
+]
+},
+"pl": {
+"question": "Nasi goreng: którego kraju to danie narodowe?",
+"options": [
+"Indie",
+"Korea Południowa",
+"Indonezja",
+"Japonia"
 ]
 }
 }
@@ -1934,6 +2078,15 @@
 "Φιλιππίνες",
 "Ινδονησία"
 ]
+},
+"pl": {
+"question": "Rendang: którego kraju to danie narodowe?",
+"options": [
+"Tajlandia",
+"Indie",
+"Filipiny",
+"Indonezja"
+]
 }
 }
 },
@@ -2047,6 +2200,15 @@
 "Μαλαισία",
 "Ινδία",
 "Νότια Κορέα"
+]
+},
+"pl": {
+"question": "Nasi lemak: którego kraju to danie narodowe?",
+"options": [
+"Wietnam",
+"Malezja",
+"Indie",
+"Korea Południowa"
 ]
 }
 }
@@ -2162,6 +2324,15 @@
 "Ιαπωνία",
 "Λάος"
 ]
+},
+"pl": {
+"question": "Adobo: którego kraju to danie narodowe?",
+"options": [
+"Filipiny",
+"Kambodża",
+"Japonia",
+"Laos"
+]
 }
 }
 },
@@ -2275,6 +2446,15 @@
 "Κάτω Χώρες",
 "Ηνωμένο Βασίλειο",
 "Δανία"
+]
+},
+"pl": {
+"question": "Haggis: którego kraju to danie narodowe?",
+"options": [
+"Islandia",
+"Holandia",
+"Wielka Brytania",
+"Dania"
 ]
 }
 }
@@ -2390,6 +2570,15 @@
 "Ουγγαρία",
 "Σουηδία"
 ]
+},
+"pl": {
+"question": "Klopsiki köttbullar: którego kraju to danie narodowe?",
+"options": [
+"Włochy",
+"Portugalia",
+"Węgry",
+"Szwecja"
+]
 }
 }
 },
@@ -2503,6 +2692,15 @@
 "Γερμανία",
 "Ηνωμένο Βασίλειο",
 "Ισπανία"
+]
+},
+"pl": {
+"question": "Sauerbraten: którego kraju to danie narodowe?",
+"options": [
+"Włochy",
+"Niemcy",
+"Wielka Brytania",
+"Hiszpania"
 ]
 }
 }
@@ -2618,6 +2816,15 @@
 "Νορβηγία",
 "Ελλάδα"
 ]
+},
+"pl": {
+"question": "Pot-au-feu: którego kraju to danie narodowe?",
+"options": [
+"Francja",
+"Polska",
+"Norwegia",
+"Grecja"
+]
 }
 }
 },
@@ -2731,6 +2938,15 @@
 "Περού",
 "Μεξικό",
 "Χιλή"
+]
+},
+"pl": {
+"question": "Mole poblano: którego kraju to danie narodowe?",
+"options": [
+"Hiszpania",
+"Peru",
+"Meksyk",
+"Chile"
 ]
 }
 }
@@ -2846,6 +3062,15 @@
 "Πορτογαλία",
 "Ελβετία"
 ]
+},
+"pl": {
+"question": "Raclette: którego kraju to danie narodowe?",
+"options": [
+"Węgry",
+"Szwecja",
+"Portugalia",
+"Szwajcaria"
+]
 }
 }
 },
@@ -2959,6 +3184,15 @@
 "Νότια Κορέα",
 "Μογγολία",
 "Βιετνάμ"
+]
+},
+"pl": {
+"question": "Bulgogi: którego kraju to danie narodowe?",
+"options": [
+"Tajlandia",
+"Korea Południowa",
+"Mongolia",
+"Wietnam"
 ]
 }
 }
@@ -3074,6 +3308,15 @@
 "Ελλάδα",
 "Βουλγαρία"
 ]
+},
+"pl": {
+"question": "Chaczapuri: którego kraju to danie narodowe?",
+"options": [
+"Gruzja",
+"Turcja",
+"Grecja",
+"Bułgaria"
+]
 }
 }
 },
@@ -3187,6 +3430,15 @@
 "Σουηδία",
 "Πολωνία",
 "Ιταλία"
+]
+},
+"pl": {
+"question": "Bigos: którego kraju to danie narodowe?",
+"options": [
+"Francja",
+"Szwecja",
+"Polska",
+"Włochy"
 ]
 }
 }
@@ -3302,6 +3554,15 @@
 "Γουατεμάλα",
 "Κολομβία"
 ]
+},
+"pl": {
+"question": "Bandeja paisa: którego kraju to danie narodowe?",
+"options": [
+"Argentyna",
+"Dominikana",
+"Gwatemala",
+"Kolumbia"
+]
 }
 }
 },
@@ -3415,6 +3676,15 @@
 "Λάος",
 "Ινδονησία",
 "Ιαπωνία"
+]
+},
+"pl": {
+"question": "Larb: którego kraju to danie narodowe?",
+"options": [
+"Filipiny",
+"Laos",
+"Indonezja",
+"Japonia"
 ]
 }
 }
@@ -3530,6 +3800,15 @@
 "Ινδονησία",
 "Φιλιππίνες"
 ]
+},
+"pl": {
+"question": "Amok z ryby: którego kraju to danie narodowe?",
+"options": [
+"Kambodża",
+"Indie",
+"Indonezja",
+"Filipiny"
+]
 }
 }
 },
@@ -3643,6 +3922,15 @@
 "Σουηδία",
 "Ισλανδία",
 "Φινλανδία"
+]
+},
+"pl": {
+"question": "Hákarl (fermentowany rekin): którego kraju to danie narodowe?",
+"options": [
+"Norwegia",
+"Szwecja",
+"Islandia",
+"Finlandia"
 ]
 }
 }
@@ -3758,6 +4046,15 @@
 "Ιρλανδία",
 "Νορβηγία"
 ]
+},
+"pl": {
+"question": "Fårikål (jagnięcina z kapustą): którego kraju to danie narodowe?",
+"options": [
+"Finlandia",
+"Holandia",
+"Irlandia",
+"Norwegia"
+]
 }
 }
 },
@@ -3871,6 +4168,15 @@
 "Κάτω Χώρες",
 "Αυστρία",
 "Τσεχία"
+]
+},
+"pl": {
+"question": "Stamppot: którego kraju to danie narodowe?",
+"options": [
+"Dania",
+"Holandia",
+"Austria",
+"Czechy"
 ]
 }
 }
@@ -3986,6 +4292,15 @@
 "Νιγηρία",
 "Αυστραλία"
 ]
+},
+"pl": {
+"question": "Bobotie: którego kraju to danie narodowe?",
+"options": [
+"Republika Południowej Afryki",
+"Kenia",
+"Nigeria",
+"Australia"
+]
 }
 }
 },
@@ -4099,6 +4414,15 @@
 "Νιγηρία",
 "Πράσινο Ακρωτήριο",
 "Κένυα"
+]
+},
+"pl": {
+"question": "Cachupa: którego kraju to danie narodowe?",
+"options": [
+"Maroko",
+"Nigeria",
+"Republika Zielonego Przylądka",
+"Kenia"
 ]
 }
 }
@@ -4214,6 +4538,15 @@
 "Κόστα Ρίκα",
 "Χιλή"
 ]
+},
+"pl": {
+"question": "Pastel de choclo: którego kraju to danie narodowe?",
+"options": [
+"Meksyk",
+"Brazylia",
+"Kostaryka",
+"Chile"
+]
 }
 }
 },
@@ -4327,6 +4660,15 @@
 "Γερμανία",
 "Ισπανία",
 "Δανία"
+]
+},
+"pl": {
+"question": "UE chroni nazwę „Schwarzwälder Schinken”. Z którego kraju pochodzi ta szynka?",
+"options": [
+"Francja",
+"Niemcy",
+"Hiszpania",
+"Dania"
 ]
 }
 }
@@ -4442,6 +4784,15 @@
 "Πορτογαλία",
 "Γαλλία"
 ]
+},
+"pl": {
+"question": "UE chroni nazwę „Jamón de Teruel”. Z którego kraju pochodzi ta szynka?",
+"options": [
+"Hiszpania",
+"Włochy",
+"Portugalia",
+"Francja"
+]
 }
 }
 },
@@ -4555,6 +4906,15 @@
 "Ελλάδα",
 "Ισπανία",
 "Πορτογαλία"
+]
+},
+"pl": {
+"question": "UE chroni nazwę „Vinagre de Jerez”. Z którego kraju pochodzi ten ocet?",
+"options": [
+"Włochy",
+"Grecja",
+"Hiszpania",
+"Portugalia"
 ]
 }
 }
@@ -4670,6 +5030,15 @@
 "Γαλλία",
 "Ισπανία"
 ]
+},
+"pl": {
+"question": "UE chroni nazwę „Azafrán de la Mancha”. Z którego kraju pochodzi ten szafran?",
+"options": [
+"Grecja",
+"Włochy",
+"Francja",
+"Hiszpania"
+]
 }
 }
 },
@@ -4783,6 +5152,15 @@
 "Πορτογαλία",
 "Ιταλία",
 "Γαλλία"
+]
+},
+"pl": {
+"question": "UE chroni nazwę „Queijo Serra da Estrela”. Z którego kraju pochodzi ten ser?",
+"options": [
+"Hiszpania",
+"Portugalia",
+"Włochy",
+"Francja"
 ]
 }
 }
@@ -4898,6 +5276,15 @@
 "Ιταλία",
 "Σλοβενία"
 ]
+},
+"pl": {
+"question": "UE chroni nazwę „Vorarlberger Bergkäse”. Z którego kraju pochodzi ten ser?",
+"options": [
+"Austria",
+"Niemcy",
+"Włochy",
+"Słowenia"
+]
 }
 }
 },
@@ -5011,6 +5398,15 @@
 "Τσεχία",
 "Ουγγαρία",
 "Ρουμανία"
+]
+},
+"pl": {
+"question": "UE chroni nazwę „Gyulai kolbász”. Z którego kraju pochodzi ta kiełbasa?",
+"options": [
+"Polska",
+"Czechy",
+"Węgry",
+"Rumunia"
 ]
 }
 }
@@ -5126,6 +5522,15 @@
 "Πορτογαλία",
 "Ισπανία"
 ]
+},
+"pl": {
+"question": "UE chroni nazwę „Mahón-Menorca”. Z którego kraju pochodzi ten ser?",
+"options": [
+"Grecja",
+"Włochy",
+"Portugalia",
+"Hiszpania"
+]
 }
 }
 },
@@ -5239,6 +5644,15 @@
 "Ισπανία",
 "Ουγγαρία",
 "Ιταλία"
+]
+},
+"pl": {
+"question": "UE chroni nazwę „Pimentón de la Vera”. Z którego kraju pochodzi ta papryka?",
+"options": [
+"Portugalia",
+"Hiszpania",
+"Węgry",
+"Włochy"
 ]
 }
 }
@@ -5354,6 +5768,15 @@
 "Ρουμανία",
 "Βουλγαρία"
 ]
+},
+"pl": {
+"question": "UE chroni nazwę „Kalocsai fűszerpaprika-őrlemény”. Z którego kraju pochodzi ta papryka?",
+"options": [
+"Węgry",
+"Hiszpania",
+"Rumunia",
+"Bułgaria"
+]
 }
 }
 },
@@ -5467,6 +5890,15 @@
 "Σλοβενία",
 "Κροατία",
 "Ουγγαρία"
+]
+},
+"pl": {
+"question": "UE chroni nazwę „Dalmatinski pršut”. Z którego kraju pochodzi ta szynka?",
+"options": [
+"Włochy",
+"Słowenia",
+"Chorwacja",
+"Węgry"
 ]
 }
 }
@@ -5582,6 +6014,15 @@
 "Τσεχία",
 "Κροατία"
 ]
+},
+"pl": {
+"question": "UE chroni nazwę „Slavonski kulen”. Z którego kraju pochodzi ta kiełbasa?",
+"options": [
+"Słowenia",
+"Węgry",
+"Czechy",
+"Chorwacja"
+]
 }
 }
 },
@@ -5695,6 +6136,15 @@
 "Ρουμανία",
 "Ελλάδα",
 "Ουγγαρία"
+]
+},
+"pl": {
+"question": "UE chroni nazwę „Telemea de Ibănești”. Z którego kraju pochodzi ten ser?",
+"options": [
+"Bułgaria",
+"Rumunia",
+"Grecja",
+"Węgry"
 ]
 }
 }
@@ -5810,6 +6260,15 @@
 "Ιταλία",
 "Κύπρος"
 ]
+},
+"pl": {
+"question": "UE chroni nazwę „Krokos Kozanis”. Z którego kraju pochodzi ten szafran?",
+"options": [
+"Grecja",
+"Hiszpania",
+"Włochy",
+"Cypr"
+]
 }
 }
 },
@@ -5923,6 +6382,15 @@
 "Γαλλία",
 "Πορτογαλία",
 "Ιταλία"
+]
+},
+"pl": {
+"question": "UE chroni nazwę „Pêra Rocha do Oeste”. Z którego kraju pochodzi ta gruszka?",
+"options": [
+"Hiszpania",
+"Francja",
+"Portugalia",
+"Włochy"
 ]
 }
 }

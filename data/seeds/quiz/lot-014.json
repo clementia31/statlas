@@ -110,6 +110,15 @@
 "Χιλή",
 "Περού"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Machu Picchu?",
+"options": [
+"Meksyk",
+"Boliwia",
+"Chile",
+"Peru"
+]
 }
 }
 },
@@ -223,6 +232,15 @@
 "Ιορδανία",
 "Σαουδική Αραβία",
 "Ομάν"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Petra?",
+"options": [
+"Egipt",
+"Jordania",
+"Arabia Saudyjska",
+"Oman"
 ]
 }
 }
@@ -338,6 +356,15 @@
 "Βιετνάμ",
 "Ινδονησία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Angkor Wat?",
+"options": [
+"Kambodża",
+"Tajlandia",
+"Wietnam",
+"Indonezja"
+]
 }
 }
 },
@@ -451,6 +478,15 @@
 "Νεπάλ",
 "Ινδία",
 "Τουρκία"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Tadż Mahal?",
+"options": [
+"Iran",
+"Nepal",
+"Indie",
+"Turcja"
 ]
 }
 }
@@ -566,6 +602,15 @@
 "Τυνησία",
 "Ιταλία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Koloseum?",
+"options": [
+"Grecja",
+"Hiszpania",
+"Tunezja",
+"Włochy"
+]
 }
 }
 },
@@ -679,6 +724,15 @@
 "Ηνωμένο Βασίλειο",
 "Ιρλανδία",
 "Δανία"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Stonehenge?",
+"options": [
+"Francja",
+"Wielka Brytania",
+"Irlandia",
+"Dania"
 ]
 }
 }
@@ -794,6 +848,15 @@
 "Γουατεμάλα",
 "Κολομβία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Chichén Itzá?",
+"options": [
+"Meksyk",
+"Peru",
+"Gwatemala",
+"Kolumbia"
+]
 }
 }
 },
@@ -907,6 +970,15 @@
 "Λιβύη",
 "Αίγυπτος",
 "Ιορδανία"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Wielka Piramida w Gizie?",
+"options": [
+"Sudan",
+"Libia",
+"Egipt",
+"Jordania"
 ]
 }
 }
@@ -1022,6 +1094,15 @@
 "Γαλλία",
 "Ισπανία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Sagrada Família?",
+"options": [
+"Włochy",
+"Portugalia",
+"Francja",
+"Hiszpania"
+]
 }
 }
 },
@@ -1135,6 +1216,15 @@
 "Γαλλία",
 "Ηνωμένο Βασίλειο",
 "Πορτογαλία"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Mont-Saint-Michel?",
+"options": [
+"Belgia",
+"Francja",
+"Wielka Brytania",
+"Portugalia"
 ]
 }
 }
@@ -1250,6 +1340,15 @@
 "Ιταλία",
 "Βέλγιο"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się wieża Eiffla?",
+"options": [
+"Francja",
+"Szwajcaria",
+"Włochy",
+"Belgia"
+]
 }
 }
 },
@@ -1363,6 +1462,15 @@
 "Γαλλία",
 "Ηνωμένες Πολιτείες",
 "Καναδάς"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Statua Wolności?",
+"options": [
+"Wielka Brytania",
+"Francja",
+"Stany Zjednoczone",
+"Kanada"
 ]
 }
 }
@@ -1478,6 +1586,15 @@
 "Τουρκία",
 "Ιταλία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajdują się ruiny Pompejów?",
+"options": [
+"Grecja",
+"Chorwacja",
+"Turcja",
+"Włochy"
+]
 }
 }
 },
@@ -1591,6 +1708,15 @@
 "Μεξικό",
 "Βολιβία",
 "Ονδούρα"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Teotihuacán?",
+"options": [
+"Peru",
+"Meksyk",
+"Boliwia",
+"Honduras"
 ]
 }
 }
@@ -1706,6 +1832,15 @@
 "Μιανμάρ (Βιρμανία)",
 "Καμπότζη"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Borobudur?",
+"options": [
+"Indonezja",
+"Tajlandia",
+"Mjanma (Birma)",
+"Kambodża"
+]
 }
 }
 },
@@ -1819,6 +1954,15 @@
 "Ιράν",
 "Τουρκία",
 "Βουλγαρία"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Kapadocja?",
+"options": [
+"Grecja",
+"Iran",
+"Turcja",
+"Bułgaria"
 ]
 }
 }
@@ -1934,6 +2078,15 @@
 "Λάος",
 "Βιετνάμ"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się stare miasto Hoi An?",
+"options": [
+"Chiny",
+"Tajlandia",
+"Laos",
+"Wietnam"
+]
 }
 }
 },
@@ -2047,6 +2200,15 @@
 "Μαρόκο",
 "Σενεγάλη",
 "Τουρκία"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się medyna w Fezie?",
+"options": [
+"Tunezja",
+"Maroko",
+"Senegal",
+"Turcja"
 ]
 }
 }
@@ -2162,6 +2324,15 @@
 "Ιρλανδία",
 "Φινλανδία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Þingvellir?",
+"options": [
+"Islandia",
+"Norwegia",
+"Irlandia",
+"Finlandia"
+]
 }
 }
 },
@@ -2275,6 +2446,15 @@
 "Νότια Κορέα",
 "Ιαπωνία",
 "Βιετνάμ"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się chram Itsukushima?",
+"options": [
+"Chiny",
+"Korea Południowa",
+"Japonia",
+"Wietnam"
 ]
 }
 }
@@ -2390,6 +2570,15 @@
 "Ιορδανία",
 "Αίγυπτος"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się świątynia w Karnaku?",
+"options": [
+"Libia",
+"Sudan",
+"Jordania",
+"Egipt"
+]
 }
 }
 },
@@ -2503,6 +2692,15 @@
 "Αφγανιστάν",
 "Ινδία",
 "Νεπάλ"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się dolina Bamian?",
+"options": [
+"Iran",
+"Afganistan",
+"Indie",
+"Nepal"
 ]
 }
 }
@@ -2618,6 +2816,15 @@
 "Τυνησία",
 "Σαουδική Αραβία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajdują się ruiny Palmyry?",
+"options": [
+"Syria",
+"Egipt",
+"Tunezja",
+"Arabia Saudyjska"
+]
 }
 }
 },
@@ -2731,6 +2938,15 @@
 "Μπουτάν",
 "Νεπάλ",
 "Σρι Λάνκα"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Dolina Katmandu?",
+"options": [
+"Indie",
+"Bhutan",
+"Nepal",
+"Sri Lanka"
 ]
 }
 }
@@ -2846,6 +3062,15 @@
 "Νιγηρία",
 "Αιθιοπία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajdują się skalne kościoły w Lalibeli?",
+"options": [
+"Kenia",
+"Sudan",
+"Nigeria",
+"Etiopia"
+]
 }
 }
 },
@@ -2959,6 +3184,15 @@
 "Μάλι",
 "Γκάνα",
 "Νιγηρία"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się miasto Dżenne?",
+"options": [
+"Senegal",
+"Mali",
+"Ghana",
+"Nigeria"
 ]
 }
 }
@@ -3074,6 +3308,15 @@
 "Βουλγαρία",
 "Ρουμανία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajdują się klasztory w Meteorach?",
+"options": [
+"Grecja",
+"Włochy",
+"Bułgaria",
+"Rumunia"
+]
 }
 }
 },
@@ -3187,6 +3430,15 @@
 "Ιταλία",
 "Πορτογαλία",
 "Γαλλία"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Sintra?",
+"options": [
+"Hiszpania",
+"Włochy",
+"Portugalia",
+"Francja"
 ]
 }
 }
@@ -3302,6 +3554,15 @@
 "Καζακστάν",
 "Ουζμπεκιστάν"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Chiwa?",
+"options": [
+"Iran",
+"Mongolia",
+"Kazachstan",
+"Uzbekistan"
+]
 }
 }
 },
@@ -3415,6 +3676,15 @@
 "Νορβηγία",
 "Δανία",
 "Κάτω Χώρες"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się nabrzeże Bryggen?",
+"options": [
+"Szwecja",
+"Norwegia",
+"Dania",
+"Holandia"
 ]
 }
 }
@@ -3530,6 +3800,15 @@
 "Λιβύη",
 "Σομαλία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajdują się piramidy w Meroe?",
+"options": [
+"Sudan",
+"Etiopia",
+"Libia",
+"Somalia"
+]
 }
 }
 },
@@ -3643,6 +3922,15 @@
 "Ισλανδία",
 "Ιρλανδία",
 "Νορβηγία"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się Skellig Michael?",
+"options": [
+"Wielka Brytania",
+"Islandia",
+"Irlandia",
+"Norwegia"
 ]
 }
 }
@@ -3758,6 +4046,15 @@
 "Αυστρία",
 "Σλοβακία"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Zamek Spiski?",
+"options": [
+"Polska",
+"Węgry",
+"Austria",
+"Słowacja"
+]
 }
 }
 },
@@ -3871,6 +4168,15 @@
 "Μογγολία",
 "Κίνα",
 "Κιργιστάν"
+]
+},
+"pl": {
+"question": "W którym kraju znajduje się dolina Orchonu?",
+"options": [
+"Kazachstan",
+"Mongolia",
+"Chiny",
+"Kirgistan"
 ]
 }
 }
@@ -3986,6 +4292,15 @@
 "Καναδάς",
 "Περού"
 ]
+},
+"pl": {
+"question": "W którym kraju znajduje się Mesa Verde?",
+"options": [
+"Stany Zjednoczone",
+"Meksyk",
+"Kanada",
+"Peru"
+]
 }
 }
 },
@@ -4093,12 +4408,21 @@
 ]
 },
 "el": {
-"question": "Σε ποια χώρα βρίσκονται τα τρούλι του Αλμπερομπέλο;",
+"question": "Σε ποια χώρα βρίσκονται τα τρούλι (trulli) του Αλμπερομπέλο;",
 "options": [
 "Ισπανία",
 "Ελλάδα",
 "Ιταλία",
 "Μάλτα"
+]
+},
+"pl": {
+"question": "W którym kraju znajdują się trulli w Alberobello?",
+"options": [
+"Hiszpania",
+"Grecja",
+"Włochy",
+"Malta"
 ]
 }
 }
@@ -4214,6 +4538,15 @@
 "Ιταλία",
 "Αίγυπτος"
 ]
+},
+"pl": {
+"question": "Kleopatra: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Irak",
+"Iran",
+"Włochy",
+"Egipt"
+]
 }
 }
 },
@@ -4327,6 +4660,15 @@
 "Αίγυπτος",
 "Ιράκ",
 "Ελλάδα"
+]
+},
+"pl": {
+"question": "Ramzes II: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Iran",
+"Egipt",
+"Irak",
+"Grecja"
 ]
 }
 }
@@ -4442,6 +4784,15 @@
 "Ισπανία",
 "Γερμανία"
 ]
+},
+"pl": {
+"question": "Joanna d’Arc: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Francja",
+"Wielka Brytania",
+"Hiszpania",
+"Niemcy"
+]
 }
 }
 },
@@ -4555,6 +4906,15 @@
 "Αυστρία",
 "Γαλλία",
 "Ρωσία"
+]
+},
+"pl": {
+"question": "Napoleon Bonaparte: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Hiszpania",
+"Austria",
+"Francja",
+"Rosja"
 ]
 }
 }
@@ -4670,6 +5030,15 @@
 "Ηνωμένο Βασίλειο",
 "Γαλλία"
 ]
+},
+"pl": {
+"question": "Charles de Gaulle: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Belgia",
+"Niemcy",
+"Wielka Brytania",
+"Francja"
+]
 }
 }
 },
@@ -4783,6 +5152,15 @@
 "Ηνωμένες Πολιτείες",
 "Καναδάς",
 "Γαλλία"
+]
+},
+"pl": {
+"question": "Abraham Lincoln: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Wielka Brytania",
+"Stany Zjednoczone",
+"Kanada",
+"Francja"
 ]
 }
 }
@@ -4898,6 +5276,15 @@
 "Ιρλανδία",
 "Αυστραλία"
 ]
+},
+"pl": {
+"question": "George Washington: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Stany Zjednoczone",
+"Wielka Brytania",
+"Irlandia",
+"Australia"
+]
 }
 }
 },
@@ -5011,6 +5398,15 @@
 "Σρι Λάνκα",
 "Ινδία",
 "Νεπάλ"
+]
+},
+"pl": {
+"question": "Mahatma Gandhi: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Pakistan",
+"Sri Lanka",
+"Indie",
+"Nepal"
 ]
 }
 }
@@ -5126,6 +5522,15 @@
 "Νιγηρία",
 "Νότια Αφρική"
 ]
+},
+"pl": {
+"question": "Nelson Mandela: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Kenia",
+"Ghana",
+"Nigeria",
+"Republika Południowej Afryki"
+]
 }
 }
 },
@@ -5239,6 +5644,15 @@
 "Ηνωμένο Βασίλειο",
 "Καναδάς",
 "Αυστραλία"
+]
+},
+"pl": {
+"question": "Winston Churchill: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Stany Zjednoczone",
+"Wielka Brytania",
+"Kanada",
+"Australia"
 ]
 }
 }
@@ -5354,6 +5768,15 @@
 "Κάτω Χώρες",
 "Δανία"
 ]
+},
+"pl": {
+"question": "Królowa Wiktoria: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Wielka Brytania",
+"Niemcy",
+"Holandia",
+"Dania"
+]
 }
 }
 },
@@ -5467,6 +5890,15 @@
 "Ισπανία",
 "Ηνωμένο Βασίλειο",
 "Κάτω Χώρες"
+]
+},
+"pl": {
+"question": "Henryk VIII: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Francja",
+"Hiszpania",
+"Wielka Brytania",
+"Holandia"
 ]
 }
 }
@@ -5582,6 +6014,15 @@
 "Νέα Ζηλανδία",
 "Ηνωμένο Βασίλειο"
 ]
+},
+"pl": {
+"question": "Margaret Thatcher: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Stany Zjednoczone",
+"Irlandia",
+"Nowa Zelandia",
+"Wielka Brytania"
+]
 }
 }
 },
@@ -5695,6 +6136,15 @@
 "Μογγολία",
 "Ιαπωνία",
 "Ιράν"
+]
+},
+"pl": {
+"question": "Czyngis-chan: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Korea Południowa",
+"Mongolia",
+"Japonia",
+"Iran"
 ]
 }
 }
@@ -5810,6 +6260,15 @@
 "Σουηδία",
 "Αυστρία"
 ]
+},
+"pl": {
+"question": "Katarzyna Wielka: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Rosja",
+"Dania",
+"Szwecja",
+"Austria"
+]
 }
 }
 },
@@ -5923,6 +6382,15 @@
 "Ιράν",
 "Τουρκία",
 "Αίγυπτος"
+]
+},
+"pl": {
+"question": "Mustafa Kemal Atatürk: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Irak",
+"Iran",
+"Turcja",
+"Egipt"
 ]
 }
 }
@@ -6038,6 +6506,15 @@
 "Κάτω Χώρες",
 "Ηνωμένες Πολιτείες"
 ]
+},
+"pl": {
+"question": "Franklin D. Roosevelt: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Wielka Brytania",
+"Kanada",
+"Holandia",
+"Stany Zjednoczone"
+]
 }
 }
 },
@@ -6151,6 +6628,15 @@
 "Βενεζουέλα",
 "Χιλή",
 "Μεξικό"
+]
+},
+"pl": {
+"question": "Simón Bolívar: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Argentyna",
+"Wenezuela",
+"Chile",
+"Meksyk"
 ]
 }
 }
@@ -6266,6 +6752,15 @@
 "Κάτω Χώρες",
 "Πολωνία"
 ]
+},
+"pl": {
+"question": "Otto von Bismarck: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Niemcy",
+"Austria",
+"Holandia",
+"Polska"
+]
 }
 }
 },
@@ -6379,6 +6874,15 @@
 "Ελλάδα",
 "Ιταλία",
 "Πορτογαλία"
+]
+},
+"pl": {
+"question": "Giuseppe Garibaldi: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Hiszpania",
+"Grecja",
+"Włochy",
+"Portugalia"
 ]
 }
 }
@@ -6494,6 +6998,15 @@
 "Αιθιοπία",
 "Νότια Αφρική"
 ]
+},
+"pl": {
+"question": "Czaka, król Zulusów: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Kenia",
+"Nigeria",
+"Etiopia",
+"Republika Południowej Afryki"
+]
 }
 }
 },
@@ -6607,6 +7120,15 @@
 "Ινδία",
 "Σρι Λάνκα",
 "Μαλαισία"
+]
+},
+"pl": {
+"question": "Indira Gandhi: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Bangladesz",
+"Indie",
+"Sri Lanka",
+"Malezja"
 ]
 }
 }
@@ -6722,6 +7244,15 @@
 "Ινδονησία",
 "Ταϊλάνδη"
 ]
+},
+"pl": {
+"question": "Jawaharlal Nehru: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Indie",
+"Nepal",
+"Indonezja",
+"Tajlandia"
+]
 }
 }
 },
@@ -6835,6 +7366,15 @@
 "Ιαπωνία",
 "Κίνα",
 "Βιετνάμ"
+]
+},
+"pl": {
+"question": "Qin Shi Huang: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Korea Południowa",
+"Japonia",
+"Chiny",
+"Wietnam"
 ]
 }
 }
@@ -6950,6 +7490,15 @@
 "Σουηδία",
 "Ηνωμένο Βασίλειο"
 ]
+},
+"pl": {
+"question": "Elżbieta I: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Holandia",
+"Francja",
+"Szwecja",
+"Wielka Brytania"
+]
 }
 }
 },
@@ -7063,6 +7612,15 @@
 "Ρωσία",
 "Πολωνία",
 "Φινλανδία"
+]
+},
+"pl": {
+"question": "Car Mikołaj II: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Niemcy",
+"Rosja",
+"Polska",
+"Finlandia"
 ]
 }
 }
@@ -7178,6 +7736,15 @@
 "Τουρκία",
 "Αίγυπτος"
 ]
+},
+"pl": {
+"question": "Perykles: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Grecja",
+"Włochy",
+"Turcja",
+"Egipt"
+]
 }
 }
 },
@@ -7291,6 +7858,15 @@
 "Ελλάδα",
 "Ιράν",
 "Αίγυπτος"
+]
+},
+"pl": {
+"question": "Cyrus Wielki: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Indie",
+"Grecja",
+"Iran",
+"Egipt"
 ]
 }
 }
@@ -7406,6 +7982,15 @@
 "Αιθιοπία",
 "Αίγυπτος"
 ]
+},
+"pl": {
+"question": "Hatszepsut: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Sudan",
+"Grecja",
+"Etiopia",
+"Egipt"
+]
 }
 }
 },
@@ -7519,6 +8104,15 @@
 "Βιετνάμ",
 "Νότια Κορέα",
 "Φιλιππίνες"
+]
+},
+"pl": {
+"question": "Ho Chi Minh: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Tajlandia",
+"Wietnam",
+"Korea Południowa",
+"Filipiny"
 ]
 }
 }
@@ -7634,6 +8228,15 @@
 "Βενεζουέλα",
 "Βραζιλία"
 ]
+},
+"pl": {
+"question": "José de San Martín: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Argentyna",
+"Meksyk",
+"Wenezuela",
+"Brazylia"
+]
 }
 }
 },
@@ -7747,6 +8350,15 @@
 "Σρι Λάνκα",
 "Ινδία",
 "Μιανμάρ (Βιρμανία)"
+]
+},
+"pl": {
+"question": "Cesarz Aśoka: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Iran",
+"Sri Lanka",
+"Indie",
+"Mjanma (Birma)"
 ]
 }
 }
@@ -7862,6 +8474,15 @@
 "Σενεγάλη",
 "Γκάνα"
 ]
+},
+"pl": {
+"question": "Kwame Nkrumah: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Nigeria",
+"Kenia",
+"Senegal",
+"Ghana"
+]
 }
 }
 },
@@ -7975,6 +8596,15 @@
 "Γκάνα",
 "Νότια Αφρική",
 "Αγκόλα"
+]
+},
+"pl": {
+"question": "Yaa Asantewaa: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Etiopia",
+"Ghana",
+"Republika Południowej Afryki",
+"Angola"
 ]
 }
 }
@@ -8090,6 +8720,15 @@
 "Νιγηρία",
 "Αιθιοπία"
 ]
+},
+"pl": {
+"question": "Mansa Musa: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Mali",
+"Maroko",
+"Nigeria",
+"Etiopia"
+]
 }
 }
 },
@@ -8204,6 +8843,15 @@
 "Αγκόλα",
 "Σενεγάλη"
 ]
+},
+"pl": {
+"question": "Królowa Nzinga: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Ghana",
+"Etiopia",
+"Angola",
+"Senegal"
+]
 }
 }
 },
@@ -8317,6 +8965,15 @@
 "Μπανγκλαντές",
 "Νεπάλ",
 "Σρι Λάνκα"
+]
+},
+"pl": {
+"question": "Sirimavo Bandaranaike: z którym krajem związana jest ta postać historyczna?",
+"options": [
+"Indie",
+"Bangladesz",
+"Nepal",
+"Sri Lanka"
 ]
 }
 }

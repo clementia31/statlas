@@ -103,12 +103,21 @@
 ]
 },
 "el": {
-"question": "Μετρώντας από τον Ήλιο, ποιος πλανήτης είναι στη θέση 1;",
+"question": "Μετρώντας από τον Ήλιο, ποιος είναι ο πρώτος πλανήτης;",
 "options": [
 "Αφροδίτη",
 "Άρης",
 "Ποσειδώνας",
 "Ερμής"
+]
+},
+"pl": {
+"question": "Licząc od Słońca, która planeta jest pierwsza?",
+"options": [
+"Wenus",
+"Mars",
+"Neptun",
+"Merkury"
 ]
 }
 }
@@ -217,12 +226,21 @@
 ]
 },
 "el": {
-"question": "Μετρώντας από τον Ήλιο, ποιος πλανήτης είναι στη θέση 2;",
+"question": "Μετρώντας από τον Ήλιο, ποιος είναι ο δεύτερος πλανήτης;",
 "options": [
 "Ερμής",
 "Αφροδίτη",
 "Άρης",
 "Δίας"
+]
+},
+"pl": {
+"question": "Licząc od Słońca, która planeta jest druga?",
+"options": [
+"Merkury",
+"Wenus",
+"Mars",
+"Jowisz"
 ]
 }
 }
@@ -331,12 +349,21 @@
 ]
 },
 "el": {
-"question": "Μετρώντας από τον Ήλιο, ποιος πλανήτης είναι στη θέση 3;",
+"question": "Μετρώντας από τον Ήλιο, ποιος είναι ο τρίτος πλανήτης;",
 "options": [
 "Γη",
 "Αφροδίτη",
 "Άρης",
 "Δίας"
+]
+},
+"pl": {
+"question": "Licząc od Słońca, która planeta jest trzecia?",
+"options": [
+"Ziemia",
+"Wenus",
+"Mars",
+"Jowisz"
 ]
 }
 }
@@ -445,12 +472,21 @@
 ]
 },
 "el": {
-"question": "Μετρώντας από τον Ήλιο, ποιος πλανήτης είναι στη θέση 4;",
+"question": "Μετρώντας από τον Ήλιο, ποιος είναι ο τέταρτος πλανήτης;",
 "options": [
 "Αφροδίτη",
 "Δίας",
 "Άρης",
 "Κρόνος"
+]
+},
+"pl": {
+"question": "Licząc od Słońca, która planeta jest czwarta?",
+"options": [
+"Wenus",
+"Jowisz",
+"Mars",
+"Saturn"
 ]
 }
 }
@@ -559,12 +595,21 @@
 ]
 },
 "el": {
-"question": "Μετρώντας από τον Ήλιο, ποιος πλανήτης είναι στη θέση 5;",
+"question": "Μετρώντας από τον Ήλιο, ποιος είναι ο πέμπτος πλανήτης;",
 "options": [
 "Άρης",
 "Κρόνος",
 "Ουρανός",
 "Δίας"
+]
+},
+"pl": {
+"question": "Licząc od Słońca, która planeta jest piąta?",
+"options": [
+"Mars",
+"Saturn",
+"Uran",
+"Jowisz"
 ]
 }
 }
@@ -673,12 +718,21 @@
 ]
 },
 "el": {
-"question": "Μετρώντας από τον Ήλιο, ποιος πλανήτης είναι στη θέση 6;",
+"question": "Μετρώντας από τον Ήλιο, ποιος είναι ο έκτος πλανήτης;",
 "options": [
 "Δίας",
 "Κρόνος",
 "Ουρανός",
 "Ποσειδώνας"
+]
+},
+"pl": {
+"question": "Licząc od Słońca, która planeta jest szósta?",
+"options": [
+"Jowisz",
+"Saturn",
+"Uran",
+"Neptun"
 ]
 }
 }
@@ -787,12 +841,21 @@
 ]
 },
 "el": {
-"question": "Μετρώντας από τον Ήλιο, ποιος πλανήτης είναι στη θέση 7;",
+"question": "Μετρώντας από τον Ήλιο, ποιος είναι ο έβδομος πλανήτης;",
 "options": [
 "Ουρανός",
 "Κρόνος",
 "Ποσειδώνας",
 "Δίας"
+]
+},
+"pl": {
+"question": "Licząc od Słońca, która planeta jest siódma?",
+"options": [
+"Uran",
+"Saturn",
+"Neptun",
+"Jowisz"
 ]
 }
 }
@@ -901,12 +964,21 @@
 ]
 },
 "el": {
-"question": "Μετρώντας από τον Ήλιο, ποιος πλανήτης είναι στη θέση 8;",
+"question": "Μετρώντας από τον Ήλιο, ποιος είναι ο όγδοος πλανήτης;",
 "options": [
 "Ουρανός",
 "Κρόνος",
 "Ποσειδώνας",
 "Ερμής"
+]
+},
+"pl": {
+"question": "Licząc od Słońca, która planeta jest ósma?",
+"options": [
+"Uran",
+"Saturn",
+"Neptun",
+"Merkury"
 ]
 }
 }
@@ -1022,6 +1094,15 @@
 "Ποσειδώνας",
 "Άρης"
 ]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Fobos?",
+"options": [
+"Jowisz",
+"Saturn",
+"Neptun",
+"Mars"
+]
 }
 }
 },
@@ -1135,6 +1216,15 @@
 "Άρης",
 "Κρόνος",
 "Δίας"
+]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Deimos?",
+"options": [
+"Uran",
+"Mars",
+"Saturn",
+"Jowisz"
 ]
 }
 }
@@ -1250,6 +1340,15 @@
 "Άρης",
 "Ουρανός"
 ]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Io?",
+"options": [
+"Jowisz",
+"Saturn",
+"Mars",
+"Uran"
+]
 }
 }
 },
@@ -1363,6 +1462,15 @@
 "Κρόνος",
 "Δίας",
 "Άρης"
+]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Europa?",
+"options": [
+"Neptun",
+"Saturn",
+"Jowisz",
+"Mars"
 ]
 }
 }
@@ -1478,6 +1586,15 @@
 "Κρόνος",
 "Δίας"
 ]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Kallisto?",
+"options": [
+"Uran",
+"Neptun",
+"Saturn",
+"Jowisz"
+]
 }
 }
 },
@@ -1591,6 +1708,15 @@
 "Κρόνος",
 "Ουρανός",
 "Άρης"
+]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Tytan?",
+"options": [
+"Jowisz",
+"Saturn",
+"Uran",
+"Mars"
 ]
 }
 }
@@ -1706,6 +1832,15 @@
 "Δίας",
 "Ουρανός"
 ]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Enceladus?",
+"options": [
+"Saturn",
+"Neptun",
+"Jowisz",
+"Uran"
+]
 }
 }
 },
@@ -1819,6 +1954,15 @@
 "Ποσειδώνας",
 "Ουρανός",
 "Δίας"
+]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Tytania?",
+"options": [
+"Saturn",
+"Neptun",
+"Uran",
+"Jowisz"
 ]
 }
 }
@@ -1934,6 +2078,15 @@
 "Ποσειδώνας",
 "Ουρανός"
 ]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Miranda?",
+"options": [
+"Jowisz",
+"Mars",
+"Neptun",
+"Uran"
+]
 }
 }
 },
@@ -2047,6 +2200,15 @@
 "Ποσειδώνας",
 "Κρόνος",
 "Δίας"
+]
+},
+"pl": {
+"question": "Wokół której planety krąży księżyc Tryton?",
+"options": [
+"Uran",
+"Neptun",
+"Saturn",
+"Jowisz"
 ]
 }
 }
@@ -2162,6 +2324,15 @@
 "Ποσειδώνας",
 "Γη"
 ]
+},
+"pl": {
+"question": "Która planeta jest największa w Układzie Słonecznym?",
+"options": [
+"Jowisz",
+"Saturn",
+"Neptun",
+"Ziemia"
+]
 }
 }
 },
@@ -2275,6 +2446,15 @@
 "Ποσειδώνας",
 "Κρόνος",
 "Γη"
+]
+},
+"pl": {
+"question": "Która planeta jest druga pod względem wielkości w Układzie Słonecznym?",
+"options": [
+"Uran",
+"Neptun",
+"Saturn",
+"Ziemia"
 ]
 }
 }
@@ -2390,6 +2570,15 @@
 "Γη",
 "Ερμής"
 ]
+},
+"pl": {
+"question": "Która planeta jest najmniejsza w Układzie Słonecznym?",
+"options": [
+"Mars",
+"Wenus",
+"Ziemia",
+"Merkury"
+]
 }
 }
 },
@@ -2503,6 +2692,15 @@
 "Αφροδίτη",
 "Άρης",
 "Δίας"
+]
+},
+"pl": {
+"question": "Która planeta jest najgorętsza w Układzie Słonecznym?",
+"options": [
+"Merkury",
+"Wenus",
+"Mars",
+"Jowisz"
 ]
 }
 }
@@ -2618,6 +2816,15 @@
 "Άρης",
 "Ποσειδώνας"
 ]
+},
+"pl": {
+"question": "Na której planecie doba jest najkrótsza?",
+"options": [
+"Jowisz",
+"Ziemia",
+"Mars",
+"Neptun"
+]
 }
 }
 },
@@ -2731,6 +2938,15 @@
 "Κρόνος",
 "Αφροδίτη",
 "Γη"
+]
+},
+"pl": {
+"question": "Na której planecie doba trwa dłużej niż rok?",
+"options": [
+"Mars",
+"Saturn",
+"Wenus",
+"Ziemia"
 ]
 }
 }
@@ -2846,6 +3062,15 @@
 "Γη",
 "Κρόνος"
 ]
+},
+"pl": {
+"question": "Która planeta ma najwięcej znanych księżyców?",
+"options": [
+"Mars",
+"Neptun",
+"Ziemia",
+"Saturn"
+]
 }
 }
 },
@@ -2959,6 +3184,15 @@
 "Άρης",
 "Ερμής",
 "Γη"
+]
+},
+"pl": {
+"question": "Na której planecie znajduje się olbrzymi wulkan Olympus Mons?",
+"options": [
+"Wenus",
+"Mars",
+"Merkury",
+"Ziemia"
 ]
 }
 }
@@ -3074,6 +3308,15 @@
 "Η Σελήνη",
 "Τρίτωνας"
 ]
+},
+"pl": {
+"question": "Który księżyc jest największy w Układzie Słonecznym?",
+"options": [
+"Ganimedes",
+"Tytan",
+"Księżyc",
+"Tryton"
+]
 }
 }
 },
@@ -3187,6 +3430,15 @@
 "Ινδικός Ωκεανός",
 "Ειρηνικός Ωκεανός",
 "Αρκτικός Ωκεανός"
+]
+},
+"pl": {
+"question": "Który ocean jest największy?",
+"options": [
+"Ocean Atlantycki",
+"Ocean Indyjski",
+"Ocean Spokojny",
+"Ocean Arktyczny"
 ]
 }
 }
@@ -3302,6 +3554,15 @@
 "Νότιος Ωκεανός",
 "Αρκτικός Ωκεανός"
 ]
+},
+"pl": {
+"question": "Który ocean jest najmniejszy?",
+"options": [
+"Ocean Indyjski",
+"Ocean Atlantycki",
+"Ocean Południowy",
+"Ocean Arktyczny"
+]
 }
 }
 },
@@ -3415,6 +3676,15 @@
 "Ατλαντικός Ωκεανός",
 "Αρκτικός Ωκεανός",
 "Νότιος Ωκεανός"
+]
+},
+"pl": {
+"question": "Który ocean jest drugi pod względem wielkości?",
+"options": [
+"Ocean Indyjski",
+"Ocean Atlantycki",
+"Ocean Arktyczny",
+"Ocean Południowy"
 ]
 }
 }
@@ -3530,6 +3800,15 @@
 "Ινδικός Ωκεανός",
 "Αρκτικός Ωκεανός"
 ]
+},
+"pl": {
+"question": "W którym oceanie leży Rów Mariański, najgłębsze miejsce na Ziemi?",
+"options": [
+"Ocean Spokojny",
+"Ocean Atlantycki",
+"Ocean Indyjski",
+"Ocean Arktyczny"
+]
 }
 }
 },
@@ -3643,6 +3922,15 @@
 "Φαλαινοκαρχαρίας",
 "Γαλάζια φάλαινα",
 "Ιπποπόταμος"
+]
+},
+"pl": {
+"question": "Jakie jest największe żyjące dziś zwierzę?",
+"options": [
+"Słoń afrykański",
+"Rekin wielorybi",
+"Płetwal błękitny",
+"Hipopotam"
 ]
 }
 }
@@ -3758,6 +4046,15 @@
 "Άλογο",
 "Αφρικανικός ελέφαντας"
 ]
+},
+"pl": {
+"question": "Jakie jest najcięższe zwierzę lądowe?",
+"options": [
+"Hipopotam",
+"Nosorożec biały",
+"Koń",
+"Słoń afrykański"
+]
 }
 }
 },
@@ -3871,6 +4168,15 @@
 "Καμηλοπάρδαλη",
 "Στρουθοκάμηλος",
 "Άλογο"
+]
+},
+"pl": {
+"question": "Jakie jest najwyższe zwierzę lądowe?",
+"options": [
+"Słoń afrykański",
+"Żyrafa",
+"Struś",
+"Koń"
 ]
 }
 }
@@ -3986,6 +4292,15 @@
 "Κόνδορας των Άνδεων",
 "Αυτοκρατορικός πιγκουίνος"
 ]
+},
+"pl": {
+"question": "Jaki jest największy żyjący dziś ptak?",
+"options": [
+"Struś",
+"Emu",
+"Kondor wielki",
+"Pingwin cesarski"
+]
 }
 }
 },
@@ -4099,6 +4414,15 @@
 "Ερυθρός τόνος",
 "Φαλαινοκαρχαρίας",
 "Σαλάχι μάντα"
+]
+},
+"pl": {
+"question": "Jaka jest największa ryba?",
+"options": [
+"Żarłacz biały",
+"Tuńczyk błękitnopłetwy",
+"Rekin wielorybi",
+"Manta"
 ]
 }
 }
@@ -4214,6 +4538,15 @@
 "Γκέκο",
 "Δράκος του Κομόντο"
 ]
+},
+"pl": {
+"question": "Jaka jest największa jaszczurka?",
+"options": [
+"Legwan zielony",
+"Kameleon",
+"Gekon",
+"Waran z Komodo"
+]
 }
 }
 },
@@ -4327,6 +4660,15 @@
 "Καπιμπάρα",
 "Ακανθόχοιρος",
 "Αρουραίος"
+]
+},
+"pl": {
+"question": "Jaki jest największy gryzoń?",
+"options": [
+"Bóbr",
+"Kapibara",
+"Jeżozwierz",
+"Szczur"
 ]
 }
 }
@@ -4442,6 +4784,15 @@
 "Άλογο",
 "Στρουθοκάμηλος"
 ]
+},
+"pl": {
+"question": "Jakie jest najszybsze zwierzę lądowe?",
+"options": [
+"Gepard",
+"Lew",
+"Koń",
+"Struś"
+]
 }
 }
 },
@@ -4555,6 +4906,15 @@
 "Πελεκάνος",
 "Πετρίτης",
 "Κόνδορας των Άνδεων"
+]
+},
+"pl": {
+"question": "Który ptak jest najszybszy w locie nurkowym?",
+"options": [
+"Sowa",
+"Pelikan",
+"Sokół wędrowny",
+"Kondor wielki"
 ]
 }
 }
@@ -4670,6 +5030,15 @@
 "Αργό",
 "Άζωτο"
 ]
+},
+"pl": {
+"question": "Który gaz stanowi większość otaczającego nas powietrza?",
+"options": [
+"Tlen",
+"Dwutlenek węgla",
+"Argon",
+"Azot"
+]
 }
 }
 },
@@ -4783,6 +5152,15 @@
 "Αργό",
 "Ήλιο",
 "Νέον"
+]
+},
+"pl": {
+"question": "Który gaz jest trzeci pod względem ilości w suchym powietrzu?",
+"options": [
+"Dwutlenek węgla",
+"Argon",
+"Hel",
+"Neon"
 ]
 }
 }
@@ -4898,6 +5276,15 @@
 "Μεσόσφαιρα",
 "Θερμόσφαιρα"
 ]
+},
+"pl": {
+"question": "W której warstwie atmosfery znajduje się warstwa ozonowa?",
+"options": [
+"Stratosfera",
+"Troposfera",
+"Mezosfera",
+"Termosfera"
+]
 }
 }
 },
@@ -5011,6 +5398,15 @@
 "Μεσόσφαιρα",
 "Τροπόσφαιρα",
 "Θερμόσφαιρα"
+]
+},
+"pl": {
+"question": "W której warstwie atmosfery zachodzi większość zjawisk pogodowych?",
+"options": [
+"Stratosfera",
+"Mezosfera",
+"Troposfera",
+"Termosfera"
 ]
 }
 }
@@ -5126,6 +5522,15 @@
 "Ο εσωτερικός πυρήνας",
 "Ο εξωτερικός πυρήνας"
 ]
+},
+"pl": {
+"question": "Która warstwa Ziemi jest płynna?",
+"options": [
+"Skorupa",
+"Płaszcz",
+"Jądro wewnętrzne",
+"Jądro zewnętrzne"
+]
 }
 }
 },
@@ -5239,6 +5644,15 @@
 "Ο μανδύας",
 "Ο εξωτερικός πυρήνας",
 "Ο εσωτερικός πυρήνας"
+]
+},
+"pl": {
+"question": "Która warstwa stanowi największą część objętości Ziemi?",
+"options": [
+"Skorupa",
+"Płaszcz",
+"Jądro zewnętrzne",
+"Jądro wewnętrzne"
 ]
 }
 }
@@ -5354,6 +5768,15 @@
 "Πυρίτιο",
 "Αλουμίνιο"
 ]
+},
+"pl": {
+"question": "Którego pierwiastka jest najwięcej w skorupie ziemskiej?",
+"options": [
+"Tlen",
+"Żelazo",
+"Krzem",
+"Glin (aluminium)"
+]
 }
 }
 },
@@ -5462,6 +5885,9 @@
 },
 "el": {
 "question": "Πόσους πλανήτες έχει το ηλιακό σύστημα;"
+},
+"pl": {
+"question": "Ile planet ma Układ Słoneczny?"
 }
 }
 },
@@ -5570,6 +5996,9 @@
 },
 "el": {
 "question": "Πόσους δορυφόρους έχει ο Άρης;"
+},
+"pl": {
+"question": "Ile księżyców ma Mars?"
 }
 }
 }

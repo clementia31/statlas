@@ -110,6 +110,15 @@
 "Αλουμίνιο",
 "Χρυσός"
 ]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Au?",
+"options": [
+"Srebro",
+"Miedź",
+"Glin (aluminium)",
+"Złoto"
+]
 }
 }
 },
@@ -223,6 +232,15 @@
 "Άργυρος",
 "Αλουμίνιο",
 "Αργό"
+]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Ag?",
+"options": [
+"Złoto",
+"Srebro",
+"Glin (aluminium)",
+"Argon"
 ]
 }
 }
@@ -338,6 +356,15 @@
 "Χαλκός",
 "Ψευδάργυρος"
 ]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Fe?",
+"options": [
+"Żelazo",
+"Ołów",
+"Miedź",
+"Cynk"
+]
 }
 }
 },
@@ -451,6 +478,15 @@
 "Νέον",
 "Νάτριο",
 "Νικέλιο"
+]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Na?",
+"options": [
+"Azot",
+"Neon",
+"Sód",
+"Nikiel"
 ]
 }
 }
@@ -566,6 +602,15 @@
 "Φώσφορος",
 "Κάλιο"
 ]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol K?",
+"options": [
+"Wapń",
+"Węgiel",
+"Fosfor",
+"Potas"
+]
 }
 }
 },
@@ -679,6 +724,15 @@
 "Μόλυβδος",
 "Κασσίτερος",
 "Σίδηρος"
+]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Pb?",
+"options": [
+"Fosfor",
+"Ołów",
+"Cyna",
+"Żelazo"
 ]
 }
 }
@@ -794,6 +848,15 @@
 "Υδρογόνο",
 "Μαγγάνιο"
 ]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Hg?",
+"options": [
+"Rtęć",
+"Magnez",
+"Wodór",
+"Mangan"
+]
 }
 }
 },
@@ -907,6 +970,15 @@
 "Νάτριο",
 "Κασσίτερος",
 "Ψευδάργυρος"
+]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Sn?",
+"options": [
+"Krzem",
+"Sód",
+"Cyna",
+"Cynk"
 ]
 }
 }
@@ -1022,6 +1094,15 @@
 "Σίδηρος",
 "Χαλκός"
 ]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Cu?",
+"options": [
+"Kobalt",
+"Węgiel",
+"Żelazo",
+"Miedź"
+]
 }
 }
 },
@@ -1135,6 +1216,15 @@
 "Βολφράμιο",
 "Ψευδάργυρος",
 "Μόλυβδος"
+]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol W?",
+"options": [
+"Uran",
+"Wolfram",
+"Cynk",
+"Ołów"
 ]
 }
 }
@@ -1250,6 +1340,15 @@
 "Πυρίτιο",
 "Νάτριο"
 ]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Sb?",
+"options": [
+"Antymon",
+"Cyna",
+"Krzem",
+"Sód"
+]
 }
 }
 },
@@ -1363,6 +1462,15 @@
 "Υδράργυρος",
 "Ήλιο",
 "Νέον"
+]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol He?",
+"options": [
+"Wodór",
+"Rtęć",
+"Hel",
+"Neon"
 ]
 }
 }
@@ -1478,6 +1586,15 @@
 "Υδρογόνο",
 "Οξυγόνο"
 ]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol O?",
+"options": [
+"Złoto",
+"Azot",
+"Wodór",
+"Tlen"
+]
 }
 }
 },
@@ -1591,6 +1708,15 @@
 "Άνθρακας",
 "Χαλκός",
 "Χλώριο"
+]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol C?",
+"options": [
+"Wapń",
+"Węgiel",
+"Miedź",
+"Chlor"
 ]
 }
 }
@@ -1706,6 +1832,15 @@
 "Υδράργυρος",
 "Άργυρος"
 ]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Mg?",
+"options": [
+"Magnez",
+"Mangan",
+"Rtęć",
+"Srebro"
+]
 }
 }
 },
@@ -1819,6 +1954,15 @@
 "Κάλιο",
 "Ασβέστιο",
 "Κοβάλτιο"
+]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Ca?",
+"options": [
+"Węgiel",
+"Potas",
+"Wapń",
+"Kobalt"
 ]
 }
 }
@@ -1934,6 +2078,15 @@
 "Κασσίτερος",
 "Πυρίτιο"
 ]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Si?",
+"options": [
+"Srebro",
+"Sód",
+"Cyna",
+"Krzem"
+]
 }
 }
 },
@@ -2047,6 +2200,15 @@
 "Χλώριο",
 "Ασβέστιο",
 "Χαλκός"
+]
+},
+"pl": {
+"question": "Który pierwiastek chemiczny ma symbol Cl?",
+"options": [
+"Węgiel",
+"Chlor",
+"Wapń",
+"Miedź"
 ]
 }
 }
@@ -2162,6 +2324,15 @@
 "Οξυγόνο",
 "Άνθρακας"
 ]
+},
+"pl": {
+"question": "Który pierwiastek ma liczbę atomową 1?",
+"options": [
+"Wodór",
+"Hel",
+"Tlen",
+"Węgiel"
+]
 }
 }
 },
@@ -2275,6 +2446,15 @@
 "Άζωτο",
 "Ήλιο",
 "Νέον"
+]
+},
+"pl": {
+"question": "Który pierwiastek ma liczbę atomową 2?",
+"options": [
+"Wodór",
+"Azot",
+"Hel",
+"Neon"
 ]
 }
 }
@@ -2390,6 +2570,15 @@
 "Πυρίτιο",
 "Άνθρακας"
 ]
+},
+"pl": {
+"question": "Który pierwiastek ma liczbę atomową 6?",
+"options": [
+"Tlen",
+"Azot",
+"Krzem",
+"Węgiel"
+]
 }
 }
 },
@@ -2503,6 +2692,15 @@
 "Οξυγόνο",
 "Άνθρακας",
 "Ήλιο"
+]
+},
+"pl": {
+"question": "Który pierwiastek ma liczbę atomową 8?",
+"options": [
+"Azot",
+"Tlen",
+"Węgiel",
+"Hel"
 ]
 }
 }
@@ -2618,6 +2816,15 @@
 "Μόλυβδος",
 "Σίδηρος"
 ]
+},
+"pl": {
+"question": "Który pierwiastek ma liczbę atomową 79?",
+"options": [
+"Złoto",
+"Srebro",
+"Ołów",
+"Żelazo"
+]
 }
 }
 },
@@ -2731,6 +2938,15 @@
 "Αλουμίνιο",
 "Σίδηρος",
 "Ψευδάργυρος"
+]
+},
+"pl": {
+"question": "Który pierwiastek ma liczbę atomową 26?",
+"options": [
+"Miedź",
+"Glin (aluminium)",
+"Żelazo",
+"Cynk"
 ]
 }
 }
@@ -2846,6 +3062,15 @@
 "Θερμοκρασία",
 "Δύναμη"
 ]
+},
+"pl": {
+"question": "Co mierzy się w niutonach?",
+"options": [
+"Ciśnienie",
+"Energia",
+"Temperatura",
+"Siła"
+]
 }
 }
 },
@@ -2959,6 +3184,15 @@
 "Πίεση",
 "Ισχύς",
 "Ηλεκτρική τάση"
+]
+},
+"pl": {
+"question": "Co mierzy się w paskalach?",
+"options": [
+"Siła",
+"Ciśnienie",
+"Moc",
+"Napięcie elektryczne"
 ]
 }
 }
@@ -3074,6 +3308,15 @@
 "Συχνότητα",
 "Πίεση"
 ]
+},
+"pl": {
+"question": "Co mierzy się w dżulach?",
+"options": [
+"Energia",
+"Siła",
+"Częstotliwość",
+"Ciśnienie"
+]
 }
 }
 },
@@ -3187,6 +3430,15 @@
 "Πίεση",
 "Ισχύς",
 "Ηλεκτρικό φορτίο"
+]
+},
+"pl": {
+"question": "Co mierzy się w watach?",
+"options": [
+"Prędkość",
+"Ciśnienie",
+"Moc",
+"Ładunek elektryczny"
 ]
 }
 }
@@ -3302,6 +3554,15 @@
 "Θερμοκρασία",
 "Συχνότητα"
 ]
+},
+"pl": {
+"question": "Co mierzy się w hercach?",
+"options": [
+"Napięcie elektryczne",
+"Prędkość",
+"Temperatura",
+"Częstotliwość"
+]
 }
 }
 },
@@ -3415,6 +3676,15 @@
 "Ηλεκτρική αντίσταση",
 "Ένταση ηλεκτρικού ρεύματος",
 "Ισχύς"
+]
+},
+"pl": {
+"question": "Co mierzy się w omach?",
+"options": [
+"Ładunek elektryczny",
+"Opór elektryczny",
+"Natężenie prądu",
+"Moc"
 ]
 }
 }
@@ -3530,6 +3800,15 @@
 "Ηλεκτρική τάση",
 "Συχνότητα"
 ]
+},
+"pl": {
+"question": "Co mierzy się w kulombach?",
+"options": [
+"Ładunek elektryczny",
+"Opór elektryczny",
+"Napięcie elektryczne",
+"Częstotliwość"
+]
 }
 }
 },
@@ -3643,6 +3922,15 @@
 "Δύναμη",
 "Ηλεκτρική τάση",
 "Ταχύτητα"
+]
+},
+"pl": {
+"question": "Co mierzy się w woltach?",
+"options": [
+"Temperatura",
+"Siła",
+"Napięcie elektryczne",
+"Prędkość"
 ]
 }
 }
@@ -3758,6 +4046,15 @@
 "Ενέργεια",
 "Ηλεκτρική χωρητικότητα"
 ]
+},
+"pl": {
+"question": "Co mierzy się w faradach?",
+"options": [
+"Opór elektryczny",
+"Światłość",
+"Energia",
+"Pojemność elektryczna"
+]
 }
 }
 },
@@ -3871,6 +4168,15 @@
 "Πυκνότητα μαγνητικής ροής",
 "Ηλεκτρική χωρητικότητα",
 "Ποσότητα ύλης"
+]
+},
+"pl": {
+"question": "Co mierzy się w teslach?",
+"options": [
+"Ciśnienie",
+"Indukcja magnetyczna",
+"Pojemność elektryczna",
+"Liczność materii"
 ]
 }
 }
@@ -3986,6 +4292,15 @@
 "Ενέργεια",
 "Ταχύτητα"
 ]
+},
+"pl": {
+"question": "Co mierzy się w kelwinach?",
+"options": [
+"Temperatura",
+"Ciśnienie",
+"Energia",
+"Prędkość"
+]
 }
 }
 },
@@ -4099,6 +4414,15 @@
 "Συχνότητα",
 "Ένταση ηλεκτρικού ρεύματος",
 "Πίεση"
+]
+},
+"pl": {
+"question": "Co mierzy się w amperach?",
+"options": [
+"Siła",
+"Częstotliwość",
+"Natężenie prądu",
+"Ciśnienie"
 ]
 }
 }
@@ -4214,6 +4538,15 @@
 "Ποσότητα ύλης",
 "Φωτεινή ένταση"
 ]
+},
+"pl": {
+"question": "Co mierzy się w kandelach?",
+"options": [
+"Natężenie prądu",
+"Prędkość",
+"Liczność materii",
+"Światłość"
+]
 }
 }
 },
@@ -4327,6 +4660,15 @@
 "Ποσότητα ύλης",
 "Δύναμη",
 "Φωτεινή ένταση"
+]
+},
+"pl": {
+"question": "Co mierzy się w molach?",
+"options": [
+"Energia",
+"Liczność materii",
+"Siła",
+"Światłość"
 ]
 }
 }
@@ -4442,6 +4784,15 @@
 "Οι πνεύμονες",
 "Ο εγκέφαλος"
 ]
+},
+"pl": {
+"question": "Jaki jest największy narząd ludzkiego ciała?",
+"options": [
+"Skóra",
+"Wątroba",
+"Płuca",
+"Mózg"
+]
 }
 }
 },
@@ -4555,6 +4906,15 @@
 "Τα νεφρά",
 "Το πάγκρεας",
 "Ο σπλήνας"
+]
+},
+"pl": {
+"question": "Który narząd wytwarza insulinę?",
+"options": [
+"Wątroba",
+"Nerki",
+"Trzustka",
+"Śledziona"
 ]
 }
 }
@@ -4670,6 +5030,15 @@
 "Στο πέλμα",
 "Στον μηρό"
 ]
+},
+"pl": {
+"question": "Gdzie znajduje się najdłuższa kość ludzkiego ciała?",
+"options": [
+"W ramieniu",
+"W plecach",
+"W stopie",
+"W udzie"
+]
 }
 }
 },
@@ -4784,6 +5153,15 @@
 "Στο χέρι",
 "Στο πέλμα"
 ]
+},
+"pl": {
+"question": "Gdzie znajduje się najmniejsza kość ludzkiego ciała?",
+"options": [
+"W nosie",
+"W uchu",
+"W dłoni",
+"W stopie"
+]
 }
 }
 },
@@ -4892,6 +5270,9 @@
 },
 "el": {
 "question": "Πόσα οστά έχει συνήθως ένας ενήλικας;"
+},
+"pl": {
+"question": "Ile kości ma zwykle dorosły człowiek?"
 }
 }
 },
@@ -5000,6 +5381,9 @@
 },
 "el": {
 "question": "Πόσες κοιλότητες έχει η ανθρώπινη καρδιά;"
+},
+"pl": {
+"question": "Ile jam ma ludzkie serce?"
 }
 }
 },
@@ -5108,6 +5492,9 @@
 },
 "el": {
 "question": "Πόσα στοιχεία έχει ο περιοδικός πίνακας;"
+},
+"pl": {
+"question": "Ile pierwiastków jest w układzie okresowym?"
 }
 }
 },
@@ -5216,6 +5603,9 @@
 },
 "el": {
 "question": "Πόσες θεμελιώδεις μονάδες έχει το Διεθνές Σύστημα Μονάδων (SI);"
+},
+"pl": {
+"question": "Ile jednostek podstawowych ma układ SI?"
 }
 }
 },
@@ -5329,6 +5719,15 @@
 "Χαλαζίας",
 "Τοπάζι",
 "Κορούνδιο"
+]
+},
+"pl": {
+"question": "Który minerał jest najtwardszy?",
+"options": [
+"Diament",
+"Kwarc",
+"Topaz",
+"Korund"
 ]
 }
 }
@@ -5444,6 +5843,15 @@
 "Τάλκης",
 "Τοπάζι"
 ]
+},
+"pl": {
+"question": "Który minerał jest najmiększy w skali Mohsa?",
+"options": [
+"Gips",
+"Kwarc",
+"Talk",
+"Topaz"
+]
 }
 }
 },
@@ -5557,6 +5965,15 @@
 "Η ταχύτητα του ανέμου",
 "Η οξύτητα των υγρών",
 "Η σκληρότητα των ορυκτών"
+]
+},
+"pl": {
+"question": "Co mierzy skala Mohsa?",
+"options": [
+"Siłę trzęsień ziemi",
+"Prędkość wiatru",
+"Kwasowość cieczy",
+"Twardość minerałów"
 ]
 }
 }

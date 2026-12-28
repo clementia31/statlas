@@ -44,6 +44,9 @@
    },
    "el": {
     "question": "Ποια χρονιά τέθηκε σε ισχύ η αγγλική Διακήρυξη των Δικαιωμάτων (Bill of Rights);"
+   },
+   "pl": {
+    "question": "W którym roku weszła w życie angielska Deklaracja praw (Bill of Rights)?"
    }
   }
  },
@@ -92,6 +95,9 @@
    },
    "el": {
     "question": "Ποια χρονιά απαγόρευσε το Διάταγμα του Φοντενεμπλό τον προτεσταντισμό στη Γαλλία;"
+   },
+   "pl": {
+    "question": "W którym roku edykt z Fontainebleau zakazał protestantyzmu we Francji?"
    }
   }
  },
@@ -140,6 +146,9 @@
    },
    "el": {
     "question": "Ποια χρονιά έφτασε ο Γαλιλαίος στη Ρώμη για τη δίκη του από την Ιερά Εξέταση;"
+   },
+   "pl": {
+    "question": "W którym roku Galileusz przybył do Rzymu na proces przed inkwizycją?"
    }
   }
  },
@@ -188,6 +197,9 @@
    },
    "el": {
     "question": "Ποια χρονιά έγινε η μάχη του Καστιγιόν, η τελευταία μάχη του Εκατονταετούς Πολέμου;"
+   },
+   "pl": {
+    "question": "W którym roku stoczono bitwę pod Castillon, ostatnią bitwę wojny stuletniej?"
    }
   }
  },
@@ -236,6 +248,9 @@
    },
    "el": {
     "question": "Ποια χρονιά υπέγραψαν η Βρετανία και η Γαλλία την Εγκάρδια Συνεννόηση (Entente Cordiale);"
+   },
+   "pl": {
+    "question": "W którym roku Wielka Brytania i Francja zawarły entente cordiale?"
    }
   }
  },
@@ -284,6 +299,9 @@
    },
    "el": {
     "question": "Ποια χρονιά σηματοδότησε η κατάληψη της Θέουτα την αρχή της Πορτογαλικής Αυτοκρατορίας;"
+   },
+   "pl": {
+    "question": "W którym roku zdobycie Ceuty zapoczątkowało imperium portugalskie?"
    }
   }
  },
@@ -332,6 +350,9 @@
    },
    "el": {
     "question": "Ποια χρονιά έγινε ο Ιάκωβος ΣΤ΄ της Σκωτίας και βασιλιάς της Αγγλίας, ως Ιάκωβος Α΄;"
+   },
+   "pl": {
+    "question": "W którym roku Jakub VI, król Szkocji, został także królem Anglii jako Jakub I?"
    }
   }
  },
@@ -380,6 +401,9 @@
    },
    "el": {
     "question": "Ποια χρονιά κατέκτησε η Οθωμανική Αυτοκρατορία την Αίγυπτο από τους Μαμελούκους;"
+   },
+   "pl": {
+    "question": "W którym roku Imperium Osmańskie odebrało Egipt mamelukom?"
    }
   }
  }

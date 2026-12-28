@@ -110,6 +110,15 @@
      "Ιταλία",
      "Ισπανία"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Loara?",
+    "options": [
+     "Niemcy",
+     "Francja",
+     "Włochy",
+     "Hiszpania"
+    ]
    }
   }
  },
@@ -223,6 +232,15 @@
      "Δανία",
      "Κάτω Χώρες",
      "Ιρλανδία"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Tamiza?",
+    "options": [
+     "Wielka Brytania",
+     "Dania",
+     "Holandia",
+     "Irlandia"
     ]
    }
   }
@@ -338,6 +356,15 @@
      "Πολωνία",
      "Τουρκία"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Wołga?",
+    "options": [
+     "Finlandia",
+     "Rosja",
+     "Polska",
+     "Turcja"
+    ]
    }
   }
  },
@@ -451,6 +478,15 @@
      "Βιετνάμ",
      "Ινδία",
      "Ιαπωνία"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Jangcy?",
+    "options": [
+     "Chiny",
+     "Wietnam",
+     "Indie",
+     "Japonia"
     ]
    }
   }
@@ -566,6 +602,15 @@
      "Αυστραλία",
      "Μεξικό"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Missisipi?",
+    "options": [
+     "Stany Zjednoczone",
+     "Kanada",
+     "Australia",
+     "Meksyk"
+    ]
    }
   }
  },
@@ -679,6 +724,15 @@
      "Νέα Ζηλανδία",
      "Ηνωμένο Βασίλειο",
      "Καναδάς"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie rzeka Murray?",
+    "options": [
+     "Australia",
+     "Nowa Zelandia",
+     "Wielka Brytania",
+     "Kanada"
     ]
    }
   }
@@ -794,6 +848,15 @@
      "Γερμανία",
      "Ουγγαρία"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Wisła?",
+    "options": [
+     "Polska",
+     "Rumunia",
+     "Niemcy",
+     "Węgry"
+    ]
    }
   }
  },
@@ -907,6 +970,15 @@
      "Ισπανία",
      "Γαλλία",
      "Ελλάδα"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Pad?",
+    "options": [
+     "Włochy",
+     "Hiszpania",
+     "Francja",
+     "Grecja"
     ]
    }
   }
@@ -1022,6 +1094,15 @@
      "Ισπανία",
      "Πορτογαλία"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Ebro?",
+    "options": [
+     "Francja",
+     "Włochy",
+     "Hiszpania",
+     "Portugalia"
+    ]
    }
   }
  },
@@ -1135,6 +1216,15 @@
      "Γερμανία",
      "Ιταλία",
      "Γαλλία"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Sekwana?",
+    "options": [
+     "Hiszpania",
+     "Niemcy",
+     "Włochy",
+     "Francja"
     ]
    }
   }
@@ -1250,6 +1340,15 @@
      "Ηνωμένο Βασίλειο",
      "Ισλανδία"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie rzeka Shannon?",
+    "options": [
+     "Kanada",
+     "Irlandia",
+     "Wielka Brytania",
+     "Islandia"
+    ]
    }
   }
  },
@@ -1363,6 +1462,15 @@
      "Νότια Κορέα",
      "Κίνα",
      "Μογγολία"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Rzeka Żółta (Huang He)?",
+    "options": [
+     "Japonia",
+     "Korea Południowa",
+     "Chiny",
+     "Mongolia"
     ]
    }
   }
@@ -1478,6 +1586,15 @@
      "Φινλανδία",
      "Ρωσία"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Lena?",
+    "options": [
+     "Kanada",
+     "Mongolia",
+     "Finlandia",
+     "Rosja"
+    ]
    }
   }
  },
@@ -1591,6 +1708,15 @@
      "Ινδία",
      "Βιετνάμ",
      "Μιανμάρ (Βιρμανία)"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Irawadi?",
+    "options": [
+     "Tajlandia",
+     "Indie",
+     "Wietnam",
+     "Mjanma (Birma)"
     ]
    }
   }
@@ -1706,6 +1832,15 @@
      "Ταϊλάνδη",
      "Μαλαισία"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie rzeka Menam (Chao Phraya)?",
+    "options": [
+     "Mjanma (Birma)",
+     "Wietnam",
+     "Tajlandia",
+     "Malezja"
+    ]
    }
   }
  },
@@ -1819,6 +1954,15 @@
      "Περού",
      "Κολομβία",
      "Μεξικό"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie rzeka Magdalena?",
+    "options": [
+     "Hiszpania",
+     "Peru",
+     "Kolumbia",
+     "Meksyk"
     ]
    }
   }
@@ -1934,6 +2078,15 @@
      "Μεξικό",
      "Πορτογαλία"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Gwadalkiwir?",
+    "options": [
+     "Maroko",
+     "Hiszpania",
+     "Meksyk",
+     "Portugalia"
+    ]
    }
   }
  },
@@ -2047,6 +2200,15 @@
      "Καναδάς",
      "Μεξικό",
      "Ηνωμένο Βασίλειο"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Missouri?",
+    "options": [
+     "Stany Zjednoczone",
+     "Kanada",
+     "Meksyk",
+     "Wielka Brytania"
     ]
    }
   }
@@ -2162,6 +2324,15 @@
      "Ιαπωνία",
      "Χιλή"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie rzeka Waikato?",
+    "options": [
+     "Australia",
+     "Nowa Zelandia",
+     "Japonia",
+     "Chile"
+    ]
    }
   }
  },
@@ -2275,6 +2446,15 @@
      "Αυστραλία",
      "Νότια Αφρική",
      "Κάτω Χώρες"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie rzeka Vaal?",
+    "options": [
+     "Kenia",
+     "Australia",
+     "Republika Południowej Afryki",
+     "Holandia"
     ]
    }
   }
@@ -2390,6 +2570,15 @@
      "Γαλλία",
      "Ιταλία"
     ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie Tyber?",
+    "options": [
+     "Turcja",
+     "Grecja",
+     "Francja",
+     "Włochy"
+    ]
    }
   }
  },
@@ -2503,6 +2692,15 @@
      "Περού",
      "Κολομβία",
      "Βραζιλία"
+    ]
+   },
+   "pl": {
+    "question": "Przez który kraj płynie rzeka Tocantins?",
+    "options": [
+     "Meksyk",
+     "Peru",
+     "Kolumbia",
+     "Brazylia"
     ]
    }
   }
@@ -2618,6 +2816,15 @@
      "Νότια Αμερική",
      "Ωκεανία"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie Nil?",
+    "options": [
+     "Afryka",
+     "Europa",
+     "Ameryka Południowa",
+     "Oceania"
+    ]
    }
   }
  },
@@ -2731,6 +2938,15 @@
      "Νότια Αμερική",
      "Ευρώπη",
      "Ωκεανία"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie Amazonka?",
+    "options": [
+     "Ameryka Północna",
+     "Ameryka Południowa",
+     "Europa",
+     "Oceania"
     ]
    }
   }
@@ -2846,6 +3062,15 @@
      "Ευρώπη",
      "Αφρική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie Dunaj?",
+    "options": [
+     "Ameryka Południowa",
+     "Azja",
+     "Europa",
+     "Afryka"
+    ]
    }
   }
  },
@@ -2959,6 +3184,15 @@
      "Ευρώπη",
      "Νότια Αμερική",
      "Ασία"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie Mekong?",
+    "options": [
+     "Afryka",
+     "Europa",
+     "Ameryka Południowa",
+     "Azja"
     ]
    }
   }
@@ -3074,6 +3308,15 @@
      "Νότια Αμερική",
      "Αφρική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie rzeka Kongo?",
+    "options": [
+     "Europa",
+     "Oceania",
+     "Ameryka Południowa",
+     "Afryka"
+    ]
    }
   }
  },
@@ -3187,6 +3430,15 @@
      "Αφρική",
      "Νότια Αμερική",
      "Ασία"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie rzeka Niger?",
+    "options": [
+     "Oceania",
+     "Afryka",
+     "Ameryka Południowa",
+     "Azja"
     ]
    }
   }
@@ -3302,6 +3554,15 @@
      "Νότια Αμερική",
      "Ευρώπη"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie Zambezi?",
+    "options": [
+     "Azja",
+     "Afryka",
+     "Ameryka Południowa",
+     "Europa"
+    ]
    }
   }
  },
@@ -3415,6 +3676,15 @@
      "Αφρική",
      "Νότια Αμερική",
      "Ευρώπη"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie Orinoko?",
+    "options": [
+     "Ameryka Północna",
+     "Afryka",
+     "Ameryka Południowa",
+     "Europa"
     ]
    }
   }
@@ -3530,6 +3800,15 @@
      "Νότια Αμερική",
      "Βόρεια Αμερική"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie Indus?",
+    "options": [
+     "Azja",
+     "Afryka",
+     "Ameryka Południowa",
+     "Ameryka Północna"
+    ]
    }
   }
  },
@@ -3644,6 +3923,15 @@
      "Ασία",
      "Ωκεανία"
     ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie Parana?",
+    "options": [
+     "Europa",
+     "Ameryka Południowa",
+     "Azja",
+     "Oceania"
+    ]
    }
   }
  },
@@ -3757,6 +4045,15 @@
      "Ασία",
      "Αφρική",
      "Νότια Αμερική"
+    ]
+   },
+   "pl": {
+    "question": "Na którym kontynencie płynie Limpopo?",
+    "options": [
+     "Oceania",
+     "Azja",
+     "Afryka",
+     "Ameryka Południowa"
     ]
    }
   }
