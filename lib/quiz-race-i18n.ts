@@ -1,4 +1,4 @@
-// Pays bientôt classés et images à partager (22 déc. 2026, maquettes validées par Clem). Onze langues, non relues par des locuteurs natifs.
+// Pays bientôt classés et images à partager (22 déc. 2026, maquettes validées par Clem). Treize langues, non relues par des locuteurs natifs.
 // Hors de l'anglais, le nom du pays est posé à part (« Portugal : n° 3 ») : aucun article ni accord à deviner.
 import { the, type QuizLang } from './quiz-i18n';
 
@@ -113,5 +113,23 @@ export const QUIZ_RACE_UI: Record<QuizLang, RaceUi> = {
     need: (c, n, _k, g) => `${c}: kurang ${n} ${g ? 'permainan' : 'jawaban'}`,
     enter: (m, g, t) => `Dengan ${m} ${g ? 'permainan' : 'jawaban'}, negara kita masuk peringkat${t ? ` (${t})` : ''}. Ayo main satu kali.`,
     points: 'Bagian poin yang diraih pemain dari tiap kewarganegaraan.', answersCol: 'Jawaban', answers: (n, c) => `Jawaban (${c}): ${n}.`, play: 'Bermainlah untuk negaramu',
+  },
+  el: {
+    next: 'Πλησιάζουν στην κατάταξη', yours: 'η χώρα σου', toGo: (n, k, g) => `ακόμα ${n} ${g ? (k === 1 ? 'παιχνίδι' : 'παιχνίδια') : k === 1 ? 'απάντηση' : 'απαντήσεις'}`,
+    shareRanking: 'Μοιράσου αυτή την κατάταξη', shareImage: 'Κοινοποίηση ως εικόνα', share: 'Κοινοποίηση', save: 'Λήψη', close: 'Κλείσιμο', hint: 'Μπορείς επίσης να κρατήσεις πατημένη την εικόνα για να την αποθηκεύσεις.', making: 'Η εικόνα ετοιμάζεται…', failed: 'Η εικόνα δεν δημιουργήθηκε. Δοκίμασε ξανά.',
+    won: () => 'Κέρδισα τη μονομαχία μου', same: 'Οι ίδιες πέντε ερωτήσεις. Ποιος έχει σειρά;',
+    rank: (c, n, t) => (t ? `${c}: θέση ${n} · ${t}` : `${c}: θέση ${n} στον κόσμο`),
+    need: (c, n, k, g) => `${c}: ακόμα ${n} ${g ? (k === 1 ? 'παιχνίδι' : 'παιχνίδια') : k === 1 ? 'απάντηση' : 'απαντήσεις'}`,
+    enter: (m, g, t) => `Με ${m} ${g ? 'παιχνίδια' : 'απαντήσεις'}, η χώρα μας μπαίνει στην κατάταξη${t ? ` (${t})` : ''}. Έλα να παίξεις ένα παιχνίδι.`,
+    points: 'Ποσοστό των δυνατών πόντων που κέρδισαν οι παίκτες κάθε εθνικότητας.', answersCol: 'Απαντήσεις', answers: (n, c) => `Απαντήσεις (${c}): ${n}.`, play: 'Παίξε για τη χώρα σου',
+  },
+  pl: {
+    next: 'Blisko wejścia', yours: 'twój kraj', toGo: (n, _k, g) => `brakuje ${g ? 'gier' : 'odpowiedzi'}: ${n}`,
+    shareRanking: 'Udostępnij ten ranking', shareImage: 'Udostępnij jako obraz', share: 'Udostępnij', save: 'Pobierz', close: 'Zamknij', hint: 'Możesz też przytrzymać obraz, aby go zapisać.', making: 'Tworzenie obrazu…', failed: 'Nie udało się utworzyć obrazu. Spróbuj ponownie.',
+    won: () => 'Wygrywam pojedynek', same: 'Te same pięć pytań. Kto następny?',
+    rank: (c, n, t) => (t ? `${c}: miejsce ${n} · ${t}` : `${c}: miejsce ${n} na świecie`),
+    need: (c, n, _k, g) => `${c}: brakuje ${g ? 'gier' : 'odpowiedzi'}: ${n}`,
+    enter: (m, g, t) => `Przy ${m} ${g ? 'grach' : 'odpowiedziach'} nasz kraj wejdzie do rankingu${t ? ` (${t})` : ''}. Zagraj z nami.`,
+    points: 'Odsetek możliwych punktów zdobytych przez graczy każdej narodowości.', answersCol: 'Odpowiedzi', answers: (n, c) => `Odpowiedzi (${c}): ${n}.`, play: 'Zagraj dla swojego kraju',
   },
 };

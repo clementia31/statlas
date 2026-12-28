@@ -9,7 +9,7 @@ import { PROMPTS_MORE } from './quiz-prompts-more';
 
 import { QUIZ_SHAPE_UI } from './quiz-shape-i18n';
 
-export type QuizLang = 'en' | 'fr' | 'es' | 'pt' | 'it' | 'ru' | 'zh' | 'ja' | 'tr' | 'de' | 'id';
+export type QuizLang = 'en' | 'fr' | 'es' | 'pt' | 'it' | 'ru' | 'zh' | 'ja' | 'tr' | 'de' | 'id' | 'el' | 'pl';
 
 export const QUIZ_LANGS: { id: QuizLang; label: string; locale: string }[] = [
   { id: 'en', label: 'English', locale: 'en' },
@@ -23,6 +23,8 @@ export const QUIZ_LANGS: { id: QuizLang; label: string; locale: string }[] = [
   { id: 'tr', label: 'Türkçe', locale: 'tr' },
   { id: 'de', label: 'Deutsch', locale: 'de' },
   { id: 'id', label: 'Bahasa Indonesia', locale: 'id' },
+  { id: 'el', label: 'Ελληνικά', locale: 'el' },
+  { id: 'pl', label: 'Polski', locale: 'pl' },
 ];
 
 export function localeOf(lang: QuizLang): string {
@@ -572,6 +574,92 @@ export const QUIZ_UI: Record<QuizLang, Ui> = {
     answerFailed: 'Jawabanmu tidak terkirim, jadi permainan ini dihentikan. Periksa koneksimu lalu mulai lagi.',
     share: (s, t, c, f) => `Aku dapat ${s}/${t} untuk ${c} ${f} di Know the World, kuis dari Statlas. Bisakah negaramu lebih baik?`,
     shareAlone: (s, t) => `Aku dapat ${s}/${t} di Know the World, kuis dari Statlas. Bisakah kamu lebih baik?`,
+  },
+  el: {
+    language: 'Γλώσσα',
+    loading: 'Το παιχνίδι φορτώνει…',
+    playTitle: 'Παίξε για τη χώρα σου',
+    playText: 'Πέντε ερωτήσεις, 15 δευτερόλεπτα η καθεμία. Οι απαντήσεις σου προστίθενται στο σκορ της χώρας σου. Για τον δωρεάν λογαριασμό χρειάζεται μόνο ένα email και η χώρα για την οποία παίζεις.',
+    play: 'Παίξε',
+    seeRanking: 'Δες την κατάταξη',
+    profileLead: 'Έχεις συνδεθεί. Ένα τελευταίο βήμα: πες μας για ποια χώρα παίζεις.',
+    questionOf: (n, t) => `Ερώτηση ${n} από ${t}`,
+    timeLeft: 'Χρόνος που απομένει',
+    seconds: (n) => `${n} δ.`,
+    flagQuestion: (c) => `Ποια είναι η σημαία αυτής της χώρας: ${c};`,
+    flagChoice: (n) => `Σημαία ${n}`,
+    correct: 'Σωστά.',
+    timeUp: 'Τέλος χρόνου.',
+    wrong: 'Δεν είναι αυτό.',
+    answerWas: (n) => `Η σωστή απάντηση ήταν: ${n}.`,
+    source: 'Πηγή',
+    ready: (u) => `Πάμε, ${u};`,
+    readyText: 'Πέντε ερωτήσεις, 15 δευτερόλεπτα η καθεμία. Κάθε απάντηση μετράει για τη χώρα σου.',
+    theme: 'Θέμα',
+    themes: { all: 'Όλα τα θέματα', flags: 'Σημαίες', capitals: 'Πρωτεύουσες', history: 'Ιστορία', geography: 'Γεωγραφία', cinema: 'Σινεμά', food: 'Φαγητό', math: 'Μαθηματικά', shapes: "Σχήματα χωρών", people: 'Πληθυσμός', economy: 'Οικονομία', sport: 'Αθλητισμός', planet: 'Πλανήτης', science: 'Επιστήμη' },
+    start: 'Ξεκίνα παιχνίδι',
+    starting: 'Ξεκινάει…',
+    signOut: 'Αποσύνδεση',
+    yourGame: (u) => `Το παιχνίδι σου, ${u}`,
+    ranked: (name, rank, of, pct, games) => `${name}: θέση ${rank} από ${of} στην κατάταξη χωρών, με ${pct}% των δυνατών πόντων σε ${games} παιχνίδια.`,
+    unranked: (name, games, needed) => `${name} · παιχνίδια: ${games}. Παιχνίδια που λείπουν για την κατάταξη: ${needed}.`,
+    playAgain: 'Παίξε ξανά',
+    shareX: 'Κοινοποίηση στο X',
+    shareFacebook: 'Κοινοποίηση στο Facebook',
+    answers: 'Οι απαντήσεις',
+    flagOf: (c) => `Σημαία: ${c}`,
+    capitalQuestion: (c) => `Ποια είναι η πρωτεύουσα αυτής της χώρας: ${c};`,
+    capitalOfQuestion: (c) => `Ποιας χώρας είναι πρωτεύουσα αυτή η πόλη: ${c};`,
+    rightLabel: 'Σωστό: ',
+    wrongLabel: 'Λάθος: ',
+    fullRanking: 'Δες όλη την κατάταξη',
+    startFailed: 'Το παιχνίδι δεν ξεκίνησε. Έλεγξε τη σύνδεσή σου και δοκίμασε ξανά.',
+    answerFailed: 'Η απάντησή σου δεν στάλθηκε και το παιχνίδι σταμάτησε. Έλεγξε τη σύνδεσή σου και ξεκίνα ξανά.',
+    share: (s, t, c, f) => `Έκανα ${s}/${t} για τη χώρα μου (${c} ${f}) στο Know the World, το κουίζ του Statlas. Μπορεί η δική σου χώρα καλύτερα;`,
+    shareAlone: (s, t) => `Έκανα ${s}/${t} στο Know the World, το κουίζ του Statlas. Μπορείς καλύτερα;`,
+  },
+  pl: {
+    language: 'Język',
+    loading: 'Wczytywanie gry…',
+    playTitle: 'Zagraj dla swojego kraju',
+    playText: 'Pięć pytań, po 15 sekund na każde. Twoje odpowiedzi liczą się do wyniku twojego kraju. Darmowe konto czytelnika wymaga tylko adresu e-mail i wskazania kraju, dla którego grasz.',
+    play: 'Graj',
+    seeRanking: 'Zobacz ranking',
+    profileLead: 'Logowanie udane. Ostatni krok: powiedz nam, dla którego kraju grasz.',
+    questionOf: (n, t) => `Pytanie ${n} z ${t}`,
+    timeLeft: 'Pozostały czas',
+    seconds: (n) => `${n} s`,
+    flagQuestion: (c) => `Która flaga należy do tego kraju: ${c}?`,
+    flagChoice: (n) => `Flaga ${n}`,
+    correct: 'Dobrze.',
+    timeUp: 'Koniec czasu.',
+    wrong: 'To nie to.',
+    answerWas: (n) => `Prawidłowa odpowiedź: ${n}.`,
+    source: 'Źródło',
+    ready: (u) => `Zaczynamy, ${u}?`,
+    readyText: 'Pięć pytań, po 15 sekund na każde. Każda odpowiedź liczy się dla twojego kraju.',
+    theme: 'Temat',
+    themes: { all: 'Wszystkie tematy', flags: 'Flagi', capitals: 'Stolice', history: 'Historia', geography: 'Geografia', cinema: 'Kino', food: 'Kuchnia', math: 'Matematyka', shapes: "Kontury krajów", people: 'Ludność', economy: 'Gospodarka', sport: 'Sport', planet: 'Planeta', science: 'Nauka' },
+    start: 'Rozpocznij grę',
+    starting: 'Uruchamianie…',
+    signOut: 'Wyloguj się',
+    yourGame: (u) => `Twoja gra, ${u}`,
+    ranked: (name, rank, of, pct, games) => `${name}: miejsce ${rank} z ${of} w rankingu krajów, ${pct}% możliwych punktów. Liczba gier: ${games}.`,
+    unranked: (name, games, needed) => `${name} · liczba gier: ${games}. Do wejścia do rankingu brakuje gier: ${needed}.`,
+    playAgain: 'Zagraj jeszcze raz',
+    shareX: 'Udostępnij na X',
+    shareFacebook: 'Udostępnij na Facebooku',
+    answers: 'Odpowiedzi',
+    flagOf: (c) => `Flaga: ${c}`,
+    capitalQuestion: (c) => `Jakie miasto jest stolicą tego kraju: ${c}?`,
+    capitalOfQuestion: (c) => `Stolicą którego kraju jest to miasto: ${c}?`,
+    rightLabel: 'Dobrze: ',
+    wrongLabel: 'Źle: ',
+    fullRanking: 'Zobacz cały ranking',
+    startFailed: 'Nie udało się rozpocząć gry. Sprawdź połączenie i spróbuj ponownie.',
+    answerFailed: 'Nie udało się wysłać odpowiedzi i gra została przerwana. Sprawdź połączenie i zacznij od nowa.',
+    share: (s, t, c, f) => `Mój wynik to ${s}/${t} dla mojego kraju (${c} ${f}) w Know the World, quizie Statlas. Czy twój kraj potrafi lepiej?`,
+    shareAlone: (s, t) => `Mój wynik to ${s}/${t} w Know the World, quizie Statlas. Potrafisz lepiej?`,
   },
 };
 
@@ -1523,9 +1611,9 @@ export function questionText(lang: QuizLang, kind: string, prompt: string, iso?:
 // « … inflation ? » devient « … inflation (2024) ? » ; en chinois et en japonais, « （2024年）？ ».
 export function withYear(lang: QuizLang, text: string, year?: number | null): string {
   if (!year) return text;
-  const m = text.match(/^([\s\S]*?)\s*([?？])$/);
+  const m = text.match(/^([\s\S]*?)\s*([?？;])$/);
   const body = m ? m[1] : text;
-  const end = m ? (lang === 'zh' || lang === 'ja' ? '？' : lang === 'fr' ? ' ?' : '?') : '';
+  const end = m ? (lang === 'zh' || lang === 'ja' ? '？' : lang === 'fr' ? ' ?' : lang === 'el' ? ';' : '?') : '';
   // Une précision déjà entre parenthèses (« PIB nominal ») reçoit l'année dans la même parenthèse.
   if (lang === 'zh' || lang === 'ja') return (body.endsWith('）') ? `${body.slice(0, -1)}，${year}年）` : `${body}（${year}年）`) + end;
   return (body.endsWith(')') ? `${body.slice(0, -1)}, ${year})` : `${body} (${year})`) + end;

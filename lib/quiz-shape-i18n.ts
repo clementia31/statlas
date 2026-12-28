@@ -14,4 +14,6 @@ export const QUIZ_SHAPE_UI: Record<QuizLang, { question: string; short: string }
   tr: { question: "Bu silüet hangi ülkeye ait?", short: "Ülke silüeti" },
   de: { question: "Welches Land hat diesen Umriss?", short: "Umriss eines Landes" },
   id: { question: "Negara mana yang memiliki bentuk ini?", short: "Bentuk negara" },
+  el: { question: "Ποια χώρα έχει αυτό το περίγραμμα;", short: "Περίγραμμα χώρας" },
+  pl: { question: "Który kraj ma taki kontur?", short: "Kontur kraju" },
 };

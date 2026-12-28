@@ -1,6 +1,6 @@
 import type { QuizLang } from './quiz-i18n';
 
-// Textes des points, du strike, de la carte du joueur et du classement par thème (migration 069), dans les onze langues du jeu.
+// Textes des points, du strike, de la carte du joueur et du classement par thème (migration 069), dans les treize langues du jeu.
 // Aucune de ces traductions n'a été relue par un locuteur natif.
 export type QuizScoreUi = {
   points: (n: string, max: string) => string; correctOf: (n: number, of: number) => string;
@@ -98,5 +98,21 @@ export const QUIZ_SCORE_UI: Record<QuizLang, QuizScoreUi> = {
     needAnswers: (n) => `${n} jawaban lagi dan kamu akan dibandingkan dengan pemain lain.`, needPlayers: 'Perbandingan dengan pemain lain muncul setelah 100 pemain memiliki level.',
     best: 'Tema terbaikmu', weak: 'Tema yang perlu dilatih', themesEmpty: 'Tema kamu muncul setelah 10 jawaban dalam satu tema.', loading: 'Memuat skor kamu…',
     rule: ['Poin.', 'Pertanyaan mudah bernilai 1 poin, sedang 2, dan sulit 3. Dua permainan sempurna berturut-turut memberi satu poin bonus. Poin dan strike adalah milikmu; sebuah negara diberi peringkat menurut bagian poin yang mungkin diraih para pemainnya, tanpa bonus.'], rankingOf: (t) => `Negara mana yang paling tahu: ${t}`, pointsWon: 'Poin diraih', themeNote: (min) => `Sebuah negara masuk peringkat suatu tema mulai dari ${min} jawaban. Tabel ini menggambarkan para pemain dari tiap kewarganegaraan, bukan suatu negara atau rakyatnya.`, themeEmpty: (min) => `Belum ada negara dengan ${min} jawaban di tema ini.`, themesLabel: 'Peringkat per tema',
+  },
+  el: {
+    points: (n, max) => `από ${max} πόντους`, correctOf: (n, of) => `${n} σωστές από ${of}`,
+    levels: ['Εύκολη', 'Μέτρια', 'Δύσκολη'], strike: (n) => `Σερί ×${n} · +1 πόντος μπόνους`, strikeHint: 'Δύο τέλεια παιχνίδια στη σειρά δίνουν έναν πόντο μπόνους, και το ίδιο κάθε επόμενο τέλειο παιχνίδι.', noPoints: 'Τα παιχνίδια προπόνησης με bot δεν δίνουν πόντους.',
+    title: 'Το σκορ σου', total: 'Πόντοι', bestStrike: 'Καλύτερο σερί', share: (p) => `${p}% των δυνατών πόντων`, better: (p) => `Καλύτερα από το ${p}% των παικτών`,
+    needAnswers: (n) => `Απαντήσεις που λείπουν για να συγκριθείς με τους άλλους παίκτες: ${n}.`, needPlayers: 'Η σύγκριση με τους άλλους παίκτες θα έρθει όταν 100 παίκτες έχουν επίπεδο.',
+    best: 'Τα δυνατά σου θέματα', weak: 'Θέματα για βελτίωση', themesEmpty: 'Τα θέματά σου εμφανίζονται μετά από 10 απαντήσεις σε ένα θέμα.', loading: 'Το σκορ σου φορτώνει…',
+    rule: ['Πόντοι.', 'Μια εύκολη ερώτηση αξίζει 1 πόντο, μια μέτρια 2 και μια δύσκολη 3. Δύο τέλεια παιχνίδια στη σειρά δίνουν έναν πόντο μπόνους. Οι πόντοι και τα σερί είναι δικά σου· μια χώρα κατατάσσεται με το ποσοστό των δυνατών πόντων που κερδίζουν οι παίκτες της, χωρίς το μπόνους.'], rankingOf: (t) => `Ποια χώρα ξέρει περισσότερα: ${t}`, pointsWon: 'Πόντοι', themeNote: (min) => `Μια χώρα μπαίνει στην κατάταξη ενός θέματος από ${min} απαντήσεις. Ο πίνακας περιγράφει τους παίκτες κάθε εθνικότητας, όχι μια χώρα ή τον λαό της.`, themeEmpty: (min) => `Καμία χώρα δεν έχει ακόμα ${min} απαντήσεις σε αυτό το θέμα.`, themesLabel: 'Κατάταξη ανά θέμα',
+  },
+  pl: {
+    points: (n, max) => `na ${max} pkt`, correctOf: (n, of) => `Poprawne: ${n} z ${of}`,
+    levels: ['Łatwe', 'Średnie', 'Trudne'], strike: (n) => `Seria ×${n} · +1 punkt premii`, strikeHint: 'Dwie bezbłędne gry z rzędu dają punkt premii, tak samo jak każda kolejna bezbłędna gra.', noPoints: 'Gry treningowe z botem nie dają punktów.',
+    title: 'Twój wynik', total: 'Punkty', bestStrike: 'Najlepsza seria', share: (p) => `${p}% możliwych punktów`, better: (p) => `Lepiej niż ${p}% graczy`,
+    needAnswers: (n) => `Do porównania z innymi graczami brakuje odpowiedzi: ${n}.`, needPlayers: 'Porównanie z innymi graczami pojawi się, gdy 100 graczy będzie miało swój poziom.',
+    best: 'Twoje najlepsze tematy', weak: 'Tematy do poprawy', themesEmpty: 'Twoje tematy pojawią się po 10 odpowiedziach w danym temacie.', loading: 'Wczytywanie wyniku…',
+    rule: ['Punkty.', 'Łatwe pytanie jest warte 1 punkt, średnie 2, a trudne 3. Dwie bezbłędne gry z rzędu dają punkt premii. Punkty i serie należą do ciebie; o miejscu kraju decyduje odsetek możliwych punktów zdobytych przez jego graczy, bez premii.'], rankingOf: (t) => `Który kraj wie najwięcej: ${t}`, pointsWon: 'Punkty', themeNote: (min) => `Kraj wchodzi do rankingu tematu od ${min} odpowiedzi. Tabela opisuje graczy każdej narodowości, a nie kraj ani jego mieszkańców.`, themeEmpty: (min) => `Żaden kraj nie ma jeszcze ${min} odpowiedzi w tym temacie.`, themesLabel: 'Ranking według tematu',
   },
 };

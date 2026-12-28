@@ -1,6 +1,6 @@
 import type { QuizLang } from './quiz-i18n';
 
-// Textes de la revanche (migration 075), dans les onze langues du jeu. Aucune de ces traductions n'a été relue par un locuteur natif.
+// Textes de la revanche (migration 075), dans les treize langues du jeu. Aucune de ces traductions n'a été relue par un locuteur natif.
 export type QuizRematchUi = {
   online: (n: string) => string; later: (n: string) => string; ask: (n: string) => string; askNote: (n: string) => string;
   sent: (n: string) => string; incoming: (n: string, country: string) => string; accept: string; decline: string;
@@ -121,5 +121,25 @@ export const QUIZ_REMATCH_UI: Record<QuizLang, QuizRematchUi> = {
     won: (n, a, b) => `Tanding ulang menang ${a}–${b} melawan ${n}`, lost: (n, a, b) => `Tanding ulang kalah ${a}–${b} melawan ${n}`, tie: (n, a, b) => `Tanding ulang seri ${a}–${b} dengan ${n}`,
     ok: 'OK', failed: 'Tanding ulang tidak dapat dimulai. Coba lagi.',
     rule: ["Duel tidak pernah berlangsung langsung.", "Setelah kamu menyelesaikan satu permainan, pemain berikutnya dari negara lain mendapat lima pertanyaan yang sama dan melihat jawabanmu satu per satu. Tanding ulang bekerja dengan cara yang sama: kamu memainkan lima pertanyaan baru, lawanmu menerima atau menolak. Bot atau tayangan ulang permainan sebelumnya selalu diberi tanda, dan permainan melawan bot tidak pernah dihitung untuk negara mana pun."],
+  },
+  el: {
+    online: (n) => `Παίζει αυτή τη στιγμή: ${n}`, later: (n) => `Η ρεβάνς σου θα εμφανιστεί στην επόμενη επίσκεψη: ${n}`,
+    ask: (n) => `Ρεβάνς με ${n}`, askNote: (n) => `Παίζεις τώρα πέντε νέες ερωτήσεις. Τις ίδιες παίρνει και ο αντίπαλος (${n}).`,
+    sent: (n) => `Η ρεβάνς σου περιμένει απάντηση: ${n}.`, incoming: (n, c) => `${n} (${c}) ζητάει ρεβάνς`,
+    accept: 'Παίξε τη ρεβάνς', decline: 'Άρνηση', incomingNote: (n) => `Οι ίδιες πέντε ερωτήσεις με ${n}.`,
+    declined: (n) => `${n}: όχι στη ρεβάνς. Το παιχνίδι σου πηγαίνει σε άλλον παίκτη.`,
+    won: (n, a, b) => `Νίκη στη ρεβάνς ${a}–${b} με ${n}`, lost: (n, a, b) => `Ήττα στη ρεβάνς ${a}–${b} με ${n}`, tie: (n, a, b) => `Ισοπαλία στη ρεβάνς ${a}–${b} με ${n}`,
+    ok: 'OK', failed: 'Η ρεβάνς δεν ξεκίνησε. Δοκίμασε ξανά.',
+    rule: ["Οι μονομαχίες δεν είναι ποτέ ζωντανές.", "Όταν τελειώσεις ένα παιχνίδι, ο επόμενος παίκτης από άλλη χώρα παίρνει τις ίδιες πέντε ερωτήσεις και βλέπει τις απαντήσεις σου μία μία. Το ίδιο ισχύει για τη ρεβάνς: παίζεις πέντε νέες ερωτήσεις και ο αντίπαλός σου δέχεται ή αρνείται. Ένα bot ή η επανάληψη ενός παλιότερου παιχνιδιού αναφέρεται πάντα ως τέτοιο, και ένα παιχνίδι με bot δεν μετράει ποτέ για μια χώρα."],
+  },
+  pl: {
+    online: (n) => `${n} właśnie gra`, later: (n) => `${n} zobaczy twój rewanż przy następnej wizycie`,
+    ask: (n) => `Rewanż: ${n}`, askNote: (n) => `Teraz odpowiadasz na pięć nowych pytań. ${n} dostanie te same.`,
+    sent: (n) => `Twój rewanż czeka. Rywal: ${n}.`, incoming: (n, c) => `${n} (${c}) chce rewanżu`,
+    accept: 'Zagraj rewanż', decline: 'Odrzuć', incomingNote: (n) => `Te same pięć pytań, na które odpowiada ${n}.`,
+    declined: (n) => `${n} nie przyjmuje rewanżu. Twoja gra trafi do innego gracza.`,
+    won: (n, a, b) => `Rewanż wygrany ${a}–${b}. Rywal: ${n}`, lost: (n, a, b) => `Rewanż przegrany ${a}–${b}. Rywal: ${n}`, tie: (n, a, b) => `Remis w rewanżu ${a}–${b}. Rywal: ${n}`,
+    ok: 'OK', failed: 'Nie udało się rozpocząć rewanżu. Spróbuj ponownie.',
+    rule: ["Pojedynki nigdy nie toczą się na żywo.", "Gdy skończysz grę, następny gracz z innego kraju dostaje te same pięć pytań i widzi twoje odpowiedzi jedną po drugiej. Rewanż działa tak samo: odpowiadasz na pięć nowych pytań, a rywal przyjmuje rewanż lub go odrzuca. Bot i powtórka wcześniejszej gry są zawsze tak oznaczone, a gra z botem nigdy nie liczy się dla kraju."],
   },
 };

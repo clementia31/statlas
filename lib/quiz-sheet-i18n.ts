@@ -1,6 +1,6 @@
 import type { QuizLang } from './quiz-i18n';
 
-// Écran de départ déjà rempli et fenêtre « Défier un ami » (28 déc. 2026, migration 104). Onze langues, non relues par des locuteurs natifs.
+// Écran de départ déjà rempli et fenêtre « Défier un ami » (28 déc. 2026, migration 104). Treize langues, non relues par des locuteurs natifs.
 // {s} : bonnes réponses ; {n} : nombre de questions ; {l} : lien.
 export type SheetUi = Record<'won' | 'other' | 'text' | 'share' | 'newName' | 'wrong' | 'wrongNote' | 'save' | 'failed' | 'close', string>;
 
@@ -16,6 +16,8 @@ export const QUIZ_SHEET_UI: Record<QuizLang, SheetUi> = {
   tr: { won: '{n} soruda {s} doğru. Bir arkadaşın daha iyisini yapar mı?', other: 'Bir arkadaşın seni yenebilir mi?', text: 'Aynı beş soruyu alır. Kimin kazandığını görürsün.', share: 'Know the World’de {n} soruda {s} doğru yaptım. Daha iyisini yapabilir misin? Aynı sorular: {l}', newName: 'Başka bir kullanıcı adı öner', wrong: 'Ülke yanlış mı? Değiştir', wrongNote: 'Üçüncü oyununa kadar düzeltebilirsin. Cevapların seninle taşınır.', save: 'Kaydet', failed: 'Değiştirilemedi. Tekrar dene.', close: 'Kapat' },
   de: { won: '{s} von {n}. Schafft ein Freund mehr?', other: 'Könnte ein Freund dich schlagen?', text: 'Er bekommt dieselben fünf Fragen. Du siehst, wer gewinnt.', share: 'Ich habe {s} von {n} bei Know the World. Schaffst du mehr? Dieselben Fragen: {l}', newName: 'Anderen Benutzernamen vorschlagen', wrong: 'Falsches Land? Ändern', wrongNote: 'Du kannst es bis zu deinem dritten Spiel korrigieren. Deine Antworten ziehen mit um.', save: 'Speichern', failed: 'Das konnte nicht geändert werden. Versuche es noch einmal.', close: 'Schließen' },
   id: { won: '{s} dari {n}. Bisakah temanmu lebih baik?', other: 'Bisakah temanmu mengalahkanmu?', text: 'Dia mendapat lima pertanyaan yang sama. Kamu akan lihat siapa yang menang.', share: 'Aku benar {s} dari {n} di Know the World. Bisa lebih baik? Pertanyaannya sama: {l}', newName: 'Sarankan nama pengguna lain', wrong: 'Negara salah? Ubah', wrongNote: 'Kamu bisa memperbaikinya sampai permainan ketiga. Jawabanmu ikut pindah.', save: 'Simpan', failed: 'Tidak bisa diubah. Coba lagi.', close: 'Tutup' },
+  el: { won: '{s} στις {n}. Θα τα πήγαινε καλύτερα ένας φίλος;', other: 'Θα μπορούσε ένας φίλος να σε νικήσει;', text: 'Παίρνει τις ίδιες πέντε ερωτήσεις. Θα δεις ποιος κερδίζει.', share: 'Βρήκα {s} στις {n} στο Know the World. Μπορείς καλύτερα; Ίδιες ερωτήσεις: {l}', newName: 'Πρότεινε άλλο όνομα χρήστη', wrong: 'Λάθος χώρα; Άλλαξέ την', wrongNote: 'Μπορείς να τη διορθώσεις μέχρι το τρίτο σου παιχνίδι. Οι απαντήσεις σου θα σε ακολουθήσουν.', save: 'Αποθήκευση', failed: 'Η αλλαγή δεν έγινε. Δοκίμασε ξανά.', close: 'Κλείσιμο' },
+  pl: { won: '{s} na {n}. Czy ktoś ze znajomych potrafi lepiej?', other: 'Czy ktoś ze znajomych cię pokona?', text: 'Dostanie te same pięć pytań. Zobaczysz, kto wygra.', share: 'Mój wynik w Know the World: {s} na {n}. Potrafisz lepiej? Te same pytania: {l}', newName: 'Zaproponuj inny nick', wrong: 'Zły kraj? Zmień go', wrongNote: 'Możesz go poprawić do trzeciej gry. Twoje odpowiedzi przejdą razem z tobą.', save: 'Zapisz', failed: 'Nie udało się zmienić. Spróbuj ponownie.', close: 'Zamknij' },
 };
 
 // Pseudo proposé : un animal et un nombre, jamais un nom de personne.
@@ -30,6 +32,16 @@ const FIXED: Partial<Record<QuizLang, Record<string, string>>> = {
   it: { it: 'Gioca per l’Italia', ch: 'Gioca per la Svizzera' },
   de: { de: 'Für Deutschland spielen', at: 'Für Österreich spielen', ch: 'Für die Schweiz spielen' },
   ru: { ru: 'Играть за Россию', by: 'Играть за Беларусь', kz: 'Играть за Казахстан', ua: 'Играть за Украину' },
+  el: {
+    gr: 'Παίξε για την Ελλάδα', cy: 'Παίξε για την Κύπρο', tr: 'Παίξε για την Τουρκία', al: 'Παίξε για την Αλβανία', bg: 'Παίξε για τη Βουλγαρία', mk: 'Παίξε για τη Βόρεια Μακεδονία',
+    rs: 'Παίξε για τη Σερβία', ro: 'Παίξε για τη Ρουμανία', de: 'Παίξε για τη Γερμανία', it: 'Παίξε για την Ιταλία', fr: 'Παίξε για τη Γαλλία', es: 'Παίξε για την Ισπανία',
+    gb: 'Παίξε για το Ηνωμένο Βασίλειο', us: 'Παίξε για τις Ηνωμένες Πολιτείες', au: 'Παίξε για την Αυστραλία', ca: 'Παίξε για τον Καναδά', pl: 'Παίξε για την Πολωνία',
+  },
+  pl: {
+    pl: 'Graj dla Polski', de: 'Graj dla Niemiec', gb: 'Graj dla Wielkiej Brytanii', ie: 'Graj dla Irlandii', us: 'Graj dla Stanów Zjednoczonych', ua: 'Graj dla Ukrainy', by: 'Graj dla Białorusi',
+    lt: 'Graj dla Litwy', cz: 'Graj dla Czech', sk: 'Graj dla Słowacji', no: 'Graj dla Norwegii', se: 'Graj dla Szwecji', nl: 'Graj dla Holandii', fr: 'Graj dla Francji', it: 'Graj dla Włoch',
+    es: 'Graj dla Hiszpanii', at: 'Graj dla Austrii', ca: 'Graj dla Kanady', gr: 'Graj dla Grecji', tr: 'Graj dla Turcji',
+  },
 };
 export function playForLabel(lang: QuizLang, iso: string | null | undefined, name: string, start: string): string {
   const c = (iso ?? '').toLowerCase(), has = (l: string) => l.split(' ').includes(c);

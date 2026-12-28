@@ -1,5 +1,5 @@
 import json
-LANGS=['en','fr','es','pt','it','ru','zh','ja','tr','de','id']
+LANGS=['en','fr','es','pt','it','ru','zh','ja','tr','de','id','el','pl']
 L={
 'agriculture-share-gdp':["share of agriculture in GDP","la part de l’agriculture dans le PIB","peso de la agricultura en el PIB","peso da agricultura no PIB","quota dell’agricoltura nel PIL","Доля сельского хозяйства в ВВП","农业占GDP比重","GDPに占める農業の割合","Tarımın GSYH içindeki payı","Anteil der Landwirtschaft am BIP","porsi pertanian dalam PDB"],
 'exports-gdp':["exports as a share of GDP","les exportations en part du PIB","exportaciones como porcentaje del PIB","exportações em porcentagem do PIB","esportazioni in percentuale del PIL","Экспорт в процентах от ВВП","出口占GDP比重","GDPに対する輸出の割合","İhracatın GSYH’ye oranı","Exporte in Prozent des BIP","ekspor sebagai persentase PDB"],
@@ -73,7 +73,76 @@ L2={
 assert not set(L) & set(L2)
 open('/tmp/rank_values_2.sql','w').write(",\n".join("  ('%s', '%s')" % (k, v[0].replace("'","''")) for k,v in L2.items()))
 L.update(L2)
-assert all(len(v)==11 and all(v) for v in L.values()) and len({v[0] for v in L.values()})==len(L)
+# Grec et polonais (28 déc. 2026), ajoutés en bout de ligne : ordre el, pl.
+L_ELPL={
+'agriculture-share-gdp':["Μερίδιο της γεωργίας στο ΑΕΠ", "udział rolnictwa w PKB"],
+'exports-gdp':["Εξαγωγές ως ποσοστό του ΑΕΠ", "eksport w procentach PKB"],
+'gdp-nominal-per-capita-usd':["Ονομαστικό κατά κεφαλήν ΑΕΠ", "nominalny PKB na mieszkańca"],
+'gdp-nominal-usd':["Ονομαστικό ΑΕΠ", "nominalny PKB"],
+'inflation-rate-cpi':["Πληθωρισμός", "stopa inflacji"],
+'public-debt-gdp-percent':["Δημόσιο χρέος ως ποσοστό του ΑΕΠ", "dług publiczny w procentach PKB"],
+'tax-revenue-gdp':["Φορολογικά έσοδα ως ποσοστό του ΑΕΠ", "dochody podatkowe w procentach PKB"],
+'unemployment-rate':["Ποσοστό ανεργίας", "stopa bezrobocia"],
+'median-age':["Διάμεση ηλικία", "mediana wieku"],
+'population-density':["Πυκνότητα πληθυσμού", "gęstość zaludnienia"],
+'population-total':["Πληθυσμός", "liczba ludności"],
+'women-in-parliament':["Ποσοστό γυναικών στο κοινοβούλιο", "odsetek kobiet w parlamencie"],
+'co2-emissions-total':["Συνολικές εκπομπές CO2", "łączna emisja CO2"],
+'forest-area-share':["Ποσοστό γης που καλύπτεται από δάση", "udział lasów w powierzchni kraju"],
+'land-area':["Χερσαία έκταση", "powierzchnia lądowa"],
+'renewable-energy-share':["Μερίδιο ανανεώσιμης ενέργειας", "udział energii odnawialnej"],
+'nobel-laureates':["Νομπελίστες ανά χώρα γέννησης", "nobliści według kraju urodzenia"],
+'rd-expenditure-gdp':["Δαπάνες για έρευνα ως ποσοστό του ΑΕΠ", "wydatki na badania w procentach PKB"],
+'football-world-cup-titles':["Παγκόσμια Κύπελλα ποδοσφαίρου ανδρών", "mistrzostwa świata w piłce nożnej mężczyzn"],
+'formula1-drivers-titles':["Παγκόσμιοι τίτλοι οδηγών Φόρμουλα 1", "tytuły mistrza świata kierowców Formuły 1"],
+'olympics-summer-gold':["Χρυσά μετάλλια Θερινών Ολυμπιακών Αγώνων", "złote medale letnich igrzysk olimpijskich"],
+'olympics-summer-medals':["Μετάλλια Θερινών Ολυμπιακών Αγώνων", "medale letnich igrzysk olimpijskich"],
+'olympics-winter-medals':["Μετάλλια Χειμερινών Ολυμπιακών Αγώνων", "medale zimowych igrzysk olimpijskich"],
+'rugby-world-cup-titles':["Παγκόσμια Κύπελλα Ράγκμπι", "Puchary Świata w rugby"],
+'tennis-grand-slam-men':["Τίτλοι Γκραν Σλαμ ανδρών", "wielkoszlemowe tytuły tenisistów"],
+'tour-de-france-wins':["Νίκες στον Γύρο Γαλλίας", "zwycięstwa w Tour de France"],
+'gdp-real-constant-prices':["Αύξηση του πραγματικού ΑΕΠ", "wzrost realnego PKB"],
+'imports-gdp':["Εισαγωγές ως ποσοστό του ΑΕΠ", "import w procentach PKB"],
+'industry-share-gdp':["Μερίδιο της βιομηχανίας στο ΑΕΠ", "udział przemysłu w PKB"],
+'remittances-gdp':["Εμβάσματα μεταναστών ως ποσοστό του ΑΕΠ", "przekazy od emigrantów w procentach PKB"],
+'services-share-gdp':["Μερίδιο των υπηρεσιών στο ΑΕΠ", "udział usług w PKB"],
+'tourist-arrivals':["Αφίξεις διεθνών τουριστών", "przyjazdy turystów zagranicznych"],
+'birth-rate':["Ποσοστό γεννήσεων", "współczynnik urodzeń"],
+'death-rate':["Ποσοστό θανάτων", "współczynnik zgonów"],
+'education-expenditure-gdp':["Δαπάνες για την εκπαίδευση ως ποσοστό του ΑΕΠ", "wydatki na edukację w procentach PKB"],
+'gini-index':["Εισοδηματική ανισότητα (δείκτης Gini)", "nierówności dochodowe (wskaźnik Giniego)"],
+'health-expenditure-gdp':["Δαπάνες για την υγεία ως ποσοστό του ΑΕΠ", "wydatki na zdrowie w procentach PKB"],
+'health-expenditure-per-capita':["Κατά κεφαλήν δαπάνες για την υγεία", "wydatki na zdrowie na mieszkańca"],
+'infant-mortality':["Βρεφική θνησιμότητα", "śmiertelność niemowląt"],
+'net-migration':["Καθαρή μετανάστευση", "saldo migracji"],
+'physicians-density':["Γιατροί ανά κάτοικο", "liczba lekarzy na mieszkańca"],
+'population-0-14':["Ποσοστό παιδιών κάτω των 15 ετών στον πληθυσμό", "odsetek dzieci poniżej 15 lat"],
+'population-65-plus':["Ποσοστό ατόμων 65 ετών και άνω", "odsetek osób w wieku 65 lat i więcej"],
+'urban-population-share':["Ποσοστό αστικού πληθυσμού", "odsetek ludności miejskiej"],
+'youth-unemployment':["Ποσοστό ανεργίας των νέων", "stopa bezrobocia wśród młodych"],
+'co2-emissions-per-capita':["Κατά κεφαλήν εκπομπές CO2", "emisja CO2 na mieszkańca"],
+'pm25-exposure':["Έκθεση σε αιωρούμενα σωματίδια (PM2,5)", "narażenie na drobne pyły (PM2,5)"],
+'fields-medalists':["Νικητές του Μεταλλίου Φιλντς ανά χώρα γέννησης", "laureaci Medalu Fieldsa według kraju urodzenia"],
+'mobile-subscriptions':["Συνδέσεις κινητής τηλεφωνίας ανά κάτοικο", "abonamenty telefonii komórkowej na mieszkańca"],
+'satellites-active':["Ενεργοί δορυφόροι", "aktywne satelity"],
+'school-enrollment-tertiary':["Ποσοστό εγγραφών στην τριτοβάθμια εκπαίδευση", "współczynnik skolaryzacji na studiach wyższych"],
+'ballon-dor-wins':["Χρυσές Μπάλες των παικτών της", "Złote Piłki piłkarzy"],
+'davis-cup-titles':["Κύπελλα Ντέιβις", "Puchary Davisa"],
+'football-champions-league-countries':["Τσάμπιονς Λιγκ των συλλόγων της", "zwycięstwa klubów w Lidze Mistrzów UEFA"],
+'football-copa-america-titles':["Τίτλοι Κόπα Αμέρικα", "zwycięstwa w Copa América"],
+'football-euro-titles':["Ευρωπαϊκά Πρωταθλήματα ποδοσφαίρου", "mistrzostwa Europy w piłce nożnej"],
+'golf-majors-men':["Μέιτζορ γκολφ ανδρών", "zwycięstwa w wielkoszlemowych turniejach golfowych mężczyzn"],
+'handball-men-world-titles':["Παγκόσμιοι τίτλοι χάντμπολ ανδρών", "mistrzostwa świata w piłce ręcznej mężczyzn"],
+'handball-women-world-titles':["Παγκόσμιοι τίτλοι χάντμπολ γυναικών", "mistrzostwa świata w piłce ręcznej kobiet"],
+'hosts-olympics-summer':["Διοργανώσεις Θερινών Ολυμπιακών Αγώνων", "organizacja letnich igrzysk olimpijskich"],
+'olympics-winter-gold':["Χρυσά μετάλλια Χειμερινών Ολυμπιακών Αγώνων", "złote medale zimowych igrzysk olimpijskich"],
+'ski-world-cup-men':["Γενικά Παγκόσμια Κύπελλα αλπικού σκι ανδρών", "Duże Kryształowe Kule w narciarstwie alpejskim mężczyzn"],
+'ski-world-cup-women':["Γενικά Παγκόσμια Κύπελλα αλπικού σκι γυναικών", "Duże Kryształowe Kule w narciarstwie alpejskim kobiet"],
+'tennis-grand-slam-women':["Τίτλοι Γκραν Σλαμ στο απλό γυναικών", "wielkoszlemowe tytuły tenisistek w grze pojedynczej"],
+}
+assert set(L_ELPL)==set(L)
+for k,v in L_ELPL.items(): L[k]+=v
+assert all(len(v)==13 and all(v) for v in L.values()) and len({v[0] for v in L.values()})==len(L)
 # Statistiques où « troisième au monde » se comprend seul (tailles, totaux, titres). Pour les autres (taux, parts),
 # la phrase précise que l'on compte à partir du plus élevé.
 PLAIN={'gdp-nominal-per-capita-usd','gdp-nominal-usd','tourist-arrivals','population-total','co2-emissions-total',
@@ -109,13 +178,39 @@ WON={
 'ski-world-cup-men':["men's Alpine Ski World Cup overall titles","gros globes de ski alpin masculin","títulos generales de la Copa del Mundo de esquí alpino masculino","títulos gerais da Copa do Mundo de esqui alpino masculino","Coppe del Mondo generali di sci alpino maschile","побед в общем зачёте Кубка мира по горным лыжам среди мужчин","Gesamtweltcups im alpinen Skisport der Herren"],
 'ski-world-cup-women':["women's Alpine Ski World Cup overall titles","gros globes de ski alpin féminin","títulos generales de la Copa del Mundo de esquí alpino femenino","títulos gerais da Copa do Mundo de esqui alpino feminino","Coppe del Mondo generali di sci alpino femminile","побед в общем зачёте Кубка мира по горным лыжам среди женщин","Gesamtweltcups im alpinen Skisport der Damen"],
 }
-assert set(WON) <= set(L) and all(len(v)==7 and all(v) for v in WON.values())
+# Grec : à l'accusatif, après « σε » ; polonais : au génitif pluriel, après « liczby ».
+WON_ELPL={
+'football-world-cup-titles':["Παγκόσμια Κύπελλα ποδοσφαίρου ανδρών", "mistrzostw świata w piłce nożnej mężczyzn"],
+'formula1-drivers-titles':["παγκόσμιους τίτλους οδηγών Φόρμουλα 1", "tytułów mistrza świata kierowców Formuły 1"],
+'olympics-summer-gold':["χρυσά μετάλλια Θερινών Ολυμπιακών Αγώνων", "złotych medali letnich igrzysk olimpijskich"],
+'olympics-summer-medals':["μετάλλια Θερινών Ολυμπιακών Αγώνων", "medali letnich igrzysk olimpijskich"],
+'olympics-winter-medals':["μετάλλια Χειμερινών Ολυμπιακών Αγώνων", "medali zimowych igrzysk olimpijskich"],
+'olympics-winter-gold':["χρυσά μετάλλια Χειμερινών Ολυμπιακών Αγώνων", "złotych medali zimowych igrzysk olimpijskich"],
+'rugby-world-cup-titles':["Παγκόσμια Κύπελλα Ράγκμπι", "Pucharów Świata w rugby"],
+'tennis-grand-slam-men':["τίτλους Γκραν Σλαμ ανδρών", "wielkoszlemowych tytułów tenisistów"],
+'tennis-grand-slam-women':["τίτλους Γκραν Σλαμ στο απλό γυναικών", "wielkoszlemowych tytułów tenisistek w grze pojedynczej"],
+'tour-de-france-wins':["νίκες στον Γύρο Γαλλίας", "zwycięstw w Tour de France"],
+'ballon-dor-wins':["Χρυσές Μπάλες", "Złotych Piłek"],
+'davis-cup-titles':["Κύπελλα Ντέιβις", "Pucharów Davisa"],
+'football-champions-league-countries':["Τσάμπιονς Λιγκ με τους συλλόγους της", "zwycięstw swoich klubów w Lidze Mistrzów UEFA"],
+'football-copa-america-titles':["τίτλους Κόπα Αμέρικα", "zwycięstw w Copa América"],
+'football-euro-titles':["Ευρωπαϊκά Πρωταθλήματα ποδοσφαίρου", "mistrzostw Europy w piłce nożnej"],
+'golf-majors-men':["μέιτζορ γκολφ ανδρών", "zwycięstw w wielkoszlemowych turniejach golfowych mężczyzn"],
+'handball-men-world-titles':["παγκόσμιους τίτλους χάντμπολ ανδρών", "mistrzostw świata w piłce ręcznej mężczyzn"],
+'handball-women-world-titles':["παγκόσμιους τίτλους χάντμπολ γυναικών", "mistrzostw świata w piłce ręcznej kobiet"],
+'hosts-olympics-summer':["διοργανώσεις Θερινών Ολυμπιακών Αγώνων", "zorganizowanych letnich igrzysk olimpijskich"],
+'ski-world-cup-men':["γενικά Παγκόσμια Κύπελλα αλπικού σκι ανδρών", "Dużych Kryształowych Kul w narciarstwie alpejskim mężczyzn"],
+'ski-world-cup-women':["γενικά Παγκόσμια Κύπελλα αλπικού σκι γυναικών", "Dużych Kryształowych Kul w narciarstwie alpejskim kobiet"],
+}
+assert set(WON_ELPL)==set(WON)
+for k,v in WON_ELPL.items(): WON[k]+=v
+assert set(WON) <= set(L) and all(len(v)==9 and all(v) for v in WON.values())
 assert all(L[k][10].startswith('jumlah ') for k in WON)
 ts="""import type { QuizLang } from './quiz-i18n';
 
 // Questions de rang (migration 073, idée de Clem du 21 déc. 2026). La base garde une phrase anglaise technique, qui sert de clé
 // (« World ranking by <nom>, from highest to lowest: which of these countries is third? ») ; le joueur lit ici une phrase directe,
-// dans les onze langues, anglais compris (demande de Clem : « Quel pays est troisième au monde pour … ? »).
+// dans les treize langues, anglais compris (demande de Clem : « Quel pays est troisième au monde pour … ? »).
 // Pour un taux ou une part, la phrase ajoute que l'on compte à partir du plus élevé ; pour une taille, un total ou des titres
 // (liste PLAIN), « troisième au monde » suffit. Aucune de ces traductions n'a été relue par un locuteur natif.
 const RE = /^World ranking by (.+), from highest to lowest: which of these countries is (first|second|third|fifth)\\?$/;
@@ -127,6 +222,8 @@ const ORD: Partial<Record<QuizLang, Record<number, string>>> = {
   pt: { 1: 'primeiro', 2: 'segundo', 3: 'terceiro', 5: 'quinto' },
   it: { 1: 'primo', 2: 'secondo', 3: 'terzo', 5: 'quinto' },
   ru: { 1: 'первом', 2: 'втором', 3: 'третьем', 5: 'пятом' },
+  el: { 1: 'πρώτη', 2: 'δεύτερη', 3: 'τρίτη', 5: 'πέμπτη' },
+  pl: { 1: 'pierwszy', 2: 'drugi', 3: 'trzeci', 5: 'piąty' },
 };
 // l : nom de la statistique ; n : rang ; hi : vrai quand il faut dire « à partir du plus élevé ».
 const FRAME: Record<QuizLang, (l: string, n: number, hi: boolean) => string> = {
@@ -141,9 +238,11 @@ const FRAME: Record<QuizLang, (l: string, n: number, hi: boolean) => string> = {
   tr: (l, n, hi) => `“${l}” ${hi ? 'için büyükten küçüğe sıralamada' : 'sıralamasında'} dünyada ${n}. olan ülke hangisidir?`,
   de: (l, n, hi) => `Welches Land liegt bei „${l}“ weltweit auf Platz ${n}${hi ? ' (absteigend)' : ''}?`,
   id: (l, n, hi) => `Negara mana peringkat ${n} dunia untuk ${l}${hi ? ' (dari yang tertinggi)' : ''}?`,
+  el: (l, n, hi) => `Ποια χώρα είναι ${ORD.el![n]} στον κόσμο στην κατάταξη «${l}»${hi ? ' (από το υψηλότερο)' : ''};`,
+  pl: (l, n, hi) => `Który kraj jest ${ORD.pl![n]} na świecie w kategorii „${l}”${hi ? ' (malejąco)' : ''}?`,
 };
-// Nom de la statistique : clé = le nom anglais écrit dans la question ; ordre fr, es, pt, it, ru, zh, ja, tr, de, id.
-const ORDER = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id'] as const;
+// Nom de la statistique : clé = le nom anglais écrit dans la question ; ordre fr, es, pt, it, ru, zh, ja, tr, de, id, el, pl.
+const ORDER = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id', 'el', 'pl'] as const;
 const LABELS: Record<string, string[]> = {
 """+"".join("  "+json.dumps(v[0])+": ["+", ".join(json.dumps(x,ensure_ascii=False) for x in v[1:])+"],\n" for v in L.values())+"""};
 // Statistiques où le rang se comprend seul (voir plus haut).
@@ -151,13 +250,13 @@ const PLAIN = new Set<string>([
 """+"".join("  "+json.dumps(L[k][0])+",\n" for k in L if k in PLAIN)+"""]);
 
 // Sport : « Quel est le troisième pays qui a remporté le plus de … ? » (validé par Clem). Clé = le nom anglais de la statistique ;
-// valeur = ce que le pays a remporté, ordre en, fr, es, pt, it, ru, de. Les autres langues reprennent LABELS.
+// valeur = ce que le pays a remporté, ordre en, fr, es, pt, it, ru, de, el, pl. Les autres langues reprennent LABELS.
 const WON: Record<string, string[]> = {
 """+"".join("  "+json.dumps(L[k][0])+": ["+", ".join(json.dumps(x,ensure_ascii=False) for x in v)+"],\n" for k,v in WON.items())+"""};
 // La base garde « real GDP » comme clé, mais la valeur est une croissance en % : le joueur lit « real GDP growth » (audit du 22 déc. 2026).
 const EN_SHOWN: Record<string, string> = { 'real GDP': 'real GDP growth' };
 const HOSTED = """+json.dumps(L['hosts-olympics-summer'][0])+""";
-const WON_ORDER = ['en', 'fr', 'es', 'pt', 'it', 'ru', 'de'];
+const WON_ORDER = ['en', 'fr', 'es', 'pt', 'it', 'ru', 'de', 'el', 'pl'];
 const ES3: Record<number, string> = { 2: 'segundo', 3: 'tercer', 5: 'quinto' };
 const DE3: Record<number, string> = { 2: 'zweit', 3: 'dritt', 5: 'fünft' };
 // o : ce qui est remporté ; l : nom de la statistique ; n : rang ; h : vrai pour « organisé » au lieu de « remporté ».
@@ -173,6 +272,8 @@ const WON_FRAME: Record<QuizLang, (o: string, l: string, n: number, h: boolean) 
   ja: (_o, l, n) => (n === 1 ? `${l}が世界で最も多い国はどこですか？` : `${l}が世界で${n}番目に多い国はどこですか？`),
   tr: (_o, l, n) => (n === 1 ? `${l} en fazla olan ülke hangisidir?` : `${l} bakımından dünyada ${n}. sırada olan ülke hangisidir?`),
   id: (_o, l, n) => `Negara mana peringkat ${n} dunia untuk ${l}?`,
+  el: (o, _l, n) => `Ποια χώρα είναι ${ORD.el![n]} στον κόσμο σε ${o};`,
+  pl: (o, _l, n) => `Który kraj jest ${ORD.pl![n]} na świecie pod względem liczby ${o}?`,
 };
 
 // Phrase d'une question de rang dans la langue du joueur ; null si la phrase n'en est pas une ou si la statistique n'a pas de nom.

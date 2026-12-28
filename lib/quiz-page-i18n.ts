@@ -163,4 +163,32 @@ export const QUIZ_PAGE_UI: Record<QuizLang, QuizPageUi> = {
     ],
     keepTitle: 'Apa yang kami simpan.', keepBefore: 'Untuk bermain dibutuhkan akun pembaca gratis, sama seperti untuk ', keepLink: 'jajak pendapat', keepAfter: '. Jawabanmu dihitung menurut kewarganegaraanmu. Permainan perorangan tidak pernah ditampilkan.',
   },
+  el: {
+    kicker: 'Κουίζ', description: "Ποια χώρα γνωρίζει καλύτερα τον κόσμο; Παίξε και ανέβασε τη δική σου.",
+    rankingTitle: 'Ποια χώρα γνωρίζει καλύτερα τον κόσμο;',
+    rankingLead: (g, n, min) => `Ποσοστό των δυνατών πόντων που κέρδισαν οι παίκτες κάθε εθνικότητας. ${n === 1 ? `${g} παιχνίδι` : `${g} παιχνίδια`} μέχρι τώρα. Μια χώρα μπαίνει στην κατάταξη από ${min} παιχνίδια. Ενημερώνεται κάθε ώρα.`,
+    rankingEmpty: (min) => `Καμία χώρα δεν έχει μπει ακόμα στην κατάταξη. Η πρώτη που θα φτάσει τα ${min} παιχνίδια ανοίγει τον πίνακα.`,
+    country: 'Χώρα', correct: 'Σωστές', games: 'Παιχνίδια',
+    howTitle: 'Πώς λειτουργεί το κουίζ', howHint: "Πόντοι, μονομαχίες, κατάταξη, τίμιο παιχνίδι",
+    how: [
+      ['Πέντε ερωτήσεις, 15 δευτερόλεπτα η καθεμία.', 'Κάθε παιχνίδι πηγαίνει από τα εύκολα στα δύσκολα: δύο εύκολες ερωτήσεις, δύο μέτριες, μία δύσκολη, ανάλογα με το πόσο συχνά τις βρίσκουν οι παίκτες. Τα πρώτα 100 παιχνίδια σου είναι πιο εύκολα: τρεις εύκολες ερωτήσεις, δύο μέτριες, καμία δύσκολη. Ένα παιχνίδι συνδυάζει σημαίες, πρωτεύουσες, χρονολογίες, τόπους, ταινίες, πράξεις με τον νου και στατιστικά. Μια ερώτηση χωρίς απάντηση μετράει ως λάθος, όπως και όσες απομένουν σε ένα παιχνίδι που αφήνεις στη μέση.'],
+      ['Οι απαντήσεις προέρχονται από τα δεδομένα.', 'Κάθε στατιστική απάντηση υπολογίζεται από το πιο πρόσφατο έτος με πραγματικά δεδομένα, ποτέ από πρόβλεψη, και εμφανίζεται με την τιμή και την πηγή της αφού απαντήσεις. Χώρες με πολύ κοντινές τιμές δεν μπαίνουν ποτέ στην ίδια ερώτηση.'],
+      ['Παιχνίδι, όχι δημοσκόπηση.', 'Η κατάταξη περιγράφει τους αναγνώστες που έπαιξαν, όχι μια χώρα ή τον λαό της. Εμφανίζεται πάντα μαζί με τον αριθμό των παιχνιδιών.'],
+    ],
+    keepTitle: 'Τι κρατάμε.', keepBefore: 'Για να παίξεις χρειάζεσαι έναν δωρεάν λογαριασμό αναγνώστη, τον ίδιο που χρησιμοποιείται για τις ', keepLink: 'ψηφοφορίες', keepAfter: '. Οι απαντήσεις σου μετράνε στην εθνικότητά σου. Τα μεμονωμένα παιχνίδια δεν εμφανίζονται ποτέ.',
+  },
+  pl: {
+    kicker: 'Quiz', description: "Który kraj najlepiej zna świat? Zagraj i pomóż swojemu awansować.",
+    rankingTitle: 'Który kraj najlepiej zna świat?',
+    rankingLead: (g, _n, min) => `Odsetek możliwych punktów zdobytych przez graczy każdej narodowości. Liczba rozegranych gier: ${g}. Kraj wchodzi do rankingu od ${min} gier. Aktualizacja co godzinę.`,
+    rankingEmpty: (min) => `Żaden kraj nie jest jeszcze w rankingu. Pierwszy, który osiągnie ${min} gier, otworzy tabelę.`,
+    country: 'Kraj', correct: 'Poprawne', games: 'Gry',
+    howTitle: 'Jak działa quiz', howHint: "Punkty, pojedynki, ranking, uczciwa gra",
+    how: [
+      ['Pięć pytań, po 15 sekund na każde.', 'Każda gra biegnie od łatwych do trudnych pytań: dwa łatwe, dwa średnie, jedno trudne, zależnie od tego, jak często gracze odpowiadają na nie dobrze. Twoje pierwsze 100 gier jest łatwiejsze: trzy łatwe pytania, dwa średnie i żadnego trudnego. Gra łączy flagi, stolice, daty, miejsca, filmy, liczenie w pamięci i statystyki. Pytanie bez odpowiedzi liczy się jako błędne, tak samo jak pozostałe pytania w przerwanej grze.'],
+      ['Odpowiedzi pochodzą z danych.', 'Każdą odpowiedź statystyczną obliczamy na podstawie ostatniego roku z rzeczywistymi danymi, nigdy z prognozy, a po twojej odpowiedzi pokazujemy jej wartość i źródło. Kraje o zbyt podobnych wartościach nigdy nie trafiają do tego samego pytania.'],
+      ['Gra, a nie sondaż.', 'Ranking opisuje czytelników, którzy grali, a nie kraj ani jego mieszkańców. Zawsze pokazujemy obok liczbę gier.'],
+    ],
+    keepTitle: 'Co zapisujemy.', keepBefore: 'Do gry potrzebne jest darmowe konto czytelnika, to samo co do ', keepLink: 'ankiet', keepAfter: '. Twoje odpowiedzi liczą się dla twojej narodowości. Pojedynczych gier nigdy nie pokazujemy.',
+  },
 };

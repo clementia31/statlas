@@ -1,6 +1,6 @@
 import type { QuizLang } from './quiz-i18n';
 
-// Classement des joueurs (migration 081), dans les onze langues. Non relu par des locuteurs natifs.
+// Classement des joueurs (migration 081), dans les treize langues. Non relu par des locuteurs natifs.
 // La phrase « consent » complète celle de l'inscription (lib/reader-i18n.ts) ; la règle s'ajoute aux règles de la page.
 export type QuizBoardUi = {
   right: (p: string | number) => string;
@@ -154,5 +154,31 @@ export const QUIZ_BOARD_UI: Record<QuizLang, QuizBoardUi> = {
     hidden: "Akunmu tidak ditampilkan di peringkat.", share: "Bagikan posisiku",
     shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Aku peringkat ${w} dunia dan peringkat ${r} di negaraku, ${c} ${f}, di Know the World. Bisa mengalahkanku?`,
     rule: (n: string | number) => ["Peringkat pemain.", `Setelah ${n} duel berperingkat, nama penggunamu, negaramu, ratingmu, dan persentase jawaban benarmu tampil di peringkat pemain yang terbuka untuk umum. Tidak ada hal lain tentangmu yang ditampilkan.`],
+  },
+  el: {
+    right: (p: string | number) => `${p}% σωστές απαντήσεις`,
+    title: "Οι καλύτεροι παίκτες", lead: (n: string | number) => `Κάθε μονομαχία κατάταξης αλλάζει τη βαθμολογία ενός παίκτη, που ξεκινά από το 1000. Ένας παίκτης μπαίνει μετά από ${n} μονομαχίες κατάταξης. Τα παιχνίδια με bot και οι προκλήσεις μεταξύ φίλων δεν μετράνε.`,
+    world: "Κόσμος", player: "Παίκτης", rating: "Βαθμολογία", duels: "Μονομαχίες", you: "εσύ",
+    empty: (n: string | number) => `Κανένας παίκτης δεν έχει ακόμα ${n} μονομαχίες κατάταξης. Κάνε την αρχή.`,
+    emptyHome: (c: string | number, n: string | number) => `Κανένας παίκτης από αυτή τη χώρα (${c}) δεν έχει ακόμα ${n} μονομαχίες κατάταξης. Κάνε την αρχή.`,
+    signIn: "Συνδέσου και παίξε για να δεις τη θέση σου και την κατάταξη της χώρας σου.",
+    mine: (w: string | number, r: string | number, c: string | number) => `Είσαι στη θέση ${w} στον κόσμο και στη θέση ${r} στη χώρα σου (${c}).`,
+    need: (k: string | number) => Number(k) === 1 ? "Μία μονομαχία κατάταξης ακόμα και μπαίνεις στην κατάταξη." : `${k} μονομαχίες κατάταξης ακόμα και μπαίνεις στην κατάταξη.`,
+    hidden: "Ο λογαριασμός σου δεν εμφανίζεται στις κατατάξεις.", share: "Μοιράσου τη θέση μου",
+    shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Είμαι στη θέση ${w} στον κόσμο και στη θέση ${r} στη χώρα μου (${c} ${f}) στο Know the World. Μπορείς να με νικήσεις;`,
+    rule: (n: string | number) => ["Κατάταξη παικτών.", `Μετά από ${n} μονομαχίες κατάταξης, το όνομα χρήστη, η χώρα, η βαθμολογία και το ποσοστό των σωστών απαντήσεών σου εμφανίζονται στη δημόσια κατάταξη των παικτών. Τίποτα άλλο για σένα δεν εμφανίζεται.`],
+  },
+  pl: {
+    right: (p: string | number) => `${p}% dobrych odpowiedzi`,
+    title: "Najlepsi gracze", lead: (n: string | number) => `Każdy pojedynek rankingowy zmienia rating gracza, który zaczyna się od 1000. Gracz wchodzi do rankingu po ${n} takich pojedynkach. Gry z botami i wyzwania między znajomymi się nie liczą.`,
+    world: "Świat", player: "Gracz", rating: "Rating", duels: "Pojedynki", you: "ty",
+    empty: (n: string | number) => `Żaden gracz nie ma jeszcze ${n} pojedynków rankingowych. Zagraj i otwórz ranking.`,
+    emptyHome: (c: string | number, n: string | number) => `Żaden gracz z tego kraju (${c}) nie ma jeszcze ${n} pojedynków rankingowych. Zagraj i otwórz ranking.`,
+    signIn: "Zaloguj się i zagraj, aby zobaczyć swoje miejsce i ranking swojego kraju.",
+    mine: (w: string | number, r: string | number, c: string | number) => `Twoje miejsce: ${w} na świecie i ${r} w twoim kraju (${c}).`,
+    need: (k: string | number) => Number(k) === 1 ? "Jeszcze jeden pojedynek rankingowy i wchodzisz do rankingu." : `Do wejścia do rankingu brakuje pojedynków: ${k}.`,
+    hidden: "Twoje konto nie jest pokazywane w rankingach.", share: "Udostępnij moje miejsce",
+    shareText: (w: string | number, r: string | number, c: string | number, f: string | number) => `Moje miejsce w Know the World: ${w} na świecie i ${r} w moim kraju (${c} ${f}). Pokonasz mnie?`,
+    rule: (n: string | number) => ["Ranking graczy.", `Po ${n} pojedynkach rankingowych twój nick, kraj, rating i odsetek dobrych odpowiedzi pojawiają się w publicznym rankingu graczy. Nie pokazujemy o tobie nic więcej.`],
   },
 };

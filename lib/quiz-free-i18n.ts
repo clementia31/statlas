@@ -1,4 +1,4 @@
-// Jouer sans e-mail (25 déc. 2026, maquettes validées par Clem). Onze langues, non relues par des locuteurs natifs.
+// Jouer sans e-mail (25 déc. 2026, maquettes validées par Clem). Treize langues, non relues par des locuteurs natifs.
 // {n} : nombre ; {a}, {b}, {c} : parties faites, parties nécessaires, parties manquantes ; {u} : pseudo.
 import type { QuizLang } from './quiz-i18n';
 
@@ -119,5 +119,25 @@ export const QUIZ_FREE_UI: Record<QuizLang, FreeUi> = {
     limit: 'Kamu sudah bermain 20 permainan dalam 24 jam. Kamu bisa terus bermain, tetapi tambahkan email agar permainanmu dihitung untuk negaramu.',
     other: 'Bukan {u}? Ganti pemain', otherWarn: 'Tanpa email, skor {u} akan hilang di perangkat ini.', otherYes: 'Ganti pemain', otherNo: 'Tetap di sini',
     ruleBefore: 'Nama pengguna dan kewarganegaraan sudah cukup untuk bermain. Email hanya dibutuhkan untuk menemukan skormu di perangkat lain dan untuk menjawab ', ruleAfter: '. Jawabanmu dihitung menurut kewarganegaraanmu. Permainan perorangan tidak pernah ditampilkan.',
+  },
+  el: {
+    lead: 'Χωρίς email, χωρίς κωδικό. Πέντε ερωτήσεις, 15 δευτερόλεπτα η καθεμία.', username: 'Όνομα χρήστη', nationality: 'Εθνικότητα (παίζεις για αυτή τη χώρα)',
+    note: 'Το όνομα χρήστη και η χώρα σου μπορούν να εμφανίζονται στις δημόσιες κατατάξεις.', privacy: 'Απόρρητο', taken: 'Αυτό το όνομα χρήστη χρησιμοποιείται ήδη. Διάλεξε άλλο.', joinFailed: 'Το παιχνίδι δεν ξεκίνησε. Δοκίμασε ξανά σε λίγο.',
+    provisional: 'Προσωρινά', onWay: 'Έρχονται', rankAfter: 'Μια χώρα παίρνει θέση στην κατάταξη μετά από {n} παιχνίδια.', progress: '{a} από {b} παιχνίδια. Λείπουν {c} για την κατάταξη.', showAll: 'Όλες οι χώρες ({n})',
+    keepTitle: 'Κράτα το σκορ σου', keepText: 'Πρόσθεσε ένα email για να το βρίσκεις σε κάθε συσκευή.', addEmail: 'Προσθήκη email', notNow: 'Όχι τώρα', challenge: 'Προκάλεσε οικογένεια ή φίλους',
+    saveNote: 'Το email σου χρησιμοποιείται μόνο για τη σύνδεσή σου.', save: 'Αποθήκευση σκορ', saved: 'Αποθηκεύτηκε. Συνδέσου με αυτό το email σε οποιαδήποτε συσκευή.', checkMail: 'Στείλαμε έναν σύνδεσμο στο {u}. Άνοιξέ τον σε αυτή τη συσκευή για να τελειώσεις.',
+    limit: 'Έχεις ήδη παίξει 20 παιχνίδια σε 24 ώρες. Μπορείς να συνεχίσεις, αλλά πρόσθεσε ένα email για να μετράνε τα παιχνίδια σου για τη χώρα σου.',
+    other: 'Δεν είσαι {u}; Αλλαγή παίκτη', otherWarn: 'Χωρίς email, το σκορ του λογαριασμού {u} θα χαθεί σε αυτή τη συσκευή.', otherYes: 'Αλλαγή παίκτη', otherNo: 'Μένω εδώ',
+    ruleBefore: 'Ένα όνομα χρήστη και μια εθνικότητα αρκούν για να παίξεις. Το email χρειάζεται μόνο για να βρεις το σκορ σου σε άλλη συσκευή και για να απαντήσεις στις ', ruleAfter: '. Οι απαντήσεις σου μετράνε στην εθνικότητά σου. Τα μεμονωμένα παιχνίδια δεν εμφανίζονται ποτέ.',
+  },
+  pl: {
+    lead: 'Bez e-maila i bez hasła. Pięć pytań, po 15 sekund na każde.', username: 'Nick', nationality: 'Narodowość (grasz dla tego kraju)',
+    note: 'Twój nick i kraj mogą się pojawić w publicznych rankingach.', privacy: 'Prywatność', taken: 'Ten nick jest już zajęty. Wybierz inny.', joinFailed: 'Nie udało się rozpocząć gry. Spróbuj ponownie za chwilę.',
+    provisional: 'Tymczasowo', onWay: 'W drodze', rankAfter: 'Kraj dostaje miejsce w rankingu po {n} grach.', progress: 'Gry: {a} z {b}. Do rankingu brakuje: {c}.', showAll: 'Pokaż wszystkie kraje ({n})',
+    keepTitle: 'Zachowaj swój wynik', keepText: 'Dodaj e-mail, aby mieć go na każdym urządzeniu.', addEmail: 'Dodaj e-mail', notNow: 'Nie teraz', challenge: 'Rzuć wyzwanie rodzinie lub znajomym',
+    saveNote: 'Twój e-mail służy wyłącznie do logowania.', save: 'Zapisz mój wynik', saved: 'Zapisano. Zaloguj się tym adresem na dowolnym urządzeniu.', checkMail: 'Wysłaliśmy link na {u}. Otwórz go na tym urządzeniu, aby dokończyć.',
+    limit: 'Masz już 20 gier w ciągu 24 godzin. Możesz grać dalej, ale dodaj e-mail, aby twoje gry liczyły się dla twojego kraju.',
+    other: 'To nie ty, {u}? Zmień gracza', otherWarn: 'Bez e-maila wynik gracza {u} przepadnie na tym urządzeniu.', otherYes: 'Zmień gracza', otherNo: 'Zostaję',
+    ruleBefore: 'Do gry wystarczą nick i narodowość. E-mail jest potrzebny tylko po to, by odzyskać wynik na innym urządzeniu i odpowiadać na pytania z ', ruleAfter: '. Twoje odpowiedzi liczą się dla twojej narodowości. Pojedynczych gier nigdy nie pokazujemy.',
   },
 };

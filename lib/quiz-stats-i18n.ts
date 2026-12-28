@@ -1,6 +1,6 @@
 import type { QuizLang } from './quiz-i18n';
 
-// Textes de la fiche de statistiques du joueur (migration 077), dans les onze langues. Non relus par des locuteurs natifs.
+// Textes de la fiche de statistiques du joueur (migration 077), dans les treize langues. Non relus par des locuteurs natifs.
 export type QuizStatsUi = {
   title: string;
   games: string;
@@ -254,5 +254,47 @@ export const QUIZ_STATS_UI: Record<QuizLang, QuizStatsUi> = {
     last: "10 duel terakhir",
     legend: "Hijau menang, merah kalah, abu-abu seri",
     noDuel: "Belum ada duel",
+  },
+  el: {
+    title: "Τα στατιστικά σου",
+    games: "Παιχνίδια",
+    duels: "Νίκες σε μονομαχίες",
+    right: "Σωστές απαντήσεις",
+    perGame: "Πόντοι ανά παιχνίδι",
+    ofPossible: (n) => `από ${n} δυνατούς`,
+    streak: "Καλύτερο σερί νικών",
+    now: (n) => `τώρα ${n}`,
+    rating: "Καλύτερη βαθμολογία",
+    current: (n) => `τώρα ${n}`,
+    noRating: "Μετά την πρώτη σου μονομαχία",
+    fastest: "Πιο γρήγορη σωστή απάντηση",
+    beaten: "Χώρες που νίκησες",
+    ofPlayed: (n) => `από ${n} που συνάντησες`,
+    best: "Καλύτερα αποτελέσματα με",
+    toughest: "Πιο δύσκολος αντίπαλος",
+    last: "Οι 10 τελευταίες μονομαχίες",
+    legend: "Πράσινο νίκη, κόκκινο ήττα, γκρι ισοπαλία",
+    noDuel: "Καμία μονομαχία ακόμα",
+  },
+  pl: {
+    title: "Twoje statystyki",
+    games: "Gry",
+    duels: "Wygrane pojedynki",
+    right: "Dobre odpowiedzi",
+    perGame: "Punkty na grę",
+    ofPossible: (n) => `z ${n} możliwych`,
+    streak: "Najlepsza seria wygranych",
+    now: (n) => `teraz ${n}`,
+    rating: "Najlepszy rating",
+    current: (n) => `teraz ${n}`,
+    noRating: "Po pierwszym pojedynku",
+    fastest: "Najszybsza dobra odpowiedź",
+    beaten: "Pokonane kraje",
+    ofPlayed: (n) => `z ${n} napotkanych`,
+    best: "Najlepszy bilans",
+    toughest: "Najtrudniejszy rywal",
+    last: "Ostatnie 10 pojedynków",
+    legend: "Zielony: wygrana, czerwony: przegrana, szary: remis",
+    noDuel: "Jeszcze bez pojedynków",
   },
 };

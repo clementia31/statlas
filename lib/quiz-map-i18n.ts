@@ -1,4 +1,4 @@
-// Carte du classement (22 déc. 2026). Onze langues, non relues par des locuteurs natifs.
+// Carte du classement (22 déc. 2026). Treize langues, non relues par des locuteurs natifs.
 // Les noms des régions sont écrits ici : tous les navigateurs ne savent pas traduire les continents.
 import type { QuizLang } from './quiz-i18n';
 import type { MapRegion } from './quiz-map';
@@ -44,4 +44,10 @@ export const QUIZ_MAP_UI: Record<QuizLang, MapUi> = {
   id: { title: 'Peringkat di peta', region: 'Wilayah', hint: 'Ketuk sebuah negara untuk melihat peringkatnya.', share: 'Bagikan peta ini', failed: 'Peta tidak dapat dimuat.', loading: 'Memuat peta…', empty: 'Belum ada negara yang masuk peringkat di sini. Main untuk mewarnai peta.',
     notRanked: 'Belum masuk peringkat', disputed: 'Wilayah sengketa', first: 'Teratas', last: 'Terakhir', note: 'Angka adalah peringkat dunia. Emas, perak, perunggu, lalu dari hijau tua (teratas) ke merah tua (terakhir). Krem: belum masuk peringkat. Arsir: wilayah sengketa.', rank: (n) => `peringkat ${n}`,
     world: 'Dunia', europe: 'Eropa', africa: 'Afrika', asia: 'Asia', northAmerica: 'Amerika Utara', southAmerica: 'Amerika Selatan', oceania: 'Oseania', middleEast: 'Timur Tengah', centralAmerica: 'Amerika Tengah dan Karibia', balkans: 'Balkan', southEastAsia: 'Asia Tenggara', northAfrica: 'Afrika Utara', westAfrica: 'Afrika Barat' },
+  el: { title: 'Η κατάταξη στον χάρτη', region: 'Περιοχή', hint: 'Πάτησε σε μια χώρα για να δεις τη θέση της.', share: 'Μοιράσου αυτόν τον χάρτη', failed: 'Ο χάρτης δεν φορτώθηκε.', loading: 'Ο χάρτης φορτώνει…', empty: 'Καμία χώρα δεν έχει μπει ακόμα στην κατάταξη εδώ. Παίξε για να χρωματίσεις τον χάρτη.',
+    notRanked: 'Εκτός κατάταξης ακόμα', disputed: 'Διαφιλονικούμενη περιοχή', first: 'Πρώτες', last: 'Τελευταία', note: 'Ο αριθμός είναι η παγκόσμια θέση. Χρυσό, ασημένιο, χάλκινο και μετά από σκούρο πράσινο (πρώτες) έως σκούρο κόκκινο (τελευταία). Μπεζ: εκτός κατάταξης ακόμα. Γραμμές: διαφιλονικούμενη περιοχή.', rank: (n) => `${n}.`,
+    world: 'Κόσμος', europe: 'Ευρώπη', africa: 'Αφρική', asia: 'Ασία', northAmerica: 'Βόρεια Αμερική', southAmerica: 'Νότια Αμερική', oceania: 'Ωκεανία', middleEast: 'Μέση Ανατολή', centralAmerica: 'Κεντρική Αμερική και Καραϊβική', balkans: 'Βαλκάνια', southEastAsia: 'Νοτιοανατολική Ασία', northAfrica: 'Βόρεια Αφρική', westAfrica: 'Δυτική Αφρική' },
+  pl: { title: 'Ranking na mapie', region: 'Region', hint: 'Dotknij kraju, aby zobaczyć jego miejsce.', share: 'Udostępnij tę mapę', failed: 'Nie udało się wczytać mapy.', loading: 'Wczytywanie mapy…', empty: 'Żaden kraj nie jest tu jeszcze w rankingu. Zagraj, aby pokolorować mapę.',
+    notRanked: 'Jeszcze poza rankingiem', disputed: 'Obszar sporny', first: 'Czołówka', last: 'Ostatni', note: 'Liczba oznacza miejsce na świecie. Złoto, srebro, brąz, a dalej od ciemnej zieleni (czołówka) do ciemnej czerwieni (ostatni). Beż: jeszcze poza rankingiem. Kreskowanie: obszar sporny.', rank: (n) => `${n}.`,
+    world: 'Świat', europe: 'Europa', africa: 'Afryka', asia: 'Azja', northAmerica: 'Ameryka Północna', southAmerica: 'Ameryka Południowa', oceania: 'Oceania', middleEast: 'Bliski Wschód', centralAmerica: 'Ameryka Środkowa i Karaiby', balkans: 'Bałkany', southEastAsia: 'Azja Południowo-Wschodnia', northAfrica: 'Afryka Północna', westAfrica: 'Afryka Zachodnia' },
 };
