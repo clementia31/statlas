@@ -1,10 +1,11 @@
-"""Dixième lot de questions rédigées (22 déc. 2026, idée de Clem) : le thème « Cinéma », Oscars et César, en onze langues.
+"""Dixième lot de questions rédigées (22 déc. 2026, idée de Clem) : le thème « Cinéma », Oscars et César, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py).
 Palmarès relus le 22 déc. 2026 : meilleur film (ABC13, liste complète, année = sortie du film), acteur et actrice (Stacker, même règle),
 réalisateur (Soap Central, avec le numéro de cérémonie), 98e cérémonie (PBS / AP), César du meilleur film (Wikipedia, dates des cérémonies).
 Les années posées sont toujours celles de la CÉRÉMONIE (film sorti l'année d'avant pour les Oscars), et la question le dit.
 Titres des films : titre d'exploitation connu dans chaque langue ; indonésien : titre international. Non relus par un locuteur natif.
 Sortie : data/seeds/quiz/lot-010.json."""
 import json, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']
 # --- Films : en | fr | es | pt | it | ru | zh | ja | tr | de   (« = » : comme en anglais ; l'indonésien garde le titre international)
 FILMS = {}
@@ -190,5 +191,5 @@ for i, (t, key, good, bad, lv) in enumerate(Q):
     for l in L: assert len(set(q['i18n'][l]['options'])) == 4, (l, q['question'])
     out.append(q)
 assert len({q['question'] for q in out}) == len(out)
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'questions ; niveaux', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], '; places', seen)

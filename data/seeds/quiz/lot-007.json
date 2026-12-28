@@ -41,6 +41,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Bill of Rights Inggris mulai berlaku?"
+   },
+   "el": {
+    "question": "Ποια χρονιά τέθηκε σε ισχύ η αγγλική Διακήρυξη των Δικαιωμάτων (Bill of Rights);"
    }
   }
  },
@@ -86,6 +89,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Edik Fontainebleau melarang Protestanisme di Prancis?"
+   },
+   "el": {
+    "question": "Ποια χρονιά απαγόρευσε το Διάταγμα του Φοντενεμπλό τον προτεσταντισμό στη Γαλλία;"
    }
   }
  },
@@ -131,6 +137,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Galileo tiba di Roma untuk diadili oleh Inkuisisi?"
+   },
+   "el": {
+    "question": "Ποια χρονιά έφτασε ο Γαλιλαίος στη Ρώμη για τη δίκη του από την Ιερά Εξέταση;"
    }
   }
  },
@@ -176,6 +185,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Pertempuran Castillon, pertempuran terakhir Perang Seratus Tahun, terjadi?"
+   },
+   "el": {
+    "question": "Ποια χρονιά έγινε η μάχη του Καστιγιόν, η τελευταία μάχη του Εκατονταετούς Πολέμου;"
    }
   }
  },
@@ -221,6 +233,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Britania dan Prancis menandatangani Entente Cordiale?"
+   },
+   "el": {
+    "question": "Ποια χρονιά υπέγραψαν η Βρετανία και η Γαλλία την Εγκάρδια Συνεννόηση (Entente Cordiale);"
    }
   }
  },
@@ -266,6 +281,9 @@
    },
    "id": {
     "question": "Pada tahun berapa penaklukan Ceuta menandai awal Imperium Portugal?"
+   },
+   "el": {
+    "question": "Ποια χρονιά σηματοδότησε η κατάληψη της Θέουτα την αρχή της Πορτογαλικής Αυτοκρατορίας;"
    }
   }
  },
@@ -311,6 +329,9 @@
    },
    "id": {
     "question": "Pada tahun berapa James VI dari Skotlandia juga menjadi Raja James I dari Inggris?"
+   },
+   "el": {
+    "question": "Ποια χρονιά έγινε ο Ιάκωβος ΣΤ΄ της Σκωτίας και βασιλιάς της Αγγλίας, ως Ιάκωβος Α΄;"
    }
   }
  },
@@ -356,6 +377,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Kesultanan Utsmaniyah merebut Mesir dari Mamluk?"
+   },
+   "el": {
+    "question": "Ποια χρονιά κατέκτησε η Οθωμανική Αυτοκρατορία την Αίγυπτο από τους Μαμελούκους;"
    }
   }
  }

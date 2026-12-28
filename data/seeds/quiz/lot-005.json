@@ -41,6 +41,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Perang Dunia I berakhir?"
+   },
+   "el": {
+    "question": "Ποια χρονιά τελείωσε ο Α΄ Παγκόσμιος Πόλεμος;"
    }
   }
  },
@@ -86,6 +89,9 @@
    },
    "id": {
     "question": "Pada tahun berapa dinasti kekaisaran terakhir Tiongkok berakhir?"
+   },
+   "el": {
+    "question": "Ποια χρονιά τελείωσε η τελευταία αυτοκρατορική δυναστεία της Κίνας;"
    }
   }
  },
@@ -131,6 +137,9 @@
    },
    "id": {
     "question": "Pada tahun berapa ekonomi dunia runtuh dan Depresi Besar dimulai?"
+   },
+   "el": {
+    "question": "Ποια χρονιά κατέρρευσε η παγκόσμια οικονομία και άρχισε η Μεγάλη Ύφεση;"
    }
   }
  },
@@ -176,6 +185,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Adolf Hitler berkuasa di Jerman?"
+   },
+   "el": {
+    "question": "Ποια χρονιά ανέβηκε ο Αδόλφος Χίτλερ στην εξουσία στη Γερμανία;"
    }
   }
  },
@@ -221,6 +233,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Perang Saudara Spanyol pecah?"
+   },
+   "el": {
+    "question": "Ποια χρονιά ξέσπασε ο Ισπανικός Εμφύλιος Πόλεμος;"
    }
   }
  },
@@ -266,6 +281,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Perang Dunia II dimulai?"
+   },
+   "el": {
+    "question": "Ποια χρονιά άρχισε ο Β΄ Παγκόσμιος Πόλεμος;"
    }
   }
  },
@@ -311,6 +329,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Perserikatan Bangsa-Bangsa didirikan?"
+   },
+   "el": {
+    "question": "Ποια χρονιά ιδρύθηκε ο Οργανισμός Ηνωμένων Εθνών;"
    }
   }
  },
@@ -356,6 +377,9 @@
    },
    "id": {
     "question": "Pada tahun berapa bom atom dijatuhkan di Hiroshima dan Nagasaki?"
+   },
+   "el": {
+    "question": "Ποια χρονιά ρίχτηκαν οι ατομικές βόμβες στη Χιροσίμα και στο Ναγκασάκι;"
    }
   }
  },
@@ -401,6 +425,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Negara Israel didirikan?"
+   },
+   "el": {
+    "question": "Ποια χρονιά ιδρύθηκε το Κράτος του Ισραήλ;"
    }
   }
  },
@@ -446,6 +473,9 @@
    },
    "id": {
     "question": "Pada tahun berapa NATO dibentuk?"
+   },
+   "el": {
+    "question": "Ποια χρονιά ιδρύθηκε το ΝΑΤΟ;"
    }
   }
  },
@@ -491,6 +521,9 @@
    },
    "id": {
     "question": "Pada tahun berapa struktur DNA ditemukan?"
+   },
+   "el": {
+    "question": "Ποια χρονιά προσδιορίστηκε η δομή του DNA;"
    }
   }
  },
@@ -536,6 +569,9 @@
    },
    "id": {
     "question": "Pada tahun berapa penerbangan antariksa berawak pertama berlangsung?"
+   },
+   "el": {
+    "question": "Ποια χρονιά έγινε η πρώτη επανδρωμένη διαστημική πτήση;"
    }
   }
  },
@@ -581,6 +617,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Saigon direbut sehingga Perang Vietnam berakhir?"
+   },
+   "el": {
+    "question": "Ποια χρονιά καταλήφθηκε η Σαϊγκόν και τελείωσε ο Πόλεμος του Βιετνάμ;"
    }
   }
  },
@@ -626,6 +665,9 @@
    },
    "id": {
     "question": "Pada tahun berapa Jerman Timur dan Jerman Barat bersatu kembali?"
+   },
+   "el": {
+    "question": "Ποια χρονιά επανενώθηκαν η Ανατολική και η Δυτική Γερμανία;"
    }
   }
  }

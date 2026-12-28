@@ -1,9 +1,10 @@
-"""Sixième lot de questions rédigées du quiz (21 déc. 2026) : 33 fleuves, en onze langues.
+"""Sixième lot de questions rédigées du quiz (21 déc. 2026) : 33 fleuves, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py).
 Source : tracés des fleuves de Natural Earth (domaine public), croisés avec les frontières. « Dans quel pays » : seulement les fleuves
 dont tout le cours est dans un seul pays ; les autres (Nil, Danube, Mékong…) donnent une question « sur quel continent ».
 Écartés : les fleuves dont Natural Earth ne trace qu'une partie (Euphrate, Tigre, Rhin, Ienisseï) et les noms portés par plusieurs fleuves.
 Noms de pays : ceux du navigateur (CLDR), fichier lot_006_countries.json. Sortie : data/seeds/quiz/lot-006.json."""
 import json, random, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']
 LANGS = ['en'] + L
@@ -77,5 +78,5 @@ assert len({q['question'] for q in out}) == len(out) and min(places) >= 7, place
 for q in out:
     assert len(set(q['options'])) == 4 and set(q['i18n']) == set(L)
     for l in L: assert len(set(q['i18n'][l]['options'])) == 4 and all(q['i18n'][l]['options'])
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'questions; levels', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], '; answer positions', places)

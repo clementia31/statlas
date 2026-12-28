@@ -1,4 +1,4 @@
-"""Onzième lot (22 déc. 2026, idée de Clem) : le thème « Food », plats et produits régionaux, en onze langues.
+"""Onzième lot (22 déc. 2026, idée de Clem) : le thème « Food », plats et produits régionaux, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py).
 Règle : la question porte sur ce que dit un registre officiel, jamais sur « qui a inventé ». Sources, relues le 22 déc. 2026 :
 - UNESCO, listes du patrimoine culturel immatériel (ich.unesco.org) : pays qui a fait inscrire le plat ou la pratique ;
 - noms protégés dans l'Union européenne (AOP / IGP) : pays du produit, d'après la liste publiée par le ministère australien des Affaires étrangères (DFAT) pour l'accord UE-Australie ;
@@ -8,6 +8,7 @@ rivales), lavash (deux inscriptions rivales) ; bortsch (inscrit par l'Ukraine en
 Kimchi : inscrit aussi par la Corée du Nord, qui n'est donc jamais proposée. Noms de pays : navigateur (CLDR). Non relu par un locuteur natif.
 Sortie : data/seeds/quiz/lot-011.json."""
 import json, os, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']; A = ['en'] + L
 C = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lot_011_countries.json')))
 UN = dict(zip(A, ['Which country put {x} on UNESCO’s intangible heritage list?', 'Quel pays a fait inscrire {x} au patrimoine immatériel de l’UNESCO ?', '¿Qué país inscribió {x} en el patrimonio inmaterial de la UNESCO?', 'Que país inscreveu {x} no patrimônio imaterial da UNESCO?', 'Quale paese ha iscritto {x} nel patrimonio immateriale dell’UNESCO?', 'Какая страна внесла {x} в список нематериального наследия ЮНЕСКО?', '哪个国家将{x}列入了联合国教科文组织非物质文化遗产名录？', '{x}をユネスコ無形文化遺産に登録した国はどこ？', '{x} UNESCO somut olmayan kültürel miras listesine hangi ülke yazdırdı?', 'Welches Land ließ {x} in die UNESCO-Liste des immateriellen Kulturerbes aufnehmen?', 'Negara mana yang mendaftarkan {x} ke daftar warisan budaya takbenda UNESCO?']))
@@ -87,5 +88,5 @@ for r in E:
 FRI = ['According to Belgian food historian Pierre Leclercq, which country do fries come from?', 'Selon l’historien belge de la gastronomie Pierre Leclercq, de quel pays viennent les frites ?', 'Según el historiador gastronómico belga Pierre Leclercq, ¿de qué país son las patatas fritas?', 'Segundo o historiador belga da gastronomia Pierre Leclercq, de que país vêm as batatas fritas?', 'Secondo lo storico belga della gastronomia Pierre Leclercq, da quale paese vengono le patatine fritte?', 'По мнению бельгийского историка кухни Пьера Леклерка, из какой страны картофель фри?', '据比利时美食史学家皮埃尔·勒克莱尔（Pierre Leclercq）称，炸薯条来自哪个国家？', 'ベルギーの食文化史家ピエール・ルクレールによると、フライドポテトはどの国の発祥？', 'Belçikalı yemek tarihçisi Pierre Leclercq’e göre patates kızartması hangi ülkeden?', 'Aus welchem Land stammen laut dem belgischen Gastronomiehistoriker Pierre Leclercq die Pommes frites?', 'Menurut sejarawan kuliner Belgia Pierre Leclercq, kentang goreng berasal dari negara mana?']
 add(2, 'FR', ['BE', 'NL', 'ES'], dict(zip(A, FRI)), 'Pierre Leclercq, Belgian food historian')
 assert len({q['question'] for q in out}) == len(out)
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'questions ; niveaux', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], '; places', seen)

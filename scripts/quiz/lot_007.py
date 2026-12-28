@@ -1,8 +1,9 @@
-"""Septième lot de questions rédigées du quiz (21 déc. 2026) : 8 dates, en onze langues, pour porter le thème Histoire à 101 questions.
+"""Septième lot de questions rédigées du quiz (21 déc. 2026) : 8 dates, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py), pour porter le thème Histoire à 101 questions.
 Même règle que les lots 4 et 5 : l'année est écrite sur la page Wikipedia citée dans `source` (consultée le 21 déc. 2026).
 Écarté : l'achèvement du Transsibérien (1904 sur la page, 1916 selon d'autres définitions).
 Sortie : data/seeds/quiz/lot-007.json, à déposer par quiz_add_proposals."""
 import json, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']
 S15, S17, S20 = 'Wikipedia, 15th century', 'Wikipedia, Timeline of the 17th century', 'Wikipedia, Timeline of the 20th century'
@@ -24,5 +25,5 @@ for lvl, year, years, src, en, *tr in Q:
     out.append(dict(theme='history', question=en, options=[str(y) for y in years], answer=years.index(year), level=lvl, source=src, i18n={l: {'question': t} for l, t in zip(L, tr)}))
 places = [sum(q['answer'] == n for q in out) for n in range(4)]
 assert len({q['question'] for q in out}) == len(out) and min(places) >= 2
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'questions; answer positions', places)

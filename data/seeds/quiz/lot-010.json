@@ -101,6 +101,15 @@
      "Leonardo DiCaprio",
      "Tom Hanks"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Η Επιστροφή (The Revenant)»;",
+    "options": [
+     "Brad Pitt",
+     "Tom Cruise",
+     "Leonardo DiCaprio",
+     "Tom Hanks"
+    ]
    }
   }
  },
@@ -200,6 +209,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Joker”?",
+    "options": [
+     "Joaquin Phoenix",
+     "Leonardo DiCaprio",
+     "Brad Pitt",
+     "Jack Nicholson"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Joker»;",
     "options": [
      "Joaquin Phoenix",
      "Leonardo DiCaprio",
@@ -311,6 +329,15 @@
      "Tom Cruise",
      "Russell Crowe"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Μονομάχος»;",
+    "options": [
+     "Mel Gibson",
+     "Brad Pitt",
+     "Tom Cruise",
+     "Russell Crowe"
+    ]
    }
   }
  },
@@ -410,6 +437,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Forrest Gump”?",
+    "options": [
+     "Tom Cruise",
+     "Tom Hanks",
+     "Dustin Hoffman",
+     "Nicolas Cage"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Φόρεστ Γκαμπ»;",
     "options": [
      "Tom Cruise",
      "Tom Hanks",
@@ -521,6 +557,15 @@
      "Anthony Hopkins",
      "Al Pacino"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Η Σιωπή των Αμνών»;",
+    "options": [
+     "Jack Nicholson",
+     "Gary Oldman",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
    }
   }
  },
@@ -620,6 +665,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “The Godfather”?",
+    "options": [
+     "Marlon Brando",
+     "Robert De Niro",
+     "Jack Nicholson",
+     "Dustin Hoffman"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Ο Νονός»;",
     "options": [
      "Marlon Brando",
      "Robert De Niro",
@@ -731,6 +785,15 @@
      "Colin Firth",
      "Rami Malek"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Bohemian Rhapsody»;",
+    "options": [
+     "Eddie Redmayne",
+     "Cillian Murphy",
+     "Colin Firth",
+     "Rami Malek"
+    ]
    }
   }
  },
@@ -830,6 +893,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Oppenheimer”?",
+    "options": [
+     "Matthew McConaughey",
+     "Cillian Murphy",
+     "Gary Oldman",
+     "Joaquin Phoenix"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Οπενχάιμερ»;",
     "options": [
      "Matthew McConaughey",
      "Cillian Murphy",
@@ -941,6 +1013,15 @@
      "Brendan Fraser",
      "Nicolas Cage"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Η Φάλαινα»;",
+    "options": [
+     "Russell Crowe",
+     "Will Smith",
+     "Brendan Fraser",
+     "Nicolas Cage"
+    ]
    }
   }
  },
@@ -1040,6 +1121,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “The King’s Speech”?",
+    "options": [
+     "Colin Firth",
+     "Eddie Redmayne",
+     "Gary Oldman",
+     "Anthony Hopkins"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Ο Λόγος του Βασιλιά»;",
     "options": [
      "Colin Firth",
      "Eddie Redmayne",
@@ -1151,6 +1241,15 @@
      "Rami Malek",
      "Adrien Brody"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Ο Πιανίστας»;",
+    "options": [
+     "Jean Dujardin",
+     "Daniel Day-Lewis",
+     "Rami Malek",
+     "Adrien Brody"
+    ]
    }
   }
  },
@@ -1250,6 +1349,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “One Flew Over the Cuckoo’s Nest”?",
+    "options": [
+     "Al Pacino",
+     "Jack Nicholson",
+     "Robert De Niro",
+     "Dustin Hoffman"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Στη Φωλιά του Κούκου»;",
     "options": [
      "Al Pacino",
      "Jack Nicholson",
@@ -1361,6 +1469,15 @@
      "Dustin Hoffman",
      "Tom Hanks"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Ο Άνθρωπος της Βροχής»;",
+    "options": [
+     "Tom Cruise",
+     "Robert De Niro",
+     "Dustin Hoffman",
+     "Tom Hanks"
+    ]
    }
   }
  },
@@ -1460,6 +1577,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Darkest Hour”?",
+    "options": [
+     "Gary Oldman",
+     "Colin Firth",
+     "Anthony Hopkins",
+     "Ben Kingsley"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Η Πιο Σκοτεινή Ώρα»;",
     "options": [
      "Gary Oldman",
      "Colin Firth",
@@ -1571,6 +1697,15 @@
      "Daniel Day-Lewis",
      "Jean Dujardin"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «The Artist»;",
+    "options": [
+     "Adrien Brody",
+     "Colin Firth",
+     "Daniel Day-Lewis",
+     "Jean Dujardin"
+    ]
    }
   }
  },
@@ -1670,6 +1805,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktor Terbaik lewat “Gandhi”?",
+    "options": [
+     "Daniel Day-Lewis",
+     "Ben Kingsley",
+     "Anthony Hopkins",
+     "Al Pacino"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Γκάντι»;",
     "options": [
      "Daniel Day-Lewis",
      "Ben Kingsley",
@@ -1781,6 +1925,15 @@
      "Tom Hanks",
      "Daniel Day-Lewis"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου για την ταινία «Φιλαδέλφεια»;",
+    "options": [
+     "Al Pacino",
+     "Nicolas Cage",
+     "Tom Hanks",
+     "Daniel Day-Lewis"
+    ]
    }
   }
  },
@@ -1880,6 +2033,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Black Swan”?",
+    "options": [
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone",
+     "Angelina Jolie"
+    ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Μαύρος Κύκνος»;",
     "options": [
      "Natalie Portman",
      "Scarlett Johansson",
@@ -1991,6 +2153,15 @@
      "Scarlett Johansson",
      "Emma Stone"
     ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «La La Land»;",
+    "options": [
+     "Jennifer Lawrence",
+     "Natalie Portman",
+     "Scarlett Johansson",
+     "Emma Stone"
+    ]
    }
   }
  },
@@ -2090,6 +2261,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Erin Brockovich”?",
+    "options": [
+     "Sandra Bullock",
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Angelina Jolie"
+    ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Έριν Μπρόκοβιτς»;",
     "options": [
      "Sandra Bullock",
      "Julia Roberts",
@@ -2201,6 +2381,15 @@
      "Marion Cotillard",
      "Natalie Portman"
     ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Ζωή σαν Τριαντάφυλλο (La Vie en Rose)»;",
+    "options": [
+     "Penélope Cruz",
+     "Kate Winslet",
+     "Marion Cotillard",
+     "Natalie Portman"
+    ]
    }
   }
  },
@@ -2300,6 +2489,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Everything Everywhere All at Once”?",
+    "options": [
+     "Michelle Yeoh",
+     "Frances McDormand",
+     "Sandra Bullock",
+     "Cate Blanchett"
+    ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Τα Πάντα Όλα»;",
     "options": [
      "Michelle Yeoh",
      "Frances McDormand",
@@ -2411,6 +2609,15 @@
      "Cate Blanchett",
      "Helen Mirren"
     ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Η Βασίλισσα»;",
+    "options": [
+     "Meryl Streep",
+     "Kate Winslet",
+     "Cate Blanchett",
+     "Helen Mirren"
+    ]
    }
   }
  },
@@ -2510,6 +2717,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “The Silence of the Lambs”?",
+    "options": [
+     "Julia Roberts",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Nicole Kidman"
+    ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Η Σιωπή των Αμνών»;",
     "options": [
      "Julia Roberts",
      "Jodie Foster",
@@ -2621,6 +2837,15 @@
      "Charlize Theron",
      "Nicole Kidman"
     ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Monster»;",
+    "options": [
+     "Hilary Swank",
+     "Angelina Jolie",
+     "Charlize Theron",
+     "Nicole Kidman"
+    ]
    }
   }
  },
@@ -2720,6 +2945,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Misery”?",
+    "options": [
+     "Kathy Bates",
+     "Jodie Foster",
+     "Meryl Streep",
+     "Frances McDormand"
+    ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Μίζερι»;",
     "options": [
      "Kathy Bates",
      "Jodie Foster",
@@ -2831,6 +3065,15 @@
      "Sandra Bullock",
      "Hilary Swank"
     ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Million Dollar Baby»;",
+    "options": [
+     "Charlize Theron",
+     "Jennifer Lawrence",
+     "Sandra Bullock",
+     "Hilary Swank"
+    ]
    }
   }
  },
@@ -2930,6 +3173,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “The Hours”?",
+    "options": [
+     "Julia Roberts",
+     "Nicole Kidman",
+     "Gwyneth Paltrow",
+     "Charlize Theron"
+    ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Οι Ώρες»;",
     "options": [
      "Julia Roberts",
      "Nicole Kidman",
@@ -3041,6 +3293,15 @@
      "Gwyneth Paltrow",
      "Helen Mirren"
     ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Ερωτευμένος Σαίξπηρ»;",
+    "options": [
+     "Cate Blanchett",
+     "Kate Winslet",
+     "Gwyneth Paltrow",
+     "Helen Mirren"
+    ]
    }
   }
  },
@@ -3140,6 +3401,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Nomadland”?",
+    "options": [
+     "Frances McDormand",
+     "Meryl Streep",
+     "Kathy Bates",
+     "Jodie Foster"
+    ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Nomadland»;",
     "options": [
      "Frances McDormand",
      "Meryl Streep",
@@ -3251,6 +3521,15 @@
      "Kathy Bates",
      "Liza Minnelli"
     ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Καμπαρέ»;",
+    "options": [
+     "Meryl Streep",
+     "Jodie Foster",
+     "Kathy Bates",
+     "Liza Minnelli"
+    ]
    }
   }
  },
@@ -3350,6 +3629,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktris Terbaik lewat “Fargo”?",
+    "options": [
+     "Hilary Swank",
+     "Frances McDormand",
+     "Jodie Foster",
+     "Gwyneth Paltrow"
+    ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου για την ταινία «Fargo»;",
     "options": [
      "Hilary Swank",
      "Frances McDormand",
@@ -3461,6 +3749,15 @@
      "James Cameron",
      "Ridley Scott"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Τιτανικός»;",
+    "options": [
+     "Steven Spielberg",
+     "George Lucas",
+     "James Cameron",
+     "Ridley Scott"
+    ]
    }
   }
  },
@@ -3560,6 +3857,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Schindler’s List”?",
+    "options": [
+     "Steven Spielberg",
+     "Martin Scorsese",
+     "Stanley Kubrick",
+     "Clint Eastwood"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Η Λίστα του Σίντλερ»;",
     "options": [
      "Steven Spielberg",
      "Martin Scorsese",
@@ -3671,6 +3977,15 @@
      "Christopher Nolan",
      "Peter Jackson"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Ο Άρχοντας των Δαχτυλιδιών: Η Επιστροφή του Βασιλιά»;",
+    "options": [
+     "George Lucas",
+     "James Cameron",
+     "Christopher Nolan",
+     "Peter Jackson"
+    ]
    }
   }
  },
@@ -3770,6 +4085,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Oppenheimer”?",
+    "options": [
+     "Quentin Tarantino",
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Martin Scorsese"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Οπενχάιμερ»;",
     "options": [
      "Quentin Tarantino",
      "Christopher Nolan",
@@ -3881,6 +4205,15 @@
      "Steven Spielberg",
      "Ridley Scott"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Η Διάσωση του Στρατιώτη Ράιαν»;",
+    "options": [
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Steven Spielberg",
+     "Ridley Scott"
+    ]
    }
   }
  },
@@ -3980,6 +4313,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Parasite”?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Quentin Tarantino",
+     "Guillermo del Toro"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Παράσιτα»;",
     "options": [
      "Bong Joon-ho",
      "Ang Lee",
@@ -4091,6 +4433,15 @@
      "Clint Eastwood",
      "Mel Gibson"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Braveheart»;",
+    "options": [
+     "Kevin Costner",
+     "Ridley Scott",
+     "Clint Eastwood",
+     "Mel Gibson"
+    ]
    }
   }
  },
@@ -4190,6 +4541,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Forrest Gump”?",
+    "options": [
+     "Steven Spielberg",
+     "Robert Zemeckis",
+     "James Cameron",
+     "Quentin Tarantino"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Φόρεστ Γκαμπ»;",
     "options": [
      "Steven Spielberg",
      "Robert Zemeckis",
@@ -4301,6 +4661,15 @@
      "Martin Scorsese",
      "Christopher Nolan"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Ο Πληροφοριοδότης»;",
+    "options": [
+     "Quentin Tarantino",
+     "Clint Eastwood",
+     "Martin Scorsese",
+     "Christopher Nolan"
+    ]
    }
   }
  },
@@ -4400,6 +4769,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “The Shape of Water”?",
+    "options": [
+     "Guillermo del Toro",
+     "Alfonso Cuarón",
+     "Peter Jackson",
+     "Damien Chazelle"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Η Μορφή του Νερού»;",
     "options": [
      "Guillermo del Toro",
      "Alfonso Cuarón",
@@ -4511,6 +4889,15 @@
      "Ang Lee",
      "Damien Chazelle"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «La La Land»;",
+    "options": [
+     "Christopher Nolan",
+     "Quentin Tarantino",
+     "Ang Lee",
+     "Damien Chazelle"
+    ]
    }
   }
  },
@@ -4610,6 +4997,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Life of Pi”?",
+    "options": [
+     "Bong Joon-ho",
+     "Ang Lee",
+     "Peter Jackson",
+     "James Cameron"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Η Ζωή του Πι»;",
     "options": [
      "Bong Joon-ho",
      "Ang Lee",
@@ -4721,6 +5117,15 @@
      "Alfonso Cuarón",
      "James Cameron"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Gravity»;",
+    "options": [
+     "Christopher Nolan",
+     "Ridley Scott",
+     "Alfonso Cuarón",
+     "James Cameron"
+    ]
    }
   }
  },
@@ -4820,6 +5225,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Sutradara Terbaik lewat “Dances with Wolves”?",
+    "options": [
+     "Kevin Costner",
+     "Clint Eastwood",
+     "Mel Gibson",
+     "Martin Scorsese"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Χορεύοντας με τους Λύκους»;",
     "options": [
      "Kevin Costner",
      "Clint Eastwood",
@@ -4931,6 +5345,15 @@
      "Robert Zemeckis",
      "Clint Eastwood"
     ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Σκηνοθεσίας για την ταινία «Million Dollar Baby»;",
+    "options": [
+     "Martin Scorsese",
+     "Kevin Costner",
+     "Robert Zemeckis",
+     "Clint Eastwood"
+    ]
    }
   }
  },
@@ -5034,6 +5457,15 @@
      "Forrest Gump",
      "Titanic",
      "Gladiator",
+     "Braveheart"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 1998;",
+    "options": [
+     "Φόρεστ Γκαμπ",
+     "Τιτανικός",
+     "Μονομάχος",
      "Braveheart"
     ]
    }
@@ -5141,6 +5573,15 @@
      "The Lord of the Rings: The Return of the King",
      "Chicago"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2004;",
+    "options": [
+     "Μονομάχος",
+     "Τιτανικός",
+     "Ο Άρχοντας των Δαχτυλιδιών: Η Επιστροφή του Βασιλιά",
+     "Σικάγο"
+    ]
    }
   }
  },
@@ -5243,6 +5684,15 @@
     "options": [
      "Parasite",
      "Green Book",
+     "Nomadland",
+     "Moonlight"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2020;",
+    "options": [
+     "Παράσιτα",
+     "Το Πράσινο Βιβλίο",
      "Nomadland",
      "Moonlight"
     ]
@@ -5351,6 +5801,15 @@
      "CODA",
      "Oppenheimer"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2024;",
+    "options": [
+     "Anora",
+     "Τα Πάντα Όλα",
+     "CODA",
+     "Οπενχάιμερ"
+    ]
    }
   }
  },
@@ -5454,6 +5913,15 @@
      "Rain Man",
      "Schindler’s List",
      "Titanic",
+     "American Beauty"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 1994;",
+    "options": [
+     "Ο Άνθρωπος της Βροχής",
+     "Η Λίστα του Σίντλερ",
+     "Τιτανικός",
      "American Beauty"
     ]
    }
@@ -5561,6 +6029,15 @@
      "Forrest Gump",
      "Dances with Wolves"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 1995;",
+    "options": [
+     "Η Σιωπή των Αμνών",
+     "Τιτανικός",
+     "Φόρεστ Γκαμπ",
+     "Χορεύοντας με τους Λύκους"
+    ]
    }
   }
  },
@@ -5665,6 +6142,15 @@
      "A Beautiful Mind",
      "Braveheart",
      "Titanic"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2001;",
+    "options": [
+     "Μονομάχος",
+     "Ένας Υπέροχος Άνθρωπος",
+     "Braveheart",
+     "Τιτανικός"
     ]
    }
   }
@@ -5771,6 +6257,15 @@
      "Platoon",
      "The Silence of the Lambs"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 1992;",
+    "options": [
+     "Η Λίστα του Σίντλερ",
+     "Ο Άνθρωπος της Βροχής",
+     "Πλατούν",
+     "Η Σιωπή των Αμνών"
+    ]
    }
   }
  },
@@ -5876,6 +6371,15 @@
      "Oppenheimer",
      "Everything Everywhere All at Once"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2026;",
+    "options": [
+     "Anora",
+     "Μια Μάχη Μετά την Άλλη",
+     "Οπενχάιμερ",
+     "Τα Πάντα Όλα"
+    ]
    }
   }
  },
@@ -5978,6 +6482,15 @@
     "options": [
      "Oppenheimer",
      "Everything Everywhere All at Once",
+     "Anora",
+     "CODA"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2025;",
+    "options": [
+     "Οπενχάιμερ",
+     "Τα Πάντα Όλα",
      "Anora",
      "CODA"
     ]
@@ -6086,6 +6599,15 @@
      "Oppenheimer",
      "Parasite"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2023;",
+    "options": [
+     "Τα Πάντα Όλα",
+     "Nomadland",
+     "Οπενχάιμερ",
+     "Παράσιτα"
+    ]
    }
   }
  },
@@ -6188,6 +6710,15 @@
     "options": [
      "The Departed",
      "The King’s Speech",
+     "The Artist",
+     "Slumdog Millionaire"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2009;",
+    "options": [
+     "Ο Πληροφοριοδότης",
+     "Ο Λόγος του Βασιλιά",
      "The Artist",
      "Slumdog Millionaire"
     ]
@@ -6296,6 +6827,15 @@
      "The King’s Speech",
      "Birdman"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2012;",
+    "options": [
+     "Argo",
+     "The Artist",
+     "Ο Λόγος του Βασιλιά",
+     "Birdman"
+    ]
    }
   }
  },
@@ -6400,6 +6940,15 @@
      "One Flew Over the Cuckoo’s Nest",
      "The Godfather",
      "Amadeus"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 1973;",
+    "options": [
+     "Ρόκι",
+     "Στη Φωλιά του Κούκου",
+     "Ο Νονός",
+     "Αμαντέους"
     ]
    }
   }
@@ -6506,6 +7055,15 @@
      "One Flew Over the Cuckoo’s Nest",
      "Gandhi"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 1977;",
+    "options": [
+     "Ρόκι",
+     "Ο Νονός",
+     "Στη Φωλιά του Κούκου",
+     "Γκάντι"
+    ]
    }
   }
  },
@@ -6609,6 +7167,15 @@
      "Shakespeare in Love",
      "A Beautiful Mind",
      "Chicago",
+     "American Beauty"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2000;",
+    "options": [
+     "Ερωτευμένος Σαίξπηρ",
+     "Ένας Υπέροχος Άνθρωπος",
+     "Σικάγο",
      "American Beauty"
     ]
    }
@@ -6716,6 +7283,15 @@
      "American Beauty",
      "Shakespeare in Love"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2002;",
+    "options": [
+     "Σικάγο",
+     "Ένας Υπέροχος Άνθρωπος",
+     "American Beauty",
+     "Ερωτευμένος Σαίξπηρ"
+    ]
    }
   }
  },
@@ -6819,6 +7395,15 @@
      "No Country for Old Men",
      "Million Dollar Baby",
      "The Departed",
+     "Slumdog Millionaire"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2007;",
+    "options": [
+     "Καμιά Πατρίδα για τους Μελλοθάνατους",
+     "Million Dollar Baby",
+     "Ο Πληροφοριοδότης",
      "Slumdog Millionaire"
     ]
    }
@@ -6926,6 +7511,15 @@
      "The King’s Speech",
      "Spotlight"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2013;",
+    "options": [
+     "Argo",
+     "12 Χρόνια Σκλάβος",
+     "Ο Λόγος του Βασιλιά",
+     "Spotlight"
+    ]
    }
   }
  },
@@ -7029,6 +7623,15 @@
      "Moonlight",
      "Birdman",
      "Green Book",
+     "Spotlight"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2016;",
+    "options": [
+     "Moonlight",
+     "Birdman",
+     "Το Πράσινο Βιβλίο",
      "Spotlight"
     ]
    }
@@ -7136,6 +7739,15 @@
      "Green Book",
      "Birdman"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 2018;",
+    "options": [
+     "Moonlight",
+     "Η Μορφή του Νερού",
+     "Το Πράσινο Βιβλίο",
+     "Birdman"
+    ]
    }
   }
  },
@@ -7241,6 +7853,15 @@
      "Amadeus",
      "Rain Man"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το Όσκαρ Καλύτερης Ταινίας στην τελετή του 1985;",
+    "options": [
+     "Γκάντι",
+     "Πλατούν",
+     "Αμαντέους",
+     "Ο Άνθρωπος της Βροχής"
+    ]
    }
   }
  },
@@ -7340,6 +7961,15 @@
    },
    "id": {
     "question": "Siapa yang memenangkan Oscar Aktor Terbaik pada upacara tahun 2026?",
+    "options": [
+     "Michael B. Jordan",
+     "Leonardo DiCaprio",
+     "Adrien Brody",
+     "Cillian Murphy"
+    ]
+   },
+   "el": {
+    "question": "Ποιος κέρδισε το Όσκαρ Α΄ Ανδρικού Ρόλου στην τελετή του 2026;",
     "options": [
      "Michael B. Jordan",
      "Leonardo DiCaprio",
@@ -7451,6 +8081,15 @@
      "Jennifer Lawrence",
      "Jessie Buckley"
     ]
+   },
+   "el": {
+    "question": "Ποια κέρδισε το Όσκαρ Α΄ Γυναικείου Ρόλου στην τελετή του 2026;",
+    "options": [
+     "Emma Stone",
+     "Michelle Yeoh",
+     "Jennifer Lawrence",
+     "Jessie Buckley"
+    ]
    }
   }
  },
@@ -7555,6 +8194,15 @@
      "Amélie",
      "The Pianist",
      "Amour"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 2002;",
+    "options": [
+     "Σιρανό ντε Μπερζεράκ",
+     "Αμελί",
+     "Ο Πιανίστας",
+     "Αγάπη (Amour)"
     ]
    }
   }
@@ -7661,6 +8309,15 @@
      "Anatomy of a Fall",
      "Les Misérables"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 2024;",
+    "options": [
+     "Emilia Pérez",
+     "Χαμένες Ψευδαισθήσεις",
+     "Ανατομία μιας Πτώσης",
+     "Οι Άθλιοι"
+    ]
    }
   }
  },
@@ -7765,6 +8422,15 @@
      "Amour",
      "A Prophet",
      "Timbuktu"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 2012;",
+    "options": [
+     "The Artist",
+     "Αγάπη (Amour)",
+     "Ένας Προφήτης",
+     "Τιμπουκτού"
     ]
    }
   }
@@ -7871,6 +8537,15 @@
      "Amélie",
      "Cyrano de Bergerac"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 1991;",
+    "options": [
+     "Το Μίσος",
+     "Αντίο, Παιδιά",
+     "Αμελί",
+     "Σιρανό ντε Μπερζεράκ"
+    ]
    }
   }
  },
@@ -7975,6 +8650,15 @@
      "La Haine",
      "Amélie",
      "Au revoir les enfants"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 1996;",
+    "options": [
+     "Σιρανό ντε Μπερζεράκ",
+     "Το Μίσος",
+     "Αμελί",
+     "Αντίο, Παιδιά"
     ]
    }
   }
@@ -8081,6 +8765,15 @@
      "The Pianist",
      "A Prophet"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 2003;",
+    "options": [
+     "Αμελί",
+     "The Artist",
+     "Ο Πιανίστας",
+     "Ένας Προφήτης"
+    ]
    }
   }
  },
@@ -8185,6 +8878,15 @@
      "The Artist",
      "Amour",
      "The Pianist"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 2010;",
+    "options": [
+     "Ένας Προφήτης",
+     "The Artist",
+     "Αγάπη (Amour)",
+     "Ο Πιανίστας"
     ]
    }
   }
@@ -8291,6 +8993,15 @@
      "Anatomy of a Fall",
      "Les Misérables"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 2020;",
+    "options": [
+     "Χαμένες Ψευδαισθήσεις",
+     "Τιμπουκτού",
+     "Ανατομία μιας Πτώσης",
+     "Οι Άθλιοι"
+    ]
    }
   }
  },
@@ -8396,6 +9107,15 @@
      "Lost Illusions",
      "Les Misérables"
     ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 2025;",
+    "options": [
+     "Ανατομία μιας Πτώσης",
+     "Emilia Pérez",
+     "Χαμένες Ψευδαισθήσεις",
+     "Οι Άθλιοι"
+    ]
    }
   }
  },
@@ -8500,6 +9220,15 @@
      "Cyrano de Bergerac",
      "The Last Metro",
      "La Haine"
+    ]
+   },
+   "el": {
+    "question": "Ποια ταινία κέρδισε το γαλλικό βραβείο Σεζάρ Καλύτερης Ταινίας στην τελετή του 1981;",
+    "options": [
+     "Αντίο, Παιδιά",
+     "Σιρανό ντε Μπερζεράκ",
+     "Το Τελευταίο Μετρό",
+     "Το Μίσος"
     ]
    }
   }

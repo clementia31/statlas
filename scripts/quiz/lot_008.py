@@ -1,8 +1,9 @@
-"""Huitième lot de questions rédigées du quiz (21 déc. 2026) : 25 dates plus connues (Moyen Âge et XXIe siècle), en onze langues,
+"""Huitième lot de questions rédigées du quiz (21 déc. 2026) : 25 dates plus connues (Moyen Âge et XXIe siècle), en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py),
 pour que le thème Histoire ne soit pas fait que de dates difficiles. Même règle : l'année est écrite sur la page Wikipedia citée dans `source`
 (consultée le 21 déc. 2026). Écartés : l'hégire et la mort de Mahomet (sujet religieux), l'imprimerie de Gutenberg (1439 ou vers 1455 selon la page).
 Tiananmen (1989) : Clem a décidé le 21 déc. 2026 de ne pas la mettre pour le moment. Sortie : data/seeds/quiz/lot-008.json."""
 import json, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']
 P, C21, T21 = 'Wikipedia, Timeline of post-classical history', 'Wikipedia, 21st century', 'Wikipedia, Timeline of the 21st century'
@@ -40,5 +41,5 @@ for lvl, year, years, src, en, *tr in Q:
     out.append(dict(theme='history', question=en, options=[str(y) for y in years], answer=years.index(year), level=lvl, source=src, i18n={l: {'question': t} for l, t in zip(L, tr)}))
 places = [sum(q['answer'] == n for q in out) for n in range(4)]
 assert len({q['question'] for q in out}) == len(out) and min(places) >= 5
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'questions; levels', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], '; answer positions', places)

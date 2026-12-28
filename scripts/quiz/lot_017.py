@@ -1,4 +1,4 @@
-"""Dix-septième lot (27 déc. 2026, idée de Clem) : les monnaies d'aujourd'hui et celles d'avant l'euro, en onze langues, thème « economy ».
+"""Dix-septième lot (27 déc. 2026, idée de Clem) : les monnaies d'aujourd'hui et celles d'avant l'euro, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py), thème « economy ».
 Quatre modèles : monnaie d'un pays ; pays d'une monnaie ; monnaie d'avant l'euro ; pays d'une monnaie d'avant l'euro.
 Sources : mledoze/countries (monnaies actuelles, relevé dans lot_017_currencies.json ; Bulgarie corrigée : euro depuis le 1er janvier 2026) et Banque centrale européenne
 (monnaies remplacées par l'euro : www.ecb.europa.eu/euro/intro). Noms de pays : navigateur (CLDR), par lot_012_facts.json.
@@ -6,6 +6,7 @@ Une monnaie est donnée sans adjectif (« Franc », pas « Franc suisse »), sin
 et en chinois 日元, 韩元, 泰铢, 越南盾, 缅元 sont écrits autrement. Une mauvaise réponse n'est jamais une monnaie du même groupe (couronnes, livres et lires, francs…), ni un pays qui l'utilise.
 Bulgarie et Croatie ne sont demandées que pour « avant l'euro ». Sortie : data/seeds/quiz/lot-017.json."""
 import json, os, random, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 random.seed(20261227); H = os.path.dirname(os.path.abspath(__file__))
 C = json.load(open(H + '/lot_012_facts.json'))['country']; F = json.load(open(H + '/lot_012_facts.json'))['facts']; CUR = json.load(open(H + '/lot_017_currencies.json'))
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']; A = ['en'] + L; Z = lambda *t: dict(zip(A, t))
@@ -99,5 +100,5 @@ for q in out:
         g, t = q['i18n'][l]['options'][q['answer']].lower(), q['i18n'][l]['question'].lower()
         n = 2 if l in ('zh', 'ja') else 4
         if any(g[i:i + n] in t for i in range(len(g) - n + 1)): print('FUITE ?', l, t, '->', g)
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=0)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=0)
 print(len(out), 'questions ; niveaux', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], '; places', places)

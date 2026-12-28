@@ -1,7 +1,8 @@
-"""Lots 15 (planète) et 16 (science), 22 déc. 2026, en onze langues. Usage : lot_015.py <sortie planète> <sortie science>
+"""Lots 15 (planète) et 16 (science), 22 déc. 2026, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py). Usage : lot_015.py <sortie planète> <sortie science>
 Faits scolaires relus dans les sources citées à chaque question. Écartés : les noms de sciences (« ornithologie » se lit dans le nom chinois ou allemand),
 les noms chinois des lunes formés sur celui de la planète (木卫二 = « deuxième satellite de Jupiter ») : on emploie le nom transcrit. Non relu par un locuteur natif."""
 import json, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']; A = ['en'] + L
 def Z(s):
     t = s.split('|'); t = t * 11 if len(t) == 1 else t
@@ -221,4 +222,4 @@ def make(theme, rows):
         out.append(dict(theme=theme, question=q['en'], options=[W(k, 'en') for k in o], answer=pos, level=lv, source=src, i18n={l: dict(question=q[l], options=[W(k, l) for k in o]) for l in L}))
     assert len({q['question'] for q in out}) == len(out)
     print(theme, len(out), 'niveaux', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], 'places', seen); return out
-for p, rows, th in ((sys.argv[1], P, 'planet'), (sys.argv[2], S, 'science')): json.dump(make(th, rows), open(p, 'w'), ensure_ascii=False, indent=0)
+for p, rows, th in ((sys.argv[1], P, 'planet'), (sys.argv[2], S, 'science')): json.dump(add_langs(make(th, rows)), open(p, 'w'), ensure_ascii=False, indent=0)

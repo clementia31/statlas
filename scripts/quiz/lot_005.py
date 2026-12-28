@@ -1,9 +1,10 @@
-"""Cinquième lot de questions rédigées du quiz (21 déc. 2026) : 14 dates du XXe siècle, en onze langues.
+"""Cinquième lot de questions rédigées du quiz (21 déc. 2026) : 14 dates du XXe siècle, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py).
 Seules les dates écrites avec leur année dans une même phrase de la page citée dans `source` ont été retenues
 (pages « Key events of the 20th century » et « 20th century » de Wikipedia, consultées le 21 déc. 2026).
 Les années proposées sont données telles quelles : la bonne réponse occupe tour à tour les quatre places.
 Sortie : data/seeds/quiz/lot-005.json, à déposer par quiz_add_proposals (Studio › Quiz › To approve)."""
 import json, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']
 K, C = 'Wikipedia, Key events of the 20th century', 'Wikipedia, 20th century'
@@ -30,5 +31,5 @@ for lvl, year, years, src, en, *tr in Q:
     out.append(dict(theme='history', question=en, options=[str(y) for y in years], answer=years.index(year), level=lvl, source=src, i18n={l: {'question': t} for l, t in zip(L, tr)}))
 places = [sum(q['answer'] == n for q in out) for n in range(4)]
 assert len({q['question'] for q in out}) == len(out) and min(places) >= 3
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'questions; levels', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], '; answer positions', places)

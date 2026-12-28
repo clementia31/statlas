@@ -1,4 +1,4 @@
-"""Neuvième lot de questions rédigées du quiz (22 déc. 2026) : 25 lieux, « sur quel continent », en onze langues.
+"""Neuvième lot de questions rédigées du quiz (22 déc. 2026) : 25 lieux, « sur quel continent », en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py).
 But : rééquilibrer la géographie, où la réponse « Afrique » revenait trop souvent (11 questions de continent sur 32).
 Aucune réponse de ce lot n'est l'Afrique : Asie 6, Europe 5, Amérique du Nord 5, Amérique du Sud 5, Océanie 4.
 Source : régions géographiques de Natural Earth (domaine public), champ « region » de chaque lieu, revérifié par ce script
@@ -7,6 +7,7 @@ dont le rattachement se discute (Groenland, Nouvelle-Guinée, Hawaï, Crimée), 
 et « Southern Alps », qui se confond en français, en italien et en allemand avec le sud des Alpes d'Europe.
 Sortie : data/seeds/quiz/lot-009.json.  Usage : python3 lot_009.py sortie.json [ne_10m_geography_regions_polys.geojson]"""
 import json, random, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']
 random.seed(20261222 + 0)  # graine choisie pour que la bonne réponse occupe les quatre places à parts voisines
@@ -70,5 +71,5 @@ assert len({q['question'] for q in out}) == len(out) and min(places) >= 5, place
 for q in out:
     assert len(set(q['options'])) == 4 and set(q['i18n']) == set(L)
     for l in L: assert len(set(q['i18n'][l]['options'])) == 4 and all(q['i18n'][l]['options']) and '{' not in q['i18n'][l]['question']
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'questions; places of the right answer', places, '; levels', [sum(q['level'] == n for q in out) for n in (1, 2, 3)])

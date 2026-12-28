@@ -1,9 +1,10 @@
-"""Troisième lot de questions rédigées du quiz (21 déc. 2026) : 39 lieux, en onze langues.
+"""Troisième lot de questions rédigées du quiz (21 déc. 2026) : 39 lieux, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py).
 Lieux, pays, continents et altitudes : Natural Earth (domaine public). Le pays est recalculé en croisant le lieu avec les frontières ;
 seuls les lieux situés dans un seul pays sont retenus. « Le plus haut » : altitudes des points cotés de Natural Earth, écart d'au moins 8 %.
 Noms de pays : ceux du navigateur (CLDR), comme dans le jeu ; fichier produit par Intl.DisplayNames (argument 2).
 Sortie : data/seeds/quiz/lot-003.json, à déposer par quiz_add_proposals (Studio › Quiz › To approve)."""
 import json, random, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']
 random.seed(20261221 + 3)
@@ -93,5 +94,5 @@ assert len({q['question'] for q in out}) == len(out)
 for q in out:
     assert len(set(q['options'])) == 4 and set(q['i18n']) == set(L)
     for l in L: assert len(set(q['i18n'][l]['options'])) == 4 and all(q['i18n'][l]['options']) and '{' not in q['i18n'][l]['question']
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(out), 'questions; levels', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], '; answer positions', [sum(q['answer'] == n for q in out) for n in range(4)])

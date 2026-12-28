@@ -1,4 +1,4 @@
-"""Douzième lot (22 déc. 2026) : géographie, en onze langues. Trois modèles : le voisin d'un pays, une langue officielle, le continent d'un pays ; plus « sans accès à la mer ».
+"""Douzième lot (22 déc. 2026) : géographie, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py). Trois modèles : le voisin d'un pays, une langue officielle, le continent d'un pays ; plus « sans accès à la mer ».
 Source : jeu de données ouvert mledoze/countries (paquet world-countries), déjà utilisé pour les fiches pays et les capitales. Noms de pays et de langues : navigateur (CLDR).
 Écartés pour rester neutre : les seize pays au contour disputé (voir migration 078), en question comme en réponse. Langues : liste choisie à la main (pays dont le statut est
 stable), puis contrôlée contre le jeu de données ; Mali, Burkina Faso et Niger écartés (statut du français modifié récemment), ainsi que les pays
@@ -6,6 +6,7 @@ où la langue n'est officielle que par l'usage (Argentine, Mexique, Chili, Urugu
 Mauvais voisins : même continent, sans frontière commune ; territoires d'outre-mer pris en compte (France, Royaume-Uni, Pays-Bas jamais proposés à tort).
 En français et dans les langues à articles, le pays est placé avant deux-points pour éviter les accords. Sortie : data/seeds/quiz/lot-012.json."""
 import json, os, random, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 random.seed(20261222)
 D = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lot_012_facts.json'))); C, G, F = D['country'], D['lang'], D['facts']
 for f in F.values(): f['langs'] = ['German' if 'German' in x else x for x in f['langs']]  # « Austro-Bavarian German », « Swiss German »
@@ -68,5 +69,5 @@ NC = [(2, 'AF', 'ZM', 'GH AO TZ', Z('Which of these African countries has no coa
 for lv, k, g, bad, q in NC:
     bad = bad.split(); assert F[g]['landlocked'] and not any(F[x]['landlocked'] for x in bad) and all(cont(x) == k for x in bad + [g]); add(lv, q, C[g], [C[x] for x in bad])
 assert len({q['question'] for q in out}) == len(out), [q['question'] for q in out if [x['question'] for x in out].count(q['question']) > 1]
-json.dump(out, open(sys.argv[1], 'w'), ensure_ascii=False, indent=0)
+json.dump(add_langs(out), open(sys.argv[1], 'w'), ensure_ascii=False, indent=0)
 print(len(out), 'questions ; niveaux', [sum(q['level'] == n for q in out) for n in (1, 2, 3)], '; places', seen)

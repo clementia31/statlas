@@ -1,9 +1,10 @@
-"""Lots 13 (cuisine) et 14 (histoire), 22 déc. 2026, en onze langues. Usage : lot_013.py <sortie cuisine> <sortie histoire>
+"""Lots 13 (cuisine) et 14 (histoire), 22 déc. 2026, en onze langues (treize avec le grec et le polonais, ajoutés par more_langs.py). Usage : lot_013.py <sortie cuisine> <sortie histoire>
 Cuisine : plats donnés comme « plat national » d'un seul pays parmi les quatre proposés (Wikipedia, National dish) ; un pays qui revendique aussi le plat n'est jamais proposé.
 Noms protégés dans l'UE : même source que le lot 11 (liste DFAT). Histoire : sites célèbres (liste du patrimoine mondial de l'UNESCO, relue sur Stacker / Trip.com) et grandes figures
 (Britannica, « The 100 most influential world leaders » ; We Are Teachers). Écartés : Potala, Massada, dirigeants vivants, dictateurs du XXe siècle, figures revendiquées par plusieurs pays.
 Le nom est placé avant deux-points pour éviter articles et accords. Noms de pays : navigateur (lot_012_facts.json). Non relu par un locuteur natif."""
 import json, os, sys
+from more_langs import add as add_langs   # grec et polonais, voir more_langs.py
 L = ['fr', 'es', 'pt', 'it', 'ru', 'zh', 'ja', 'tr', 'de', 'id']; A = ['en'] + L
 C = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'lot_012_facts.json')))['country']
 Z = lambda s: dict(zip(A, s.split('|')))
@@ -167,4 +168,4 @@ for r in E:
 for rows, T, src in ((S, SITE, 'UNESCO World Heritage List'), (H, FIG, '')):
     for r in rows:
         lv, g, b, *t = r.split('|'); assert len(t) == 11, (len(t), r); hist.append((int(lv), g, b.split(), named(T, dict(zip(A, t))), src or ('The Britannica Guide to the World’s Most Influential People' if t[0] in BRIT else 'We Are Teachers, 65 world leaders')))
-for p, rows, th in ((sys.argv[1], food, 'food'), (sys.argv[2], hist, 'history')): json.dump(make(th, rows), open(p, 'w'), ensure_ascii=False, indent=0)
+for p, rows, th in ((sys.argv[1], food, 'food'), (sys.argv[2], hist, 'history')): json.dump(add_langs(make(th, rows)), open(p, 'w'), ensure_ascii=False, indent=0)
