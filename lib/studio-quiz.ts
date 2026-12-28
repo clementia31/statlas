@@ -26,8 +26,15 @@ export const getQuizModels = (f: { theme: string | null; kind: string | null; le
 export const getQuizExamples = (firstId: number) => call<QExample[]>('studio_quiz_examples', { p_first_id: firstId, p_limit: 5 });
 export const getQuizByNationality = (id: number) => call<QByNat>('studio_quiz_by_nationality', { p_id: id });
 export const getQuizWatch = () => call<QWatch[]>('studio_quiz_watch', { p_limit: 40 });
-export const getQuizPlayers = (nationality: string | null, sort: string) =>
-  call<{ total: number; rows: QPlayer[]; nationalities: { id: string; name: string }[] }>('studio_quiz_players', { p_nationality: nationality, p_sort: sort, p_limit: 100 });
+// Tous les joueurs, par pages (migration 106 : p_offset, 5 000 lignes au plus par appel). Tant que le bloc de la migration 106 n'est pas lancé,
+// la base ne connaît que l'ancienne fonction : on retombe alors sur les 100 premiers (`capped`).
+type QPlayers = { total: number; rows: QPlayer[]; nationalities: { id: string; name: string }[] };
+export const getQuizPlayers = async (nationality: string | null, sort: string, limit = 100, offset = 0) => {
+  const r = await call<QPlayers>('studio_quiz_players', { p_nationality: nationality, p_sort: sort, p_limit: limit, p_offset: offset });
+  if (!r.error) return { ...r, capped: false };
+  const old = await call<QPlayers>('studio_quiz_players', { p_nationality: nationality, p_sort: sort, p_limit: 100 });
+  return old.error ? { ...r, capped: false } : { ...old, capped: true };
+};
 
 // Chiffres du jeu (migration 082). Confidentiel : Studio seulement. p_days vide = depuis le lancement.
 export type QMetrics = {

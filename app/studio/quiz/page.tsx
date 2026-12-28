@@ -317,8 +317,15 @@ async function Watch({ sp, here }: { sp: SP; here: string }) {
 async function Players({ sp }: { sp: SP }) {
   const sort = ['games', 'rate', 'new'].includes(sp.sort ?? '') ? (sp.sort as string) : 'games';
   const nat = /^[0-9a-f-]{36}$/i.test(sp.pnat ?? '') ? (sp.pnat as string) : null;
-  const { data, error } = await getQuizPlayers(nat, sort);
+  // Combien de joueurs par page : 100, 500 ou tous (5 000 au plus par page, au-delà on tourne les pages).
+  const per = ['100', '500', 'all'].includes(sp.pn ?? '') ? (sp.pn as string) : '100';
+  const size = per === 'all' ? 5000 : Number(per);
+  const from = Math.max(0, Math.floor(Number(sp.po) || 0));
+  const { data, error, capped } = await getQuizPlayers(nat, sort, size, from);
   const rows = data?.rows ?? [];
+  const total = data?.total ?? 0;
+  const start = capped ? 0 : from;
+  const pageHref = (o: number) => `/studio/quiz?${new URLSearchParams({ view: 'players', ...(nat ? { pnat: nat } : {}), sort, pn: per, ...(o > 0 ? { po: String(o) } : {}) }).toString()}`;
   const cell = (r: number, n: number) => <td className="py-2 text-right tabular-nums">{n > 0 ? pct(r, n) : <span className="text-textMuted">n/a</span>}</td>;
   return (
     <section className="mt-6">
@@ -328,10 +335,11 @@ async function Players({ sp }: { sp: SP }) {
         <input type="hidden" name="view" value="players" />
         <select name="pnat" defaultValue={nat ?? ''} aria-label="Nationality" className={field}><option value="">All nationalities</option>{(data?.nationalities ?? []).map((n) => <option key={n.id} value={n.id}>{n.name}</option>)}</select>
         <select name="sort" defaultValue={sort} aria-label="Sort" className={field}><option value="games">Most games</option><option value="rate">Best rate</option><option value="new">Newest</option></select>
+        <select name="pn" defaultValue={per} aria-label="Players per page" className={field}><option value="100">100 per page</option><option value="500">500 per page</option><option value="all">All players</option></select>
         <button type="submit" className={small}>Show</button>
       </form>
       {error && <Notice>{error}</Notice>}
-      {!error && rows.length === 0 && <p className="mt-5 rounded-xl border border-border bg-panel px-5 py-6 text-[14.5px] text-textSecondary">No player has finished a counted game yet.</p>}
+      {!error && rows.length === 0 && from === 0 && <p className="mt-5 rounded-xl border border-border bg-panel px-5 py-6 text-[14.5px] text-textSecondary">No player has finished a counted game yet.</p>}
       {rows.length > 0 && (
         <div className="mt-4 overflow-x-auto rounded-xl border border-border bg-panel px-4 py-2">
           <table className="w-full min-w-[640px] text-[14px]">
@@ -349,7 +357,15 @@ async function Players({ sp }: { sp: SP }) {
           </table>
         </div>
       )}
-      {data && data.total > rows.length && <p className="mt-2 text-[13px] text-textSecondary">Showing the first {rows.length} of {nf(data.total)} players.</p>}
+      {rows.length > 0 && (
+        <div className="mt-3 flex flex-wrap items-center gap-3 text-[13px] text-textSecondary">
+          <span>Players {nf(start + 1)} to {nf(start + rows.length)} of {nf(total)}.</span>
+          {!capped && start > 0 && <a href={pageHref(Math.max(0, start - size))} className={`${small} inline-flex items-center`}>Previous</a>}
+          {!capped && start + rows.length < total && <a href={pageHref(start + size)} className={`${small} inline-flex items-center`}>Next</a>}
+        </div>
+      )}
+      {capped && total > rows.length && <Notice>Only the first 100 players are shown for now: run the block of migration 106 in Supabase to see everyone.</Notice>}
+      {!error && rows.length === 0 && from > 0 && <p className="mt-3 text-[13px] text-textSecondary">No player on this page. <a href={pageHref(0)} className="underline">Back to the first page</a></p>}
     </section>
   );
 }
