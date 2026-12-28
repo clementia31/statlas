@@ -24,7 +24,7 @@ export const QUIZ_THEMES: { id: string | null; label: string }[] = [
   { id: 'science', label: 'Science' },
 ];
 
-export const THEME_LABEL: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', history: 'History', geography: 'Geography', cinema: 'Movies', food: 'Food', math: 'Maths', shapes: 'Country shapes', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science' };
+export const THEME_LABEL: Record<string, string> = { flags: 'Flags', capitals: 'Capitals', history: 'History', geography: 'Geography', cinema: 'Movies', food: 'Food', math: 'Maths', shapes: 'Country shapes', people: 'People', economy: 'Economy', sport: 'Sport', planet: 'Planet', science: 'Science', culture: 'Arts' };
 
 export type QuizRankRow = { rank: number; country: string; slug: string; iso: string; pct: number; games: number; answers: number };
 export type QuizTotals = { games: number; countries: number; questions: number };

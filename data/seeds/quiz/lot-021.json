@@ -1,0 +1,4184 @@
+[
+{
+"theme": "culture",
+"question": "Mona Lisa: which artist created this work?",
+"options": [
+"Pablo Picasso",
+"Leonardo da Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+],
+"answer": 1,
+"level": 1,
+"source": "Wikipedia, Mona Lisa",
+"i18n": {
+"fr": {
+"question": "La Joconde : quel artiste a créé cette œuvre ?",
+"options": [
+"Pablo Picasso",
+"Léonard de Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+]
+},
+"es": {
+"question": "La Gioconda: ¿qué artista creó esta obra?",
+"options": [
+"Pablo Picasso",
+"Leonardo da Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+]
+},
+"pt": {
+"question": "Mona Lisa: que artista criou esta obra?",
+"options": [
+"Pablo Picasso",
+"Leonardo da Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+]
+},
+"it": {
+"question": "La Gioconda: quale artista ha creato quest’opera?",
+"options": [
+"Pablo Picasso",
+"Leonardo da Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+]
+},
+"ru": {
+"question": "Мона Лиза: какой художник создал это произведение?",
+"options": [
+"Пабло Пикассо",
+"Леонардо да Винчи",
+"Винсент Ван Гог",
+"Рембрандт"
+]
+},
+"zh": {
+"question": "《蒙娜丽莎》是哪位艺术家的作品？",
+"options": [
+"巴勃罗·毕加索",
+"列奥纳多·达·芬奇",
+"文森特·梵高",
+"伦勃朗"
+]
+},
+"ja": {
+"question": "『モナ・リザ』はどの芸術家の作品？",
+"options": [
+"パブロ・ピカソ",
+"レオナルド・ダ・ヴィンチ",
+"フィンセント・ファン・ゴッホ",
+"レンブラント"
+]
+},
+"tr": {
+"question": "Mona Lisa: Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Pablo Picasso",
+"Leonardo da Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+]
+},
+"de": {
+"question": "Mona Lisa: Welcher Künstler schuf dieses Werk?",
+"options": [
+"Pablo Picasso",
+"Leonardo da Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+]
+},
+"id": {
+"question": "Mona Lisa: seniman mana yang menciptakan karya ini?",
+"options": [
+"Pablo Picasso",
+"Leonardo da Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+]
+},
+"el": {
+"question": "Μόνα Λίζα: ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Πάμπλο Πικάσο",
+"Λεονάρντο ντα Βίντσι",
+"Βίνσεντ βαν Γκογκ",
+"Ρέμπραντ"
+]
+},
+"pl": {
+"question": "Mona Lisa: który artysta stworzył to dzieło?",
+"options": [
+"Pablo Picasso",
+"Leonardo da Vinci",
+"Vincent van Gogh",
+"Rembrandt"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Starry Night: which artist created this work?",
+"options": [
+"Rembrandt",
+"Vincent van Gogh",
+"Edvard Munch",
+"Salvador Dalí"
+],
+"answer": 1,
+"level": 1,
+"source": "Wikipedia, The Starry Night",
+"i18n": {
+"fr": {
+"question": "La Nuit étoilée : quel artiste a créé cette œuvre ?",
+"options": [
+"Rembrandt",
+"Vincent van Gogh",
+"Edvard Munch",
+"Salvador Dalí"
+]
+},
+"es": {
+"question": "La noche estrellada: ¿qué artista creó esta obra?",
+"options": [
+"Rembrandt",
+"Vincent van Gogh",
+"Edvard Munch",
+"Salvador Dalí"
+]
+},
+"pt": {
+"question": "A Noite Estrelada: que artista criou esta obra?",
+"options": [
+"Rembrandt",
+"Vincent van Gogh",
+"Edvard Munch",
+"Salvador Dalí"
+]
+},
+"it": {
+"question": "Notte stellata: quale artista ha creato quest’opera?",
+"options": [
+"Rembrandt",
+"Vincent van Gogh",
+"Edvard Munch",
+"Salvador Dalí"
+]
+},
+"ru": {
+"question": "Звёздная ночь: какой художник создал это произведение?",
+"options": [
+"Рембрандт",
+"Винсент Ван Гог",
+"Эдвард Мунк",
+"Сальвадор Дали"
+]
+},
+"zh": {
+"question": "《星夜》是哪位艺术家的作品？",
+"options": [
+"伦勃朗",
+"文森特·梵高",
+"爱德华·蒙克",
+"萨尔瓦多·达利"
+]
+},
+"ja": {
+"question": "『星月夜』はどの芸術家の作品？",
+"options": [
+"レンブラント",
+"フィンセント・ファン・ゴッホ",
+"エドヴァルド・ムンク",
+"サルバドール・ダリ"
+]
+},
+"tr": {
+"question": "Yıldızlı Gece: Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Rembrandt",
+"Vincent van Gogh",
+"Edvard Munch",
+"Salvador Dalí"
+]
+},
+"de": {
+"question": "Sternennacht: Welcher Künstler schuf dieses Werk?",
+"options": [
+"Rembrandt",
+"Vincent van Gogh",
+"Edvard Munch",
+"Salvador Dalí"
+]
+},
+"id": {
+"question": "The Starry Night: seniman mana yang menciptakan karya ini?",
+"options": [
+"Rembrandt",
+"Vincent van Gogh",
+"Edvard Munch",
+"Salvador Dalí"
+]
+},
+"el": {
+"question": "Έναστρη Νύχτα: ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Ρέμπραντ",
+"Βίνσεντ βαν Γκογκ",
+"Έντβαρντ Μουνκ",
+"Σαλβαδόρ Νταλί"
+]
+},
+"pl": {
+"question": "Gwiaździsta noc: który artysta stworzył to dzieło?",
+"options": [
+"Rembrandt",
+"Vincent van Gogh",
+"Edvard Munch",
+"Salvador Dalí"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Guernica (1937): which artist created this work?",
+"options": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Eugène Delacroix",
+"Diego Velázquez"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, Guernica (Picasso)",
+"i18n": {
+"fr": {
+"question": "Guernica (1937) : quel artiste a créé cette œuvre ?",
+"options": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Eugène Delacroix",
+"Diego Velázquez"
+]
+},
+"es": {
+"question": "Guernica (1937): ¿qué artista creó esta obra?",
+"options": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Eugène Delacroix",
+"Diego Velázquez"
+]
+},
+"pt": {
+"question": "Guernica (1937): que artista criou esta obra?",
+"options": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Eugène Delacroix",
+"Diego Velázquez"
+]
+},
+"it": {
+"question": "Guernica (1937): quale artista ha creato quest’opera?",
+"options": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Eugène Delacroix",
+"Diego Velázquez"
+]
+},
+"ru": {
+"question": "«Герника» (1937): какой художник создал это произведение?",
+"options": [
+"Пабло Пикассо",
+"Сальвадор Дали",
+"Эжен Делакруа",
+"Диего Веласкес"
+]
+},
+"zh": {
+"question": "《格尔尼卡》（1937年）是哪位艺术家的作品？",
+"options": [
+"巴勃罗·毕加索",
+"萨尔瓦多·达利",
+"欧仁·德拉克罗瓦",
+"迭戈·委拉斯开兹"
+]
+},
+"ja": {
+"question": "『ゲルニカ』（1937年）はどの芸術家の作品？",
+"options": [
+"パブロ・ピカソ",
+"サルバドール・ダリ",
+"ウジェーヌ・ドラクロワ",
+"ディエゴ・ベラスケス"
+]
+},
+"tr": {
+"question": "Guernica (1937): Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Eugène Delacroix",
+"Diego Velázquez"
+]
+},
+"de": {
+"question": "Guernica (1937): Welcher Künstler schuf dieses Werk?",
+"options": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Eugène Delacroix",
+"Diego Velázquez"
+]
+},
+"id": {
+"question": "Guernica (1937): seniman mana yang menciptakan karya ini?",
+"options": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Eugène Delacroix",
+"Diego Velázquez"
+]
+},
+"el": {
+"question": "Γκερνίκα (1937): ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Πάμπλο Πικάσο",
+"Σαλβαδόρ Νταλί",
+"Ευγένιος Ντελακρουά",
+"Ντιέγκο Βελάθκεθ"
+]
+},
+"pl": {
+"question": "Guernica (1937): który artysta stworzył to dzieło?",
+"options": [
+"Pablo Picasso",
+"Salvador Dalí",
+"Eugène Delacroix",
+"Diego Velázquez"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Night Watch: which artist created this work?",
+"options": [
+"Diego Velázquez",
+"Rembrandt",
+"Johannes Vermeer",
+"Leonardo da Vinci"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, The Night Watch",
+"i18n": {
+"fr": {
+"question": "La Ronde de nuit : quel artiste a créé cette œuvre ?",
+"options": [
+"Diego Velázquez",
+"Rembrandt",
+"Johannes Vermeer",
+"Léonard de Vinci"
+]
+},
+"es": {
+"question": "La ronda de noche: ¿qué artista creó esta obra?",
+"options": [
+"Diego Velázquez",
+"Rembrandt",
+"Johannes Vermeer",
+"Leonardo da Vinci"
+]
+},
+"pt": {
+"question": "A Ronda da Noite: que artista criou esta obra?",
+"options": [
+"Diego Velázquez",
+"Rembrandt",
+"Johannes Vermeer",
+"Leonardo da Vinci"
+]
+},
+"it": {
+"question": "La ronda di notte: quale artista ha creato quest’opera?",
+"options": [
+"Diego Velázquez",
+"Rembrandt",
+"Johannes Vermeer",
+"Leonardo da Vinci"
+]
+},
+"ru": {
+"question": "Ночной дозор: какой художник создал это произведение?",
+"options": [
+"Диего Веласкес",
+"Рембрандт",
+"Ян Вермеер",
+"Леонардо да Винчи"
+]
+},
+"zh": {
+"question": "《夜巡》是哪位艺术家的作品？",
+"options": [
+"迭戈·委拉斯开兹",
+"伦勃朗",
+"约翰内斯·维米尔",
+"列奥纳多·达·芬奇"
+]
+},
+"ja": {
+"question": "『夜警』はどの芸術家の作品？",
+"options": [
+"ディエゴ・ベラスケス",
+"レンブラント",
+"ヨハネス・フェルメール",
+"レオナルド・ダ・ヴィンチ"
+]
+},
+"tr": {
+"question": "Gece Devriyesi: Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Diego Velázquez",
+"Rembrandt",
+"Johannes Vermeer",
+"Leonardo da Vinci"
+]
+},
+"de": {
+"question": "Die Nachtwache: Welcher Künstler schuf dieses Werk?",
+"options": [
+"Diego Velázquez",
+"Rembrandt",
+"Johannes Vermeer",
+"Leonardo da Vinci"
+]
+},
+"id": {
+"question": "The Night Watch: seniman mana yang menciptakan karya ini?",
+"options": [
+"Diego Velázquez",
+"Rembrandt",
+"Johannes Vermeer",
+"Leonardo da Vinci"
+]
+},
+"el": {
+"question": "Η Νυχτερινή Περίπολος: ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Ντιέγκο Βελάθκεθ",
+"Ρέμπραντ",
+"Γιοχάνες Βερμέερ",
+"Λεονάρντο ντα Βίντσι"
+]
+},
+"pl": {
+"question": "Straż nocna: który artysta stworzył to dzieło?",
+"options": [
+"Diego Velázquez",
+"Rembrandt",
+"Jan Vermeer",
+"Leonardo da Vinci"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Girl with a Pearl Earring: which artist created this work?",
+"options": [
+"Johannes Vermeer",
+"Eugène Delacroix",
+"Rembrandt",
+"Sandro Botticelli"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Girl with a Pearl Earring",
+"i18n": {
+"fr": {
+"question": "La Jeune Fille à la perle : quel artiste a créé cette œuvre ?",
+"options": [
+"Johannes Vermeer",
+"Eugène Delacroix",
+"Rembrandt",
+"Sandro Botticelli"
+]
+},
+"es": {
+"question": "La joven de la perla: ¿qué artista creó esta obra?",
+"options": [
+"Johannes Vermeer",
+"Eugène Delacroix",
+"Rembrandt",
+"Sandro Botticelli"
+]
+},
+"pt": {
+"question": "Moça com Brinco de Pérola: que artista criou esta obra?",
+"options": [
+"Johannes Vermeer",
+"Eugène Delacroix",
+"Rembrandt",
+"Sandro Botticelli"
+]
+},
+"it": {
+"question": "Ragazza con l’orecchino di perla: quale artista ha creato quest’opera?",
+"options": [
+"Johannes Vermeer",
+"Eugène Delacroix",
+"Rembrandt",
+"Sandro Botticelli"
+]
+},
+"ru": {
+"question": "Девушка с жемчужной серёжкой: какой художник создал это произведение?",
+"options": [
+"Ян Вермеер",
+"Эжен Делакруа",
+"Рембрандт",
+"Сандро Боттичелли"
+]
+},
+"zh": {
+"question": "《戴珍珠耳环的少女》是哪位艺术家的作品？",
+"options": [
+"约翰内斯·维米尔",
+"欧仁·德拉克罗瓦",
+"伦勃朗",
+"桑德罗·波提切利"
+]
+},
+"ja": {
+"question": "『真珠の耳飾りの少女』はどの芸術家の作品？",
+"options": [
+"ヨハネス・フェルメール",
+"ウジェーヌ・ドラクロワ",
+"レンブラント",
+"サンドロ・ボッティチェッリ"
+]
+},
+"tr": {
+"question": "İnci Küpeli Kız: Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Johannes Vermeer",
+"Eugène Delacroix",
+"Rembrandt",
+"Sandro Botticelli"
+]
+},
+"de": {
+"question": "Das Mädchen mit dem Perlenohrring: Welcher Künstler schuf dieses Werk?",
+"options": [
+"Johannes Vermeer",
+"Eugène Delacroix",
+"Rembrandt",
+"Sandro Botticelli"
+]
+},
+"id": {
+"question": "Gadis dengan Anting Mutiara: seniman mana yang menciptakan karya ini?",
+"options": [
+"Johannes Vermeer",
+"Eugène Delacroix",
+"Rembrandt",
+"Sandro Botticelli"
+]
+},
+"el": {
+"question": "Το κορίτσι με το μαργαριταρένιο σκουλαρίκι: ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Γιοχάνες Βερμέερ",
+"Ευγένιος Ντελακρουά",
+"Ρέμπραντ",
+"Σάντρο Μποτιτσέλι"
+]
+},
+"pl": {
+"question": "Dziewczyna z perłą: który artysta stworzył to dzieło?",
+"options": [
+"Jan Vermeer",
+"Eugène Delacroix",
+"Rembrandt",
+"Sandro Botticelli"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Persistence of Memory: which artist created this work?",
+"options": [
+"Edvard Munch",
+"Pablo Picasso",
+"Salvador Dalí",
+"Vincent van Gogh"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, The Persistence of Memory",
+"i18n": {
+"fr": {
+"question": "La Persistance de la mémoire : quel artiste a créé cette œuvre ?",
+"options": [
+"Edvard Munch",
+"Pablo Picasso",
+"Salvador Dalí",
+"Vincent van Gogh"
+]
+},
+"es": {
+"question": "La persistencia de la memoria: ¿qué artista creó esta obra?",
+"options": [
+"Edvard Munch",
+"Pablo Picasso",
+"Salvador Dalí",
+"Vincent van Gogh"
+]
+},
+"pt": {
+"question": "A Persistência da Memória: que artista criou esta obra?",
+"options": [
+"Edvard Munch",
+"Pablo Picasso",
+"Salvador Dalí",
+"Vincent van Gogh"
+]
+},
+"it": {
+"question": "La persistenza della memoria: quale artista ha creato quest’opera?",
+"options": [
+"Edvard Munch",
+"Pablo Picasso",
+"Salvador Dalí",
+"Vincent van Gogh"
+]
+},
+"ru": {
+"question": "Постоянство памяти: какой художник создал это произведение?",
+"options": [
+"Эдвард Мунк",
+"Пабло Пикассо",
+"Сальвадор Дали",
+"Винсент Ван Гог"
+]
+},
+"zh": {
+"question": "《记忆的永恒》是哪位艺术家的作品？",
+"options": [
+"爱德华·蒙克",
+"巴勃罗·毕加索",
+"萨尔瓦多·达利",
+"文森特·梵高"
+]
+},
+"ja": {
+"question": "『記憶の固執』はどの芸術家の作品？",
+"options": [
+"エドヴァルド・ムンク",
+"パブロ・ピカソ",
+"サルバドール・ダリ",
+"フィンセント・ファン・ゴッホ"
+]
+},
+"tr": {
+"question": "Belleğin Azmi: Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Edvard Munch",
+"Pablo Picasso",
+"Salvador Dalí",
+"Vincent van Gogh"
+]
+},
+"de": {
+"question": "Die Beständigkeit der Erinnerung: Welcher Künstler schuf dieses Werk?",
+"options": [
+"Edvard Munch",
+"Pablo Picasso",
+"Salvador Dalí",
+"Vincent van Gogh"
+]
+},
+"id": {
+"question": "The Persistence of Memory: seniman mana yang menciptakan karya ini?",
+"options": [
+"Edvard Munch",
+"Pablo Picasso",
+"Salvador Dalí",
+"Vincent van Gogh"
+]
+},
+"el": {
+"question": "Η εμμονή της μνήμης: ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Έντβαρντ Μουνκ",
+"Πάμπλο Πικάσο",
+"Σαλβαδόρ Νταλί",
+"Βίνσεντ βαν Γκογκ"
+]
+},
+"pl": {
+"question": "Trwałość pamięci: który artysta stworzył to dzieło?",
+"options": [
+"Edvard Munch",
+"Pablo Picasso",
+"Salvador Dalí",
+"Vincent van Gogh"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Scream (1893): which artist created this work?",
+"options": [
+"Pablo Picasso",
+"Edvard Munch",
+"Vincent van Gogh",
+"Salvador Dalí"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, The Scream",
+"i18n": {
+"fr": {
+"question": "Le Cri (1893) : quel artiste a créé cette œuvre ?",
+"options": [
+"Pablo Picasso",
+"Edvard Munch",
+"Vincent van Gogh",
+"Salvador Dalí"
+]
+},
+"es": {
+"question": "El grito (1893): ¿qué artista creó esta obra?",
+"options": [
+"Pablo Picasso",
+"Edvard Munch",
+"Vincent van Gogh",
+"Salvador Dalí"
+]
+},
+"pt": {
+"question": "O Grito (1893): que artista criou esta obra?",
+"options": [
+"Pablo Picasso",
+"Edvard Munch",
+"Vincent van Gogh",
+"Salvador Dalí"
+]
+},
+"it": {
+"question": "L’urlo (1893): quale artista ha creato quest’opera?",
+"options": [
+"Pablo Picasso",
+"Edvard Munch",
+"Vincent van Gogh",
+"Salvador Dalí"
+]
+},
+"ru": {
+"question": "«Крик» (1893): какой художник создал это произведение?",
+"options": [
+"Пабло Пикассо",
+"Эдвард Мунк",
+"Винсент Ван Гог",
+"Сальвадор Дали"
+]
+},
+"zh": {
+"question": "《呐喊》（1893年）是哪位艺术家的作品？",
+"options": [
+"巴勃罗·毕加索",
+"爱德华·蒙克",
+"文森特·梵高",
+"萨尔瓦多·达利"
+]
+},
+"ja": {
+"question": "『叫び』（1893年）はどの芸術家の作品？",
+"options": [
+"パブロ・ピカソ",
+"エドヴァルド・ムンク",
+"フィンセント・ファン・ゴッホ",
+"サルバドール・ダリ"
+]
+},
+"tr": {
+"question": "Çığlık (1893): Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Pablo Picasso",
+"Edvard Munch",
+"Vincent van Gogh",
+"Salvador Dalí"
+]
+},
+"de": {
+"question": "Der Schrei (1893): Welcher Künstler schuf dieses Werk?",
+"options": [
+"Pablo Picasso",
+"Edvard Munch",
+"Vincent van Gogh",
+"Salvador Dalí"
+]
+},
+"id": {
+"question": "The Scream (1893): seniman mana yang menciptakan karya ini?",
+"options": [
+"Pablo Picasso",
+"Edvard Munch",
+"Vincent van Gogh",
+"Salvador Dalí"
+]
+},
+"el": {
+"question": "Η Κραυγή (1893): ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Πάμπλο Πικάσο",
+"Έντβαρντ Μουνκ",
+"Βίνσεντ βαν Γκογκ",
+"Σαλβαδόρ Νταλί"
+]
+},
+"pl": {
+"question": "Krzyk (1893): który artysta stworzył to dzieło?",
+"options": [
+"Pablo Picasso",
+"Edvard Munch",
+"Vincent van Gogh",
+"Salvador Dalí"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Birth of Venus (Uffizi, Florence): which artist created this work?",
+"options": [
+"Johannes Vermeer",
+"Leonardo da Vinci",
+"Diego Velázquez",
+"Sandro Botticelli"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, The Birth of Venus",
+"i18n": {
+"fr": {
+"question": "La Naissance de Vénus (Offices, Florence) : quel artiste a créé cette œuvre ?",
+"options": [
+"Johannes Vermeer",
+"Léonard de Vinci",
+"Diego Velázquez",
+"Sandro Botticelli"
+]
+},
+"es": {
+"question": "El nacimiento de Venus (Uffizi, Florencia): ¿qué artista creó esta obra?",
+"options": [
+"Johannes Vermeer",
+"Leonardo da Vinci",
+"Diego Velázquez",
+"Sandro Botticelli"
+]
+},
+"pt": {
+"question": "O Nascimento de Vênus (Uffizi, Florença): que artista criou esta obra?",
+"options": [
+"Johannes Vermeer",
+"Leonardo da Vinci",
+"Diego Velázquez",
+"Sandro Botticelli"
+]
+},
+"it": {
+"question": "Nascita di Venere (Uffizi, Firenze): quale artista ha creato quest’opera?",
+"options": [
+"Johannes Vermeer",
+"Leonardo da Vinci",
+"Diego Velázquez",
+"Sandro Botticelli"
+]
+},
+"ru": {
+"question": "«Рождение Венеры» (Уффици, Флоренция): какой художник создал это произведение?",
+"options": [
+"Ян Вермеер",
+"Леонардо да Винчи",
+"Диего Веласкес",
+"Сандро Боттичелли"
+]
+},
+"zh": {
+"question": "《维纳斯的诞生》（佛罗伦萨乌菲兹美术馆）是哪位艺术家的作品？",
+"options": [
+"约翰内斯·维米尔",
+"列奥纳多·达·芬奇",
+"迭戈·委拉斯开兹",
+"桑德罗·波提切利"
+]
+},
+"ja": {
+"question": "『ヴィーナスの誕生』（ウフィツィ美術館）はどの芸術家の作品？",
+"options": [
+"ヨハネス・フェルメール",
+"レオナルド・ダ・ヴィンチ",
+"ディエゴ・ベラスケス",
+"サンドロ・ボッティチェッリ"
+]
+},
+"tr": {
+"question": "Venüs’ün Doğuşu (Uffizi, Floransa): Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Johannes Vermeer",
+"Leonardo da Vinci",
+"Diego Velázquez",
+"Sandro Botticelli"
+]
+},
+"de": {
+"question": "Die Geburt der Venus (Uffizien, Florenz): Welcher Künstler schuf dieses Werk?",
+"options": [
+"Johannes Vermeer",
+"Leonardo da Vinci",
+"Diego Velázquez",
+"Sandro Botticelli"
+]
+},
+"id": {
+"question": "Kelahiran Venus (Uffizi, Firenze): seniman mana yang menciptakan karya ini?",
+"options": [
+"Johannes Vermeer",
+"Leonardo da Vinci",
+"Diego Velázquez",
+"Sandro Botticelli"
+]
+},
+"el": {
+"question": "Η Γέννηση της Αφροδίτης (Ουφίτσι, Φλωρεντία): ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Γιοχάνες Βερμέερ",
+"Λεονάρντο ντα Βίντσι",
+"Ντιέγκο Βελάθκεθ",
+"Σάντρο Μποτιτσέλι"
+]
+},
+"pl": {
+"question": "Narodziny Wenus (Uffizi, Florencja): który artysta stworzył to dzieło?",
+"options": [
+"Jan Vermeer",
+"Leonardo da Vinci",
+"Diego Velázquez",
+"Sandro Botticelli"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The ceiling of the Sistine Chapel: which artist created this work?",
+"options": [
+"Leonardo da Vinci",
+"Johannes Vermeer",
+"Michelangelo",
+"Rembrandt"
+],
+"answer": 2,
+"level": 1,
+"source": "Wikipedia, Sistine Chapel ceiling",
+"i18n": {
+"fr": {
+"question": "Le plafond de la chapelle Sixtine : quel artiste a créé cette œuvre ?",
+"options": [
+"Léonard de Vinci",
+"Johannes Vermeer",
+"Michel-Ange",
+"Rembrandt"
+]
+},
+"es": {
+"question": "La bóveda de la Capilla Sixtina: ¿qué artista creó esta obra?",
+"options": [
+"Leonardo da Vinci",
+"Johannes Vermeer",
+"Miguel Ángel",
+"Rembrandt"
+]
+},
+"pt": {
+"question": "O teto da Capela Sistina: que artista criou esta obra?",
+"options": [
+"Leonardo da Vinci",
+"Johannes Vermeer",
+"Michelangelo",
+"Rembrandt"
+]
+},
+"it": {
+"question": "La volta della Cappella Sistina: quale artista ha creato quest’opera?",
+"options": [
+"Leonardo da Vinci",
+"Johannes Vermeer",
+"Michelangelo",
+"Rembrandt"
+]
+},
+"ru": {
+"question": "Роспись потолка Сикстинской капеллы: какой художник создал это произведение?",
+"options": [
+"Леонардо да Винчи",
+"Ян Вермеер",
+"Микеланджело",
+"Рембрандт"
+]
+},
+"zh": {
+"question": "西斯廷教堂天顶画是哪位艺术家的作品？",
+"options": [
+"列奥纳多·达·芬奇",
+"约翰内斯·维米尔",
+"米开朗基罗",
+"伦勃朗"
+]
+},
+"ja": {
+"question": "システィーナ礼拝堂の天井画はどの芸術家の作品？",
+"options": [
+"レオナルド・ダ・ヴィンチ",
+"ヨハネス・フェルメール",
+"ミケランジェロ",
+"レンブラント"
+]
+},
+"tr": {
+"question": "Sistina Şapeli’nin tavanı: Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Leonardo da Vinci",
+"Johannes Vermeer",
+"Michelangelo",
+"Rembrandt"
+]
+},
+"de": {
+"question": "Die Decke der Sixtinischen Kapelle: Welcher Künstler schuf dieses Werk?",
+"options": [
+"Leonardo da Vinci",
+"Johannes Vermeer",
+"Michelangelo",
+"Rembrandt"
+]
+},
+"id": {
+"question": "Langit-langit Kapel Sistina: seniman mana yang menciptakan karya ini?",
+"options": [
+"Leonardo da Vinci",
+"Johannes Vermeer",
+"Michelangelo",
+"Rembrandt"
+]
+},
+"el": {
+"question": "Η οροφή της Καπέλα Σιξτίνα: ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Λεονάρντο ντα Βίντσι",
+"Γιοχάνες Βερμέερ",
+"Μιχαήλ Άγγελος",
+"Ρέμπραντ"
+]
+},
+"pl": {
+"question": "Sklepienie Kaplicy Sykstyńskiej: który artysta stworzył to dzieło?",
+"options": [
+"Leonardo da Vinci",
+"Jan Vermeer",
+"Michał Anioł",
+"Rembrandt"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Las Meninas: which artist created this work?",
+"options": [
+"Sandro Botticelli",
+"Rembrandt",
+"Diego Velázquez",
+"Eugène Delacroix"
+],
+"answer": 2,
+"level": 3,
+"source": "Wikipedia, Las Meninas",
+"i18n": {
+"fr": {
+"question": "Les Ménines : quel artiste a créé cette œuvre ?",
+"options": [
+"Sandro Botticelli",
+"Rembrandt",
+"Diego Velázquez",
+"Eugène Delacroix"
+]
+},
+"es": {
+"question": "Las meninas: ¿qué artista creó esta obra?",
+"options": [
+"Sandro Botticelli",
+"Rembrandt",
+"Diego Velázquez",
+"Eugène Delacroix"
+]
+},
+"pt": {
+"question": "As Meninas: que artista criou esta obra?",
+"options": [
+"Sandro Botticelli",
+"Rembrandt",
+"Diego Velázquez",
+"Eugène Delacroix"
+]
+},
+"it": {
+"question": "Las Meninas: quale artista ha creato quest’opera?",
+"options": [
+"Sandro Botticelli",
+"Rembrandt",
+"Diego Velázquez",
+"Eugène Delacroix"
+]
+},
+"ru": {
+"question": "Менины: какой художник создал это произведение?",
+"options": [
+"Сандро Боттичелли",
+"Рембрандт",
+"Диего Веласкес",
+"Эжен Делакруа"
+]
+},
+"zh": {
+"question": "《宫娥》是哪位艺术家的作品？",
+"options": [
+"桑德罗·波提切利",
+"伦勃朗",
+"迭戈·委拉斯开兹",
+"欧仁·德拉克罗瓦"
+]
+},
+"ja": {
+"question": "『ラス・メニーナス』はどの芸術家の作品？",
+"options": [
+"サンドロ・ボッティチェッリ",
+"レンブラント",
+"ディエゴ・ベラスケス",
+"ウジェーヌ・ドラクロワ"
+]
+},
+"tr": {
+"question": "Las Meninas: Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Sandro Botticelli",
+"Rembrandt",
+"Diego Velázquez",
+"Eugène Delacroix"
+]
+},
+"de": {
+"question": "Las Meninas: Welcher Künstler schuf dieses Werk?",
+"options": [
+"Sandro Botticelli",
+"Rembrandt",
+"Diego Velázquez",
+"Eugène Delacroix"
+]
+},
+"id": {
+"question": "Las Meninas: seniman mana yang menciptakan karya ini?",
+"options": [
+"Sandro Botticelli",
+"Rembrandt",
+"Diego Velázquez",
+"Eugène Delacroix"
+]
+},
+"el": {
+"question": "Λας Μενίνας: ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Σάντρο Μποτιτσέλι",
+"Ρέμπραντ",
+"Ντιέγκο Βελάθκεθ",
+"Ευγένιος Ντελακρουά"
+]
+},
+"pl": {
+"question": "Panny dworskie (Las Meninas): który artysta stworzył to dzieło?",
+"options": [
+"Sandro Botticelli",
+"Rembrandt",
+"Diego Velázquez",
+"Eugène Delacroix"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Great Wave off Kanagawa: which artist created this work?",
+"options": [
+"Katsushika Hokusai",
+"Eugène Delacroix",
+"Edvard Munch",
+"Vincent van Gogh"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, The Great Wave off Kanagawa",
+"i18n": {
+"fr": {
+"question": "La Grande Vague de Kanagawa : quel artiste a créé cette œuvre ?",
+"options": [
+"Katsushika Hokusai",
+"Eugène Delacroix",
+"Edvard Munch",
+"Vincent van Gogh"
+]
+},
+"es": {
+"question": "La gran ola de Kanagawa: ¿qué artista creó esta obra?",
+"options": [
+"Katsushika Hokusai",
+"Eugène Delacroix",
+"Edvard Munch",
+"Vincent van Gogh"
+]
+},
+"pt": {
+"question": "A Grande Onda de Kanagawa: que artista criou esta obra?",
+"options": [
+"Katsushika Hokusai",
+"Eugène Delacroix",
+"Edvard Munch",
+"Vincent van Gogh"
+]
+},
+"it": {
+"question": "La grande onda di Kanagawa: quale artista ha creato quest’opera?",
+"options": [
+"Katsushika Hokusai",
+"Eugène Delacroix",
+"Edvard Munch",
+"Vincent van Gogh"
+]
+},
+"ru": {
+"question": "Большая волна в Канагаве: какой художник создал это произведение?",
+"options": [
+"Кацусика Хокусай",
+"Эжен Делакруа",
+"Эдвард Мунк",
+"Винсент Ван Гог"
+]
+},
+"zh": {
+"question": "《神奈川冲浪里》是哪位艺术家的作品？",
+"options": [
+"葛饰北斋",
+"欧仁·德拉克罗瓦",
+"爱德华·蒙克",
+"文森特·梵高"
+]
+},
+"ja": {
+"question": "『神奈川沖浪裏』はどの芸術家の作品？",
+"options": [
+"葛飾北斎",
+"ウジェーヌ・ドラクロワ",
+"エドヴァルド・ムンク",
+"フィンセント・ファン・ゴッホ"
+]
+},
+"tr": {
+"question": "Kanagawa’nın Büyük Dalgası: Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Katsushika Hokusai",
+"Eugène Delacroix",
+"Edvard Munch",
+"Vincent van Gogh"
+]
+},
+"de": {
+"question": "Die große Welle vor Kanagawa: Welcher Künstler schuf dieses Werk?",
+"options": [
+"Katsushika Hokusai",
+"Eugène Delacroix",
+"Edvard Munch",
+"Vincent van Gogh"
+]
+},
+"id": {
+"question": "Ombak Besar di Kanagawa: seniman mana yang menciptakan karya ini?",
+"options": [
+"Katsushika Hokusai",
+"Eugène Delacroix",
+"Edvard Munch",
+"Vincent van Gogh"
+]
+},
+"el": {
+"question": "Το Μεγάλο Κύμα της Καναγκάβα: ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Κατσουσίκα Χοκουσάι",
+"Ευγένιος Ντελακρουά",
+"Έντβαρντ Μουνκ",
+"Βίνσεντ βαν Γκογκ"
+]
+},
+"pl": {
+"question": "Wielka fala w Kanagawie: który artysta stworzył to dzieło?",
+"options": [
+"Katsushika Hokusai",
+"Eugène Delacroix",
+"Edvard Munch",
+"Vincent van Gogh"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Liberty Leading the People: which artist created this work?",
+"options": [
+"Vincent van Gogh",
+"Pablo Picasso",
+"Eugène Delacroix",
+"Rembrandt"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, Liberty Leading the People",
+"i18n": {
+"fr": {
+"question": "La Liberté guidant le peuple : quel artiste a créé cette œuvre ?",
+"options": [
+"Vincent van Gogh",
+"Pablo Picasso",
+"Eugène Delacroix",
+"Rembrandt"
+]
+},
+"es": {
+"question": "La Libertad guiando al pueblo: ¿qué artista creó esta obra?",
+"options": [
+"Vincent van Gogh",
+"Pablo Picasso",
+"Eugène Delacroix",
+"Rembrandt"
+]
+},
+"pt": {
+"question": "A Liberdade Guiando o Povo: que artista criou esta obra?",
+"options": [
+"Vincent van Gogh",
+"Pablo Picasso",
+"Eugène Delacroix",
+"Rembrandt"
+]
+},
+"it": {
+"question": "La Libertà che guida il popolo: quale artista ha creato quest’opera?",
+"options": [
+"Vincent van Gogh",
+"Pablo Picasso",
+"Eugène Delacroix",
+"Rembrandt"
+]
+},
+"ru": {
+"question": "Свобода, ведущая народ: какой художник создал это произведение?",
+"options": [
+"Винсент Ван Гог",
+"Пабло Пикассо",
+"Эжен Делакруа",
+"Рембрандт"
+]
+},
+"zh": {
+"question": "《自由引导人民》是哪位艺术家的作品？",
+"options": [
+"文森特·梵高",
+"巴勃罗·毕加索",
+"欧仁·德拉克罗瓦",
+"伦勃朗"
+]
+},
+"ja": {
+"question": "『民衆を導く自由の女神』はどの芸術家の作品？",
+"options": [
+"フィンセント・ファン・ゴッホ",
+"パブロ・ピカソ",
+"ウジェーヌ・ドラクロワ",
+"レンブラント"
+]
+},
+"tr": {
+"question": "Halka Yol Gösteren Özgürlük: Bu eseri hangi sanatçı yaptı?",
+"options": [
+"Vincent van Gogh",
+"Pablo Picasso",
+"Eugène Delacroix",
+"Rembrandt"
+]
+},
+"de": {
+"question": "Die Freiheit führt das Volk: Welcher Künstler schuf dieses Werk?",
+"options": [
+"Vincent van Gogh",
+"Pablo Picasso",
+"Eugène Delacroix",
+"Rembrandt"
+]
+},
+"id": {
+"question": "Kebebasan Memimpin Rakyat: seniman mana yang menciptakan karya ini?",
+"options": [
+"Vincent van Gogh",
+"Pablo Picasso",
+"Eugène Delacroix",
+"Rembrandt"
+]
+},
+"el": {
+"question": "Η Ελευθερία οδηγεί τον Λαό: ποιος καλλιτέχνης δημιούργησε αυτό το έργο;",
+"options": [
+"Βίνσεντ βαν Γκογκ",
+"Πάμπλο Πικάσο",
+"Ευγένιος Ντελακρουά",
+"Ρέμπραντ"
+]
+},
+"pl": {
+"question": "Wolność wiodąca lud na barykady: który artysta stworzył to dzieło?",
+"options": [
+"Vincent van Gogh",
+"Pablo Picasso",
+"Eugène Delacroix",
+"Rembrandt"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Four Seasons (violin concertos): who composed this work?",
+"options": [
+"Antonio Vivaldi",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi",
+"Johann Sebastian Bach"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, The Four Seasons (Vivaldi)",
+"i18n": {
+"fr": {
+"question": "Les Quatre Saisons (concertos pour violon) : qui a composé cette œuvre ?",
+"options": [
+"Antonio Vivaldi",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi",
+"Jean-Sébastien Bach"
+]
+},
+"es": {
+"question": "Las cuatro estaciones (conciertos para violín): ¿quién compuso esta obra?",
+"options": [
+"Antonio Vivaldi",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi",
+"Johann Sebastian Bach"
+]
+},
+"pt": {
+"question": "As Quatro Estações (concertos para violino): quem compôs esta obra?",
+"options": [
+"Antonio Vivaldi",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi",
+"Johann Sebastian Bach"
+]
+},
+"it": {
+"question": "Le quattro stagioni (concerti per violino): chi ha composto quest’opera?",
+"options": [
+"Antonio Vivaldi",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi",
+"Johann Sebastian Bach"
+]
+},
+"ru": {
+"question": "Скрипичные концерты «Времена года»: кто написал эту музыку?",
+"options": [
+"Антонио Вивальди",
+"Вольфганг А. Моцарт",
+"Джузеппе Верди",
+"Иоганн Себастьян Бах"
+]
+},
+"zh": {
+"question": "小提琴协奏曲《四季》是谁创作的音乐作品？",
+"options": [
+"安东尼奥·维瓦尔第",
+"莫扎特",
+"朱塞佩·威尔第",
+"巴赫"
+]
+},
+"ja": {
+"question": "ヴァイオリン協奏曲集『四季』を作曲したのは誰？",
+"options": [
+"アントニオ・ヴィヴァルディ",
+"モーツァルト",
+"ジュゼッペ・ヴェルディ",
+"J・S・バッハ"
+]
+},
+"tr": {
+"question": "Dört Mevsim (keman konçertoları): Bu eseri kim besteledi?",
+"options": [
+"Antonio Vivaldi",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi",
+"Johann Sebastian Bach"
+]
+},
+"de": {
+"question": "Die vier Jahreszeiten (Violinkonzerte): Wer komponierte dieses Werk?",
+"options": [
+"Antonio Vivaldi",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi",
+"Johann Sebastian Bach"
+]
+},
+"id": {
+"question": "Empat Musim (konserto biola): siapa penggubah karya ini?",
+"options": [
+"Antonio Vivaldi",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi",
+"Johann Sebastian Bach"
+]
+},
+"el": {
+"question": "Οι Τέσσερις Εποχές (κοντσέρτα για βιολί): ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Αντόνιο Βιβάλντι",
+"Βόλφγκανγκ Α. Μότσαρτ",
+"Τζουζέπε Βέρντι",
+"Γιόχαν Σεμπάστιαν Μπαχ"
+]
+},
+"pl": {
+"question": "Cztery pory roku (koncerty skrzypcowe): kto skomponował ten utwór?",
+"options": [
+"Antonio Vivaldi",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi",
+"Jan Sebastian Bach"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Magic Flute: who composed this work?",
+"options": [
+"Ludwig van Beethoven",
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, The Magic Flute",
+"i18n": {
+"fr": {
+"question": "La Flûte enchantée : qui a composé cette œuvre ?",
+"options": [
+"Ludwig van Beethoven",
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi"
+]
+},
+"es": {
+"question": "La flauta mágica: ¿quién compuso esta obra?",
+"options": [
+"Ludwig van Beethoven",
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi"
+]
+},
+"pt": {
+"question": "A Flauta Mágica: quem compôs esta obra?",
+"options": [
+"Ludwig van Beethoven",
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi"
+]
+},
+"it": {
+"question": "Il flauto magico: chi ha composto quest’opera?",
+"options": [
+"Ludwig van Beethoven",
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi"
+]
+},
+"ru": {
+"question": "Волшебная флейта: кто написал эту музыку?",
+"options": [
+"Людвиг ван Бетховен",
+"Рихард Вагнер",
+"Вольфганг А. Моцарт",
+"Джузеппе Верди"
+]
+},
+"zh": {
+"question": "歌剧《魔笛》是谁创作的音乐作品？",
+"options": [
+"贝多芬",
+"理查德·瓦格纳",
+"莫扎特",
+"朱塞佩·威尔第"
+]
+},
+"ja": {
+"question": "オペラ『魔笛』を作曲したのは誰？",
+"options": [
+"ベートーヴェン",
+"リヒャルト・ワーグナー",
+"モーツァルト",
+"ジュゼッペ・ヴェルディ"
+]
+},
+"tr": {
+"question": "Sihirli Flüt: Bu eseri kim besteledi?",
+"options": [
+"Ludwig van Beethoven",
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi"
+]
+},
+"de": {
+"question": "Die Zauberflöte: Wer komponierte dieses Werk?",
+"options": [
+"Ludwig van Beethoven",
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi"
+]
+},
+"id": {
+"question": "Die Zauberflöte (Seruling Ajaib): siapa penggubah karya ini?",
+"options": [
+"Ludwig van Beethoven",
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi"
+]
+},
+"el": {
+"question": "Ο Μαγικός Αυλός: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Λούντβιχ βαν Μπετόβεν",
+"Ρίχαρντ Βάγκνερ",
+"Βόλφγκανγκ Α. Μότσαρτ",
+"Τζουζέπε Βέρντι"
+]
+},
+"pl": {
+"question": "Czarodziejski flet: kto skomponował ten utwór?",
+"options": [
+"Ludwig van Beethoven",
+"Ryszard Wagner",
+"Wolfgang A. Mozart",
+"Giuseppe Verdi"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Symphony No. 9 with the “Ode to Joy”: who composed this work?",
+"options": [
+"Johann Sebastian Bach",
+"Pyotr Tchaikovsky",
+"Wolfgang A. Mozart",
+"Ludwig van Beethoven"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Symphony No. 9 (Beethoven)",
+"i18n": {
+"fr": {
+"question": "La Symphonie n° 9 avec l’« Ode à la joie » : qui a composé cette œuvre ?",
+"options": [
+"Jean-Sébastien Bach",
+"Piotr Tchaïkovski",
+"Wolfgang A. Mozart",
+"Ludwig van Beethoven"
+]
+},
+"es": {
+"question": "La Sinfonía n.º 9 con la «Oda a la alegría»: ¿quién compuso esta obra?",
+"options": [
+"Johann Sebastian Bach",
+"Piotr Chaikovski",
+"Wolfgang A. Mozart",
+"Ludwig van Beethoven"
+]
+},
+"pt": {
+"question": "A Sinfonia n.º 9 com a «Ode à Alegria»: quem compôs esta obra?",
+"options": [
+"Johann Sebastian Bach",
+"Piotr Tchaikovski",
+"Wolfgang A. Mozart",
+"Ludwig van Beethoven"
+]
+},
+"it": {
+"question": "La Sinfonia n. 9 con l’«Inno alla gioia»: chi ha composto quest’opera?",
+"options": [
+"Johann Sebastian Bach",
+"Pëtr Čajkovskij",
+"Wolfgang A. Mozart",
+"Ludwig van Beethoven"
+]
+},
+"ru": {
+"question": "Симфония № 9 с «Одой к радости»: кто написал эту музыку?",
+"options": [
+"Иоганн Себастьян Бах",
+"Пётр Чайковский",
+"Вольфганг А. Моцарт",
+"Людвиг ван Бетховен"
+]
+},
+"zh": {
+"question": "含《欢乐颂》的第九交响曲是谁创作的音乐作品？",
+"options": [
+"巴赫",
+"柴可夫斯基",
+"莫扎特",
+"贝多芬"
+]
+},
+"ja": {
+"question": "「歓喜の歌」を含む交響曲第9番を作曲したのは誰？",
+"options": [
+"J・S・バッハ",
+"チャイコフスキー",
+"モーツァルト",
+"ベートーヴェン"
+]
+},
+"tr": {
+"question": "“Neşeye Övgü”yü içeren 9. Senfoni: Bu eseri kim besteledi?",
+"options": [
+"Johann Sebastian Bach",
+"Pyotr Çaykovski",
+"Wolfgang A. Mozart",
+"Ludwig van Beethoven"
+]
+},
+"de": {
+"question": "Die 9. Sinfonie mit der „Ode an die Freude“: Wer komponierte dieses Werk?",
+"options": [
+"Johann Sebastian Bach",
+"Pjotr Tschaikowski",
+"Wolfgang A. Mozart",
+"Ludwig van Beethoven"
+]
+},
+"id": {
+"question": "Simfoni No. 9 dengan “Ode to Joy”: siapa penggubah karya ini?",
+"options": [
+"Johann Sebastian Bach",
+"Pyotr Tchaikovsky",
+"Wolfgang A. Mozart",
+"Ludwig van Beethoven"
+]
+},
+"el": {
+"question": "Η Συμφωνία αρ. 9 με την «Ωδή στη Χαρά»: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Γιόχαν Σεμπάστιαν Μπαχ",
+"Πιότρ Τσαϊκόφσκι",
+"Βόλφγκανγκ Α. Μότσαρτ",
+"Λούντβιχ βαν Μπετόβεν"
+]
+},
+"pl": {
+"question": "IX Symfonia z „Odą do radości”: kto skomponował ten utwór?",
+"options": [
+"Jan Sebastian Bach",
+"Piotr Czajkowski",
+"Wolfgang A. Mozart",
+"Ludwig van Beethoven"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The ballet Swan Lake: who composed this work?",
+"options": [
+"Maurice Ravel",
+"Wolfgang A. Mozart",
+"Richard Wagner",
+"Pyotr Tchaikovsky"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Swan Lake",
+"i18n": {
+"fr": {
+"question": "Le ballet Le Lac des cygnes : qui a composé cette œuvre ?",
+"options": [
+"Maurice Ravel",
+"Wolfgang A. Mozart",
+"Richard Wagner",
+"Piotr Tchaïkovski"
+]
+},
+"es": {
+"question": "El ballet El lago de los cisnes: ¿quién compuso esta obra?",
+"options": [
+"Maurice Ravel",
+"Wolfgang A. Mozart",
+"Richard Wagner",
+"Piotr Chaikovski"
+]
+},
+"pt": {
+"question": "O balé O Lago dos Cisnes: quem compôs esta obra?",
+"options": [
+"Maurice Ravel",
+"Wolfgang A. Mozart",
+"Richard Wagner",
+"Piotr Tchaikovski"
+]
+},
+"it": {
+"question": "Il balletto Il lago dei cigni: chi ha composto quest’opera?",
+"options": [
+"Maurice Ravel",
+"Wolfgang A. Mozart",
+"Richard Wagner",
+"Pëtr Čajkovskij"
+]
+},
+"ru": {
+"question": "Балет «Лебединое озеро»: кто написал эту музыку?",
+"options": [
+"Морис Равель",
+"Вольфганг А. Моцарт",
+"Рихард Вагнер",
+"Пётр Чайковский"
+]
+},
+"zh": {
+"question": "芭蕾舞剧《天鹅湖》是谁创作的音乐作品？",
+"options": [
+"莫里斯·拉威尔",
+"莫扎特",
+"理查德·瓦格纳",
+"柴可夫斯基"
+]
+},
+"ja": {
+"question": "バレエ『白鳥の湖』を作曲したのは誰？",
+"options": [
+"モーリス・ラヴェル",
+"モーツァルト",
+"リヒャルト・ワーグナー",
+"チャイコフスキー"
+]
+},
+"tr": {
+"question": "Kuğu Gölü balesi: Bu eseri kim besteledi?",
+"options": [
+"Maurice Ravel",
+"Wolfgang A. Mozart",
+"Richard Wagner",
+"Pyotr Çaykovski"
+]
+},
+"de": {
+"question": "Das Ballett Schwanensee: Wer komponierte dieses Werk?",
+"options": [
+"Maurice Ravel",
+"Wolfgang A. Mozart",
+"Richard Wagner",
+"Pjotr Tschaikowski"
+]
+},
+"id": {
+"question": "Balet Swan Lake (Danau Angsa): siapa penggubah karya ini?",
+"options": [
+"Maurice Ravel",
+"Wolfgang A. Mozart",
+"Richard Wagner",
+"Pyotr Tchaikovsky"
+]
+},
+"el": {
+"question": "Το μπαλέτο Η Λίμνη των Κύκνων: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Μορίς Ραβέλ",
+"Βόλφγκανγκ Α. Μότσαρτ",
+"Ρίχαρντ Βάγκνερ",
+"Πιότρ Τσαϊκόφσκι"
+]
+},
+"pl": {
+"question": "Balet Jezioro łabędzie: kto skomponował ten utwór?",
+"options": [
+"Maurice Ravel",
+"Wolfgang A. Mozart",
+"Ryszard Wagner",
+"Piotr Czajkowski"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Boléro (1928): who composed this work?",
+"options": [
+"Antonio Vivaldi",
+"Pyotr Tchaikovsky",
+"Georges Bizet",
+"Maurice Ravel"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Boléro",
+"i18n": {
+"fr": {
+"question": "Le Boléro (1928) : qui a composé cette œuvre ?",
+"options": [
+"Antonio Vivaldi",
+"Piotr Tchaïkovski",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"es": {
+"question": "Bolero (1928): ¿quién compuso esta obra?",
+"options": [
+"Antonio Vivaldi",
+"Piotr Chaikovski",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"pt": {
+"question": "Bolero (1928): quem compôs esta obra?",
+"options": [
+"Antonio Vivaldi",
+"Piotr Tchaikovski",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"it": {
+"question": "Boléro (1928): chi ha composto quest’opera?",
+"options": [
+"Antonio Vivaldi",
+"Pëtr Čajkovskij",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"ru": {
+"question": "«Болеро» (1928): кто написал эту музыку?",
+"options": [
+"Антонио Вивальди",
+"Пётр Чайковский",
+"Жорж Бизе",
+"Морис Равель"
+]
+},
+"zh": {
+"question": "《波莱罗舞曲》（1928年）是谁创作的音乐作品？",
+"options": [
+"安东尼奥·维瓦尔第",
+"柴可夫斯基",
+"乔治·比才",
+"莫里斯·拉威尔"
+]
+},
+"ja": {
+"question": "『ボレロ』（1928年）を作曲したのは誰？",
+"options": [
+"アントニオ・ヴィヴァルディ",
+"チャイコフスキー",
+"ジョルジュ・ビゼー",
+"モーリス・ラヴェル"
+]
+},
+"tr": {
+"question": "Bolero (1928): Bu eseri kim besteledi?",
+"options": [
+"Antonio Vivaldi",
+"Pyotr Çaykovski",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"de": {
+"question": "Boléro (1928): Wer komponierte dieses Werk?",
+"options": [
+"Antonio Vivaldi",
+"Pjotr Tschaikowski",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"id": {
+"question": "Boléro (1928): siapa penggubah karya ini?",
+"options": [
+"Antonio Vivaldi",
+"Pyotr Tchaikovsky",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"el": {
+"question": "Μπολερό (1928): ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Αντόνιο Βιβάλντι",
+"Πιότρ Τσαϊκόφσκι",
+"Ζορζ Μπιζέ",
+"Μορίς Ραβέλ"
+]
+},
+"pl": {
+"question": "Bolero (1928): kto skomponował ten utwór?",
+"options": [
+"Antonio Vivaldi",
+"Piotr Czajkowski",
+"Georges Bizet",
+"Maurice Ravel"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The opera La traviata: who composed this work?",
+"options": [
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Georges Bizet",
+"Giuseppe Verdi"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, La traviata",
+"i18n": {
+"fr": {
+"question": "L’opéra La traviata : qui a composé cette œuvre ?",
+"options": [
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Georges Bizet",
+"Giuseppe Verdi"
+]
+},
+"es": {
+"question": "La ópera La traviata: ¿quién compuso esta obra?",
+"options": [
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Georges Bizet",
+"Giuseppe Verdi"
+]
+},
+"pt": {
+"question": "A ópera La traviata: quem compôs esta obra?",
+"options": [
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Georges Bizet",
+"Giuseppe Verdi"
+]
+},
+"it": {
+"question": "L’opera La traviata: chi ha composto quest’opera?",
+"options": [
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Georges Bizet",
+"Giuseppe Verdi"
+]
+},
+"ru": {
+"question": "Опера «Травиата»: кто написал эту музыку?",
+"options": [
+"Рихард Вагнер",
+"Вольфганг А. Моцарт",
+"Жорж Бизе",
+"Джузеппе Верди"
+]
+},
+"zh": {
+"question": "歌剧《茶花女》是谁创作的音乐作品？",
+"options": [
+"理查德·瓦格纳",
+"莫扎特",
+"乔治·比才",
+"朱塞佩·威尔第"
+]
+},
+"ja": {
+"question": "オペラ『椿姫』を作曲したのは誰？",
+"options": [
+"リヒャルト・ワーグナー",
+"モーツァルト",
+"ジョルジュ・ビゼー",
+"ジュゼッペ・ヴェルディ"
+]
+},
+"tr": {
+"question": "La Traviata operası: Bu eseri kim besteledi?",
+"options": [
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Georges Bizet",
+"Giuseppe Verdi"
+]
+},
+"de": {
+"question": "Die Oper La traviata: Wer komponierte dieses Werk?",
+"options": [
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Georges Bizet",
+"Giuseppe Verdi"
+]
+},
+"id": {
+"question": "Opera La traviata: siapa penggubah karya ini?",
+"options": [
+"Richard Wagner",
+"Wolfgang A. Mozart",
+"Georges Bizet",
+"Giuseppe Verdi"
+]
+},
+"el": {
+"question": "Η όπερα Λα Τραβιάτα: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Ρίχαρντ Βάγκνερ",
+"Βόλφγκανγκ Α. Μότσαρτ",
+"Ζορζ Μπιζέ",
+"Τζουζέπε Βέρντι"
+]
+},
+"pl": {
+"question": "Opera La traviata: kto skomponował ten utwór?",
+"options": [
+"Ryszard Wagner",
+"Wolfgang A. Mozart",
+"Georges Bizet",
+"Giuseppe Verdi"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The opera Carmen: who composed this work?",
+"options": [
+"Giuseppe Verdi",
+"George Frideric Handel",
+"Georges Bizet",
+"Maurice Ravel"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, Carmen",
+"i18n": {
+"fr": {
+"question": "L’opéra Carmen : qui a composé cette œuvre ?",
+"options": [
+"Giuseppe Verdi",
+"Georg Friedrich Haendel",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"es": {
+"question": "La ópera Carmen: ¿quién compuso esta obra?",
+"options": [
+"Giuseppe Verdi",
+"Georg Friedrich Händel",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"pt": {
+"question": "A ópera Carmen: quem compôs esta obra?",
+"options": [
+"Giuseppe Verdi",
+"Georg Friedrich Händel",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"it": {
+"question": "L’opera Carmen: chi ha composto quest’opera?",
+"options": [
+"Giuseppe Verdi",
+"Georg Friedrich Händel",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"ru": {
+"question": "Опера «Кармен»: кто написал эту музыку?",
+"options": [
+"Джузеппе Верди",
+"Георг Фридрих Гендель",
+"Жорж Бизе",
+"Морис Равель"
+]
+},
+"zh": {
+"question": "歌剧《卡门》是谁创作的音乐作品？",
+"options": [
+"朱塞佩·威尔第",
+"亨德尔",
+"乔治·比才",
+"莫里斯·拉威尔"
+]
+},
+"ja": {
+"question": "オペラ『カルメン』を作曲したのは誰？",
+"options": [
+"ジュゼッペ・ヴェルディ",
+"ヘンデル",
+"ジョルジュ・ビゼー",
+"モーリス・ラヴェル"
+]
+},
+"tr": {
+"question": "Carmen operası: Bu eseri kim besteledi?",
+"options": [
+"Giuseppe Verdi",
+"Georg Friedrich Händel",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"de": {
+"question": "Die Oper Carmen: Wer komponierte dieses Werk?",
+"options": [
+"Giuseppe Verdi",
+"Georg Friedrich Händel",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"id": {
+"question": "Opera Carmen: siapa penggubah karya ini?",
+"options": [
+"Giuseppe Verdi",
+"George Frideric Handel",
+"Georges Bizet",
+"Maurice Ravel"
+]
+},
+"el": {
+"question": "Η όπερα Κάρμεν: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Τζουζέπε Βέρντι",
+"Γκέοργκ Φρίντριχ Χέντελ",
+"Ζορζ Μπιζέ",
+"Μορίς Ραβέλ"
+]
+},
+"pl": {
+"question": "Opera Carmen: kto skomponował ten utwór?",
+"options": [
+"Giuseppe Verdi",
+"Georg Friedrich Händel",
+"Georges Bizet",
+"Maurice Ravel"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Brandenburg Concertos: who composed this work?",
+"options": [
+"Johann Sebastian Bach",
+"Antonio Vivaldi",
+"George Frideric Handel",
+"Ludwig van Beethoven"
+],
+"answer": 0,
+"level": 3,
+"source": "Wikipedia, Brandenburg Concertos",
+"i18n": {
+"fr": {
+"question": "Les Concertos brandebourgeois : qui a composé cette œuvre ?",
+"options": [
+"Jean-Sébastien Bach",
+"Antonio Vivaldi",
+"Georg Friedrich Haendel",
+"Ludwig van Beethoven"
+]
+},
+"es": {
+"question": "Los Conciertos de Brandeburgo: ¿quién compuso esta obra?",
+"options": [
+"Johann Sebastian Bach",
+"Antonio Vivaldi",
+"Georg Friedrich Händel",
+"Ludwig van Beethoven"
+]
+},
+"pt": {
+"question": "Os Concertos de Brandemburgo: quem compôs esta obra?",
+"options": [
+"Johann Sebastian Bach",
+"Antonio Vivaldi",
+"Georg Friedrich Händel",
+"Ludwig van Beethoven"
+]
+},
+"it": {
+"question": "I Concerti brandeburghesi: chi ha composto quest’opera?",
+"options": [
+"Johann Sebastian Bach",
+"Antonio Vivaldi",
+"Georg Friedrich Händel",
+"Ludwig van Beethoven"
+]
+},
+"ru": {
+"question": "Бранденбургские концерты: кто написал эту музыку?",
+"options": [
+"Иоганн Себастьян Бах",
+"Антонио Вивальди",
+"Георг Фридрих Гендель",
+"Людвиг ван Бетховен"
+]
+},
+"zh": {
+"question": "《勃兰登堡协奏曲》是谁创作的音乐作品？",
+"options": [
+"巴赫",
+"安东尼奥·维瓦尔第",
+"亨德尔",
+"贝多芬"
+]
+},
+"ja": {
+"question": "『ブランデンブルク協奏曲』を作曲したのは誰？",
+"options": [
+"J・S・バッハ",
+"アントニオ・ヴィヴァルディ",
+"ヘンデル",
+"ベートーヴェン"
+]
+},
+"tr": {
+"question": "Brandenburg Konçertoları: Bu eseri kim besteledi?",
+"options": [
+"Johann Sebastian Bach",
+"Antonio Vivaldi",
+"Georg Friedrich Händel",
+"Ludwig van Beethoven"
+]
+},
+"de": {
+"question": "Die Brandenburgischen Konzerte: Wer komponierte dieses Werk?",
+"options": [
+"Johann Sebastian Bach",
+"Antonio Vivaldi",
+"Georg Friedrich Händel",
+"Ludwig van Beethoven"
+]
+},
+"id": {
+"question": "Konserto Brandenburg: siapa penggubah karya ini?",
+"options": [
+"Johann Sebastian Bach",
+"Antonio Vivaldi",
+"George Frideric Handel",
+"Ludwig van Beethoven"
+]
+},
+"el": {
+"question": "Τα Βραδεμβούργια Κοντσέρτα: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Γιόχαν Σεμπάστιαν Μπαχ",
+"Αντόνιο Βιβάλντι",
+"Γκέοργκ Φρίντριχ Χέντελ",
+"Λούντβιχ βαν Μπετόβεν"
+]
+},
+"pl": {
+"question": "Koncerty brandenburskie: kto skomponował ten utwór?",
+"options": [
+"Jan Sebastian Bach",
+"Antonio Vivaldi",
+"Georg Friedrich Händel",
+"Ludwig van Beethoven"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The oratorio Messiah: who composed this work?",
+"options": [
+"George Frideric Handel",
+"Antonio Vivaldi",
+"Ludwig van Beethoven",
+"Wolfgang A. Mozart"
+],
+"answer": 0,
+"level": 3,
+"source": "Wikipedia, Messiah (Handel)",
+"i18n": {
+"fr": {
+"question": "L’oratorio Le Messie : qui a composé cette œuvre ?",
+"options": [
+"Georg Friedrich Haendel",
+"Antonio Vivaldi",
+"Ludwig van Beethoven",
+"Wolfgang A. Mozart"
+]
+},
+"es": {
+"question": "El oratorio El Mesías: ¿quién compuso esta obra?",
+"options": [
+"Georg Friedrich Händel",
+"Antonio Vivaldi",
+"Ludwig van Beethoven",
+"Wolfgang A. Mozart"
+]
+},
+"pt": {
+"question": "O oratório O Messias: quem compôs esta obra?",
+"options": [
+"Georg Friedrich Händel",
+"Antonio Vivaldi",
+"Ludwig van Beethoven",
+"Wolfgang A. Mozart"
+]
+},
+"it": {
+"question": "L’oratorio Messiah: chi ha composto quest’opera?",
+"options": [
+"Georg Friedrich Händel",
+"Antonio Vivaldi",
+"Ludwig van Beethoven",
+"Wolfgang A. Mozart"
+]
+},
+"ru": {
+"question": "Оратория «Мессия»: кто написал эту музыку?",
+"options": [
+"Георг Фридрих Гендель",
+"Антонио Вивальди",
+"Людвиг ван Бетховен",
+"Вольфганг А. Моцарт"
+]
+},
+"zh": {
+"question": "清唱剧《弥赛亚》是谁创作的音乐作品？",
+"options": [
+"亨德尔",
+"安东尼奥·维瓦尔第",
+"贝多芬",
+"莫扎特"
+]
+},
+"ja": {
+"question": "オラトリオ『メサイア』を作曲したのは誰？",
+"options": [
+"ヘンデル",
+"アントニオ・ヴィヴァルディ",
+"ベートーヴェン",
+"モーツァルト"
+]
+},
+"tr": {
+"question": "Mesih oratoryosu: Bu eseri kim besteledi?",
+"options": [
+"Georg Friedrich Händel",
+"Antonio Vivaldi",
+"Ludwig van Beethoven",
+"Wolfgang A. Mozart"
+]
+},
+"de": {
+"question": "Das Oratorium Messiah: Wer komponierte dieses Werk?",
+"options": [
+"Georg Friedrich Händel",
+"Antonio Vivaldi",
+"Ludwig van Beethoven",
+"Wolfgang A. Mozart"
+]
+},
+"id": {
+"question": "Oratorio Messiah: siapa penggubah karya ini?",
+"options": [
+"George Frideric Handel",
+"Antonio Vivaldi",
+"Ludwig van Beethoven",
+"Wolfgang A. Mozart"
+]
+},
+"el": {
+"question": "Το ορατόριο Μεσσίας: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Γκέοργκ Φρίντριχ Χέντελ",
+"Αντόνιο Βιβάλντι",
+"Λούντβιχ βαν Μπετόβεν",
+"Βόλφγκανγκ Α. Μότσαρτ"
+]
+},
+"pl": {
+"question": "Oratorium Mesjasz: kto skomponował ten utwór?",
+"options": [
+"Georg Friedrich Händel",
+"Antonio Vivaldi",
+"Ludwig van Beethoven",
+"Wolfgang A. Mozart"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Ring of the Nibelung: who composed this work?",
+"options": [
+"Pyotr Tchaikovsky",
+"Richard Wagner",
+"Ludwig van Beethoven",
+"Giuseppe Verdi"
+],
+"answer": 1,
+"level": 3,
+"source": "Wikipedia, Der Ring des Nibelungen",
+"i18n": {
+"fr": {
+"question": "L’Anneau du Nibelung : qui a composé cette œuvre ?",
+"options": [
+"Piotr Tchaïkovski",
+"Richard Wagner",
+"Ludwig van Beethoven",
+"Giuseppe Verdi"
+]
+},
+"es": {
+"question": "El anillo del nibelungo: ¿quién compuso esta obra?",
+"options": [
+"Piotr Chaikovski",
+"Richard Wagner",
+"Ludwig van Beethoven",
+"Giuseppe Verdi"
+]
+},
+"pt": {
+"question": "O Anel do Nibelungo: quem compôs esta obra?",
+"options": [
+"Piotr Tchaikovski",
+"Richard Wagner",
+"Ludwig van Beethoven",
+"Giuseppe Verdi"
+]
+},
+"it": {
+"question": "L’anello del Nibelungo: chi ha composto quest’opera?",
+"options": [
+"Pëtr Čajkovskij",
+"Richard Wagner",
+"Ludwig van Beethoven",
+"Giuseppe Verdi"
+]
+},
+"ru": {
+"question": "Кольцо нибелунга: кто написал эту музыку?",
+"options": [
+"Пётр Чайковский",
+"Рихард Вагнер",
+"Людвиг ван Бетховен",
+"Джузеппе Верди"
+]
+},
+"zh": {
+"question": "《尼伯龙根的指环》是谁创作的音乐作品？",
+"options": [
+"柴可夫斯基",
+"理查德·瓦格纳",
+"贝多芬",
+"朱塞佩·威尔第"
+]
+},
+"ja": {
+"question": "『ニーベルングの指環』を作曲したのは誰？",
+"options": [
+"チャイコフスキー",
+"リヒャルト・ワーグナー",
+"ベートーヴェン",
+"ジュゼッペ・ヴェルディ"
+]
+},
+"tr": {
+"question": "Nibelung Yüzüğü: Bu eseri kim besteledi?",
+"options": [
+"Pyotr Çaykovski",
+"Richard Wagner",
+"Ludwig van Beethoven",
+"Giuseppe Verdi"
+]
+},
+"de": {
+"question": "Der Ring des Nibelungen: Wer komponierte dieses Werk?",
+"options": [
+"Pjotr Tschaikowski",
+"Richard Wagner",
+"Ludwig van Beethoven",
+"Giuseppe Verdi"
+]
+},
+"id": {
+"question": "Der Ring des Nibelungen: siapa penggubah karya ini?",
+"options": [
+"Pyotr Tchaikovsky",
+"Richard Wagner",
+"Ludwig van Beethoven",
+"Giuseppe Verdi"
+]
+},
+"el": {
+"question": "Το Δαχτυλίδι του Νιμπελούνγκ: ποιος συνέθεσε αυτό το έργο;",
+"options": [
+"Πιότρ Τσαϊκόφσκι",
+"Ρίχαρντ Βάγκνερ",
+"Λούντβιχ βαν Μπετόβεν",
+"Τζουζέπε Βέρντι"
+]
+},
+"pl": {
+"question": "Pierścień Nibelunga: kto skomponował ten utwór?",
+"options": [
+"Piotr Czajkowski",
+"Ryszard Wagner",
+"Ludwig van Beethoven",
+"Giuseppe Verdi"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Don Quixote: who wrote this work?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"Dante Alighieri",
+"Miguel de Cervantes"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Don Quixote",
+"i18n": {
+"fr": {
+"question": "Don Quichotte : qui a écrit cette œuvre ?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"Dante Alighieri",
+"Miguel de Cervantes"
+]
+},
+"es": {
+"question": "Don Quijote de la Mancha: ¿quién escribió esta obra?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"Dante Alighieri",
+"Miguel de Cervantes"
+]
+},
+"pt": {
+"question": "Dom Quixote: quem escreveu esta obra?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"Dante Alighieri",
+"Miguel de Cervantes"
+]
+},
+"it": {
+"question": "Don Chisciotte della Mancia: chi ha scritto quest’opera?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"Dante Alighieri",
+"Miguel de Cervantes"
+]
+},
+"ru": {
+"question": "Дон Кихот: кто написал это произведение?",
+"options": [
+"Иоганн В. фон Гёте",
+"Виктор Гюго",
+"Данте Алигьери",
+"Мигель де Сервантес"
+]
+},
+"zh": {
+"question": "《堂吉诃德》的作者是谁？",
+"options": [
+"歌德",
+"维克多·雨果",
+"但丁·阿利吉耶里",
+"米格尔·德·塞万提斯"
+]
+},
+"ja": {
+"question": "『ドン・キホーテ』の作者は誰？",
+"options": [
+"ゲーテ",
+"ヴィクトル・ユーゴー",
+"ダンテ・アリギエーリ",
+"ミゲル・デ・セルバンテス"
+]
+},
+"tr": {
+"question": "Don Kişot: Bu eseri kim yazdı?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"Dante Alighieri",
+"Miguel de Cervantes"
+]
+},
+"de": {
+"question": "Don Quijote: Wer schrieb dieses Werk?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"Dante Alighieri",
+"Miguel de Cervantes"
+]
+},
+"id": {
+"question": "Don Quixote: siapa penulis karya ini?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"Dante Alighieri",
+"Miguel de Cervantes"
+]
+},
+"el": {
+"question": "Δον Κιχώτης: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Γιόχαν Β. φον Γκαίτε",
+"Βίκτωρ Ουγκώ",
+"Δάντης Αλιγκέρι",
+"Μιγκέλ ντε Θερβάντες"
+]
+},
+"pl": {
+"question": "Don Kichot: kto napisał to dzieło?",
+"options": [
+"Johann W. von Goethe",
+"Wiktor Hugo",
+"Dante Alighieri",
+"Miguel de Cervantes"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "War and Peace: who wrote this work?",
+"options": [
+"Victor Hugo",
+"Leo Tolstoy",
+"Fyodor Dostoevsky",
+"Gustave Flaubert"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, War and Peace",
+"i18n": {
+"fr": {
+"question": "Guerre et Paix : qui a écrit cette œuvre ?",
+"options": [
+"Victor Hugo",
+"Léon Tolstoï",
+"Fiodor Dostoïevski",
+"Gustave Flaubert"
+]
+},
+"es": {
+"question": "Guerra y paz: ¿quién escribió esta obra?",
+"options": [
+"Victor Hugo",
+"León Tolstói",
+"Fiódor Dostoievski",
+"Gustave Flaubert"
+]
+},
+"pt": {
+"question": "Guerra e Paz: quem escreveu esta obra?",
+"options": [
+"Victor Hugo",
+"Liev Tolstói",
+"Fiódor Dostoiévski",
+"Gustave Flaubert"
+]
+},
+"it": {
+"question": "Guerra e pace: chi ha scritto quest’opera?",
+"options": [
+"Victor Hugo",
+"Lev Tolstoj",
+"Fëdor Dostoevskij",
+"Gustave Flaubert"
+]
+},
+"ru": {
+"question": "Война и мир: кто написал это произведение?",
+"options": [
+"Виктор Гюго",
+"Лев Толстой",
+"Фёдор Достоевский",
+"Гюстав Флобер"
+]
+},
+"zh": {
+"question": "《战争与和平》的作者是谁？",
+"options": [
+"维克多·雨果",
+"列夫·托尔斯泰",
+"费奥多尔·陀思妥耶夫斯基",
+"古斯塔夫·福楼拜"
+]
+},
+"ja": {
+"question": "『戦争と平和』の作者は誰？",
+"options": [
+"ヴィクトル・ユーゴー",
+"レフ・トルストイ",
+"フョードル・ドストエフスキー",
+"ギュスターヴ・フローベール"
+]
+},
+"tr": {
+"question": "Savaş ve Barış: Bu eseri kim yazdı?",
+"options": [
+"Victor Hugo",
+"Lev Tolstoy",
+"Fyodor Dostoyevski",
+"Gustave Flaubert"
+]
+},
+"de": {
+"question": "Krieg und Frieden: Wer schrieb dieses Werk?",
+"options": [
+"Victor Hugo",
+"Leo Tolstoi",
+"Fjodor Dostojewski",
+"Gustave Flaubert"
+]
+},
+"id": {
+"question": "Perang dan Damai: siapa penulis karya ini?",
+"options": [
+"Victor Hugo",
+"Leo Tolstoy",
+"Fyodor Dostoevsky",
+"Gustave Flaubert"
+]
+},
+"el": {
+"question": "Πόλεμος και Ειρήνη: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Βίκτωρ Ουγκώ",
+"Λέων Τολστόι",
+"Φιόντορ Ντοστογιέφσκι",
+"Γκυστάβ Φλωμπέρ"
+]
+},
+"pl": {
+"question": "Wojna i pokój: kto napisał to dzieło?",
+"options": [
+"Wiktor Hugo",
+"Lew Tołstoj",
+"Fiodor Dostojewski",
+"Gustave Flaubert"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Les Misérables: who wrote this work?",
+"options": [
+"Leo Tolstoy",
+"Miguel de Cervantes",
+"Victor Hugo",
+"Gustave Flaubert"
+],
+"answer": 2,
+"level": 1,
+"source": "Wikipedia, Les Misérables",
+"i18n": {
+"fr": {
+"question": "Les Misérables : qui a écrit cette œuvre ?",
+"options": [
+"Léon Tolstoï",
+"Miguel de Cervantes",
+"Victor Hugo",
+"Gustave Flaubert"
+]
+},
+"es": {
+"question": "Los miserables: ¿quién escribió esta obra?",
+"options": [
+"León Tolstói",
+"Miguel de Cervantes",
+"Victor Hugo",
+"Gustave Flaubert"
+]
+},
+"pt": {
+"question": "Os Miseráveis: quem escreveu esta obra?",
+"options": [
+"Liev Tolstói",
+"Miguel de Cervantes",
+"Victor Hugo",
+"Gustave Flaubert"
+]
+},
+"it": {
+"question": "I miserabili: chi ha scritto quest’opera?",
+"options": [
+"Lev Tolstoj",
+"Miguel de Cervantes",
+"Victor Hugo",
+"Gustave Flaubert"
+]
+},
+"ru": {
+"question": "Отверженные: кто написал это произведение?",
+"options": [
+"Лев Толстой",
+"Мигель де Сервантес",
+"Виктор Гюго",
+"Гюстав Флобер"
+]
+},
+"zh": {
+"question": "《悲惨世界》的作者是谁？",
+"options": [
+"列夫·托尔斯泰",
+"米格尔·德·塞万提斯",
+"维克多·雨果",
+"古斯塔夫·福楼拜"
+]
+},
+"ja": {
+"question": "『レ・ミゼラブル』の作者は誰？",
+"options": [
+"レフ・トルストイ",
+"ミゲル・デ・セルバンテス",
+"ヴィクトル・ユーゴー",
+"ギュスターヴ・フローベール"
+]
+},
+"tr": {
+"question": "Sefiller: Bu eseri kim yazdı?",
+"options": [
+"Lev Tolstoy",
+"Miguel de Cervantes",
+"Victor Hugo",
+"Gustave Flaubert"
+]
+},
+"de": {
+"question": "Die Elenden: Wer schrieb dieses Werk?",
+"options": [
+"Leo Tolstoi",
+"Miguel de Cervantes",
+"Victor Hugo",
+"Gustave Flaubert"
+]
+},
+"id": {
+"question": "Les Misérables: siapa penulis karya ini?",
+"options": [
+"Leo Tolstoy",
+"Miguel de Cervantes",
+"Victor Hugo",
+"Gustave Flaubert"
+]
+},
+"el": {
+"question": "Οι Άθλιοι: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Λέων Τολστόι",
+"Μιγκέλ ντε Θερβάντες",
+"Βίκτωρ Ουγκώ",
+"Γκυστάβ Φλωμπέρ"
+]
+},
+"pl": {
+"question": "Nędznicy: kto napisał to dzieło?",
+"options": [
+"Lew Tołstoj",
+"Miguel de Cervantes",
+"Wiktor Hugo",
+"Gustave Flaubert"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The Divine Comedy: who wrote this work?",
+"options": [
+"Miguel de Cervantes",
+"Dante Alighieri",
+"William Shakespeare",
+"Johann W. von Goethe"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Divine Comedy",
+"i18n": {
+"fr": {
+"question": "La Divine Comédie : qui a écrit cette œuvre ?",
+"options": [
+"Miguel de Cervantes",
+"Dante Alighieri",
+"William Shakespeare",
+"Johann W. von Goethe"
+]
+},
+"es": {
+"question": "La Divina Comedia: ¿quién escribió esta obra?",
+"options": [
+"Miguel de Cervantes",
+"Dante Alighieri",
+"William Shakespeare",
+"Johann W. von Goethe"
+]
+},
+"pt": {
+"question": "A Divina Comédia: quem escreveu esta obra?",
+"options": [
+"Miguel de Cervantes",
+"Dante Alighieri",
+"William Shakespeare",
+"Johann W. von Goethe"
+]
+},
+"it": {
+"question": "La Divina Commedia: chi ha scritto quest’opera?",
+"options": [
+"Miguel de Cervantes",
+"Dante Alighieri",
+"William Shakespeare",
+"Johann W. von Goethe"
+]
+},
+"ru": {
+"question": "Божественная комедия: кто написал это произведение?",
+"options": [
+"Мигель де Сервантес",
+"Данте Алигьери",
+"Уильям Шекспир",
+"Иоганн В. фон Гёте"
+]
+},
+"zh": {
+"question": "《神曲》的作者是谁？",
+"options": [
+"米格尔·德·塞万提斯",
+"但丁·阿利吉耶里",
+"威廉·莎士比亚",
+"歌德"
+]
+},
+"ja": {
+"question": "『神曲』の作者は誰？",
+"options": [
+"ミゲル・デ・セルバンテス",
+"ダンテ・アリギエーリ",
+"ウィリアム・シェイクスピア",
+"ゲーテ"
+]
+},
+"tr": {
+"question": "İlahi Komedya: Bu eseri kim yazdı?",
+"options": [
+"Miguel de Cervantes",
+"Dante Alighieri",
+"William Shakespeare",
+"Johann W. von Goethe"
+]
+},
+"de": {
+"question": "Die Göttliche Komödie: Wer schrieb dieses Werk?",
+"options": [
+"Miguel de Cervantes",
+"Dante Alighieri",
+"William Shakespeare",
+"Johann W. von Goethe"
+]
+},
+"id": {
+"question": "Divina Commedia: siapa penulis karya ini?",
+"options": [
+"Miguel de Cervantes",
+"Dante Alighieri",
+"William Shakespeare",
+"Johann W. von Goethe"
+]
+},
+"el": {
+"question": "Η Θεία Κωμωδία: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Μιγκέλ ντε Θερβάντες",
+"Δάντης Αλιγκέρι",
+"Ουίλλιαμ Σαίξπηρ",
+"Γιόχαν Β. φον Γκαίτε"
+]
+},
+"pl": {
+"question": "Boska komedia: kto napisał to dzieło?",
+"options": [
+"Miguel de Cervantes",
+"Dante Alighieri",
+"William Szekspir",
+"Johann W. von Goethe"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Hamlet: who wrote this work?",
+"options": [
+"William Shakespeare",
+"Johann W. von Goethe",
+"Miguel de Cervantes",
+"Jane Austen"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, Hamlet",
+"i18n": {
+"fr": {
+"question": "Hamlet : qui a écrit cette œuvre ?",
+"options": [
+"William Shakespeare",
+"Johann W. von Goethe",
+"Miguel de Cervantes",
+"Jane Austen"
+]
+},
+"es": {
+"question": "Hamlet: ¿quién escribió esta obra?",
+"options": [
+"William Shakespeare",
+"Johann W. von Goethe",
+"Miguel de Cervantes",
+"Jane Austen"
+]
+},
+"pt": {
+"question": "Hamlet: quem escreveu esta obra?",
+"options": [
+"William Shakespeare",
+"Johann W. von Goethe",
+"Miguel de Cervantes",
+"Jane Austen"
+]
+},
+"it": {
+"question": "Amleto: chi ha scritto quest’opera?",
+"options": [
+"William Shakespeare",
+"Johann W. von Goethe",
+"Miguel de Cervantes",
+"Jane Austen"
+]
+},
+"ru": {
+"question": "Гамлет: кто написал это произведение?",
+"options": [
+"Уильям Шекспир",
+"Иоганн В. фон Гёте",
+"Мигель де Сервантес",
+"Джейн Остин"
+]
+},
+"zh": {
+"question": "《哈姆雷特》的作者是谁？",
+"options": [
+"威廉·莎士比亚",
+"歌德",
+"米格尔·德·塞万提斯",
+"简·奥斯汀"
+]
+},
+"ja": {
+"question": "『ハムレット』の作者は誰？",
+"options": [
+"ウィリアム・シェイクスピア",
+"ゲーテ",
+"ミゲル・デ・セルバンテス",
+"ジェーン・オースティン"
+]
+},
+"tr": {
+"question": "Hamlet: Bu eseri kim yazdı?",
+"options": [
+"William Shakespeare",
+"Johann W. von Goethe",
+"Miguel de Cervantes",
+"Jane Austen"
+]
+},
+"de": {
+"question": "Hamlet: Wer schrieb dieses Werk?",
+"options": [
+"William Shakespeare",
+"Johann W. von Goethe",
+"Miguel de Cervantes",
+"Jane Austen"
+]
+},
+"id": {
+"question": "Hamlet: siapa penulis karya ini?",
+"options": [
+"William Shakespeare",
+"Johann W. von Goethe",
+"Miguel de Cervantes",
+"Jane Austen"
+]
+},
+"el": {
+"question": "Άμλετ: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Ουίλλιαμ Σαίξπηρ",
+"Γιόχαν Β. φον Γκαίτε",
+"Μιγκέλ ντε Θερβάντες",
+"Τζέιν Όστεν"
+]
+},
+"pl": {
+"question": "Hamlet: kto napisał to dzieło?",
+"options": [
+"William Szekspir",
+"Johann W. von Goethe",
+"Miguel de Cervantes",
+"Jane Austen"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Crime and Punishment: who wrote this work?",
+"options": [
+"Leo Tolstoy",
+"Johann W. von Goethe",
+"Gustave Flaubert",
+"Fyodor Dostoevsky"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Crime and Punishment",
+"i18n": {
+"fr": {
+"question": "Crime et Châtiment : qui a écrit cette œuvre ?",
+"options": [
+"Léon Tolstoï",
+"Johann W. von Goethe",
+"Gustave Flaubert",
+"Fiodor Dostoïevski"
+]
+},
+"es": {
+"question": "Crimen y castigo: ¿quién escribió esta obra?",
+"options": [
+"León Tolstói",
+"Johann W. von Goethe",
+"Gustave Flaubert",
+"Fiódor Dostoievski"
+]
+},
+"pt": {
+"question": "Crime e Castigo: quem escreveu esta obra?",
+"options": [
+"Liev Tolstói",
+"Johann W. von Goethe",
+"Gustave Flaubert",
+"Fiódor Dostoiévski"
+]
+},
+"it": {
+"question": "Delitto e castigo: chi ha scritto quest’opera?",
+"options": [
+"Lev Tolstoj",
+"Johann W. von Goethe",
+"Gustave Flaubert",
+"Fëdor Dostoevskij"
+]
+},
+"ru": {
+"question": "Преступление и наказание: кто написал это произведение?",
+"options": [
+"Лев Толстой",
+"Иоганн В. фон Гёте",
+"Гюстав Флобер",
+"Фёдор Достоевский"
+]
+},
+"zh": {
+"question": "《罪与罚》的作者是谁？",
+"options": [
+"列夫·托尔斯泰",
+"歌德",
+"古斯塔夫·福楼拜",
+"费奥多尔·陀思妥耶夫斯基"
+]
+},
+"ja": {
+"question": "『罪と罰』の作者は誰？",
+"options": [
+"レフ・トルストイ",
+"ゲーテ",
+"ギュスターヴ・フローベール",
+"フョードル・ドストエフスキー"
+]
+},
+"tr": {
+"question": "Suç ve Ceza: Bu eseri kim yazdı?",
+"options": [
+"Lev Tolstoy",
+"Johann W. von Goethe",
+"Gustave Flaubert",
+"Fyodor Dostoyevski"
+]
+},
+"de": {
+"question": "Schuld und Sühne: Wer schrieb dieses Werk?",
+"options": [
+"Leo Tolstoi",
+"Johann W. von Goethe",
+"Gustave Flaubert",
+"Fjodor Dostojewski"
+]
+},
+"id": {
+"question": "Kejahatan dan Hukuman: siapa penulis karya ini?",
+"options": [
+"Leo Tolstoy",
+"Johann W. von Goethe",
+"Gustave Flaubert",
+"Fyodor Dostoevsky"
+]
+},
+"el": {
+"question": "Έγκλημα και Τιμωρία: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Λέων Τολστόι",
+"Γιόχαν Β. φον Γκαίτε",
+"Γκυστάβ Φλωμπέρ",
+"Φιόντορ Ντοστογιέφσκι"
+]
+},
+"pl": {
+"question": "Zbrodnia i kara: kto napisał to dzieło?",
+"options": [
+"Lew Tołstoj",
+"Johann W. von Goethe",
+"Gustave Flaubert",
+"Fiodor Dostojewski"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "The play Faust (1808): who wrote this work?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"William Shakespeare",
+"Dante Alighieri"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Goethe's Faust",
+"i18n": {
+"fr": {
+"question": "La pièce Faust (1808) : qui a écrit cette œuvre ?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"William Shakespeare",
+"Dante Alighieri"
+]
+},
+"es": {
+"question": "La obra teatral Fausto (1808): ¿quién escribió esta obra?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"William Shakespeare",
+"Dante Alighieri"
+]
+},
+"pt": {
+"question": "A peça Fausto (1808): quem escreveu esta obra?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"William Shakespeare",
+"Dante Alighieri"
+]
+},
+"it": {
+"question": "Il dramma Faust (1808): chi ha scritto quest’opera?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"William Shakespeare",
+"Dante Alighieri"
+]
+},
+"ru": {
+"question": "Трагедия «Фауст» (1808): кто написал это произведение?",
+"options": [
+"Иоганн В. фон Гёте",
+"Виктор Гюго",
+"Уильям Шекспир",
+"Данте Алигьери"
+]
+},
+"zh": {
+"question": "诗剧《浮士德》（1808年）的作者是谁？",
+"options": [
+"歌德",
+"维克多·雨果",
+"威廉·莎士比亚",
+"但丁·阿利吉耶里"
+]
+},
+"ja": {
+"question": "戯曲『ファウスト』（1808年）の作者は誰？",
+"options": [
+"ゲーテ",
+"ヴィクトル・ユーゴー",
+"ウィリアム・シェイクスピア",
+"ダンテ・アリギエーリ"
+]
+},
+"tr": {
+"question": "Faust adlı oyun (1808): Bu eseri kim yazdı?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"William Shakespeare",
+"Dante Alighieri"
+]
+},
+"de": {
+"question": "Die Tragödie Faust (1808): Wer schrieb dieses Werk?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"William Shakespeare",
+"Dante Alighieri"
+]
+},
+"id": {
+"question": "Drama Faust (1808): siapa penulis karya ini?",
+"options": [
+"Johann W. von Goethe",
+"Victor Hugo",
+"William Shakespeare",
+"Dante Alighieri"
+]
+},
+"el": {
+"question": "Η τραγωδία Φάουστ (1808): ποιος έγραψε αυτό το έργο;",
+"options": [
+"Γιόχαν Β. φον Γκαίτε",
+"Βίκτωρ Ουγκώ",
+"Ουίλλιαμ Σαίξπηρ",
+"Δάντης Αλιγκέρι"
+]
+},
+"pl": {
+"question": "Dramat Faust (1808): kto napisał to dzieło?",
+"options": [
+"Johann W. von Goethe",
+"Wiktor Hugo",
+"William Szekspir",
+"Dante Alighieri"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "One Hundred Years of Solitude: who wrote this work?",
+"options": [
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Gustave Flaubert",
+"Leo Tolstoy"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, One Hundred Years of Solitude",
+"i18n": {
+"fr": {
+"question": "Cent ans de solitude : qui a écrit cette œuvre ?",
+"options": [
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Gustave Flaubert",
+"Léon Tolstoï"
+]
+},
+"es": {
+"question": "Cien años de soledad: ¿quién escribió esta obra?",
+"options": [
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Gustave Flaubert",
+"León Tolstói"
+]
+},
+"pt": {
+"question": "Cem Anos de Solidão: quem escreveu esta obra?",
+"options": [
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Gustave Flaubert",
+"Liev Tolstói"
+]
+},
+"it": {
+"question": "Cent’anni di solitudine: chi ha scritto quest’opera?",
+"options": [
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Gustave Flaubert",
+"Lev Tolstoj"
+]
+},
+"ru": {
+"question": "Сто лет одиночества: кто написал это произведение?",
+"options": [
+"Габриэль Гарсиа Маркес",
+"Мигель де Сервантес",
+"Гюстав Флобер",
+"Лев Толстой"
+]
+},
+"zh": {
+"question": "《百年孤独》的作者是谁？",
+"options": [
+"加夫列尔·加西亚·马尔克斯",
+"米格尔·德·塞万提斯",
+"古斯塔夫·福楼拜",
+"列夫·托尔斯泰"
+]
+},
+"ja": {
+"question": "『百年の孤独』の作者は誰？",
+"options": [
+"ガブリエル・ガルシア＝マルケス",
+"ミゲル・デ・セルバンテス",
+"ギュスターヴ・フローベール",
+"レフ・トルストイ"
+]
+},
+"tr": {
+"question": "Yüzyıllık Yalnızlık: Bu eseri kim yazdı?",
+"options": [
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Gustave Flaubert",
+"Lev Tolstoy"
+]
+},
+"de": {
+"question": "Hundert Jahre Einsamkeit: Wer schrieb dieses Werk?",
+"options": [
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Gustave Flaubert",
+"Leo Tolstoi"
+]
+},
+"id": {
+"question": "Seratus Tahun Kesunyian: siapa penulis karya ini?",
+"options": [
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Gustave Flaubert",
+"Leo Tolstoy"
+]
+},
+"el": {
+"question": "Εκατό χρόνια μοναξιά: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Γκαμπριέλ Γκαρσία Μάρκες",
+"Μιγκέλ ντε Θερβάντες",
+"Γκυστάβ Φλωμπέρ",
+"Λέων Τολστόι"
+]
+},
+"pl": {
+"question": "Sto lat samotności: kto napisał to dzieło?",
+"options": [
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Gustave Flaubert",
+"Lew Tołstoj"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Pride and Prejudice: who wrote this work?",
+"options": [
+"Jane Austen",
+"Leo Tolstoy",
+"William Shakespeare",
+"Gustave Flaubert"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Pride and Prejudice",
+"i18n": {
+"fr": {
+"question": "Orgueil et Préjugés : qui a écrit cette œuvre ?",
+"options": [
+"Jane Austen",
+"Léon Tolstoï",
+"William Shakespeare",
+"Gustave Flaubert"
+]
+},
+"es": {
+"question": "Orgullo y prejuicio: ¿quién escribió esta obra?",
+"options": [
+"Jane Austen",
+"León Tolstói",
+"William Shakespeare",
+"Gustave Flaubert"
+]
+},
+"pt": {
+"question": "Orgulho e Preconceito: quem escreveu esta obra?",
+"options": [
+"Jane Austen",
+"Liev Tolstói",
+"William Shakespeare",
+"Gustave Flaubert"
+]
+},
+"it": {
+"question": "Orgoglio e pregiudizio: chi ha scritto quest’opera?",
+"options": [
+"Jane Austen",
+"Lev Tolstoj",
+"William Shakespeare",
+"Gustave Flaubert"
+]
+},
+"ru": {
+"question": "Гордость и предубеждение: кто написал это произведение?",
+"options": [
+"Джейн Остин",
+"Лев Толстой",
+"Уильям Шекспир",
+"Гюстав Флобер"
+]
+},
+"zh": {
+"question": "《傲慢与偏见》的作者是谁？",
+"options": [
+"简·奥斯汀",
+"列夫·托尔斯泰",
+"威廉·莎士比亚",
+"古斯塔夫·福楼拜"
+]
+},
+"ja": {
+"question": "『高慢と偏見』の作者は誰？",
+"options": [
+"ジェーン・オースティン",
+"レフ・トルストイ",
+"ウィリアム・シェイクスピア",
+"ギュスターヴ・フローベール"
+]
+},
+"tr": {
+"question": "Gurur ve Önyargı: Bu eseri kim yazdı?",
+"options": [
+"Jane Austen",
+"Lev Tolstoy",
+"William Shakespeare",
+"Gustave Flaubert"
+]
+},
+"de": {
+"question": "Stolz und Vorurteil: Wer schrieb dieses Werk?",
+"options": [
+"Jane Austen",
+"Leo Tolstoi",
+"William Shakespeare",
+"Gustave Flaubert"
+]
+},
+"id": {
+"question": "Pride and Prejudice: siapa penulis karya ini?",
+"options": [
+"Jane Austen",
+"Leo Tolstoy",
+"William Shakespeare",
+"Gustave Flaubert"
+]
+},
+"el": {
+"question": "Περηφάνια και Προκατάληψη: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Τζέιν Όστεν",
+"Λέων Τολστόι",
+"Ουίλλιαμ Σαίξπηρ",
+"Γκυστάβ Φλωμπέρ"
+]
+},
+"pl": {
+"question": "Duma i uprzedzenie: kto napisał to dzieło?",
+"options": [
+"Jane Austen",
+"Lew Tołstoj",
+"William Szekspir",
+"Gustave Flaubert"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Madame Bovary: who wrote this work?",
+"options": [
+"Jane Austen",
+"Victor Hugo",
+"Gustave Flaubert",
+"Fyodor Dostoevsky"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, Madame Bovary",
+"i18n": {
+"fr": {
+"question": "Madame Bovary : qui a écrit cette œuvre ?",
+"options": [
+"Jane Austen",
+"Victor Hugo",
+"Gustave Flaubert",
+"Fiodor Dostoïevski"
+]
+},
+"es": {
+"question": "Madame Bovary: ¿quién escribió esta obra?",
+"options": [
+"Jane Austen",
+"Victor Hugo",
+"Gustave Flaubert",
+"Fiódor Dostoievski"
+]
+},
+"pt": {
+"question": "Madame Bovary: quem escreveu esta obra?",
+"options": [
+"Jane Austen",
+"Victor Hugo",
+"Gustave Flaubert",
+"Fiódor Dostoiévski"
+]
+},
+"it": {
+"question": "Madame Bovary: chi ha scritto quest’opera?",
+"options": [
+"Jane Austen",
+"Victor Hugo",
+"Gustave Flaubert",
+"Fëdor Dostoevskij"
+]
+},
+"ru": {
+"question": "Госпожа Бовари: кто написал это произведение?",
+"options": [
+"Джейн Остин",
+"Виктор Гюго",
+"Гюстав Флобер",
+"Фёдор Достоевский"
+]
+},
+"zh": {
+"question": "《包法利夫人》的作者是谁？",
+"options": [
+"简·奥斯汀",
+"维克多·雨果",
+"古斯塔夫·福楼拜",
+"费奥多尔·陀思妥耶夫斯基"
+]
+},
+"ja": {
+"question": "『ボヴァリー夫人』の作者は誰？",
+"options": [
+"ジェーン・オースティン",
+"ヴィクトル・ユーゴー",
+"ギュスターヴ・フローベール",
+"フョードル・ドストエフスキー"
+]
+},
+"tr": {
+"question": "Madame Bovary: Bu eseri kim yazdı?",
+"options": [
+"Jane Austen",
+"Victor Hugo",
+"Gustave Flaubert",
+"Fyodor Dostoyevski"
+]
+},
+"de": {
+"question": "Madame Bovary: Wer schrieb dieses Werk?",
+"options": [
+"Jane Austen",
+"Victor Hugo",
+"Gustave Flaubert",
+"Fjodor Dostojewski"
+]
+},
+"id": {
+"question": "Madame Bovary: siapa penulis karya ini?",
+"options": [
+"Jane Austen",
+"Victor Hugo",
+"Gustave Flaubert",
+"Fyodor Dostoevsky"
+]
+},
+"el": {
+"question": "Μαντάμ Μποβαρί: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Τζέιν Όστεν",
+"Βίκτωρ Ουγκώ",
+"Γκυστάβ Φλωμπέρ",
+"Φιόντορ Ντοστογιέφσκι"
+]
+},
+"pl": {
+"question": "Pani Bovary: kto napisał to dzieło?",
+"options": [
+"Jane Austen",
+"Wiktor Hugo",
+"Gustave Flaubert",
+"Fiodor Dostojewski"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Pan Tadeusz: who wrote this work?",
+"options": [
+"Johann W. von Goethe",
+"Adam Mickiewicz",
+"Leo Tolstoy",
+"Fyodor Dostoevsky"
+],
+"answer": 1,
+"level": 3,
+"source": "Wikipedia, Pan Tadeusz",
+"i18n": {
+"fr": {
+"question": "Pan Tadeusz (Messire Thadée) : qui a écrit cette œuvre ?",
+"options": [
+"Johann W. von Goethe",
+"Adam Mickiewicz",
+"Léon Tolstoï",
+"Fiodor Dostoïevski"
+]
+},
+"es": {
+"question": "Pan Tadeusz: ¿quién escribió esta obra?",
+"options": [
+"Johann W. von Goethe",
+"Adam Mickiewicz",
+"León Tolstói",
+"Fiódor Dostoievski"
+]
+},
+"pt": {
+"question": "Pan Tadeusz: quem escreveu esta obra?",
+"options": [
+"Johann W. von Goethe",
+"Adam Mickiewicz",
+"Liev Tolstói",
+"Fiódor Dostoiévski"
+]
+},
+"it": {
+"question": "Pan Tadeusz: chi ha scritto quest’opera?",
+"options": [
+"Johann W. von Goethe",
+"Adam Mickiewicz",
+"Lev Tolstoj",
+"Fëdor Dostoevskij"
+]
+},
+"ru": {
+"question": "Пан Тадеуш: кто написал это произведение?",
+"options": [
+"Иоганн В. фон Гёте",
+"Адам Мицкевич",
+"Лев Толстой",
+"Фёдор Достоевский"
+]
+},
+"zh": {
+"question": "《塔杜施先生》的作者是谁？",
+"options": [
+"歌德",
+"亚当·密茨凯维奇",
+"列夫·托尔斯泰",
+"费奥多尔·陀思妥耶夫斯基"
+]
+},
+"ja": {
+"question": "『パン・タデウシュ』の作者は誰？",
+"options": [
+"ゲーテ",
+"アダム・ミツキェヴィチ",
+"レフ・トルストイ",
+"フョードル・ドストエフスキー"
+]
+},
+"tr": {
+"question": "Pan Tadeusz: Bu eseri kim yazdı?",
+"options": [
+"Johann W. von Goethe",
+"Adam Mickiewicz",
+"Lev Tolstoy",
+"Fyodor Dostoyevski"
+]
+},
+"de": {
+"question": "Pan Tadeusz: Wer schrieb dieses Werk?",
+"options": [
+"Johann W. von Goethe",
+"Adam Mickiewicz",
+"Leo Tolstoi",
+"Fjodor Dostojewski"
+]
+},
+"id": {
+"question": "Pan Tadeusz: siapa penulis karya ini?",
+"options": [
+"Johann W. von Goethe",
+"Adam Mickiewicz",
+"Leo Tolstoy",
+"Fyodor Dostoevsky"
+]
+},
+"el": {
+"question": "Παν Ταντέους: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Γιόχαν Β. φον Γκαίτε",
+"Άνταμ Μιτσκιέβιτς",
+"Λέων Τολστόι",
+"Φιόντορ Ντοστογιέφσκι"
+]
+},
+"pl": {
+"question": "Pan Tadeusz: kto napisał to dzieło?",
+"options": [
+"Johann W. von Goethe",
+"Adam Mickiewicz",
+"Lew Tołstoj",
+"Fiodor Dostojewski"
+]
+}
+}
+},
+{
+"theme": "culture",
+"question": "Zorba the Greek: who wrote this work?",
+"options": [
+"Dante Alighieri",
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Nikos Kazantzakis"
+],
+"answer": 3,
+"level": 3,
+"source": "Wikipedia, Zorba the Greek",
+"i18n": {
+"fr": {
+"question": "Alexis Zorba : qui a écrit cette œuvre ?",
+"options": [
+"Dante Alighieri",
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Nikos Kazantzakis"
+]
+},
+"es": {
+"question": "Zorba, el griego: ¿quién escribió esta obra?",
+"options": [
+"Dante Alighieri",
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Nikos Kazantzakis"
+]
+},
+"pt": {
+"question": "Zorba, o Grego: quem escreveu esta obra?",
+"options": [
+"Dante Alighieri",
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Nikos Kazantzakis"
+]
+},
+"it": {
+"question": "Zorba il greco: chi ha scritto quest’opera?",
+"options": [
+"Dante Alighieri",
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Nikos Kazantzakis"
+]
+},
+"ru": {
+"question": "Грек Зорба: кто написал это произведение?",
+"options": [
+"Данте Алигьери",
+"Габриэль Гарсиа Маркес",
+"Мигель де Сервантес",
+"Никос Казандзакис"
+]
+},
+"zh": {
+"question": "《希腊人左巴》的作者是谁？",
+"options": [
+"但丁·阿利吉耶里",
+"加夫列尔·加西亚·马尔克斯",
+"米格尔·德·塞万提斯",
+"尼科斯·卡赞扎基斯"
+]
+},
+"ja": {
+"question": "『その男ゾルバ』の作者は誰？",
+"options": [
+"ダンテ・アリギエーリ",
+"ガブリエル・ガルシア＝マルケス",
+"ミゲル・デ・セルバンテス",
+"ニコス・カザンザキス"
+]
+},
+"tr": {
+"question": "Zorba: Bu eseri kim yazdı?",
+"options": [
+"Dante Alighieri",
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Nikos Kazantzakis"
+]
+},
+"de": {
+"question": "Alexis Sorbas: Wer schrieb dieses Werk?",
+"options": [
+"Dante Alighieri",
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Nikos Kazantzakis"
+]
+},
+"id": {
+"question": "Zorba the Greek: siapa penulis karya ini?",
+"options": [
+"Dante Alighieri",
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Nikos Kazantzakis"
+]
+},
+"el": {
+"question": "Βίος και Πολιτεία του Αλέξη Ζορμπά: ποιος έγραψε αυτό το έργο;",
+"options": [
+"Δάντης Αλιγκέρι",
+"Γκαμπριέλ Γκαρσία Μάρκες",
+"Μιγκέλ ντε Θερβάντες",
+"Νίκος Καζαντζάκης"
+]
+},
+"pl": {
+"question": "Grek Zorba: kto napisał to dzieło?",
+"options": [
+"Dante Alighieri",
+"Gabriel García Márquez",
+"Miguel de Cervantes",
+"Nikos Kazantzakis"
+]
+}
+}
+}
+]
