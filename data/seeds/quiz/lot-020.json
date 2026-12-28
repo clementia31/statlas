@@ -1,0 +1,2954 @@
+[
+{
+"theme": "history",
+"question": "Christopher Columbus: which country did this explorer sail for?",
+"options": [
+"France",
+"Netherlands",
+"Spain",
+"United Kingdom"
+],
+"answer": 2,
+"level": 1,
+"source": "Wikipedia, Christopher Columbus",
+"i18n": {
+"fr": {
+"question": "Christophe Colomb : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"France",
+"Pays-Bas",
+"Espagne",
+"Royaume-Uni"
+]
+},
+"es": {
+"question": "Cristóbal Colón: ¿para qué país navegó este explorador?",
+"options": [
+"Francia",
+"Países Bajos",
+"España",
+"Reino Unido"
+]
+},
+"pt": {
+"question": "Cristóvão Colombo: para que país navegou este explorador?",
+"options": [
+"França",
+"Países Baixos",
+"Espanha",
+"Reino Unido"
+]
+},
+"it": {
+"question": "Cristoforo Colombo: per quale paese navigò questo esploratore?",
+"options": [
+"Francia",
+"Paesi Bassi",
+"Spagna",
+"Regno Unito"
+]
+},
+"ru": {
+"question": "Христофор Колумб: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Франция",
+"Нидерланды",
+"Испания",
+"Великобритания"
+]
+},
+"zh": {
+"question": "克里斯托弗·哥伦布为哪个国家航海探险？",
+"options": [
+"法国",
+"荷兰",
+"西班牙",
+"英国"
+]
+},
+"ja": {
+"question": "クリストファー・コロンブスはどの国のために航海した？",
+"options": [
+"フランス",
+"オランダ",
+"スペイン",
+"イギリス"
+]
+},
+"tr": {
+"question": "Kristof Kolomb: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"Fransa",
+"Hollanda",
+"İspanya",
+"Birleşik Krallık"
+]
+},
+"de": {
+"question": "Christoph Kolumbus: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Frankreich",
+"Niederlande",
+"Spanien",
+"Vereinigtes Königreich"
+]
+},
+"id": {
+"question": "Kristoforus Kolumbus: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Prancis",
+"Belanda",
+"Spanyol",
+"Inggris Raya"
+]
+},
+"el": {
+"question": "Χριστόφορος Κολόμβος: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Γαλλία",
+"Κάτω Χώρες",
+"Ισπανία",
+"Ηνωμένο Βασίλειο"
+]
+},
+"pl": {
+"question": "Krzysztof Kolumb: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Francja",
+"Holandia",
+"Hiszpania",
+"Wielka Brytania"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Ferdinand Magellan: which country did this explorer sail for?",
+"options": [
+"United Kingdom",
+"Spain",
+"Netherlands",
+"France"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Ferdinand Magellan",
+"i18n": {
+"fr": {
+"question": "Fernand de Magellan : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"Royaume-Uni",
+"Espagne",
+"Pays-Bas",
+"France"
+]
+},
+"es": {
+"question": "Fernando de Magallanes: ¿para qué país navegó este explorador?",
+"options": [
+"Reino Unido",
+"España",
+"Países Bajos",
+"Francia"
+]
+},
+"pt": {
+"question": "Fernão de Magalhães: para que país navegou este explorador?",
+"options": [
+"Reino Unido",
+"Espanha",
+"Países Baixos",
+"França"
+]
+},
+"it": {
+"question": "Ferdinando Magellano: per quale paese navigò questo esploratore?",
+"options": [
+"Regno Unito",
+"Spagna",
+"Paesi Bassi",
+"Francia"
+]
+},
+"ru": {
+"question": "Фернан Магеллан: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Великобритания",
+"Испания",
+"Нидерланды",
+"Франция"
+]
+},
+"zh": {
+"question": "斐迪南·麦哲伦为哪个国家航海探险？",
+"options": [
+"英国",
+"西班牙",
+"荷兰",
+"法国"
+]
+},
+"ja": {
+"question": "フェルディナンド・マゼランはどの国のために航海した？",
+"options": [
+"イギリス",
+"スペイン",
+"オランダ",
+"フランス"
+]
+},
+"tr": {
+"question": "Ferdinand Macellan: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"Birleşik Krallık",
+"İspanya",
+"Hollanda",
+"Fransa"
+]
+},
+"de": {
+"question": "Ferdinand Magellan: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Vereinigtes Königreich",
+"Spanien",
+"Niederlande",
+"Frankreich"
+]
+},
+"id": {
+"question": "Ferdinand Magellan: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Inggris Raya",
+"Spanyol",
+"Belanda",
+"Prancis"
+]
+},
+"el": {
+"question": "Φερδινάνδος Μαγγελάνος: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Ηνωμένο Βασίλειο",
+"Ισπανία",
+"Κάτω Χώρες",
+"Γαλλία"
+]
+},
+"pl": {
+"question": "Ferdynand Magellan: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Wielka Brytania",
+"Hiszpania",
+"Holandia",
+"Francja"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Vasco da Gama: which country did this explorer sail for?",
+"options": [
+"Spain",
+"Netherlands",
+"France",
+"Portugal"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Vasco da Gama",
+"i18n": {
+"fr": {
+"question": "Vasco de Gama : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"Espagne",
+"Pays-Bas",
+"France",
+"Portugal"
+]
+},
+"es": {
+"question": "Vasco da Gama: ¿para qué país navegó este explorador?",
+"options": [
+"España",
+"Países Bajos",
+"Francia",
+"Portugal"
+]
+},
+"pt": {
+"question": "Vasco da Gama: para que país navegou este explorador?",
+"options": [
+"Espanha",
+"Países Baixos",
+"França",
+"Portugal"
+]
+},
+"it": {
+"question": "Vasco da Gama: per quale paese navigò questo esploratore?",
+"options": [
+"Spagna",
+"Paesi Bassi",
+"Francia",
+"Portogallo"
+]
+},
+"ru": {
+"question": "Васко да Гама: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Испания",
+"Нидерланды",
+"Франция",
+"Португалия"
+]
+},
+"zh": {
+"question": "瓦斯科·达·伽马为哪个国家航海探险？",
+"options": [
+"西班牙",
+"荷兰",
+"法国",
+"葡萄牙"
+]
+},
+"ja": {
+"question": "ヴァスコ・ダ・ガマはどの国のために航海した？",
+"options": [
+"スペイン",
+"オランダ",
+"フランス",
+"ポルトガル"
+]
+},
+"tr": {
+"question": "Vasco da Gama: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"İspanya",
+"Hollanda",
+"Fransa",
+"Portekiz"
+]
+},
+"de": {
+"question": "Vasco da Gama: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Spanien",
+"Niederlande",
+"Frankreich",
+"Portugal"
+]
+},
+"id": {
+"question": "Vasco da Gama: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Spanyol",
+"Belanda",
+"Prancis",
+"Portugal"
+]
+},
+"el": {
+"question": "Βάσκο ντα Γκάμα: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Ισπανία",
+"Κάτω Χώρες",
+"Γαλλία",
+"Πορτογαλία"
+]
+},
+"pl": {
+"question": "Vasco da Gama: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Hiszpania",
+"Holandia",
+"Francja",
+"Portugalia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Jacques Cartier: which country did this explorer sail for?",
+"options": [
+"France",
+"Spain",
+"United Kingdom",
+"Portugal"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Jacques Cartier",
+"i18n": {
+"fr": {
+"question": "Jacques Cartier : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"France",
+"Espagne",
+"Royaume-Uni",
+"Portugal"
+]
+},
+"es": {
+"question": "Jacques Cartier: ¿para qué país navegó este explorador?",
+"options": [
+"Francia",
+"España",
+"Reino Unido",
+"Portugal"
+]
+},
+"pt": {
+"question": "Jacques Cartier: para que país navegou este explorador?",
+"options": [
+"França",
+"Espanha",
+"Reino Unido",
+"Portugal"
+]
+},
+"it": {
+"question": "Jacques Cartier: per quale paese navigò questo esploratore?",
+"options": [
+"Francia",
+"Spagna",
+"Regno Unito",
+"Portogallo"
+]
+},
+"ru": {
+"question": "Жак Картье: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Франция",
+"Испания",
+"Великобритания",
+"Португалия"
+]
+},
+"zh": {
+"question": "雅克·卡蒂埃为哪个国家航海探险？",
+"options": [
+"法国",
+"西班牙",
+"英国",
+"葡萄牙"
+]
+},
+"ja": {
+"question": "ジャック・カルティエはどの国のために航海した？",
+"options": [
+"フランス",
+"スペイン",
+"イギリス",
+"ポルトガル"
+]
+},
+"tr": {
+"question": "Jacques Cartier: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"Fransa",
+"İspanya",
+"Birleşik Krallık",
+"Portekiz"
+]
+},
+"de": {
+"question": "Jacques Cartier: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Frankreich",
+"Spanien",
+"Vereinigtes Königreich",
+"Portugal"
+]
+},
+"id": {
+"question": "Jacques Cartier: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Prancis",
+"Spanyol",
+"Inggris Raya",
+"Portugal"
+]
+},
+"el": {
+"question": "Ζακ Καρτιέ: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Γαλλία",
+"Ισπανία",
+"Ηνωμένο Βασίλειο",
+"Πορτογαλία"
+]
+},
+"pl": {
+"question": "Jacques Cartier: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Francja",
+"Hiszpania",
+"Wielka Brytania",
+"Portugalia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Abel Tasman: which country did this explorer sail for?",
+"options": [
+"Netherlands",
+"United Kingdom",
+"France",
+"Portugal"
+],
+"answer": 0,
+"level": 3,
+"source": "Wikipedia, Abel Tasman",
+"i18n": {
+"fr": {
+"question": "Abel Tasman : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"Pays-Bas",
+"Royaume-Uni",
+"France",
+"Portugal"
+]
+},
+"es": {
+"question": "Abel Tasman: ¿para qué país navegó este explorador?",
+"options": [
+"Países Bajos",
+"Reino Unido",
+"Francia",
+"Portugal"
+]
+},
+"pt": {
+"question": "Abel Tasman: para que país navegou este explorador?",
+"options": [
+"Países Baixos",
+"Reino Unido",
+"França",
+"Portugal"
+]
+},
+"it": {
+"question": "Abel Tasman: per quale paese navigò questo esploratore?",
+"options": [
+"Paesi Bassi",
+"Regno Unito",
+"Francia",
+"Portogallo"
+]
+},
+"ru": {
+"question": "Абел Тасман: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Нидерланды",
+"Великобритания",
+"Франция",
+"Португалия"
+]
+},
+"zh": {
+"question": "阿贝尔·塔斯曼为哪个国家航海探险？",
+"options": [
+"荷兰",
+"英国",
+"法国",
+"葡萄牙"
+]
+},
+"ja": {
+"question": "アベル・タスマンはどの国のために航海した？",
+"options": [
+"オランダ",
+"イギリス",
+"フランス",
+"ポルトガル"
+]
+},
+"tr": {
+"question": "Abel Tasman: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"Hollanda",
+"Birleşik Krallık",
+"Fransa",
+"Portekiz"
+]
+},
+"de": {
+"question": "Abel Tasman: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Niederlande",
+"Vereinigtes Königreich",
+"Frankreich",
+"Portugal"
+]
+},
+"id": {
+"question": "Abel Tasman: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Belanda",
+"Inggris Raya",
+"Prancis",
+"Portugal"
+]
+},
+"el": {
+"question": "Άμπελ Τάσμαν: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Κάτω Χώρες",
+"Ηνωμένο Βασίλειο",
+"Γαλλία",
+"Πορτογαλία"
+]
+},
+"pl": {
+"question": "Abel Tasman: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Holandia",
+"Wielka Brytania",
+"Francja",
+"Portugalia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Vitus Bering: which country did this explorer sail for?",
+"options": [
+"Russia",
+"United Kingdom",
+"Norway",
+"Sweden"
+],
+"answer": 0,
+"level": 3,
+"source": "Wikipedia, Vitus Bering",
+"i18n": {
+"fr": {
+"question": "Vitus Béring : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"Russie",
+"Royaume-Uni",
+"Norvège",
+"Suède"
+]
+},
+"es": {
+"question": "Vitus Bering: ¿para qué país navegó este explorador?",
+"options": [
+"Rusia",
+"Reino Unido",
+"Noruega",
+"Suecia"
+]
+},
+"pt": {
+"question": "Vitus Bering: para que país navegou este explorador?",
+"options": [
+"Rússia",
+"Reino Unido",
+"Noruega",
+"Suécia"
+]
+},
+"it": {
+"question": "Vitus Bering: per quale paese navigò questo esploratore?",
+"options": [
+"Russia",
+"Regno Unito",
+"Norvegia",
+"Svezia"
+]
+},
+"ru": {
+"question": "Витус Беринг: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Россия",
+"Великобритания",
+"Норвегия",
+"Швеция"
+]
+},
+"zh": {
+"question": "维图斯·白令为哪个国家航海探险？",
+"options": [
+"俄罗斯",
+"英国",
+"挪威",
+"瑞典"
+]
+},
+"ja": {
+"question": "ヴィトゥス・ベーリングはどの国のために航海した？",
+"options": [
+"ロシア",
+"イギリス",
+"ノルウェー",
+"スウェーデン"
+]
+},
+"tr": {
+"question": "Vitus Bering: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"Rusya",
+"Birleşik Krallık",
+"Norveç",
+"İsveç"
+]
+},
+"de": {
+"question": "Vitus Bering: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Russland",
+"Vereinigtes Königreich",
+"Norwegen",
+"Schweden"
+]
+},
+"id": {
+"question": "Vitus Bering: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Rusia",
+"Inggris Raya",
+"Norwegia",
+"Swedia"
+]
+},
+"el": {
+"question": "Βίτους Μπέρινγκ: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Ρωσία",
+"Ηνωμένο Βασίλειο",
+"Νορβηγία",
+"Σουηδία"
+]
+},
+"pl": {
+"question": "Vitus Bering: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Rosja",
+"Wielka Brytania",
+"Norwegia",
+"Szwecja"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Bartolomeu Dias: which country did this explorer sail for?",
+"options": [
+"Netherlands",
+"Italy",
+"Portugal",
+"Spain"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, Bartolomeu Dias",
+"i18n": {
+"fr": {
+"question": "Bartolomeu Dias : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"Pays-Bas",
+"Italie",
+"Portugal",
+"Espagne"
+]
+},
+"es": {
+"question": "Bartolomé Díaz: ¿para qué país navegó este explorador?",
+"options": [
+"Países Bajos",
+"Italia",
+"Portugal",
+"España"
+]
+},
+"pt": {
+"question": "Bartolomeu Dias: para que país navegou este explorador?",
+"options": [
+"Países Baixos",
+"Itália",
+"Portugal",
+"Espanha"
+]
+},
+"it": {
+"question": "Bartolomeo Diaz: per quale paese navigò questo esploratore?",
+"options": [
+"Paesi Bassi",
+"Italia",
+"Portogallo",
+"Spagna"
+]
+},
+"ru": {
+"question": "Бартоломеу Диаш: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Нидерланды",
+"Италия",
+"Португалия",
+"Испания"
+]
+},
+"zh": {
+"question": "巴尔托洛梅乌·迪亚士为哪个国家航海探险？",
+"options": [
+"荷兰",
+"意大利",
+"葡萄牙",
+"西班牙"
+]
+},
+"ja": {
+"question": "バルトロメウ・ディアスはどの国のために航海した？",
+"options": [
+"オランダ",
+"イタリア",
+"ポルトガル",
+"スペイン"
+]
+},
+"tr": {
+"question": "Bartolomeu Dias: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"Hollanda",
+"İtalya",
+"Portekiz",
+"İspanya"
+]
+},
+"de": {
+"question": "Bartolomeu Dias: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Niederlande",
+"Italien",
+"Portugal",
+"Spanien"
+]
+},
+"id": {
+"question": "Bartolomeu Dias: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Belanda",
+"Italia",
+"Portugal",
+"Spanyol"
+]
+},
+"el": {
+"question": "Βαρθολομαίος Ντίας: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Κάτω Χώρες",
+"Ιταλία",
+"Πορτογαλία",
+"Ισπανία"
+]
+},
+"pl": {
+"question": "Bartolomeu Dias: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Holandia",
+"Włochy",
+"Portugalia",
+"Hiszpania"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Samuel de Champlain: which country did this explorer sail for?",
+"options": [
+"United Kingdom",
+"France",
+"Spain",
+"Netherlands"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Samuel de Champlain",
+"i18n": {
+"fr": {
+"question": "Samuel de Champlain : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"Royaume-Uni",
+"France",
+"Espagne",
+"Pays-Bas"
+]
+},
+"es": {
+"question": "Samuel de Champlain: ¿para qué país navegó este explorador?",
+"options": [
+"Reino Unido",
+"Francia",
+"España",
+"Países Bajos"
+]
+},
+"pt": {
+"question": "Samuel de Champlain: para que país navegou este explorador?",
+"options": [
+"Reino Unido",
+"França",
+"Espanha",
+"Países Baixos"
+]
+},
+"it": {
+"question": "Samuel de Champlain: per quale paese navigò questo esploratore?",
+"options": [
+"Regno Unito",
+"Francia",
+"Spagna",
+"Paesi Bassi"
+]
+},
+"ru": {
+"question": "Самюэль де Шамплен: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Великобритания",
+"Франция",
+"Испания",
+"Нидерланды"
+]
+},
+"zh": {
+"question": "萨缪尔·德·尚普兰为哪个国家航海探险？",
+"options": [
+"英国",
+"法国",
+"西班牙",
+"荷兰"
+]
+},
+"ja": {
+"question": "サミュエル・ド・シャンプランはどの国のために航海した？",
+"options": [
+"イギリス",
+"フランス",
+"スペイン",
+"オランダ"
+]
+},
+"tr": {
+"question": "Samuel de Champlain: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"Birleşik Krallık",
+"Fransa",
+"İspanya",
+"Hollanda"
+]
+},
+"de": {
+"question": "Samuel de Champlain: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Vereinigtes Königreich",
+"Frankreich",
+"Spanien",
+"Niederlande"
+]
+},
+"id": {
+"question": "Samuel de Champlain: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Inggris Raya",
+"Prancis",
+"Spanyol",
+"Belanda"
+]
+},
+"el": {
+"question": "Σαμουέλ ντε Σαμπλέν: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Ηνωμένο Βασίλειο",
+"Γαλλία",
+"Ισπανία",
+"Κάτω Χώρες"
+]
+},
+"pl": {
+"question": "Samuel de Champlain: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Wielka Brytania",
+"Francja",
+"Hiszpania",
+"Holandia"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Zheng He: which country did this explorer sail for?",
+"options": [
+"Japan",
+"India",
+"South Korea",
+"China"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Zheng He",
+"i18n": {
+"fr": {
+"question": "Zheng He : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"Japon",
+"Inde",
+"Corée du Sud",
+"Chine"
+]
+},
+"es": {
+"question": "Zheng He: ¿para qué país navegó este explorador?",
+"options": [
+"Japón",
+"India",
+"Corea del Sur",
+"China"
+]
+},
+"pt": {
+"question": "Zheng He: para que país navegou este explorador?",
+"options": [
+"Japão",
+"Índia",
+"Coreia do Sul",
+"China"
+]
+},
+"it": {
+"question": "Zheng He: per quale paese navigò questo esploratore?",
+"options": [
+"Giappone",
+"India",
+"Corea del Sud",
+"Cina"
+]
+},
+"ru": {
+"question": "Чжэн Хэ: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Япония",
+"Индия",
+"Южная Корея",
+"Китай"
+]
+},
+"zh": {
+"question": "郑和为哪个国家航海探险？",
+"options": [
+"日本",
+"印度",
+"韩国",
+"中国"
+]
+},
+"ja": {
+"question": "鄭和はどの国のために航海した？",
+"options": [
+"日本",
+"インド",
+"韓国",
+"中国"
+]
+},
+"tr": {
+"question": "Zheng He: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"Japonya",
+"Hindistan",
+"Güney Kore",
+"Çin"
+]
+},
+"de": {
+"question": "Zheng He: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Japan",
+"Indien",
+"Südkorea",
+"China"
+]
+},
+"id": {
+"question": "Zheng He: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Jepang",
+"India",
+"Korea Selatan",
+"Tiongkok"
+]
+},
+"el": {
+"question": "Τσενγκ Χε: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Ιαπωνία",
+"Ινδία",
+"Νότια Κορέα",
+"Κίνα"
+]
+},
+"pl": {
+"question": "Zheng He: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Japonia",
+"Indie",
+"Korea Południowa",
+"Chiny"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Roald Amundsen: which country did this explorer sail for?",
+"options": [
+"United Kingdom",
+"Norway",
+"Russia",
+"Sweden"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Roald Amundsen",
+"i18n": {
+"fr": {
+"question": "Roald Amundsen : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"Royaume-Uni",
+"Norvège",
+"Russie",
+"Suède"
+]
+},
+"es": {
+"question": "Roald Amundsen: ¿para qué país navegó este explorador?",
+"options": [
+"Reino Unido",
+"Noruega",
+"Rusia",
+"Suecia"
+]
+},
+"pt": {
+"question": "Roald Amundsen: para que país navegou este explorador?",
+"options": [
+"Reino Unido",
+"Noruega",
+"Rússia",
+"Suécia"
+]
+},
+"it": {
+"question": "Roald Amundsen: per quale paese navigò questo esploratore?",
+"options": [
+"Regno Unito",
+"Norvegia",
+"Russia",
+"Svezia"
+]
+},
+"ru": {
+"question": "Руаль Амундсен: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Великобритания",
+"Норвегия",
+"Россия",
+"Швеция"
+]
+},
+"zh": {
+"question": "罗阿尔·阿蒙森为哪个国家航海探险？",
+"options": [
+"英国",
+"挪威",
+"俄罗斯",
+"瑞典"
+]
+},
+"ja": {
+"question": "ロアール・アムンセンはどの国のために航海した？",
+"options": [
+"イギリス",
+"ノルウェー",
+"ロシア",
+"スウェーデン"
+]
+},
+"tr": {
+"question": "Roald Amundsen: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"Birleşik Krallık",
+"Norveç",
+"Rusya",
+"İsveç"
+]
+},
+"de": {
+"question": "Roald Amundsen: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Vereinigtes Königreich",
+"Norwegen",
+"Russland",
+"Schweden"
+]
+},
+"id": {
+"question": "Roald Amundsen: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Inggris Raya",
+"Norwegia",
+"Rusia",
+"Swedia"
+]
+},
+"el": {
+"question": "Ρόαλντ Άμουνδσεν: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Ηνωμένο Βασίλειο",
+"Νορβηγία",
+"Ρωσία",
+"Σουηδία"
+]
+},
+"pl": {
+"question": "Roald Amundsen: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Wielka Brytania",
+"Norwegia",
+"Rosja",
+"Szwecja"
+]
+}
+}
+},
+{
+"theme": "history",
+"question": "Pedro Álvares Cabral: which country did this explorer sail for?",
+"options": [
+"Italy",
+"Spain",
+"France",
+"Portugal"
+],
+"answer": 3,
+"level": 3,
+"source": "Wikipedia, Pedro Álvares Cabral",
+"i18n": {
+"fr": {
+"question": "Pedro Álvares Cabral : pour quel pays cet explorateur a-t-il navigué ?",
+"options": [
+"Italie",
+"Espagne",
+"France",
+"Portugal"
+]
+},
+"es": {
+"question": "Pedro Álvares Cabral: ¿para qué país navegó este explorador?",
+"options": [
+"Italia",
+"España",
+"Francia",
+"Portugal"
+]
+},
+"pt": {
+"question": "Pedro Álvares Cabral: para que país navegou este explorador?",
+"options": [
+"Itália",
+"Espanha",
+"França",
+"Portugal"
+]
+},
+"it": {
+"question": "Pedro Álvares Cabral: per quale paese navigò questo esploratore?",
+"options": [
+"Italia",
+"Spagna",
+"Francia",
+"Portogallo"
+]
+},
+"ru": {
+"question": "Педру Алвариш Кабрал: для какой страны совершал плавания этот мореплаватель?",
+"options": [
+"Италия",
+"Испания",
+"Франция",
+"Португалия"
+]
+},
+"zh": {
+"question": "佩德罗·阿尔瓦雷斯·卡布拉尔为哪个国家航海探险？",
+"options": [
+"意大利",
+"西班牙",
+"法国",
+"葡萄牙"
+]
+},
+"ja": {
+"question": "ペドロ・アルヴァレス・カブラルはどの国のために航海した？",
+"options": [
+"イタリア",
+"スペイン",
+"フランス",
+"ポルトガル"
+]
+},
+"tr": {
+"question": "Pedro Álvares Cabral: Bu kâşif hangi ülke adına yelken açtı?",
+"options": [
+"İtalya",
+"İspanya",
+"Fransa",
+"Portekiz"
+]
+},
+"de": {
+"question": "Pedro Álvares Cabral: Für welches Land segelte dieser Entdecker?",
+"options": [
+"Italien",
+"Spanien",
+"Frankreich",
+"Portugal"
+]
+},
+"id": {
+"question": "Pedro Álvares Cabral: penjelajah ini berlayar untuk negara mana?",
+"options": [
+"Italia",
+"Spanyol",
+"Prancis",
+"Portugal"
+]
+},
+"el": {
+"question": "Πέδρο Άλβαρες Καμπράλ: για ποια χώρα ταξίδεψε αυτός ο εξερευνητής;",
+"options": [
+"Ιταλία",
+"Ισπανία",
+"Γαλλία",
+"Πορτογαλία"
+]
+},
+"pl": {
+"question": "Pedro Álvares Cabral: dla którego kraju żeglował ten odkrywca?",
+"options": [
+"Włochy",
+"Hiszpania",
+"Francja",
+"Portugalia"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The printing press with movable type in Europe: who is it credited to?",
+"options": [
+"Alexander Graham Bell",
+"Johannes Gutenberg",
+"James Watt",
+"Isaac Newton"
+],
+"answer": 1,
+"level": 1,
+"source": "Wikipedia, Johannes Gutenberg",
+"i18n": {
+"fr": {
+"question": "L’imprimerie à caractères mobiles en Europe : à qui l’attribue-t-on ?",
+"options": [
+"Alexander Graham Bell",
+"Johannes Gutenberg",
+"James Watt",
+"Isaac Newton"
+]
+},
+"es": {
+"question": "La imprenta de tipos móviles en Europa: ¿a quién se atribuye?",
+"options": [
+"Alexander Graham Bell",
+"Johannes Gutenberg",
+"James Watt",
+"Isaac Newton"
+]
+},
+"pt": {
+"question": "A prensa de tipos móveis na Europa: a quem se atribui?",
+"options": [
+"Alexander Graham Bell",
+"Johannes Gutenberg",
+"James Watt",
+"Isaac Newton"
+]
+},
+"it": {
+"question": "La stampa a caratteri mobili in Europa: a chi si attribuisce?",
+"options": [
+"Alexander Graham Bell",
+"Johannes Gutenberg",
+"James Watt",
+"Isaac Newton"
+]
+},
+"ru": {
+"question": "Книгопечатание подвижными литерами в Европе: кому это приписывают?",
+"options": [
+"Александр Грейам Белл",
+"Иоганн Гутенберг",
+"Джеймс Уатт",
+"Исаак Ньютон"
+]
+},
+"zh": {
+"question": "欧洲的活字印刷机归功于谁？",
+"options": [
+"亚历山大·格拉汉姆·贝尔",
+"约翰内斯·古腾堡",
+"詹姆斯·瓦特",
+"艾萨克·牛顿"
+]
+},
+"ja": {
+"question": "ヨーロッパの活版印刷術は誰の功績？",
+"options": [
+"アレクサンダー・グラハム・ベル",
+"ヨハネス・グーテンベルク",
+"ジェームズ・ワット",
+"アイザック・ニュートン"
+]
+},
+"tr": {
+"question": "Avrupa’da hareketli harflerle matbaa: Bu kime atfedilir?",
+"options": [
+"Alexander Graham Bell",
+"Johannes Gutenberg",
+"James Watt",
+"Isaac Newton"
+]
+},
+"de": {
+"question": "Der Buchdruck mit beweglichen Lettern in Europa: Wem wird dies zugeschrieben?",
+"options": [
+"Alexander Graham Bell",
+"Johannes Gutenberg",
+"James Watt",
+"Isaac Newton"
+]
+},
+"id": {
+"question": "Mesin cetak huruf lepas di Eropa: siapa tokoh di baliknya?",
+"options": [
+"Alexander Graham Bell",
+"Johannes Gutenberg",
+"James Watt",
+"Isaac Newton"
+]
+},
+"el": {
+"question": "Η τυπογραφία με κινητά στοιχεία στην Ευρώπη: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Αλεξάντερ Γκράχαμ Μπελ",
+"Ιωάννης Γουτεμβέργιος",
+"Τζέιμς Βατ",
+"Ισαάκ Νεύτων"
+]
+},
+"pl": {
+"question": "Druk ruchomą czcionką w Europie: komu się to przypisuje?",
+"options": [
+"Alexander Graham Bell",
+"Johannes Gutenberg",
+"James Watt",
+"Isaac Newton"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The discovery of penicillin: who is it credited to?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleev",
+"Charles Darwin",
+"Alexander Fleming"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Alexander Fleming",
+"i18n": {
+"fr": {
+"question": "La découverte de la pénicilline : à qui l’attribue-t-on ?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleïev",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"es": {
+"question": "El descubrimiento de la penicilina: ¿a quién se atribuye?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeléyev",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"pt": {
+"question": "A descoberta da penicilina: a quem se atribui?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleev",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"it": {
+"question": "La scoperta della penicillina: a chi si attribuisce?",
+"options": [
+"Albert Einstein",
+"Dmitrij Mendeleev",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"ru": {
+"question": "Открытие пенициллина: кому это приписывают?",
+"options": [
+"Альберт Эйнштейн",
+"Дмитрий Менделеев",
+"Чарльз Дарвин",
+"Александр Флеминг"
+]
+},
+"zh": {
+"question": "青霉素的发现归功于谁？",
+"options": [
+"阿尔伯特·爱因斯坦",
+"德米特里·门捷列夫",
+"查尔斯·达尔文",
+"亚历山大·弗莱明"
+]
+},
+"ja": {
+"question": "ペニシリンの発見は誰の功績？",
+"options": [
+"アルベルト・アインシュタイン",
+"ドミトリ・メンデレーエフ",
+"チャールズ・ダーウィン",
+"アレクサンダー・フレミング"
+]
+},
+"tr": {
+"question": "Penisilinin keşfi: Bu kime atfedilir?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleyev",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"de": {
+"question": "Die Entdeckung des Penicillins: Wem wird dies zugeschrieben?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendelejew",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"id": {
+"question": "Penemuan penisilin: siapa tokoh di baliknya?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleev",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"el": {
+"question": "Η ανακάλυψη της πενικιλίνης: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Άλμπερτ Αϊνστάιν",
+"Ντμίτρι Μεντελέγεφ",
+"Κάρολος Δαρβίνος",
+"Αλεξάντερ Φλέμινγκ"
+]
+},
+"pl": {
+"question": "Odkrycie penicyliny: komu się to przypisuje?",
+"options": [
+"Albert Einstein",
+"Dmitrij Mendelejew",
+"Karol Darwin",
+"Alexander Fleming"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The invention of dynamite: who is it credited to?",
+"options": [
+"James Watt",
+"Alfred Nobel",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+],
+"answer": 1,
+"level": 1,
+"source": "Wikipedia, Alfred Nobel",
+"i18n": {
+"fr": {
+"question": "L’invention de la dynamite : à qui l’attribue-t-on ?",
+"options": [
+"James Watt",
+"Alfred Nobel",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"es": {
+"question": "La invención de la dinamita: ¿a quién se atribuye?",
+"options": [
+"James Watt",
+"Alfred Nobel",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"pt": {
+"question": "A invenção da dinamite: a quem se atribui?",
+"options": [
+"James Watt",
+"Alfred Nobel",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"it": {
+"question": "L’invenzione della dinamite: a chi si attribuisce?",
+"options": [
+"James Watt",
+"Alfred Nobel",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"ru": {
+"question": "Изобретение динамита: кому это приписывают?",
+"options": [
+"Джеймс Уатт",
+"Альфред Нобель",
+"Александр Грейам Белл",
+"Вильгельм Рентген"
+]
+},
+"zh": {
+"question": "达纳炸药的发明归功于谁？",
+"options": [
+"詹姆斯·瓦特",
+"阿尔弗雷德·诺贝尔",
+"亚历山大·格拉汉姆·贝尔",
+"威廉·伦琴"
+]
+},
+"ja": {
+"question": "ダイナマイトの発明は誰の功績？",
+"options": [
+"ジェームズ・ワット",
+"アルフレッド・ノーベル",
+"アレクサンダー・グラハム・ベル",
+"ヴィルヘルム・レントゲン"
+]
+},
+"tr": {
+"question": "Dinamitin icadı: Bu kime atfedilir?",
+"options": [
+"James Watt",
+"Alfred Nobel",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"de": {
+"question": "Die Erfindung des Dynamits: Wem wird dies zugeschrieben?",
+"options": [
+"James Watt",
+"Alfred Nobel",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"id": {
+"question": "Penemuan dinamit: siapa tokoh di baliknya?",
+"options": [
+"James Watt",
+"Alfred Nobel",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"el": {
+"question": "Η εφεύρεση του δυναμίτη: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Τζέιμς Βατ",
+"Άλφρεντ Νόμπελ",
+"Αλεξάντερ Γκράχαμ Μπελ",
+"Βίλχελμ Ρέντγκεν"
+]
+},
+"pl": {
+"question": "Wynalezienie dynamitu: komu się to przypisuje?",
+"options": [
+"James Watt",
+"Alfred Nobel",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The discovery of polonium and radium: who is it credited to?",
+"options": [
+"Marie Curie",
+"Alfred Nobel",
+"Charles Darwin",
+"Alexander Fleming"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Marie Curie",
+"i18n": {
+"fr": {
+"question": "La découverte du polonium et du radium : à qui l’attribue-t-on ?",
+"options": [
+"Marie Curie",
+"Alfred Nobel",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"es": {
+"question": "El descubrimiento del polonio y el radio: ¿a quién se atribuye?",
+"options": [
+"Marie Curie",
+"Alfred Nobel",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"pt": {
+"question": "A descoberta do polônio e do rádio: a quem se atribui?",
+"options": [
+"Marie Curie",
+"Alfred Nobel",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"it": {
+"question": "La scoperta del polonio e del radio: a chi si attribuisce?",
+"options": [
+"Marie Curie",
+"Alfred Nobel",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"ru": {
+"question": "Открытие полония и радия: кому это приписывают?",
+"options": [
+"Мария Склодовская-Кюри",
+"Альфред Нобель",
+"Чарльз Дарвин",
+"Александр Флеминг"
+]
+},
+"zh": {
+"question": "钋和镭的发现归功于谁？",
+"options": [
+"玛丽·居里",
+"阿尔弗雷德·诺贝尔",
+"查尔斯·达尔文",
+"亚历山大·弗莱明"
+]
+},
+"ja": {
+"question": "ポロニウムとラジウムの発見は誰の功績？",
+"options": [
+"マリー・キュリー",
+"アルフレッド・ノーベル",
+"チャールズ・ダーウィン",
+"アレクサンダー・フレミング"
+]
+},
+"tr": {
+"question": "Polonyum ve radyumun keşfi: Bu kime atfedilir?",
+"options": [
+"Marie Curie",
+"Alfred Nobel",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"de": {
+"question": "Die Entdeckung von Polonium und Radium: Wem wird dies zugeschrieben?",
+"options": [
+"Marie Curie",
+"Alfred Nobel",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"id": {
+"question": "Penemuan polonium dan radium: siapa tokoh di baliknya?",
+"options": [
+"Marie Curie",
+"Alfred Nobel",
+"Charles Darwin",
+"Alexander Fleming"
+]
+},
+"el": {
+"question": "Η ανακάλυψη του πολωνίου και του ραδίου: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Μαρία Κιουρί",
+"Άλφρεντ Νόμπελ",
+"Κάρολος Δαρβίνος",
+"Αλεξάντερ Φλέμινγκ"
+]
+},
+"pl": {
+"question": "Odkrycie polonu i radu: komu się to przypisuje?",
+"options": [
+"Maria Skłodowska-Curie",
+"Alfred Nobel",
+"Karol Darwin",
+"Alexander Fleming"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The invention of the World Wide Web: who is it credited to?",
+"options": [
+"Albert Einstein",
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Tim Berners-Lee"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Tim Berners-Lee",
+"i18n": {
+"fr": {
+"question": "L’invention du World Wide Web : à qui l’attribue-t-on ?",
+"options": [
+"Albert Einstein",
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Tim Berners-Lee"
+]
+},
+"es": {
+"question": "La invención de la World Wide Web: ¿a quién se atribuye?",
+"options": [
+"Albert Einstein",
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Tim Berners-Lee"
+]
+},
+"pt": {
+"question": "A invenção da World Wide Web: a quem se atribui?",
+"options": [
+"Albert Einstein",
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Tim Berners-Lee"
+]
+},
+"it": {
+"question": "L’invenzione del World Wide Web: a chi si attribuisce?",
+"options": [
+"Albert Einstein",
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Tim Berners-Lee"
+]
+},
+"ru": {
+"question": "Изобретение Всемирной паутины (WWW): кому это приписывают?",
+"options": [
+"Альберт Эйнштейн",
+"Александр Грейам Белл",
+"Альфред Нобель",
+"Тим Бернерс-Ли"
+]
+},
+"zh": {
+"question": "万维网的发明归功于谁？",
+"options": [
+"阿尔伯特·爱因斯坦",
+"亚历山大·格拉汉姆·贝尔",
+"阿尔弗雷德·诺贝尔",
+"蒂姆·伯纳斯-李"
+]
+},
+"ja": {
+"question": "ワールド・ワイド・ウェブの発明は誰の功績？",
+"options": [
+"アルベルト・アインシュタイン",
+"アレクサンダー・グラハム・ベル",
+"アルフレッド・ノーベル",
+"ティム・バーナーズ＝リー"
+]
+},
+"tr": {
+"question": "World Wide Web’in icadı: Bu kime atfedilir?",
+"options": [
+"Albert Einstein",
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Tim Berners-Lee"
+]
+},
+"de": {
+"question": "Die Erfindung des World Wide Web: Wem wird dies zugeschrieben?",
+"options": [
+"Albert Einstein",
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Tim Berners-Lee"
+]
+},
+"id": {
+"question": "Penemuan World Wide Web: siapa tokoh di baliknya?",
+"options": [
+"Albert Einstein",
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Tim Berners-Lee"
+]
+},
+"el": {
+"question": "Η εφεύρεση του Παγκόσμιου Ιστού (WWW): ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Άλμπερτ Αϊνστάιν",
+"Αλεξάντερ Γκράχαμ Μπελ",
+"Άλφρεντ Νόμπελ",
+"Τιμ Μπέρνερς-Λι"
+]
+},
+"pl": {
+"question": "Wynalezienie sieci WWW: komu się to przypisuje?",
+"options": [
+"Albert Einstein",
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Tim Berners-Lee"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The discovery of X-rays: who is it credited to?",
+"options": [
+"Charles Darwin",
+"Isaac Newton",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+],
+"answer": 3,
+"level": 2,
+"source": "Wikipedia, Wilhelm Röntgen",
+"i18n": {
+"fr": {
+"question": "La découverte des rayons X : à qui l’attribue-t-on ?",
+"options": [
+"Charles Darwin",
+"Isaac Newton",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"es": {
+"question": "El descubrimiento de los rayos X: ¿a quién se atribuye?",
+"options": [
+"Charles Darwin",
+"Isaac Newton",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"pt": {
+"question": "A descoberta dos raios X: a quem se atribui?",
+"options": [
+"Charles Darwin",
+"Isaac Newton",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"it": {
+"question": "La scoperta dei raggi X: a chi si attribuisce?",
+"options": [
+"Charles Darwin",
+"Isaac Newton",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"ru": {
+"question": "Открытие икс-лучей (X-лучей): кому это приписывают?",
+"options": [
+"Чарльз Дарвин",
+"Исаак Ньютон",
+"Александр Грейам Белл",
+"Вильгельм Рентген"
+]
+},
+"zh": {
+"question": "X射线的发现归功于谁？",
+"options": [
+"查尔斯·达尔文",
+"艾萨克·牛顿",
+"亚历山大·格拉汉姆·贝尔",
+"威廉·伦琴"
+]
+},
+"ja": {
+"question": "X線の発見は誰の功績？",
+"options": [
+"チャールズ・ダーウィン",
+"アイザック・ニュートン",
+"アレクサンダー・グラハム・ベル",
+"ヴィルヘルム・レントゲン"
+]
+},
+"tr": {
+"question": "X ışınlarının keşfi: Bu kime atfedilir?",
+"options": [
+"Charles Darwin",
+"Isaac Newton",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"de": {
+"question": "Die Entdeckung der X-Strahlen: Wem wird dies zugeschrieben?",
+"options": [
+"Charles Darwin",
+"Isaac Newton",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"id": {
+"question": "Penemuan sinar-X: siapa tokoh di baliknya?",
+"options": [
+"Charles Darwin",
+"Isaac Newton",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+},
+"el": {
+"question": "Η ανακάλυψη των ακτίνων Χ: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Κάρολος Δαρβίνος",
+"Ισαάκ Νεύτων",
+"Αλεξάντερ Γκράχαμ Μπελ",
+"Βίλχελμ Ρέντγκεν"
+]
+},
+"pl": {
+"question": "Odkrycie promieni X: komu się to przypisuje?",
+"options": [
+"Karol Darwin",
+"Isaac Newton",
+"Alexander Graham Bell",
+"Wilhelm Röntgen"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The theory of evolution by natural selection: who is it credited to?",
+"options": [
+"Louis Pasteur",
+"Dmitri Mendeleev",
+"Isaac Newton",
+"Charles Darwin"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Charles Darwin",
+"i18n": {
+"fr": {
+"question": "La théorie de l’évolution par sélection naturelle : à qui l’attribue-t-on ?",
+"options": [
+"Louis Pasteur",
+"Dmitri Mendeleïev",
+"Isaac Newton",
+"Charles Darwin"
+]
+},
+"es": {
+"question": "La teoría de la evolución por selección natural: ¿a quién se atribuye?",
+"options": [
+"Louis Pasteur",
+"Dmitri Mendeléyev",
+"Isaac Newton",
+"Charles Darwin"
+]
+},
+"pt": {
+"question": "A teoria da evolução por seleção natural: a quem se atribui?",
+"options": [
+"Louis Pasteur",
+"Dmitri Mendeleev",
+"Isaac Newton",
+"Charles Darwin"
+]
+},
+"it": {
+"question": "La teoria dell’evoluzione per selezione naturale: a chi si attribuisce?",
+"options": [
+"Louis Pasteur",
+"Dmitrij Mendeleev",
+"Isaac Newton",
+"Charles Darwin"
+]
+},
+"ru": {
+"question": "Теория эволюции путём естественного отбора: кому это приписывают?",
+"options": [
+"Луи Пастер",
+"Дмитрий Менделеев",
+"Исаак Ньютон",
+"Чарльз Дарвин"
+]
+},
+"zh": {
+"question": "自然选择进化论归功于谁？",
+"options": [
+"路易·巴斯德",
+"德米特里·门捷列夫",
+"艾萨克·牛顿",
+"查尔斯·达尔文"
+]
+},
+"ja": {
+"question": "自然選択による進化論は誰の功績？",
+"options": [
+"ルイ・パスツール",
+"ドミトリ・メンデレーエフ",
+"アイザック・ニュートン",
+"チャールズ・ダーウィン"
+]
+},
+"tr": {
+"question": "Doğal seçilim yoluyla evrim kuramı: Bu kime atfedilir?",
+"options": [
+"Louis Pasteur",
+"Dmitri Mendeleyev",
+"Isaac Newton",
+"Charles Darwin"
+]
+},
+"de": {
+"question": "Die Theorie der Evolution durch natürliche Selektion: Wem wird dies zugeschrieben?",
+"options": [
+"Louis Pasteur",
+"Dmitri Mendelejew",
+"Isaac Newton",
+"Charles Darwin"
+]
+},
+"id": {
+"question": "Teori evolusi melalui seleksi alam: siapa tokoh di baliknya?",
+"options": [
+"Louis Pasteur",
+"Dmitri Mendeleev",
+"Isaac Newton",
+"Charles Darwin"
+]
+},
+"el": {
+"question": "Η θεωρία της εξέλιξης μέσω φυσικής επιλογής: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Λουί Παστέρ",
+"Ντμίτρι Μεντελέγεφ",
+"Ισαάκ Νεύτων",
+"Κάρολος Δαρβίνος"
+]
+},
+"pl": {
+"question": "Teoria ewolucji drogą doboru naturalnego: komu się to przypisuje?",
+"options": [
+"Ludwik Pasteur",
+"Dmitrij Mendelejew",
+"Isaac Newton",
+"Karol Darwin"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The model placing the Sun, not the Earth, at the centre: who is it credited to?",
+"options": [
+"Johannes Gutenberg",
+"Nicolaus Copernicus",
+"Charles Darwin",
+"James Watt"
+],
+"answer": 1,
+"level": 2,
+"source": "Wikipedia, Nicolaus Copernicus",
+"i18n": {
+"fr": {
+"question": "Le modèle plaçant le Soleil, et non la Terre, au centre : à qui l’attribue-t-on ?",
+"options": [
+"Johannes Gutenberg",
+"Nicolas Copernic",
+"Charles Darwin",
+"James Watt"
+]
+},
+"es": {
+"question": "El modelo que sitúa al Sol, y no a la Tierra, en el centro: ¿a quién se atribuye?",
+"options": [
+"Johannes Gutenberg",
+"Nicolás Copérnico",
+"Charles Darwin",
+"James Watt"
+]
+},
+"pt": {
+"question": "O modelo que coloca o Sol, e não a Terra, no centro: a quem se atribui?",
+"options": [
+"Johannes Gutenberg",
+"Nicolau Copérnico",
+"Charles Darwin",
+"James Watt"
+]
+},
+"it": {
+"question": "Il modello che pone il Sole, e non la Terra, al centro: a chi si attribuisce?",
+"options": [
+"Johannes Gutenberg",
+"Niccolò Copernico",
+"Charles Darwin",
+"James Watt"
+]
+},
+"ru": {
+"question": "Модель мира с Солнцем, а не Землёй, в центре: кому это приписывают?",
+"options": [
+"Иоганн Гутенберг",
+"Николай Коперник",
+"Чарльз Дарвин",
+"Джеймс Уатт"
+]
+},
+"zh": {
+"question": "以太阳而非地球为中心的宇宙模型归功于谁？",
+"options": [
+"约翰内斯·古腾堡",
+"尼古拉·哥白尼",
+"查尔斯·达尔文",
+"詹姆斯·瓦特"
+]
+},
+"ja": {
+"question": "地球ではなく太陽を中心とする宇宙モデルは誰の功績？",
+"options": [
+"ヨハネス・グーテンベルク",
+"ニコラウス・コペルニクス",
+"チャールズ・ダーウィン",
+"ジェームズ・ワット"
+]
+},
+"tr": {
+"question": "Dünya’yı değil Güneş’i merkeze koyan model: Bu kime atfedilir?",
+"options": [
+"Johannes Gutenberg",
+"Nikolas Kopernik",
+"Charles Darwin",
+"James Watt"
+]
+},
+"de": {
+"question": "Das Weltbild mit der Sonne statt der Erde im Zentrum: Wem wird dies zugeschrieben?",
+"options": [
+"Johannes Gutenberg",
+"Nikolaus Kopernikus",
+"Charles Darwin",
+"James Watt"
+]
+},
+"id": {
+"question": "Model yang menempatkan Matahari, bukan Bumi, di pusat: siapa tokoh di baliknya?",
+"options": [
+"Johannes Gutenberg",
+"Nicolaus Copernicus",
+"Charles Darwin",
+"James Watt"
+]
+},
+"el": {
+"question": "Το μοντέλο με τον Ήλιο, και όχι τη Γη, στο κέντρο: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Ιωάννης Γουτεμβέργιος",
+"Νικόλαος Κοπέρνικος",
+"Κάρολος Δαρβίνος",
+"Τζέιμς Βατ"
+]
+},
+"pl": {
+"question": "Model ze Słońcem, a nie Ziemią, w centrum: komu się to przypisuje?",
+"options": [
+"Johannes Gutenberg",
+"Mikołaj Kopernik",
+"Karol Darwin",
+"James Watt"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The rabies vaccine: who is it credited to?",
+"options": [
+"Charles Darwin",
+"Dmitri Mendeleev",
+"Louis Pasteur",
+"Wilhelm Röntgen"
+],
+"answer": 2,
+"level": 2,
+"source": "Wikipedia, Louis Pasteur",
+"i18n": {
+"fr": {
+"question": "Le vaccin contre la rage : à qui l’attribue-t-on ?",
+"options": [
+"Charles Darwin",
+"Dmitri Mendeleïev",
+"Louis Pasteur",
+"Wilhelm Röntgen"
+]
+},
+"es": {
+"question": "La vacuna contra la rabia: ¿a quién se atribuye?",
+"options": [
+"Charles Darwin",
+"Dmitri Mendeléyev",
+"Louis Pasteur",
+"Wilhelm Röntgen"
+]
+},
+"pt": {
+"question": "A vacina contra a raiva: a quem se atribui?",
+"options": [
+"Charles Darwin",
+"Dmitri Mendeleev",
+"Louis Pasteur",
+"Wilhelm Röntgen"
+]
+},
+"it": {
+"question": "Il vaccino contro la rabbia: a chi si attribuisce?",
+"options": [
+"Charles Darwin",
+"Dmitrij Mendeleev",
+"Louis Pasteur",
+"Wilhelm Röntgen"
+]
+},
+"ru": {
+"question": "Вакцина против бешенства: кому это приписывают?",
+"options": [
+"Чарльз Дарвин",
+"Дмитрий Менделеев",
+"Луи Пастер",
+"Вильгельм Рентген"
+]
+},
+"zh": {
+"question": "狂犬病疫苗归功于谁？",
+"options": [
+"查尔斯·达尔文",
+"德米特里·门捷列夫",
+"路易·巴斯德",
+"威廉·伦琴"
+]
+},
+"ja": {
+"question": "狂犬病ワクチンは誰の功績？",
+"options": [
+"チャールズ・ダーウィン",
+"ドミトリ・メンデレーエフ",
+"ルイ・パスツール",
+"ヴィルヘルム・レントゲン"
+]
+},
+"tr": {
+"question": "Kuduz aşısı: Bu kime atfedilir?",
+"options": [
+"Charles Darwin",
+"Dmitri Mendeleyev",
+"Louis Pasteur",
+"Wilhelm Röntgen"
+]
+},
+"de": {
+"question": "Der Impfstoff gegen Tollwut: Wem wird dies zugeschrieben?",
+"options": [
+"Charles Darwin",
+"Dmitri Mendelejew",
+"Louis Pasteur",
+"Wilhelm Röntgen"
+]
+},
+"id": {
+"question": "Vaksin rabies: siapa tokoh di baliknya?",
+"options": [
+"Charles Darwin",
+"Dmitri Mendeleev",
+"Louis Pasteur",
+"Wilhelm Röntgen"
+]
+},
+"el": {
+"question": "Το εμβόλιο κατά της λύσσας: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Κάρολος Δαρβίνος",
+"Ντμίτρι Μεντελέγεφ",
+"Λουί Παστέρ",
+"Βίλχελμ Ρέντγκεν"
+]
+},
+"pl": {
+"question": "Szczepionka przeciw wściekliźnie: komu się to przypisuje?",
+"options": [
+"Karol Darwin",
+"Dmitrij Mendelejew",
+"Ludwik Pasteur",
+"Wilhelm Röntgen"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The law of universal gravitation: who is it credited to?",
+"options": [
+"Johannes Gutenberg",
+"Dmitri Mendeleev",
+"Charles Darwin",
+"Isaac Newton"
+],
+"answer": 3,
+"level": 1,
+"source": "Wikipedia, Isaac Newton",
+"i18n": {
+"fr": {
+"question": "La loi de la gravitation universelle : à qui l’attribue-t-on ?",
+"options": [
+"Johannes Gutenberg",
+"Dmitri Mendeleïev",
+"Charles Darwin",
+"Isaac Newton"
+]
+},
+"es": {
+"question": "La ley de la gravitación universal: ¿a quién se atribuye?",
+"options": [
+"Johannes Gutenberg",
+"Dmitri Mendeléyev",
+"Charles Darwin",
+"Isaac Newton"
+]
+},
+"pt": {
+"question": "A lei da gravitação universal: a quem se atribui?",
+"options": [
+"Johannes Gutenberg",
+"Dmitri Mendeleev",
+"Charles Darwin",
+"Isaac Newton"
+]
+},
+"it": {
+"question": "La legge di gravitazione universale: a chi si attribuisce?",
+"options": [
+"Johannes Gutenberg",
+"Dmitrij Mendeleev",
+"Charles Darwin",
+"Isaac Newton"
+]
+},
+"ru": {
+"question": "Закон всемирного тяготения: кому это приписывают?",
+"options": [
+"Иоганн Гутенберг",
+"Дмитрий Менделеев",
+"Чарльз Дарвин",
+"Исаак Ньютон"
+]
+},
+"zh": {
+"question": "万有引力定律归功于谁？",
+"options": [
+"约翰内斯·古腾堡",
+"德米特里·门捷列夫",
+"查尔斯·达尔文",
+"艾萨克·牛顿"
+]
+},
+"ja": {
+"question": "万有引力の法則は誰の功績？",
+"options": [
+"ヨハネス・グーテンベルク",
+"ドミトリ・メンデレーエフ",
+"チャールズ・ダーウィン",
+"アイザック・ニュートン"
+]
+},
+"tr": {
+"question": "Evrensel kütle çekim yasası: Bu kime atfedilir?",
+"options": [
+"Johannes Gutenberg",
+"Dmitri Mendeleyev",
+"Charles Darwin",
+"Isaac Newton"
+]
+},
+"de": {
+"question": "Das Gravitationsgesetz: Wem wird dies zugeschrieben?",
+"options": [
+"Johannes Gutenberg",
+"Dmitri Mendelejew",
+"Charles Darwin",
+"Isaac Newton"
+]
+},
+"id": {
+"question": "Hukum gravitasi universal: siapa tokoh di baliknya?",
+"options": [
+"Johannes Gutenberg",
+"Dmitri Mendeleev",
+"Charles Darwin",
+"Isaac Newton"
+]
+},
+"el": {
+"question": "Ο νόμος της παγκόσμιας έλξης: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Ιωάννης Γουτεμβέργιος",
+"Ντμίτρι Μεντελέγεφ",
+"Κάρολος Δαρβίνος",
+"Ισαάκ Νεύτων"
+]
+},
+"pl": {
+"question": "Prawo powszechnego ciążenia: komu się to przypisuje?",
+"options": [
+"Johannes Gutenberg",
+"Dmitrij Mendelejew",
+"Karol Darwin",
+"Isaac Newton"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The theory of relativity: who is it credited to?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleev",
+"Alexander Graham Bell",
+"Charles Darwin"
+],
+"answer": 0,
+"level": 1,
+"source": "Wikipedia, Albert Einstein",
+"i18n": {
+"fr": {
+"question": "La théorie de la relativité : à qui l’attribue-t-on ?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleïev",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"es": {
+"question": "La teoría de la relatividad: ¿a quién se atribuye?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeléyev",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"pt": {
+"question": "A teoria da relatividade: a quem se atribui?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleev",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"it": {
+"question": "La teoria della relatività: a chi si attribuisce?",
+"options": [
+"Albert Einstein",
+"Dmitrij Mendeleev",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"ru": {
+"question": "Теория относительности: кому это приписывают?",
+"options": [
+"Альберт Эйнштейн",
+"Дмитрий Менделеев",
+"Александр Грейам Белл",
+"Чарльз Дарвин"
+]
+},
+"zh": {
+"question": "相对论归功于谁？",
+"options": [
+"阿尔伯特·爱因斯坦",
+"德米特里·门捷列夫",
+"亚历山大·格拉汉姆·贝尔",
+"查尔斯·达尔文"
+]
+},
+"ja": {
+"question": "相対性理論は誰の功績？",
+"options": [
+"アルベルト・アインシュタイン",
+"ドミトリ・メンデレーエフ",
+"アレクサンダー・グラハム・ベル",
+"チャールズ・ダーウィン"
+]
+},
+"tr": {
+"question": "Görelilik kuramı: Bu kime atfedilir?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleyev",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"de": {
+"question": "Die Relativitätstheorie: Wem wird dies zugeschrieben?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendelejew",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"id": {
+"question": "Teori relativitas: siapa tokoh di baliknya?",
+"options": [
+"Albert Einstein",
+"Dmitri Mendeleev",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"el": {
+"question": "Η θεωρία της σχετικότητας: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Άλμπερτ Αϊνστάιν",
+"Ντμίτρι Μεντελέγεφ",
+"Αλεξάντερ Γκράχαμ Μπελ",
+"Κάρολος Δαρβίνος"
+]
+},
+"pl": {
+"question": "Teoria względności: komu się to przypisuje?",
+"options": [
+"Albert Einstein",
+"Dmitrij Mendelejew",
+"Alexander Graham Bell",
+"Karol Darwin"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The separate condenser that made the steam engine efficient: who is it credited to?",
+"options": [
+"Alfred Nobel",
+"James Watt",
+"Alexander Graham Bell",
+"Charles Darwin"
+],
+"answer": 1,
+"level": 3,
+"source": "Wikipedia, James Watt",
+"i18n": {
+"fr": {
+"question": "Le condenseur séparé qui a rendu la machine à vapeur efficace : à qui l’attribue-t-on ?",
+"options": [
+"Alfred Nobel",
+"James Watt",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"es": {
+"question": "El condensador separado que hizo eficiente la máquina de vapor: ¿a quién se atribuye?",
+"options": [
+"Alfred Nobel",
+"James Watt",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"pt": {
+"question": "O condensador separado que tornou eficiente a máquina a vapor: a quem se atribui?",
+"options": [
+"Alfred Nobel",
+"James Watt",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"it": {
+"question": "Il condensatore separato che rese efficiente la macchina a vapore: a chi si attribuisce?",
+"options": [
+"Alfred Nobel",
+"James Watt",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"ru": {
+"question": "Отдельный конденсатор, сделавший паровую машину эффективной: кому это приписывают?",
+"options": [
+"Альфред Нобель",
+"Джеймс Уатт",
+"Александр Грейам Белл",
+"Чарльз Дарвин"
+]
+},
+"zh": {
+"question": "使蒸汽机高效的分离式冷凝器归功于谁？",
+"options": [
+"阿尔弗雷德·诺贝尔",
+"詹姆斯·瓦特",
+"亚历山大·格拉汉姆·贝尔",
+"查尔斯·达尔文"
+]
+},
+"ja": {
+"question": "蒸気機関を効率化した分離凝縮器は誰の功績？",
+"options": [
+"アルフレッド・ノーベル",
+"ジェームズ・ワット",
+"アレクサンダー・グラハム・ベル",
+"チャールズ・ダーウィン"
+]
+},
+"tr": {
+"question": "Buhar makinesini verimli kılan ayrı yoğuşturucu: Bu kime atfedilir?",
+"options": [
+"Alfred Nobel",
+"James Watt",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"de": {
+"question": "Der getrennte Kondensator, der die Dampfmaschine effizient machte: Wem wird dies zugeschrieben?",
+"options": [
+"Alfred Nobel",
+"James Watt",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"id": {
+"question": "Kondensor terpisah yang membuat mesin uap efisien: siapa tokoh di baliknya?",
+"options": [
+"Alfred Nobel",
+"James Watt",
+"Alexander Graham Bell",
+"Charles Darwin"
+]
+},
+"el": {
+"question": "Ο ξεχωριστός συμπυκνωτής που έκανε αποδοτική την ατμομηχανή: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Άλφρεντ Νόμπελ",
+"Τζέιμς Βατ",
+"Αλεξάντερ Γκράχαμ Μπελ",
+"Κάρολος Δαρβίνος"
+]
+},
+"pl": {
+"question": "Oddzielny skraplacz, który usprawnił maszynę parową: komu się to przypisuje?",
+"options": [
+"Alfred Nobel",
+"James Watt",
+"Alexander Graham Bell",
+"Karol Darwin"
+]
+}
+}
+},
+{
+"theme": "science",
+"question": "The first patent for a practical telephone: who is it credited to?",
+"options": [
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Johannes Gutenberg",
+"James Watt"
+],
+"answer": 0,
+"level": 2,
+"source": "Wikipedia, Alexander Graham Bell",
+"i18n": {
+"fr": {
+"question": "Le premier brevet d’un téléphone utilisable : à qui l’attribue-t-on ?",
+"options": [
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Johannes Gutenberg",
+"James Watt"
+]
+},
+"es": {
+"question": "La primera patente de un teléfono práctico: ¿a quién se atribuye?",
+"options": [
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Johannes Gutenberg",
+"James Watt"
+]
+},
+"pt": {
+"question": "A primeira patente de um telefone prático: a quem se atribui?",
+"options": [
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Johannes Gutenberg",
+"James Watt"
+]
+},
+"it": {
+"question": "Il primo brevetto di un telefono funzionante: a chi si attribuisce?",
+"options": [
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Johannes Gutenberg",
+"James Watt"
+]
+},
+"ru": {
+"question": "Первый патент на практичный телефон: кому это приписывают?",
+"options": [
+"Александр Грейам Белл",
+"Альфред Нобель",
+"Иоганн Гутенберг",
+"Джеймс Уатт"
+]
+},
+"zh": {
+"question": "第一项实用电话专利归功于谁？",
+"options": [
+"亚历山大·格拉汉姆·贝尔",
+"阿尔弗雷德·诺贝尔",
+"约翰内斯·古腾堡",
+"詹姆斯·瓦特"
+]
+},
+"ja": {
+"question": "実用的な電話の最初の特許は誰の功績？",
+"options": [
+"アレクサンダー・グラハム・ベル",
+"アルフレッド・ノーベル",
+"ヨハネス・グーテンベルク",
+"ジェームズ・ワット"
+]
+},
+"tr": {
+"question": "İlk kullanışlı telefonun patenti: Bu kime atfedilir?",
+"options": [
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Johannes Gutenberg",
+"James Watt"
+]
+},
+"de": {
+"question": "Das erste Patent auf ein praxistaugliches Telefon: Wem wird dies zugeschrieben?",
+"options": [
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Johannes Gutenberg",
+"James Watt"
+]
+},
+"id": {
+"question": "Paten pertama untuk telepon praktis: siapa tokoh di baliknya?",
+"options": [
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Johannes Gutenberg",
+"James Watt"
+]
+},
+"el": {
+"question": "Το πρώτο δίπλωμα ευρεσιτεχνίας για πρακτικό τηλέφωνο: ποιο πρόσωπο συνδέεται με αυτό;",
+"options": [
+"Αλεξάντερ Γκράχαμ Μπελ",
+"Άλφρεντ Νόμπελ",
+"Ιωάννης Γουτεμβέργιος",
+"Τζέιμς Βατ"
+]
+},
+"pl": {
+"question": "Pierwszy patent na praktyczny telefon: komu się to przypisuje?",
+"options": [
+"Alexander Graham Bell",
+"Alfred Nobel",
+"Johannes Gutenberg",
+"James Watt"
+]
+}
+}
+}
+]
