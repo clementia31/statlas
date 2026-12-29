@@ -34,7 +34,7 @@ const SECTIONS: [string, string[]][] = [
     'Each vote is recorded with its time and cannot be changed. Results are published as totals. Breakdowns by group are only shown for groups of at least 50 voters.',
   ]],
   ['What stays in your browser', [
-    'Your browser keeps your session, with or without an email, the language you chose for the quiz, and small reminders such as an invitation you opened. Signing out ends the session.',
+    'Your browser keeps your session, with or without an email, the language you chose for the quiz, and small reminders such as an invitation you opened or the place you last held in the ranking of players. Signing out ends the session.',
   ]],
   ['Services we rely on', [
     'Supabase stores accounts and game data. Vercel hosts the site. Resend delivers our sign-in and password emails. Cloudflare Turnstile checks that a new player or a sign-up is a person. Google handles sign-in if you choose it. Flags, fonts and map outlines are loaded from flagcdn.com, Google Fonts and jsDelivr. These services receive your network address, as any website does.',

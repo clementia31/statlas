@@ -25,6 +25,8 @@ import type { QuizBot, QuizInvite, QuizRace } from '@/lib/quiz';
 import { QUIZ_GUEST_UI, fillGuest } from '@/lib/quiz-guest-i18n';
 import { trackStep } from '@/lib/quiz-funnel';
 import FriendSheet, { friendSheetDue } from '@/components/quiz/FriendSheet';
+import RankSheet from '@/components/quiz/RankSheet';
+import { rankEvent, type RankEvent } from '@/lib/quiz-rank-i18n';
 import { QUIZ_LIMIT_UI } from '@/lib/quiz-sheet-i18n';
 import { CountryFix, FreeStart, KeepScore, LimitCard, OtherPlayer, type FreePlayer } from '@/components/quiz/FreePlay';
 import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
@@ -686,7 +688,12 @@ function Result({ game, reveals, final, username, anonymous, onSaved, onChalleng
   const [sheet, setSheet] = useState(false);
   const wonDuel = duel?.status === 'done' && duel.result === 'won';
   const played = mine?.me?.games ?? 0;
+  // Fenêtre de félicitations du classement des joueurs : elle passe avant « Défier un ami », une seule fenêtre par partie.
+  const [rankEv, setRankEv] = useState<RankEvent | null>(null);
   useEffect(() => {
+    const b = mine?.board;
+    const ev = b && !b.hidden ? rankEvent(b.username, b.world_rank, b.world_players) : null;
+    if (ev) { const timer = setTimeout(() => setRankEv(ev), 1200); return () => clearTimeout(timer); }
     if (!mine?.me || mine.game?.practice || challenging || game.duel?.friendly || game.limited || !friendSheetDue(played, wonDuel)) return;
     const timer = setTimeout(() => setSheet(true), 1200);
     return () => clearTimeout(timer);
@@ -712,6 +719,7 @@ function Result({ game, reveals, final, username, anonymous, onSaved, onChalleng
 
   return (
     <div className={card}>
+      {rankEv && mine?.board && <RankSheet lang={lang} event={rankEv} board={mine.board} onAgain={onAgain} onClose={() => setRankEv(null)} />}
       {sheet && <FriendSheet lang={lang} sb={sb} gameId={game.game_id} games={played} score={score} of={QUIZ_QUESTIONS} won={wonDuel} onClose={() => setSheet(false)} />}
       <p className="text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">{t.yourGame(username)}</p>
       <p className="mt-1 font-serif text-[44px] font-semibold leading-none sm:text-[56px]">
