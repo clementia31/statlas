@@ -26,7 +26,8 @@ import { QUIZ_GUEST_UI, fillGuest } from '@/lib/quiz-guest-i18n';
 import { trackStep } from '@/lib/quiz-funnel';
 import FriendSheet, { friendSheetDue } from '@/components/quiz/FriendSheet';
 import RankSheet from '@/components/quiz/RankSheet';
-import { rankEvent, type RankEvent } from '@/lib/quiz-rank-i18n';
+import { QUIZ_STATS_UI } from '@/lib/quiz-stats-i18n';
+import { milestone, rankEvent, type Milestone, type RankEvent } from '@/lib/quiz-rank-i18n';
 import { QUIZ_LIMIT_UI } from '@/lib/quiz-sheet-i18n';
 import { CountryFix, FreeStart, KeepScore, LimitCard, OtherPlayer, type FreePlayer } from '@/components/quiz/FreePlay';
 import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
@@ -690,9 +691,13 @@ function Result({ game, reveals, final, username, anonymous, onSaved, onChalleng
   const played = mine?.me?.games ?? 0;
   // Fenêtre de félicitations du classement des joueurs : elle passe avant « Défier un ami », une seule fenêtre par partie.
   const [rankEv, setRankEv] = useState<RankEvent | null>(null);
+  const [mile, setMile] = useState<Milestone | null>(null);
   useEffect(() => {
     const b = mine?.board;
     const ev = b && !b.hidden ? rankEvent(b.username, b.world_rank, b.world_players) : null;
+    // Caps du joueur (100e partie, 10e et 100e duel gagné) : ils passent après le n° 1 et le podium, avant le reste.
+    const ms = mine?.me && !mine.game?.practice ? milestone(username, mine.me.games, mine.stats?.wins ?? 0) : null;
+    if (ms?.event && !(ev && (ev.kind === 'first' || ev.kind === 'podium'))) { const m = ms.event; const timer = setTimeout(() => { setMile(m); ms.seen(); }, 1200); return () => clearTimeout(timer); }
     if (ev) { const timer = setTimeout(() => setRankEv(ev), 1200); return () => clearTimeout(timer); }
     if (!mine?.me || mine.game?.practice || challenging || game.duel?.friendly || game.limited || !friendSheetDue(played, wonDuel)) return;
     const timer = setTimeout(() => setSheet(true), 1200);
@@ -719,7 +724,8 @@ function Result({ game, reveals, final, username, anonymous, onSaved, onChalleng
 
   return (
     <div className={card}>
-      {rankEv && mine?.board && <RankSheet lang={lang} event={rankEv} board={mine.board} onAgain={onAgain} onClose={() => setRankEv(null)} />}
+      {rankEv && mine?.board && <RankSheet lang={lang} event={rankEv} board={mine.board} who={mine.board} again={t.playAgain} onAgain={onAgain} onClose={() => setRankEv(null)} />}
+      {mile && !rankEv && <RankSheet lang={lang} mile={mile} who={{ username, iso: myIso ?? '', country: countries.find((x) => x.iso?.toLowerCase() === myIso?.toLowerCase())?.name ?? '' }} facts={[[nf.format(mine?.me?.games ?? 0), QUIZ_STATS_UI[lang].games], [nf.format(mine?.stats?.wins ?? 0), QUIZ_STATS_UI[lang].duels], ...(mine?.me?.pct != null ? [[`${nf.format(Math.round(mine.me.pct))} %`, QUIZ_STATS_UI[lang].right] as [string, string]] : [])]} again={t.playAgain} onAgain={onAgain} onClose={() => setMile(null)} />}
       {sheet && <FriendSheet lang={lang} sb={sb} gameId={game.game_id} games={played} score={score} of={QUIZ_QUESTIONS} won={wonDuel} onClose={() => setSheet(false)} />}
       <p className="text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">{t.yourGame(username)}</p>
       <p className="mt-1 font-serif text-[44px] font-semibold leading-none sm:text-[56px]">

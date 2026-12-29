@@ -7,7 +7,8 @@ import { fillFree } from '@/lib/quiz-free-i18n';
 import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
 import { countryName, localeOf, type QuizLang } from '@/lib/quiz-i18n';
 import { drawRankCard, MEDAL, type RankCard } from '@/lib/quiz-rank-card';
-import { QUIZ_RANK_UI, type RankEvent } from '@/lib/quiz-rank-i18n';
+import { QUIZ_RACE_UI } from '@/lib/quiz-race-i18n';
+import { QUIZ_RANK_UI, type Milestone, type RankEvent } from '@/lib/quiz-rank-i18n';
 import { QUIZ_SHEET_UI } from '@/lib/quiz-sheet-i18n';
 import { flagEmoji, type QuizBoard } from '@/lib/quiz';
 
@@ -36,7 +37,7 @@ function Badge({ top, big, green }: { top: string; big: string; green: boolean }
   );
 }
 
-export default function RankSheet({ lang, event, board, onAgain, onClose }: { lang: QuizLang; event: RankEvent; board: QuizBoard; onAgain: () => void; onClose: () => void }) {
+export default function RankSheet({ lang, event, board, mile, facts, who, again, onAgain, onClose }: { lang: QuizLang; event?: RankEvent | null; board?: QuizBoard | null; mile?: Milestone | null; facts?: [string, string][]; who: { username: string; iso: string; country: string }; again: string; onAgain: () => void; onClose: () => void }) {
   const t = QUIZ_RANK_UI[lang], bt = QUIZ_BOARD_UI[lang], fr = QUIZ_FRIEND_UI[lang];
   const nf = new Intl.NumberFormat(localeOf(lang));
   const box = useRef<HTMLDivElement>(null);
@@ -58,20 +59,36 @@ export default function RankSheet({ lang, event, board, onAgain, onClose }: { la
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
-  const { kind, rank, from, tier } = event;
-  const v = { n: nf.format(kind === 'top' ? tier : rank), t: nf.format(board.world_players), k: nf.format(from - rank), a: nf.format(from), b: nf.format(rank) };
-  const title = fillFree(kind === 'first' ? t.first : kind === 'podium' ? t.podium : kind === 'passed' ? t.passed : kind === 'top' ? t.top : t.climb, v);
-  const text = fillFree(kind === 'first' ? t.firstText : kind === 'podium' ? t.podiumText : kind === 'passed' ? t.passedText : kind === 'top' ? t.topText : t.climbText, { ...v, n: nf.format(rank) });
-  const medal = rank <= 3 && kind !== 'top' && kind !== 'climb' ? (rank as 1 | 2 | 3) : null;
-  const badge: [string, string] | null = medal ? null : kind === 'top' ? ['TOP', String(tier)] : ['', `+${from - rank}`];
-  const tone = medal === 1 ? 'text-[#7A5A00]' : medal === 2 ? 'text-[#4A515C]' : medal === 3 ? 'text-[#7A4A1E]' : kind === 'climb' ? 'text-[#1F6B3A]' : 'text-accent';
-  const cName = countryName(board.iso, lang, board.country);
+  const cName = countryName(who.iso, lang, who.country);
   const no = (n: number) => fillFree(t.no, { n: nf.format(n) });
-  const tiles: [string, string][] = [[board.rating != null ? nf.format(Math.round(board.rating)) : '–', bt.rating], [no(rank), bt.world]];
-  if (board.country_rank) tiles.push([no(board.country_rank), cName]);
-  const card: RankCard = { tag: t.tag, title: kind === 'passed' ? fillFree(t.podium, v) : title, who: board.username, iso: board.iso, line: [board.rating != null ? `${bt.rating} ${nf.format(Math.round(board.rating))}` : '', board.country_rank ? `${no(board.country_rank)} · ${cName}` : cName].filter(Boolean).join('  ·  '), dare: t.dare, site: SHARE_SITE, medal, badge, green: kind === 'climb' };
-  const shareText = `${bt.shareText(nf.format(rank), nf.format(board.country_rank ?? rank), cName, flagEmoji(board.iso))} https://www.${SHARE_SITE}`;
-  const share = <ShareImage lang={lang} card={{ title: card.title, note: `${card.who}, ${cName}. ${card.line}` }} draw={(serif, sans) => drawRankCard(card, serif, sans)} label={bt.share} className={kind === 'passed' ? secondary : primary} />;
+  const kind = event ? event.kind : 'mile';
+  let title: string, text: string, tag = t.tag, medal: 1 | 2 | 3 | null = null, badge: [string, string] | null = null, tiles: [string, string][], card: RankCard, shareText: string;
+  if (event && board) {
+    const { rank, from, tier } = event;
+    const v = { n: nf.format(kind === 'top' ? tier : rank), t: nf.format(board.world_players), k: nf.format(from - rank), a: nf.format(from), b: nf.format(rank) };
+    title = fillFree(kind === 'first' ? t.first : kind === 'podium' ? t.podium : kind === 'passed' ? t.passed : kind === 'top' ? t.top : t.climb, v);
+    text = fillFree(kind === 'first' ? t.firstText : kind === 'podium' ? t.podiumText : kind === 'passed' ? t.passedText : kind === 'top' ? t.topText : t.climbText, { ...v, n: nf.format(rank) });
+    medal = rank <= 3 && kind !== 'top' && kind !== 'climb' ? (rank as 1 | 2 | 3) : null;
+    badge = medal ? null : kind === 'top' ? ['TOP', String(tier)] : ['', `+${from - rank}`];
+    tiles = [[board.rating != null ? nf.format(Math.round(board.rating)) : '–', bt.rating], [no(rank), bt.world]];
+    if (board.country_rank) tiles.push([no(board.country_rank), cName]);
+    // « Essaie de me prendre la place » ne vaut que pour le n° 1 ; pour les autres, « Tu fais mieux ? ».
+    card = { tag: t.tag, title: kind === 'passed' ? fillFree(t.podium, v) : title, who: who.username, iso: who.iso, line: [board.rating != null ? `${bt.rating} ${nf.format(Math.round(board.rating))}` : '', board.country_rank ? `${no(board.country_rank)} · ${cName}` : cName].filter(Boolean).join('  ·  '), dare: rank === 1 ? t.dare : t.beat, site: SHARE_SITE, medal, badge, green: kind === 'climb' };
+    shareText = `${bt.shareText(nf.format(rank), nf.format(board.country_rank ?? rank), cName, flagEmoji(who.iso))} https://www.${SHARE_SITE}`;
+  } else {
+    const m = mile ?? { kind: 'games' as const, n: 0 };
+    const v = { n: nf.format(m.n) };
+    tag = t.mTag;
+    title = fillFree(m.kind === 'wins' ? t.wins : t.games, v);
+    text = fillFree(m.kind === 'wins' ? t.winsText : t.gamesText, v);
+    badge = ['', String(m.n)];
+    tiles = facts ?? [];
+    card = { tag: t.mTag, title, who: who.username, iso: who.iso, line: cName, dare: t.beat, site: SHARE_SITE, medal: null, badge, green: m.kind === 'wins' };
+    shareText = `${title} · Know the World ${flagEmoji(who.iso)} ${t.beat} https://www.${SHARE_SITE}`;
+  }
+  const green = kind === 'climb' || (kind === 'mile' && mile?.kind === 'wins');
+  const tone = medal === 1 ? 'text-[#7A5A00]' : medal === 2 ? 'text-[#4A515C]' : medal === 3 ? 'text-[#7A4A1E]' : green ? 'text-[#1F6B3A]' : 'text-accent';
+  const share = <ShareImage lang={lang} card={{ title: card.title, note: `${card.who}, ${cName}. ${card.line}` }} draw={(serif, sans) => drawRankCard(card, serif, sans)} label={kind === 'mile' ? QUIZ_RACE_UI[lang].shareImage : bt.share} className={kind === 'passed' ? secondary : primary} />;
 
   return (
     <div className="fixed inset-0 z-[60] flex items-end justify-center bg-black/55 sm:items-center sm:p-6" onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
@@ -81,14 +98,14 @@ export default function RankSheet({ lang, event, board, onAgain, onClose }: { la
             <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
           </button>
         </div>
-        <div className="-mt-6 flex justify-center">{medal ? <Medal n={medal} /> : badge && <Badge top={badge[0]} big={badge[1]} green={kind === 'climb'} />}</div>
-        <p className={`mt-2 text-[12.5px] font-bold uppercase tracking-wide ${tone}`}>{t.tag}</p>
+        <div className="-mt-6 flex justify-center">{medal ? <Medal n={medal} /> : badge && <Badge top={badge[0]} big={badge[1]} green={green} />}</div>
+        <p className={`mt-2 text-[12.5px] font-bold uppercase tracking-wide ${tone}`}>{tag}</p>
         <h2 id="rank-sheet-title" className="mt-1.5 text-balance font-serif text-[28px] font-bold leading-[1.12] text-text sm:text-[32px]" data-testid="rank-title">{title}</h2>
         <p className="mt-2 text-[15px] leading-relaxed text-textSecondary" data-testid="rank-text">{text}</p>
-        <div className="mt-3 flex gap-2">
+        <div className="mt-3 flex items-stretch gap-2">
           {tiles.map(([a, b], i) => (
             <div key={i} className="min-w-0 flex-1 rounded-lg bg-panel2 px-1.5 py-2">
-              <div className="truncate text-[19px] font-bold text-text">{a}</div><div className="truncate text-[12.5px] text-textSecondary">{b}</div>
+              <div className="truncate text-[19px] font-bold text-text">{a}</div><div className="hyphens-auto break-words text-[12.5px] leading-tight text-textSecondary" data-testid="rank-label">{b}</div>
             </div>
           ))}
         </div>
@@ -97,7 +114,7 @@ export default function RankSheet({ lang, event, board, onAgain, onClose }: { la
           <div className="flex gap-2.5">
             {kind === 'passed' && share}
             {kind !== 'passed' && <a href={`https://wa.me/?text=${encodeURIComponent(shareText)}`} target="_blank" rel="noopener noreferrer" className={secondary} data-testid="rank-whatsapp">{fr.whatsapp}</a>}
-            <a href="#players" onClick={onClose} className={secondary} data-testid="rank-board">{bt.title}</a>
+            {kind === 'mile' ? <button type="button" onClick={() => { onClose(); onAgain(); }} className={secondary} data-testid="rank-again">{again}</button> : <a href="#players" onClick={onClose} className={secondary} data-testid="rank-board">{bt.title}</a>}
           </div>
         </div>
         <button type="button" onClick={onClose} className="mx-auto mt-1 flex h-11 items-center px-4 text-[14.5px] font-medium text-textSecondary underline hover:text-text" data-testid="rank-go">{t.go}</button>
