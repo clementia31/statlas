@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import type { SupabaseClient } from '@supabase/supabase-js';
+import { trackStep } from '@/lib/quiz-funnel';
 import ShareImage, { SHARE_SITE } from '@/components/quiz/ShareImage';
 import { QUIZ_BOARD_UI } from '@/lib/quiz-board-i18n';
 import { fillFree } from '@/lib/quiz-free-i18n';
@@ -37,11 +39,12 @@ function Badge({ top, big, green }: { top: string; big: string; green: boolean }
   );
 }
 
-export default function RankSheet({ lang, event, board, mile, facts, who, again, onAgain, onClose }: { lang: QuizLang; event?: RankEvent | null; board?: QuizBoard | null; mile?: Milestone | null; facts?: [string, string][]; who: { username: string; iso: string; country: string }; again: string; onAgain: () => void; onClose: () => void }) {
+export default function RankSheet({ lang, event, board, mile, facts, who, again, sb, onAgain, onClose }: { lang: QuizLang; event?: RankEvent | null; board?: QuizBoard | null; mile?: Milestone | null; facts?: [string, string][]; who: { username: string; iso: string; country: string }; again: string; sb: SupabaseClient | null; onAgain: () => void; onClose: () => void }) {
   const t = QUIZ_RANK_UI[lang], bt = QUIZ_BOARD_UI[lang], fr = QUIZ_FRIEND_UI[lang];
   const nf = new Intl.NumberFormat(localeOf(lang));
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
+    trackStep(sb, event ? 'c_rank' : 'c_mile');
     const back = document.activeElement as HTMLElement | null;
     box.current?.focus({ preventScroll: true });
     const key = (e: KeyboardEvent) => {
@@ -109,7 +112,8 @@ export default function RankSheet({ lang, event, board, mile, facts, who, again,
             </div>
           ))}
         </div>
-        <div className="mt-3 flex flex-col gap-2.5">
+        {/* Un bouton de partage touché (image ou WhatsApp) : compté une fois, sans savoir si le message est parti. */}
+        <div className="mt-3 flex flex-col gap-2.5" onClickCapture={(e) => { if ((e.target as HTMLElement).closest('[data-testid=share-image], [data-testid=rank-whatsapp]')) trackStep(sb, 'c_share'); }}>
           {kind === 'passed' ? <button type="button" onClick={() => { onClose(); onAgain(); }} className={primary} data-testid="rank-retake">{t.retake}</button> : share}
           <div className="flex gap-2.5">
             {kind === 'passed' && share}

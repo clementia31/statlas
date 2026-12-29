@@ -724,8 +724,8 @@ function Result({ game, reveals, final, username, anonymous, onSaved, onChalleng
 
   return (
     <div className={card}>
-      {rankEv && mine?.board && <RankSheet lang={lang} event={rankEv} board={mine.board} who={mine.board} again={t.playAgain} onAgain={onAgain} onClose={() => setRankEv(null)} />}
-      {mile && !rankEv && <RankSheet lang={lang} mile={mile} who={{ username, iso: myIso ?? '', country: countries.find((x) => x.iso?.toLowerCase() === myIso?.toLowerCase())?.name ?? '' }} facts={[[nf.format(mine?.me?.games ?? 0), QUIZ_STATS_UI[lang].games], [nf.format(mine?.stats?.wins ?? 0), QUIZ_STATS_UI[lang].duels], ...(mine?.me?.pct != null ? [[`${nf.format(Math.round(mine.me.pct))} %`, QUIZ_STATS_UI[lang].right] as [string, string]] : [])]} again={t.playAgain} onAgain={onAgain} onClose={() => setMile(null)} />}
+      {rankEv && mine?.board && <RankSheet lang={lang} event={rankEv} board={mine.board} who={mine.board} again={t.playAgain} sb={sb} onAgain={onAgain} onClose={() => setRankEv(null)} />}
+      {mile && !rankEv && <RankSheet lang={lang} mile={mile} who={{ username, iso: myIso ?? '', country: countries.find((x) => x.iso?.toLowerCase() === myIso?.toLowerCase())?.name ?? '' }} facts={[[nf.format(mine?.me?.games ?? 0), QUIZ_STATS_UI[lang].games], [nf.format(mine?.stats?.wins ?? 0), QUIZ_STATS_UI[lang].duels], ...(mine?.me?.pct != null ? [[`${nf.format(Math.round(mine.me.pct))} %`, QUIZ_STATS_UI[lang].right] as [string, string]] : [])]} again={t.playAgain} sb={sb} onAgain={onAgain} onClose={() => setMile(null)} />}
       {sheet && <FriendSheet lang={lang} sb={sb} gameId={game.game_id} games={played} score={score} of={QUIZ_QUESTIONS} won={wonDuel} onClose={() => setSheet(false)} />}
       <p className="text-[13.5px] font-semibold uppercase tracking-wide text-textMuted">{t.yourGame(username)}</p>
       <p className="mt-1 font-serif text-[44px] font-semibold leading-none sm:text-[56px]">

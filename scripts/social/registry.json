@@ -768,6 +768,28 @@
       "title": "Know the World: United Kingdom vs Germany, whose side are you on (English, ad for the UK)",
       "period": "2026",
       "selection": "example ranking without figures (United Kingdom, Germany, France, Italy, Spain), three quiz questions, 3-3 cliffhanger"
+    },
+    {
+      "slug": "video-quiz-turkey-greece-tr",
+      "made": "2026-12-29",
+      "kind": "video",
+      "format": "quiz_demo",
+      "channel": "facebook",
+      "indicator": "none",
+      "title": "Know the World: Türkiye vs Greece, example ranking then example game (Turkish, ad for Türkiye)",
+      "period": "2026",
+      "selection": "example ranking without figures (Türkiye, Greece, Germany, Italy, France), three quiz questions, 3-3 cliffhanger"
+    },
+    {
+      "slug": "video-quiz-greece-turkey-el",
+      "made": "2026-12-29",
+      "kind": "video",
+      "format": "quiz_demo",
+      "channel": "facebook",
+      "indicator": "none",
+      "title": "Know the World: Greece vs Türkiye, example ranking then example game (Greek, ad for Greece)",
+      "period": "2026",
+      "selection": "example ranking without figures (Türkiye, Greece, Germany, Italy, France), three quiz questions, 3-3 cliffhanger"
     }
   ]
 }
