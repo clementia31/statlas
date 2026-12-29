@@ -790,6 +790,28 @@
       "title": "Know the World: Greece vs Türkiye, example ranking then example game (Greek, ad for Greece)",
       "period": "2026",
       "selection": "example ranking without figures (Türkiye, Greece, Germany, Italy, France), three quiz questions, 3-3 cliffhanger"
+    },
+    {
+      "slug": "video-quiz-turkey-greece-tr-duel",
+      "made": "2026-12-29",
+      "kind": "video",
+      "format": "quiz_demo",
+      "channel": "facebook",
+      "indicator": "none",
+      "title": "Know the World: Türkiye vs Greece, variant opening on the two flags face to face (Turkish)",
+      "period": "2026",
+      "selection": "same as the first version without the example ranking: two flags and the question for 3 seconds, then three quiz questions, 3-3 cliffhanger; made to compare 3-second views"
+    },
+    {
+      "slug": "video-quiz-greece-turkey-el-duel",
+      "made": "2026-12-29",
+      "kind": "video",
+      "format": "quiz_demo",
+      "channel": "facebook",
+      "indicator": "none",
+      "title": "Know the World: Greece vs Türkiye, variant opening on the two flags face to face (Greek)",
+      "period": "2026",
+      "selection": "same as the first version without the example ranking: two flags and the question for 3 seconds, then three quiz questions, 3-3 cliffhanger; made to compare 3-second views"
     }
   ]
 }
