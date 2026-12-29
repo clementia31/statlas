@@ -25,7 +25,8 @@ import type { QuizBot, QuizInvite, QuizRace } from '@/lib/quiz';
 import { QUIZ_GUEST_UI, fillGuest } from '@/lib/quiz-guest-i18n';
 import { trackStep } from '@/lib/quiz-funnel';
 import FriendSheet, { friendSheetDue } from '@/components/quiz/FriendSheet';
-import { CountryFix, FreeStart, KeepScore, OtherPlayer, type FreePlayer } from '@/components/quiz/FreePlay';
+import { QUIZ_LIMIT_UI } from '@/lib/quiz-sheet-i18n';
+import { CountryFix, FreeStart, KeepScore, LimitCard, OtherPlayer, type FreePlayer } from '@/components/quiz/FreePlay';
 import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
 import Flag from '@/components/ui/Flag';
 import { QUIZ_SCORE_UI } from '@/lib/quiz-score-i18n';
@@ -88,6 +89,8 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   // Jouer sans e-mail (migration 098) : proposé dès que Supabase accepte les comptes anonymes ; sinon, l'ancienne partie d'essai.
   const auth = useAuthSettings();
   const [kept, setKept] = useState(false);
+  // Enregistré depuis l'encadré « limite du jour » : le message dit que les parties comptent de nouveau.
+  const [keptLimit, setKeptLimit] = useState(false);
   const joining = useRef(false);
   const [joinBusy, setJoinBusy] = useState(false);
   const setJoining = (on: boolean) => { joining.current = on; setJoinBusy(on); };
@@ -415,7 +418,7 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   return (
     <div className="max-w-3xl" lang={localeOf(lang)}>
       <div ref={topRef} className="scroll-mt-20">
-      {kept && !playing && <p role="status" className="mb-4 rounded-lg border border-green bg-[#E8F5EE] px-3 py-2.5 text-[14.5px] text-text" data-testid="keep-done">{QUIZ_FREE_UI[lang].saved}</p>}
+      {kept && !playing && <p role="status" className="mb-4 rounded-lg border border-green bg-[#E8F5EE] px-3 py-2.5 text-[14.5px] text-text" data-testid="keep-done">{keptLimit ? QUIZ_LIMIT_UI[lang].saved : QUIZ_FREE_UI[lang].saved}</p>}
       {error && <p role="alert" className="mb-4 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14.5px] text-red">{error}</p>}
       {/* Les revanches qu'on demande au joueur s'affichent ici, au-dessus de la carte de départ (MyScore les y dépose). */}
       <div id="quiz-rematch-slot" className="[&>div]:mb-4 [&>div]:mt-0" />
@@ -542,7 +545,7 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
           onSignOut={() => sbRef.current?.auth.signOut()}
         />
       ) : final && game && game.game_id !== 'guest' ? (
-        <Result game={game} reveals={reveals} final={final} username={profile.username} anonymous={anonymous} onSaved={() => { setKept(true); goToGame(); }} onChallenge={challenge} onNat={(id) => { setProfile({ ...profile, nationality_id: id }); }} onAgain={() => start()} onRematch={() => start(undefined, true)} challenging={challenging} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
+        <Result game={game} reveals={reveals} final={final} username={profile.username} anonymous={anonymous} onSaved={() => { setKeptLimit(!!game.limited); setKept(true); goToGame(); }} onChallenge={challenge} onNat={(id) => { setProfile({ ...profile, nationality_id: id }); }} onAgain={() => start()} onRematch={() => start(undefined, true)} challenging={challenging} lang={lang} countries={countries} myIso={myIso} sb={sbRef.current} />
       ) : (
         <div className={card}>
           <h2 className="font-serif text-[24px] font-semibold">{t.ready(profile.username)}</h2>
@@ -720,10 +723,12 @@ function Result({ game, reveals, final, username, anonymous, onSaved, onChalleng
       )}
       {mine?.game?.practice && <p className="mt-2 text-[14.5px] text-textSecondary">{st.noPoints}</p>}
 
+      {anonymous && game.limited && <LimitCard lang={lang} sb={sb} onSaved={onSaved} points={mine?.me ? nf.format(mine.me.points) : null} pointsLabel={QUIZ_SCORE_UI[lang].total} />}
+
       {/* Partie de défi : le lien à envoyer remplace l'attente d'un adversaire inconnu. */}
       {challenging && duel?.status !== 'done' ? <ChallengeReady lang={lang} code={mine ? mine.rematch?.challenge?.code ?? null : undefined} /> : duel && <DuelOutcome lang={lang} duel={duel} gameId={game.game_id} myIso={myIso} sb={sb} friendly={!!game.duel?.friendly} />}
       <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap" data-testid="result-actions">
-        <button type="button" onClick={onAgain} className={primary} data-testid="next-game">{duel ? dt.nextGame : t.playAgain}</button>
+        <button type="button" onClick={onAgain} className={anonymous && game.limited ? secondary + ' h-12' : primary} data-testid="next-game">{anonymous && game.limited ? QUIZ_LIMIT_UI[lang].free : duel ? dt.nextGame : t.playAgain}</button>
         {!challenging && <button type="button" onClick={onChallenge} className={secondary + ' h-12'} data-testid="challenge-again">{fu.challenge}</button>}
       </div>
       {c && (!myIso || c.iso.toLowerCase() === myIso.toLowerCase()) && (
@@ -741,12 +746,7 @@ function Result({ game, reveals, final, username, anonymous, onSaved, onChalleng
       )}
 
       {mine?.me && played <= 3 && !mine.game?.practice && <CountryFix lang={lang} countries={countries} sb={sb} current={countries.find((x) => x.iso && x.iso.toLowerCase() === myIso?.toLowerCase())?.id} onSaved={onNat} />}
-      {anonymous && game.limited ? (
-        <div className="mt-4 rounded-lg border border-accent bg-panel px-4 py-3.5" data-testid="limited">
-          <p className="mb-3 text-[14.5px] text-text">{fu.limit}</p>
-          <KeepScore lang={lang} sb={sb} open plain onSaved={onSaved} />
-        </div>
-      ) : anonymous && mine?.me && mine.me.games >= 3 && mine.me.games >= later && (
+      {!(anonymous && game.limited) && anonymous && mine?.me && mine.me.games >= 3 && mine.me.games >= later && (
         <KeepScore lang={lang} sb={sb} onSaved={onSaved} onNotNow={() => { const n = (mine.me?.games ?? 0) + 10; setLater(n); try { window.localStorage.setItem('statlas-quiz-keep', String(n)); } catch { /* revient à la partie suivante */ } }} />
       )}
       <RematchAfter sb={sb} lang={lang} rematch={mine?.rematch} onPlay={onRematch} />

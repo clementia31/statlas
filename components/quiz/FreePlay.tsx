@@ -13,7 +13,7 @@ import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
 import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
 import { QUIZ_GUEST_UI } from '@/lib/quiz-guest-i18n';
 import { QUIZ_UI } from '@/lib/quiz-i18n';
-import { QUIZ_SHEET_UI, playForLabel, suggestName } from '@/lib/quiz-sheet-i18n';
+import { GUEST_DAILY_GAMES, QUIZ_LIMIT_UI, QUIZ_SHEET_UI, playForLabel, suggestName } from '@/lib/quiz-sheet-i18n';
 import { guessCountry } from '@/lib/tz-country';
 
 // Jouer sans e-mail (migration 098) : un pseudo, une nationalité, et la première partie compte.
@@ -143,7 +143,7 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
 }
 
 // Ajouter un e-mail et un mot de passe au joueur en cours : même joueur, mêmes parties.
-export function KeepScore({ lang, sb, open: initial = false, onNotNow, onSaved, plain = false }: { lang: QuizLang; sb: SupabaseClient | null; open?: boolean; onNotNow?: () => void; onSaved?: () => void; plain?: boolean }) {
+export function KeepScore({ lang, sb, open: initial = false, onNotNow, onSaved, plain = false, doneText }: { lang: QuizLang; sb: SupabaseClient | null; open?: boolean; onNotNow?: () => void; onSaved?: () => void; plain?: boolean; doneText?: string }) {
   const f = QUIZ_FREE_UI[lang], r = READER_UI[lang];
   const [open, setOpen] = useState(initial);
   const [error, setError] = useState('');
@@ -166,7 +166,7 @@ export function KeepScore({ lang, sb, open: initial = false, onNotNow, onSaved, 
       return setError(r.eCreate);
     }
     // Selon les réglages de Supabase, l'adresse est acceptée tout de suite ou attend l'ouverture d'un lien.
-    if (data.user?.email === email) { setDone(f.saved); onSaved?.(); sb.auth.refreshSession().then(() => undefined); }
+    if (data.user?.email === email) { setDone(doneText ?? f.saved); onSaved?.(); sb.auth.refreshSession().then(() => undefined); }
     else setDone(fillFree(f.checkMail, { u: email }));
   };
   const box = plain ? '' : 'mt-4 rounded-lg border border-border bg-panel2/60 px-4 py-3.5';
@@ -246,6 +246,25 @@ export function CountryFix({ lang, countries, sb, current, onSaved }: { lang: Qu
         <button type="button" onClick={save} disabled={busy} className={primary} data-testid="nat-save">{sh.save}</button>
         <button type="button" onClick={() => setOpen(false)} disabled={busy} className={secondary}>{QUIZ_FREE_UI[lang].notNow}</button>
       </div>
+    </div>
+  );
+}
+
+// Limite du jour atteinte sans e-mail : l'encadré placé en haut du résultat (maquette validée le 29 déc. 2026).
+// La partie qui vient d'être jouée n'a pas compté ; un e-mail lève la limite pour les suivantes. On ne bloque personne.
+export function LimitCard({ lang, sb, onSaved, points, pointsLabel }: { lang: QuizLang; sb: SupabaseClient | null; onSaved: () => void; points?: string | null; pointsLabel?: string }) {
+  const l = QUIZ_LIMIT_UI[lang], n = String(GUEST_DAILY_GAMES);
+  const [open, setOpen] = useState(false);
+  return (
+    <div className="mt-4 rounded-xl border-2 border-accent bg-panel px-4 py-4" data-testid="limited">
+      <p className="text-[12.5px] font-bold uppercase tracking-wide text-accent">{fillFree(l.tag, { n })}</p>
+      <h3 className="mt-1.5 font-serif text-[21px] font-semibold leading-snug text-text">{fillFree(l.title, { n })}</h3>
+      {points && <p className="mt-2 inline-flex items-baseline gap-2 rounded-lg bg-panel2 px-3 py-1.5" data-testid="limit-points"><span className="text-[22px] font-bold tabular-nums text-text">{points}</span><span className="text-[13.5px] text-textSecondary">{pointsLabel}</span></p>}
+      <p className="mt-2 text-[15px] leading-relaxed text-textSecondary">{fillFree(l.text, { n })}</p>
+      {open ? <div className="mt-3 border-t border-border pt-3"><KeepScore lang={lang} sb={sb} open plain onSaved={onSaved} doneText={l.saved} /></div> : (
+        <button type="button" onClick={() => setOpen(true)} className={primary + ' mt-3.5 w-full'} data-testid="limit-go">{l.go}</button>
+      )}
+      <p className="mt-2.5 text-[13px] leading-snug text-textMuted">{l.note}</p>
     </div>
   );
 }
