@@ -131,7 +131,8 @@ export const CHALLENGE_KEY = 'statlas-quiz-challenge';
 
 // Lien d'un défi entre amis, sous l'adresse du jeu : …/quiz#d-CODE.
 export function challengeLink(code: string): string {
-  return `${window.location.origin}/quiz#d-${code}`;
+  // « utm_source=friend » : la visite de l'ami est comptée à part dans le tableau de suivi (31 déc. 2026).
+  return `${window.location.origin}/quiz?utm_source=friend#d-${code}`;
 }
 
 // Après la partie du défieur : le lien à envoyer (maquette validée par Clem le 22 déc. 2026).

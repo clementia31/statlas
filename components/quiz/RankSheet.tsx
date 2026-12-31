@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'react';
 import type { SupabaseClient } from '@supabase/supabase-js';
 import { trackStep } from '@/lib/quiz-funnel';
-import ShareImage, { SHARE_SITE } from '@/components/quiz/ShareImage';
+import ShareImage, { SHARE_SITE, shareLink } from '@/components/quiz/ShareImage';
 import { QUIZ_BOARD_UI } from '@/lib/quiz-board-i18n';
 import { fillFree } from '@/lib/quiz-free-i18n';
 import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
@@ -77,7 +77,7 @@ export default function RankSheet({ lang, event, board, mile, facts, who, again,
     if (board.country_rank) tiles.push([no(board.country_rank), cName]);
     // « Essaie de me prendre la place » ne vaut que pour le n° 1 ; pour les autres, « Tu fais mieux ? ».
     card = { tag: t.tag, title: kind === 'passed' ? fillFree(t.podium, v) : title, who: who.username, iso: who.iso, line: [board.rating != null ? `${bt.rating} ${nf.format(Math.round(board.rating))}` : '', board.country_rank ? `${no(board.country_rank)} · ${cName}` : cName].filter(Boolean).join('  ·  '), dare: rank === 1 ? t.dare : t.beat, site: SHARE_SITE, medal, badge, green: kind === 'climb' };
-    shareText = `${bt.shareText(nf.format(rank), nf.format(board.country_rank ?? rank), cName, flagEmoji(who.iso))} https://www.${SHARE_SITE}`;
+    shareText = `${bt.shareText(nf.format(rank), nf.format(board.country_rank ?? rank), cName, flagEmoji(who.iso))} ${shareLink('share-rank')}`;
   } else {
     const m = mile ?? { kind: 'games' as const, n: 0 };
     const v = { n: nf.format(m.n) };
@@ -87,7 +87,7 @@ export default function RankSheet({ lang, event, board, mile, facts, who, again,
     badge = ['', String(m.n)];
     tiles = facts ?? [];
     card = { tag: t.mTag, title, who: who.username, iso: who.iso, line: cName, dare: t.beat, site: SHARE_SITE, medal: null, badge, green: m.kind === 'wins' };
-    shareText = `${title} · Know the World ${flagEmoji(who.iso)} ${t.beat} https://www.${SHARE_SITE}`;
+    shareText = `${title} · Know the World ${flagEmoji(who.iso)} ${t.beat} ${shareLink('share-cap')}`;
   }
   const green = kind === 'climb' || (kind === 'mile' && mile?.kind === 'wins');
   const tone = medal === 1 ? 'text-[#7A5A00]' : medal === 2 ? 'text-[#4A515C]' : medal === 3 ? 'text-[#7A4A1E]' : green ? 'text-[#1F6B3A]' : 'text-accent';

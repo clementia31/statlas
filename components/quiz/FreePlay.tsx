@@ -27,8 +27,8 @@ const alertBox = 'mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red'
 
 export type FreePlayer = { username: string; nationality_id: string };
 
-export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoined, onKnown, onLater }: {
-  lang: QuizLang; countries: Country[]; sb: SupabaseClient | null; user: User | null; invite: QuizInvite | null;
+export function FreeStart({ lang, countries, sb, user, invite, pending = false, onJoining, onJoined, onKnown, onLater }: {
+  lang: QuizLang; countries: Country[]; sb: SupabaseClient | null; user: User | null; invite: QuizInvite | null; pending?: boolean;
   onJoining: (on: boolean) => void; onJoined: (p: FreePlayer) => void; onKnown: () => void; onLater: () => void;
 }) {
   const f = QUIZ_FREE_UI[lang], g = QUIZ_GUEST_UI[lang], r = READER_UI[lang], fr = QUIZ_FRIEND_UI[lang];
@@ -99,16 +99,22 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
   };
 
   return (
-    <form noValidate onSubmit={submit} className={invite ? 'rounded-xl border-2 border-accent bg-panel p-4 sm:p-6' : card} data-testid="free-start">
-      {invite ? (
+    <form noValidate onSubmit={submit} className={invite || pending ? 'rounded-xl border-2 border-accent bg-panel p-4 sm:p-6' : card} data-testid="free-start">
+      {pending && !invite ? (
+        // Le défi d'un ami se charge : ni le titre ni le bouton d'une partie ordinaire ne s'affichent en attendant.
+        <div aria-busy="true" data-testid="free-pending">
+          <div className="h-[30px] w-4/5 rounded bg-panel2" />
+          <div className="mt-2.5 h-[18px] w-3/5 rounded bg-panel2" />
+        </div>
+      ) : invite ? (
         <>
           <h2 className="font-serif text-[24px] font-semibold leading-snug">{fr.invite(invite.name, countryName(invite.iso, lang, invite.country))} <Flag iso={invite.iso} /></h2>
           <p className="mt-1.5 text-[15px] leading-relaxed text-textSecondary">{fr.inviteNote}</p>
         </>
       ) : (
         <>
-          <h2 className="font-serif text-[24px] font-semibold">{g.tryTitle}</h2>
-          <p className="mt-1.5 text-[15px] leading-relaxed text-textSecondary">{f.lead}</p>
+          <h2 className="font-serif text-[24px] font-semibold" data-generic>{g.tryTitle}</h2>
+          <p className="mt-1.5 text-[15px] leading-relaxed text-textSecondary" data-generic>{f.lead}</p>
         </>
       )}
       <div className="mt-3 grid gap-2.5 sm:mt-4 sm:grid-cols-2 sm:items-end sm:gap-3">
@@ -133,7 +139,7 @@ export function FreeStart({ lang, countries, sb, user, invite, onJoining, onJoin
       {!user && <div className="[&>div:not(:empty)]:mt-3"><RobotCheck ref={robotRef} quiet lang={lang} onToken={(tk) => { token.current = tk; if (tk) down.current = false; }} onFail={() => { down.current = true; }} /></div>}
       {error && <p role="alert" className={alertBox}>{error}</p>}
       <div className="mt-3 flex flex-col sm:mt-4 gap-2.5 sm:flex-row">
-        <button type="submit" disabled={busy || !live} className={primary} data-testid="free-go">{busy ? QUIZ_UI[lang].starting : invite ? fr.take : mine ? playForLabel(lang, mine.iso, mine.name, g.playNow) : g.playNow}</button>
+        <button type="submit" disabled={busy || !live || pending} className={primary} data-testid="free-go">{busy ? QUIZ_UI[lang].starting : invite || pending ? fr.take : mine ? playForLabel(lang, mine.iso, mine.name, g.playNow) : g.playNow}</button>
         <button type="button" onClick={onKnown} disabled={busy} className={secondary} data-testid="free-known">{g.haveAccount}</button>
         {invite && <button type="button" onClick={onLater} disabled={busy} className={secondary}>{fr.later}</button>}
       </div>

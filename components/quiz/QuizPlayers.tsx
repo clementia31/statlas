@@ -48,9 +48,9 @@ export default function QuizPlayers({ players }: { players: QuizTopPlayer[] }) {
             {origin && (
               <div className="mt-3 flex flex-wrap gap-2.5">
                 <a className={link} target="_blank" rel="noopener noreferrer" data-testid="board-share-x"
-                  href={`https://x.com/intent/post?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(`${origin}/quiz`)}`}>{QUIZ_UI[lang].shareX}</a>
+                  href={`https://x.com/intent/post?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(`${origin}/quiz?utm_source=share-x`)}`}>{QUIZ_UI[lang].shareX}</a>
                 <a className={link} target="_blank" rel="noopener noreferrer" data-testid="board-share-fb"
-                  href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${origin}/quiz`)}`}>{QUIZ_UI[lang].shareFacebook}</a>
+                  href={`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${origin}/quiz?utm_source=share-fb`)}`}>{QUIZ_UI[lang].shareFacebook}</a>
               </div>
             )}
           </>

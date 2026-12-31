@@ -109,6 +109,7 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   const [challenging, setChallenging] = useState(false);
   const [invite, setInvite] = useState<QuizInvite | null>(null);
   const [inviteCode, setInviteCode] = useState<string | null>(null);
+  const [inviteLate, setInviteLate] = useState(false);   // le défi n'a pas pu être lu en 7 s : on rend la main
   const [inviteBusy, setInviteBusy] = useState(false);
   const [inviteError, setInviteError] = useState('');
   // Le lien vient d'être ouvert (et non retrouvé dans le navigateur) : à compter une fois.
@@ -250,9 +251,11 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
     const sb = sbRef.current;
     if (!sb) return;
     landed.current = true;
-    if (invite && inviteCode) {
+    if (inviteCode && (invite ? invite.open && !invite.played && invite.mine !== true : true)) {
       const { error: err } = await sb.rpc('quiz_challenge_join', { p_code: inviteCode });
-      if (err) setInviteError(err.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_FRIEND_UI[lang].failed);
+      // Défi pas encore lu et refusé par la base (fermé, expiré) : partie ordinaire, sans message.
+      if (err && !invite) { forgetInvite(); await start(); }
+      else if (err) setInviteError(err.message && !/fetch|network/i.test(err.message) ? err.message : QUIZ_FRIEND_UI[lang].failed);
       else { trackStep(sb, 'f_join'); forgetInvite(); await start(undefined, true); }
     } else await start();
     try { window.localStorage.removeItem(GUEST_KEY); } catch { /* rien à effacer */ }
@@ -301,7 +304,7 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   }, [phase, step]);
 
   // Lien de défi (…/quiz#d-CODE) : on garde le code, même si le visiteur doit d'abord créer son compte.
-  useEffect(() => {
+  useLayoutEffect(() => {
     const read = () => {
       const m = window.location.hash.match(/^#d-([A-Za-z0-9]{6,20})$/);
       let code: string | null = m ? m[1] : null;
@@ -309,12 +312,19 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
       if (m) opened.current = true;
       if (m) window.history.replaceState(null, '', window.location.pathname);
       setInviteCode(code);
+      setInviteLate(false);
     };
     read();
     // Le lien peut aussi être ouvert dans un onglet où le jeu est déjà affiché : seule la fin de l'adresse change.
     window.addEventListener('hashchange', read);
     return () => window.removeEventListener('hashchange', read);
   }, []);
+  useEffect(() => {
+    if (!inviteCode || invite) return;
+    const t = setTimeout(() => setInviteLate(true), 7000);
+    return () => clearTimeout(t);
+  }, [inviteCode, invite]);
+  useEffect(() => { if (ready && (!inviteCode || invite || inviteLate)) document.documentElement.removeAttribute('data-quiz-invite'); }, [ready, inviteCode, invite, inviteLate]);
   useEffect(() => {
     const sb = sbRef.current;
     if (!ready || !sb || !inviteCode) return;
@@ -418,6 +428,8 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   }, [playing, gameId]);
   useEffect(() => { if (phase === 'done') trackStep(sbRef.current, 'finish'); }, [phase]);
   const openInvite = invite && invite.open && !invite.played && invite.mine !== true ? invite : null;
+  // Lien de défi ouvert, défi pas encore lu : l'écran de départ attend (sinon l'ami lançait une partie ordinaire, 31 déc. 2026).
+  const invitePending = !!inviteCode && !invite && !inviteLate;
   return (
     <div className="max-w-3xl" lang={localeOf(lang)}>
       <div ref={topRef} className="scroll-mt-20">
@@ -430,7 +442,7 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
       )}
 
       {showFree ? (
-        <FreeStart lang={lang} countries={countries} sb={sbRef.current} user={user} invite={openInvite} onJoining={setJoining} onJoined={joined} onLater={forgetInvite}
+        <FreeStart lang={lang} countries={countries} sb={sbRef.current} user={user} invite={openInvite} pending={invitePending} onJoining={setJoining} onJoined={joined} onLater={forgetInvite}
           onKnown={async () => { if (anonymous) await sbRef.current?.auth.signOut(); setReturning(true); setSignIn(true); }} />
       ) : !ready || (user && profile === undefined && !playing) ? (
         <div className={`${card} text-[15px] text-textSecondary`} aria-busy="true">{t.loading}</div>
@@ -708,8 +720,8 @@ function Result({ game, reveals, final, username, anonymous, onSaved, onChalleng
     const text = duel?.status === 'done' && duel.result === 'won' && !duel.bot && c
       ? dt.shareWon(duel.you, duel.them, cName, flagEmoji(c.iso), countryName(duel.opponent.iso, lang, duel.opponent.country), flagEmoji(duel.opponent.iso))
       : c ? t.share(score, QUIZ_QUESTIONS, cName, flagEmoji(c.iso)) : t.shareAlone(score, QUIZ_QUESTIONS);
-    setShareUrl(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(`${window.location.origin}/quiz`)}`);
-    setFbUrl(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${window.location.origin}/quiz`)}`);
+    setShareUrl(`https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(`${window.location.origin}/quiz?utm_source=share-x`)}`);
+    setFbUrl(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(`${window.location.origin}/quiz?utm_source=share-fb`)}`);
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [c, score, lang]);
 

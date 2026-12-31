@@ -9,6 +9,9 @@ import { drawShareCard, type ShareCard } from '@/lib/share-card';
 const SERIF = '"Source Serif 4", Georgia, serif';
 const SANS = 'Inter, system-ui, sans-serif';
 export const SHARE_SITE = 'statlasresearch.com/quiz';
+// Adresse mise dans un message partagé : l'étiquette dit au tableau de suivi que la visite vient d'un partage (31 déc. 2026).
+// L'image, elle, garde l'adresse courte.
+export const shareLink = (tag: string) => `https://www.${SHARE_SITE}?utm_source=${tag}`;
 
 // Bouton « partager en image ». L'image s'affiche d'abord : le joueur voit ce qu'il publie, et peut toujours l'enregistrer
 // en gardant le doigt dessus dans les navigateurs (Facebook, Instagram) qui n'ont ni partage ni téléchargement.
@@ -40,7 +43,7 @@ export default function ShareImage({ lang, card, draw, label, className }: { lan
   }, [open]);
 
   const canShare = !!file && typeof navigator !== 'undefined' && !!navigator.canShare?.({ files: [file] });
-  const share = async () => { try { if (file) await navigator.share({ files: [file], text: `https://www.${SHARE_SITE}` }); } catch { /* partage annulé par le joueur */ } };
+  const share = async () => { try { if (file) await navigator.share({ files: [file], text: shareLink('share-image') }); } catch { /* partage annulé par le joueur */ } };
   const main = 'inline-flex h-12 items-center rounded-lg px-5 text-[15.5px] font-semibold';
 
   return (

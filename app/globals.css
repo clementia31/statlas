@@ -106,3 +106,5 @@ body {
 
 /* Jeu : joueur déjà connu, formulaire des nouveaux venus caché avant le chargement (app/quiz/page.tsx). */
 html[data-quiz-known] [data-testid='free-start'] { visibility: hidden; }
+/* Lien de défi d'un ami : le titre d'une partie ordinaire ne s'affiche pas le temps de lire le défi. */
+html[data-quiz-invite] [data-testid='free-start'] [data-generic] { visibility: hidden; }
