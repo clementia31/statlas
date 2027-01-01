@@ -29,6 +29,7 @@ import RankSheet from '@/components/quiz/RankSheet';
 import { QUIZ_STATS_UI } from '@/lib/quiz-stats-i18n';
 import { milestone, rankEvent, type Milestone, type RankEvent } from '@/lib/quiz-rank-i18n';
 import { QUIZ_LIMIT_UI } from '@/lib/quiz-sheet-i18n';
+import { QUIZ_KEEP_UI } from '@/lib/quiz-keep-i18n';
 import { CountryFix, FreeStart, KeepScore, LimitCard, OtherPlayer, type FreePlayer } from '@/components/quiz/FreePlay';
 import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
 import Flag from '@/components/ui/Flag';
@@ -433,7 +434,7 @@ export default function QuizGame({ countries, race }: { countries: Country[]; ra
   return (
     <div className="max-w-3xl" lang={localeOf(lang)}>
       <div ref={topRef} className="scroll-mt-20">
-      {kept && !playing && <p role="status" className="mb-4 rounded-lg border border-green bg-[#E8F5EE] px-3 py-2.5 text-[14.5px] text-text" data-testid="keep-done">{keptLimit ? QUIZ_LIMIT_UI[lang].saved : QUIZ_FREE_UI[lang].saved}</p>}
+      {kept && !playing && <p role="status" className="mb-4 rounded-lg border border-green bg-[#E8F5EE] px-3 py-2.5 text-[14.5px] text-text" data-testid="keep-done">{keptLimit ? QUIZ_LIMIT_UI[lang].saved : `${QUIZ_FREE_UI[lang].saved} ${QUIZ_KEEP_UI[lang].noLimit}`}</p>}
       {error && <p role="alert" className="mb-4 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14.5px] text-red">{error}</p>}
       {/* Les revanches qu'on demande au joueur s'affichent ici, au-dessus de la carte de départ (MyScore les y dépose). */}
       <div id="quiz-rematch-slot" className="[&>div]:mb-4 [&>div]:mt-0" />

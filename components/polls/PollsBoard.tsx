@@ -15,6 +15,7 @@ import RobotCheck, { ROBOT_CHECK_ON, type RobotCheckHandle } from '@/components/
 
 import { READER_UI, type ReaderUi } from '@/lib/reader-i18n';
 import { countryName, type QuizLang } from '@/lib/quiz-i18n';
+import { QUIZ_KEEP_UI } from '@/lib/quiz-keep-i18n';
 import { RESET_UI } from '@/lib/reset-i18n';
 
 type Country = { id: string; name: string; iso?: string | null };
@@ -920,6 +921,33 @@ function ForgotPassword({ sb, lang, email: initial, onBack }: { sb: SupabaseClie
   );
 }
 
+// Le code à 6 chiffres de l'e-mail de connexion, tapé sur place : le joueur reste dans le navigateur où il joue (celui de Facebook
+// ouvre les liens ailleurs). Le modèle d'e-mail « Magic Link » de Supabase doit contenir {{ .Token }} (data/emails/magic-link.html).
+function CodeEntry({ sb, lang, email }: { sb: SupabaseClient | null; lang: QuizLang; email: string }) {
+  const r = READER_UI[lang], t = RESET_UI[lang], k = QUIZ_KEEP_UI[lang];
+  const [error, setError] = useState('');
+  const [busy, setBusy] = useState(false);
+  return (
+    <form noValidate className="mt-4 border-t border-border pt-4" data-testid="code-entry" onSubmit={async (e) => {
+      e.preventDefault();
+      if (!sb || busy) return;
+      const token = String(new FormData(e.currentTarget).get('code') ?? '').normalize('NFKC').replace(/\D/g, '');
+      if (token.length < 6) return setError(t.eCode);
+      setBusy(true); setError('');
+      const { error: err } = await sb.auth.verifyOtp({ email, token, type: 'email' });
+      setBusy(false);
+      if (err) setError(err.status === 429 ? r.eTooMany : err.status && err.status >= 400 && err.status < 500 ? t.eBadCode : r.eSignIn);
+    }}>
+      <p className="text-[14.5px] text-textSecondary">{k.typeCode}</p>
+      <label className={`mt-3 ${lab}`}>{t.code}
+        <input name="code" type="text" required inputMode="numeric" autoComplete="one-time-code" maxLength={14} className={`mt-1 ${field} text-center text-[20px] tracking-[0.2em]`} data-testid="code-input" />
+      </label>
+      {error && <p role="alert" className="mt-3 rounded-lg bg-[#FBE9E7] px-3 py-2.5 text-[14px] text-red">{error}</p>}
+      <button disabled={busy} className={`mt-3 ${primary}`} data-testid="code-submit">{busy ? r.moment : k.confirm}</button>
+    </form>
+  );
+}
+
 // redirectPath : page où le lecteur revient après le lien reçu par e-mail, Google ou Apple (/polls par défaut, /quiz pour le jeu).
 // allowPassword : le jeu accepte e-mail + mot de passe, sans e-mail de vérification (décision de Clem) ; les Polls non.
 export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/polls', allowPassword = false, lang = 'en', nationality, returning = false }: { nationality?: string; returning?: boolean; countries: Country[]; pendingLabel?: string; sb: SupabaseClient | null; redirectPath?: string; allowPassword?: boolean; lang?: QuizLang }) {
@@ -928,7 +956,8 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [sentTo, setSentTo] = useState('');
-  const [useLink, setUseLink] = useState(false);
+  // Un joueur qui revient reçoit d'abord un code par e-mail (les scores gardés depuis le 1er janv. 2027 n'ont pas de mot de passe).
+  const [useLink, setUseLink] = useState(returning);
   // Mot de passe oublié : adresse déjà saisie, reprise dans l'écran suivant (null = écran fermé).
   const [forgot, setForgot] = useState<string | null>(null);
   const settings = useAuthSettings();
@@ -955,6 +984,7 @@ export function SignInPanel({ countries, pendingLabel, sb, redirectPath = '/poll
         <p className="mt-1.5 text-[15px] text-textSecondary">
           <Rich text={pendingLabel ? r.inboxVote : r.inbox} token="{email}" value={sentTo} />
         </p>
+        {allowPassword && <CodeEntry sb={sb} lang={lang} email={sentTo} />}
         <button type="button" onClick={() => setSentTo('')} className={`mt-4 ${secondary}`}>{r.anotherEmail}</button>
       </div>
     );

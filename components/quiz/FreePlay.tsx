@@ -12,6 +12,8 @@ import { READER_UI } from '@/lib/reader-i18n';
 import { QUIZ_FREE_UI, fillFree } from '@/lib/quiz-free-i18n';
 import { QUIZ_FRIEND_UI } from '@/lib/quiz-friend-i18n';
 import { QUIZ_GUEST_UI } from '@/lib/quiz-guest-i18n';
+import { QUIZ_KEEP_UI } from '@/lib/quiz-keep-i18n';
+import { RESET_UI } from '@/lib/reset-i18n';
 import { QUIZ_UI } from '@/lib/quiz-i18n';
 import { GUEST_DAILY_GAMES, QUIZ_LIMIT_UI, QUIZ_SHEET_UI, playForLabel, suggestName } from '@/lib/quiz-sheet-i18n';
 import { guessCountry } from '@/lib/tz-country';
@@ -148,56 +150,82 @@ export function FreeStart({ lang, countries, sb, user, invite, pending = false, 
   );
 }
 
-// Ajouter un e-mail et un mot de passe au joueur en cours : même joueur, mêmes parties.
+// Ajouter un e-mail au joueur en cours, sans mot de passe (maquette validée le 1er janv. 2027) : même joueur, mêmes parties.
+// Supabase envoie un code à 6 chiffres à la nouvelle adresse ; tapé ici, il la prouve. Si Supabase accepte l'adresse sans
+// rien envoyer (« Confirm email » coupé), on s'arrête là : le score est gardé, mais l'adresse n'est pas prouvée.
 export function KeepScore({ lang, sb, open: initial = false, onNotNow, onSaved, plain = false, doneText }: { lang: QuizLang; sb: SupabaseClient | null; open?: boolean; onNotNow?: () => void; onSaved?: () => void; plain?: boolean; doneText?: string }) {
-  const f = QUIZ_FREE_UI[lang], r = READER_UI[lang];
+  const f = QUIZ_FREE_UI[lang], r = READER_UI[lang], k = QUIZ_KEEP_UI[lang], t = RESET_UI[lang];
   const [open, setOpen] = useState(initial);
+  const [step, setStep] = useState<'mail' | 'code' | 'done'>('mail');
+  const [email, setEmail] = useState('');
   const [error, setError] = useState('');
+  const [info, setInfo] = useState('');
   const [busy, setBusy] = useState(false);
-  const [done, setDone] = useState('');
-  const submit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
+  const finish = () => { setStep('done'); setError(''); setInfo(''); onSaved?.(); };
+  const send = async (to: string, again = false) => {
     if (!sb || busy) return;
-    const form = new FormData(e.currentTarget);
-    const email = String(form.get('email') ?? '').trim().toLowerCase(), password = String(form.get('password') ?? '');
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return setError(r.eEmail);
-    if (password.length < 8) return setError(r.ePwNew);
-    setBusy(true); setError('');
-    const { data, error: err } = await sb.auth.updateUser({ email, password }, { emailRedirectTo: `${window.location.origin}/quiz` });
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(to)) return setError(r.eEmail);
+    setBusy(true); setError(''); setInfo('');
+    const { data, error: err } = await sb.auth.updateUser({ email: to }, { emailRedirectTo: `${window.location.origin}/quiz` });
     setBusy(false);
     if (err) {
       if (err.code === 'email_exists' || /already (been )?registered/i.test(err.message)) return setError(r.eExists);
-      if (err.status === 429 || /rate limit|security purposes/i.test(err.message)) return setError(r.eTooMany);
-      if (/password/i.test(err.message)) return setError(r.ePwRejected);
-      return setError(r.eCreate);
+      if (err.status === 429 || /rate limit|security purposes/i.test(err.message)) return setError(r.eTooManyEmails);
+      return setError(t.eSend);
     }
-    // Selon les réglages de Supabase, l'adresse est acceptée tout de suite ou attend l'ouverture d'un lien.
-    if (data.user?.email === email) { setDone(doneText ?? f.saved); onSaved?.(); sb.auth.refreshSession().then(() => undefined); }
-    else setDone(fillFree(f.checkMail, { u: email }));
+    setEmail(to);
+    if (data.user?.email === to) { sb.auth.refreshSession().then(() => undefined, () => undefined); return finish(); }
+    setStep('code');
+    if (again) setInfo(k.resent);
+  };
+  const verify = async (form: FormData) => {
+    if (!sb || busy) return;
+    const token = String(form.get('code') ?? '').normalize('NFKC').replace(/\D/g, '');
+    if (token.length < 6) return setError(t.eCode);
+    setBusy(true); setError(''); setInfo('');
+    const { error: err } = await sb.auth.verifyOtp({ email, token, type: 'email_change' });
+    setBusy(false);
+    if (err) return setError(err.status === 429 ? r.eTooMany : err.status && err.status >= 400 && err.status < 500 ? t.eBadCode : r.eSignIn);
+    finish();
   };
   const box = plain ? '' : 'mt-4 rounded-lg border border-border bg-panel2/60 px-4 py-3.5';
-  if (done) return <div role="status" className={`${box} text-[14.5px] text-text`} data-testid="keep-done">{done}</div>;
+  const later = 'inline-flex h-12 items-center px-3 text-[14px] font-medium text-textSecondary hover:text-text';
+  if (step === 'done') return <div role="status" className={`${box} text-[14.5px] leading-relaxed text-text`} data-testid="keep-done">{doneText ?? `${k.done.replace('{email}', email)} ${k.noLimit}`}</div>;
+  if (step === 'code') return (
+    <form noValidate onSubmit={(e) => { e.preventDefault(); void verify(new FormData(e.currentTarget)); }} className={box} data-testid="keep-code">
+      <p className="text-[15.5px] font-semibold text-text">{k.codeTitle}</p>
+      <p role="status" className="mt-0.5 break-words text-[14.5px] text-textSecondary">{k.codeSent.replace('{email}', email)}</p>
+      <label className="mt-3 block text-[13.5px] text-textSecondary">{t.code}
+        <input name="code" type="text" required inputMode="numeric" autoComplete="one-time-code" maxLength={14} autoFocus className={`${field} text-center text-[22px] font-semibold tracking-[0.3em]`} data-testid="keep-code-input" />
+      </label>
+      {error && <p role="alert" className={alertBox}>{error}</p>}
+      {info && <p role="status" className="mt-3 rounded-lg bg-[#E8F5EE] px-3 py-2.5 text-[14px] text-text">{info}</p>}
+      <button type="submit" disabled={busy} className={primary + ' mt-3 w-full'} data-testid="keep-confirm">{busy ? r.moment : k.confirm}</button>
+      <div className="mt-2.5 flex flex-wrap gap-2.5">
+        <button type="button" disabled={busy} onClick={() => void send(email, true)} className={secondary + ' flex-1'} data-testid="keep-resend">{t.again}</button>
+        <button type="button" disabled={busy} onClick={() => { setStep('mail'); setError(''); setInfo(''); }} className={secondary + ' flex-1'} data-testid="keep-change">{k.change}</button>
+      </div>
+      <p className="mt-2.5 text-[13px] leading-snug text-textMuted">{k.spam}</p>
+    </form>
+  );
   return (
     <div className={box} data-testid="keep-score">
       <p className="text-[15.5px] font-semibold text-text">{f.keepTitle}</p>
-      <p className="mt-0.5 text-[14.5px] text-textSecondary">{f.keepText}</p>
+      <p className="mt-0.5 text-[14.5px] text-textSecondary">{open ? k.lead : f.keepText}</p>
       {open ? (
-        <form noValidate onSubmit={submit} className="mt-3">
-          <div className="grid gap-3 sm:grid-cols-2">
-            <label className="block text-[13.5px] text-textSecondary">{r.email}<input name="email" type="email" required autoComplete="email" className={field} /></label>
-            <label className="block text-[13.5px] text-textSecondary">{r.password}{r.passwordHint}<input name="password" type="password" required autoComplete="new-password" className={field} /></label>
-          </div>
+        <form noValidate onSubmit={(e) => { e.preventDefault(); void send(String(new FormData(e.currentTarget).get('email') ?? '').trim().toLowerCase()); }} className="mt-3">
+          <label className="block text-[13.5px] text-textSecondary">{r.email}<input name="email" type="email" required autoComplete="email" inputMode="email" defaultValue={email} placeholder="name@example.com" className={field} /></label>
           {error && <p role="alert" className={alertBox}>{error}</p>}
           <div className="mt-3 flex flex-wrap items-center gap-2.5">
-            <button type="submit" disabled={busy} className={primary} data-testid="keep-save">{busy ? r.moment : f.save}</button>
-            {onNotNow && <button type="button" onClick={onNotNow} className="inline-flex h-12 items-center px-3 text-[14px] font-medium text-textSecondary hover:text-text">{f.notNow}</button>}
+            <button type="submit" disabled={busy} className={primary} data-testid="keep-save">{busy ? r.sending : k.getCode}</button>
+            {onNotNow && <button type="button" onClick={onNotNow} className={later}>{f.notNow}</button>}
           </div>
-          <p className="mt-2 text-[13px] text-textMuted">{f.saveNote}</p>
+          <p className="mt-2 text-[13px] leading-snug text-textMuted">{k.note} <a href="/privacy" target="_blank" className="underline underline-offset-2 hover:text-accent">{f.privacy}</a></p>
         </form>
       ) : (
         <div className="mt-3 flex flex-wrap gap-2.5">
           <button type="button" onClick={() => setOpen(true)} className={secondary} data-testid="keep-open">{f.addEmail}</button>
-          {onNotNow && <button type="button" onClick={onNotNow} className="inline-flex h-12 items-center px-3 text-[14px] font-medium text-textSecondary hover:text-text" data-testid="keep-later">{f.notNow}</button>}
+          {onNotNow && <button type="button" onClick={onNotNow} className={later} data-testid="keep-later">{f.notNow}</button>}
         </div>
       )}
     </div>

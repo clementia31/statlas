@@ -21,7 +21,7 @@ const SECTIONS: [string, string[]][] = [
   ]],
   ['Your account', [
     'You can play the quiz with a username and your nationality, without an email. An account with an email is needed to answer polls and to find your score on another device. For an account we keep your email address, your username and your nationality and, only if you give them, your country of residence and your age group.',
-    'Your email is used to sign you in and to send you a code if you forget your password. We do not send newsletters and we do not sell or rent personal data.',
+    'Your email is used to sign you in: we email you a 6-digit code or a link, and a code if you forget your password. We do not send newsletters and we do not sell or rent personal data.',
     'If you choose “Continue with Google”, Google sends us your email address, your name and your profile picture. They are stored with your account; your name and picture are never shown on the site. We get no access to your Gmail, contacts or files.',
   ]],
   ['Playing the quiz', [
