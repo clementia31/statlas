@@ -823,6 +823,17 @@
       "title": "Know the World: players' ranking by country on 1 January 2027 (five versions: el, pt, es, en, tr)",
       "period": "2027-01-01",
       "selection": "the six ranked countries as read by Clem from get_quiz_ranking('all') on 1 Jan 2027, 9:00 Paris: Ireland 64.9, France 63.5, Turkey 62.6, Greece 60.5, Brazil 60.5, Argentina 57.3, each with its number of games; audience country outlined; made with /home/claude/video/classement.mjs (outside the repo)"
+    },
+    {
+      "slug": "image-quiz-country-points-2027-01-01",
+      "made": "2027-01-01",
+      "kind": "image",
+      "format": "ranking",
+      "channel": "facebook",
+      "indicator": "quiz-country-points",
+      "title": "Know the World: points won by country on 1 January 2027 (five versions: el, pt, es, en, tr)",
+      "period": "2027-01-01",
+      "selection": "top eight by total points, quiz_country_stats theme all, read by Clem on 1 Jan 2027, 9:03 Paris: Brazil 6508, Greece 4956, Ireland 3568, Argentina 3272, France 726, Turkey 607, United States 107, Spain 68, each with its number of games; a different angle from the percentage ranking made the same day (Clem's request: rank by points); made with /home/claude/video/classement-points.mjs (outside the repo)"
     }
   ]
 }
