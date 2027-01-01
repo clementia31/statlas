@@ -8,7 +8,9 @@ export type FunnelStep = 'view' | 'tap' | 'form' | 'check' | 'error' | 'start' |
   // Défi entre amis (migration 104) : fenêtre montrée, partage touché, lien ouvert par un ami, défi relevé.
   | 'f_shown' | 'f_sent' | 'f_open' | 'f_join'
   // Fenêtres de félicitations (migration 113) : classement, cap du joueur, bouton de partage touché.
-  | 'c_rank' | 'c_mile' | 'c_share';
+  | 'c_rank' | 'c_mile' | 'c_share'
+  // Lien de retour par WhatsApp (migration 118) : encadré montré, bouton touché, joueur rentré par son lien.
+  | 'w_shown' | 'w_sent' | 'w_back';
 
 const sent = new Set<FunnelStep>();
 
@@ -30,7 +32,7 @@ export function trackStep(sb: SupabaseClient | null, step: FunnelStep) {
   if (!sb || sent.has(step)) return;
   // Toucher le bouton prouve que l'écran de départ a été vu ; les étapes suivantes ne comptent que pour ces visiteurs.
   if (step === 'tap' || step === 'form') trackStep(sb, 'view');
-  else if (step !== 'view' && !step.startsWith('f_') && !step.startsWith('c_') && !sent.has('view')) return;
+  else if (step !== 'view' && !step.startsWith('f_') && !step.startsWith('c_') && !step.startsWith('w_') && !sent.has('view')) return;
   const nav = navigator as Navigator & { globalPrivacyControl?: boolean };
   if (nav.doNotTrack === '1' || nav.globalPrivacyControl === true) return;
   sent.add(step);

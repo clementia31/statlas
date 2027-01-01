@@ -22,7 +22,7 @@ export default async function QuizPage() {
   return (
     <AppShell active="Quiz">
       {/* Joueur déjà connu : le formulaire des nouveaux venus reste caché le temps de charger son profil. Rien n'est envoyé. */}
-      <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('statlas-reader')||/access_token|error_description/.test(location.hash)||/[?&]code=/.test(location.search))document.documentElement.setAttribute('data-quiz-known','');if(/^#d-[A-Za-z0-9]{6,20}$/.test(location.hash))document.documentElement.setAttribute('data-quiz-invite','')}catch(e){}" }} />
+      <script dangerouslySetInnerHTML={{ __html: "try{if(localStorage.getItem('statlas-reader')||/access_token|error_description|^#r-/.test(location.hash)||/[?&]code=/.test(location.search))document.documentElement.setAttribute('data-quiz-known','');if(/^#d-[A-Za-z0-9]{6,20}$/.test(location.hash))document.documentElement.setAttribute('data-quiz-invite','')}catch(e){}" }} />
       <QuizIntro />
       <QuizGame countries={countries.map((c) => ({ id: c.id, name: c.name, iso: c.iso }))} race={race} />
       <QuizRanking rankings={rankings} race={race} games={totals.games} />

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import StudioShell, { Eyebrow, Notice } from '@/components/studio/Shell';
 import SubmitButton from '@/components/studio/SubmitButton';
 import { QUIZ_LANGS, findCountries, findPrompts, optionText, questionText, type QuizI18n } from '@/lib/quiz-i18n';
-import { getQuizByNationality, getQuizCheers, getQuizDemo, getQuizExamples, getQuizFriends, getQuizFunnel, getQuizGuests, getQuizMetrics, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
+import { getQuizByNationality, getQuizCheers, getQuizReturn, getQuizDemo, getQuizExamples, getQuizFriends, getQuizFunnel, getQuizGuests, getQuizMetrics, getQuizModels, getQuizPlayers, getQuizProposals, getQuizSummary, getQuizWatch, type QOption } from '@/lib/studio-quiz';
 import { approveQuestion, deleteProposal, postponeQuestion, removeModel, removeQuestion, restoreModel, restoreQuestion, setModelLevel } from './actions';
 
 export const dynamic = 'force-dynamic';
@@ -375,7 +375,7 @@ const PERIODS: [string, string, number | null][] = [['7', '7 days', 7], ['30', '
 
 async function Metrics({ sp }: { sp: SP }) {
   const period = PERIODS.find((p) => p[0] === sp.period) ?? PERIODS[1];
-  const [{ data: m, error }, { data: demo }, { data: guests }, { data: funnel }, { data: friends }, { data: cheers }] = await Promise.all([getQuizMetrics(period[2]), getQuizDemo(period[2]), getQuizGuests(period[2]), getQuizFunnel(period[2]), getQuizFriends(period[2]), getQuizCheers(period[2])]);
+  const [{ data: m, error }, { data: demo }, { data: guests }, { data: funnel }, { data: friends }, { data: cheers }, { data: back }] = await Promise.all([getQuizMetrics(period[2]), getQuizDemo(period[2]), getQuizGuests(period[2]), getQuizFunnel(period[2]), getQuizFriends(period[2]), getQuizCheers(period[2]), getQuizReturn(period[2])]);
   const span = period[2] === null ? 'since launch' : `in the last ${period[2]} days`;
   const tile = (label: string, value: string, sub?: string) => (
     <div className="rounded-xl bg-panel2 px-4 py-3">
@@ -468,6 +468,20 @@ async function Metrics({ sp }: { sp: SP }) {
                 {tile('Ranking windows shown', nf(cheers.rank))}
                 {tile('Milestone windows shown', nf(cheers.mile))}
                 {tile('Tapped a share button', nf(cheers.share), `${pct(cheers.share, cheers.rank + cheers.mile)} of windows shown`)}
+              </div>
+            </div>
+          )}
+
+          {back && (
+            <div className="mt-5 rounded-xl border border-border bg-panel px-4 py-4" data-testid="metrics-return">
+              <h3 className="text-[14.5px] font-semibold">Return link on WhatsApp</h3>
+              <p className="mt-1 text-[12.5px] text-textSecondary">The personal link a player sends to themselves to find their score again. “Tapped” means the WhatsApp button was touched, not that the message was sent. The last two tiles count players, not visits.</p>
+              <div className="mt-3 grid grid-cols-2 gap-3 lg:grid-cols-5">
+                {tile('Card shown', nf(back.shown))}
+                {tile('Tapped the WhatsApp button', nf(back.sent), `${pct(back.sent, back.shown)} of cards shown`)}
+                {tile('Came back through a link', nf(back.back))}
+                {tile('Players with a link', nf(back.players))}
+                {tile('Players who used it', nf(back.returned), `${pct(back.returned, back.players)} of players with a link`)}
               </div>
             </div>
           )}

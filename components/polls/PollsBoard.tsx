@@ -1,5 +1,6 @@
 'use client';
 
+import { isTechEmail } from '@/lib/quiz-return';
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { SupabaseClient, User } from '@supabase/supabase-js';
@@ -276,9 +277,9 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
     <div>
       <div ref={accountRef} className="scroll-mt-24">
         {notice && <p role="status" className="mb-4 rounded-lg border border-border bg-panel px-4 py-3 text-[14.5px] text-text">{notice}</p>}
-        {needConfirm && user?.email && <ConfirmEmailPanel email={user.email} sb={sbRef.current} />}
+        {needConfirm && user?.email && !isTechEmail(user.email) && <ConfirmEmailPanel email={user.email} sb={sbRef.current} />}
         {/* Joueur du quiz sans e-mail : un vote demande une adresse, ajoutée ici au même joueur, puis confirmée. */}
-        {needConfirm && user && !user.email && (
+        {needConfirm && user && (!user.email || isTechEmail(user.email)) && (
           <div className="mb-4 rounded-xl border border-borderStrong bg-panel p-4 sm:p-5">
             <p className="mb-3 text-[14.5px] text-textSecondary">Playing the quiz needs no email, but a vote does: one reader, one vote. Your choice is kept in the meantime.</p>
             <KeepScore lang="en" sb={sbRef.current} open plain />
@@ -288,7 +289,7 @@ export default function PollsBoard({ initialPolls, initialLinks, countries, rend
           profile === undefined ? null : profile ? (
             <AccountBar
               username={profile.username}
-              email={user.email ?? ''}
+              email={isTechEmail(user.email) ? '' : user.email ?? ''}
               onSignOut={async () => {
                 await sbRef.current?.auth.signOut();
                 setNotice('You are signed out.');
