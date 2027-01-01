@@ -9,7 +9,7 @@ out = ["// Fichier fabriqué par scripts/studio_dossiers.py : ne pas le modifier
        "export const DOSSIER_FILES: Record<string, { mime: string; bytes: number; b64: string }> = {"]
 for name in sorted(os.listdir(D)):
     ext = os.path.splitext(name)[1]
-    if ext not in MIME: continue
+    if ext not in MIME or name == 'README.md': continue
     raw = open(os.path.join(D, name), 'rb').read()
     out.append(f"  {json.dumps(name)}: {{ mime: {json.dumps(MIME[ext])}, bytes: {len(raw)}, b64: {json.dumps(base64.b64encode(raw).decode())} }},")
 out.append("};\n")

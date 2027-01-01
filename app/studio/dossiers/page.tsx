@@ -18,7 +18,7 @@ export default function DossiersPage() {
     <StudioShell active="Dossiers">
       <Eyebrow>Dossiers</Eyebrow>
       <h1 className="mt-1 font-serif text-[34px] font-bold leading-tight sm:text-[40px]">Work kept for later</h1>
-      <p className="mt-2 max-w-[720px] text-[15.5px] text-textSecondary">Files prepared and put on hold, with their documents to download, so that each can be picked up again where it stopped.</p>
+      <p className="mt-2 max-w-[720px] text-[15.5px] text-textSecondary">Files prepared and put on hold, each with the link to its document, so that it can be picked up again where it stopped.</p>
 
       <div className="mt-7 grid gap-5">
         {DOSSIERS.map((d) => (
@@ -30,18 +30,20 @@ export default function DossiersPage() {
             <h2 className="mt-2.5 font-serif text-[24px] font-semibold leading-snug">{d.title}</h2>
             <p className="mt-2 max-w-[820px] text-[15px] leading-relaxed text-textSecondary">{d.summary}</p>
 
+            {d.next.length > 0 ? (
             <div className="mt-4 grid gap-4 md:grid-cols-2">
-              <div className="rounded-lg bg-panel2 p-4">
-                <div className="text-[12px] font-semibold uppercase tracking-[0.12em] text-textMuted">Waiting for</div>
-                <p className="mt-1.5 text-[14.5px] leading-relaxed">{d.waitingFor}</p>
+                <div className="rounded-lg bg-panel2 p-4">
+                  <div className="text-[12px] font-semibold uppercase tracking-[0.12em] text-textMuted">Waiting for</div>
+                  <p className="mt-1.5 text-[14.5px] leading-relaxed">{d.waitingFor}</p>
+                </div>
+                <div className="rounded-lg bg-panel2 p-4">
+                  <div className="text-[12px] font-semibold uppercase tracking-[0.12em] text-textMuted">Next steps</div>
+                  <ol className="mt-1.5 list-decimal space-y-1 pl-5 text-[14.5px] leading-relaxed">
+                    {d.next.map((n) => <li key={n}>{n}</li>)}
+                  </ol>
+                </div>
               </div>
-              <div className="rounded-lg bg-panel2 p-4">
-                <div className="text-[12px] font-semibold uppercase tracking-[0.12em] text-textMuted">Next steps</div>
-                <ol className="mt-1.5 list-decimal space-y-1 pl-5 text-[14.5px] leading-relaxed">
-                  {d.next.map((n) => <li key={n}>{n}</li>)}
-                </ol>
-              </div>
-            </div>
+            ) : null}
 
             <div className="mt-5 flex flex-wrap items-center gap-2.5">
               {d.files.map((f) => (
