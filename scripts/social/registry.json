@@ -812,6 +812,17 @@
       "title": "Know the World: Greece vs Türkiye, variant opening on the two flags face to face (Greek)",
       "period": "2026",
       "selection": "same as the first version without the example ranking: two flags and the question for 3 seconds, then three quiz questions, 3-3 cliffhanger; made to compare 3-second views"
+    },
+    {
+      "slug": "image-quiz-country-ranking-2027-01-01",
+      "made": "2027-01-01",
+      "kind": "image",
+      "format": "ranking",
+      "channel": "facebook",
+      "indicator": "quiz-country-ranking",
+      "title": "Know the World: players' ranking by country on 1 January 2027 (five versions: el, pt, es, en, tr)",
+      "period": "2027-01-01",
+      "selection": "the six ranked countries as read by Clem from get_quiz_ranking('all') on 1 Jan 2027, 9:00 Paris: Ireland 64.9, France 63.5, Turkey 62.6, Greece 60.5, Brazil 60.5, Argentina 57.3, each with its number of games; audience country outlined; made with /home/claude/video/classement.mjs (outside the repo)"
     }
   ]
 }
